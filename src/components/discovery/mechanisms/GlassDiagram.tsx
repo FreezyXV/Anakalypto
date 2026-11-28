@@ -9,9 +9,15 @@ export function GlassDiagram({ state }: DiagramProps) {
         width="76"
         height="36"
         rx="5"
-        fill="#fff"
+        fill="var(--art-stone)"
         stroke={C.ink}
         strokeWidth="2"
+      />
+      <path
+        d="M25 103h67m-59 24h52m-55-21 5 19m11-19 3 19m31-19-4 18"
+        stroke="#c9cdaa"
+        strokeWidth="1.5"
+        fill="none"
       />
       <Bottle x={44} y={52} scale={0.7} />
       <Bottle x={70} y={66} scale={0.65} />
@@ -36,7 +42,7 @@ export function GlassDiagram({ state }: DiagramProps) {
           <path
             key={i}
             d={`M${149 + i * 6} ${105 + (i % 2) * 9} l8 -4 l4 8 l-9 3 Z`}
-            fill="#91cfaf"
+            fill="var(--art-water)"
             stroke={C.green}
           />
         ))}
@@ -44,9 +50,15 @@ export function GlassDiagram({ state }: DiagramProps) {
       <Arrow x={188} y={115} dx={17} dy={0} dim={!state.active} />
       <path
         d="M212 69 H268 V132 H212 Z M207 69 L240 43 L273 69"
-        fill="#fff"
+        fill="var(--art-clay)"
         stroke={C.ink}
         strokeWidth="2.5"
+      />
+      <path
+        d="M211 71l18-15h48v60l-10 15m-53-42h49m-50 34h51"
+        stroke="#e3bf87"
+        strokeWidth="1.4"
+        fill="none"
       />
       <rect
         x="225"
@@ -89,8 +101,8 @@ export function GlassDiagram({ state }: DiagramProps) {
       )}
       <Label x={180} y={202} size={12}>
         {state.active
-          ? "Le verre d’emballage peut recommencer le cycle"
-          : "Le lot avec intrus ne part pas tel quel au four"}
+          ? "Le verre peut repartir dans le cycle"
+          : "Le lot avec intrus doit encore être trié"}
       </Label>
     </>
   );

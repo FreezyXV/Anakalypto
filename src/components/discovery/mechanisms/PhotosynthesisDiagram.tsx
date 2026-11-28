@@ -6,6 +6,13 @@ export function PhotosynthesisDiagram({ state }: DiagramProps) {
         {state.active ? "Lumière : énergie pour la feuille" : "Sans nouvel apport de lumière"}
       </Title>
       <path
+        d="M64 162q60 15 147-15 65-29 83-94"
+        fill="none"
+        stroke="#58775a"
+        strokeWidth="4"
+        opacity=".65"
+      />
+      <path
         d="M70 154 C55 76 126 43 292 54 C285 133 193 179 70 154 Z"
         fill="var(--art-leaf)"
         stroke={C.green}
@@ -18,7 +25,20 @@ export function PhotosynthesisDiagram({ state }: DiagramProps) {
         fill="none"
         opacity="0.45"
       />
-      <circle cx="35" cy="52" r="15" fill={state.active ? C.yellow : "#d6dce5"} stroke={C.ink} />
+      <path
+        d="M77 143q68-22 103-52 42-31 93-33M90 132q-4-26 5-42m18 36q5-20 10-33m41-3-3-26m30 18 13-19m29 4 31 11"
+        stroke="#d5d7a0"
+        fill="none"
+        strokeWidth="1.25"
+        opacity=".8"
+      />
+      <circle
+        cx="35"
+        cy="52"
+        r="15"
+        fill={state.active ? "var(--art-gold)" : "var(--art-stone)"}
+        stroke={C.ink}
+      />
       <path
         d="M35 30 V24 M35 74 V80 M13 52 H7 M57 52 H63 M19 36 L14 31 M51 68 L56 73"
         stroke={state.active ? C.orange : C.muted}
@@ -26,7 +46,7 @@ export function PhotosynthesisDiagram({ state }: DiagramProps) {
       />
       <Arrow x={55} y={69} dx={39} dy={27} color={C.orange} dim={!state.active} />
       {!state.active && <Stop x={77} y={83} />}
-      <rect x="86" y="101" width="83" height="46" rx="8" fill="#f0f9ff" stroke={C.blue} />
+      <rect x="86" y="101" width="83" height="46" rx="8" fill="var(--art-ivory)" stroke={C.blue} />
       <Label x={127} y={119} size={13}>
         Eau : H₂O
       </Label>
@@ -43,7 +63,7 @@ export function PhotosynthesisDiagram({ state }: DiagramProps) {
         width="83"
         height="46"
         rx="8"
-        fill={state.active ? "#fff1ba" : "#fff"}
+        fill={state.active ? "var(--art-gold)" : "var(--art-ivory)"}
         stroke={C.green}
       />
       <Label x={236} y={118} size={13}>
@@ -65,7 +85,7 @@ export function PhotosynthesisDiagram({ state }: DiagramProps) {
         Vue symbolique à l’intérieur d’une feuille
       </Label>
       <Label x={180} y={201} size={13}>
-        O₂ issu de l’eau · carbone du sucre issu du CO₂
+        O₂ de l’eau · carbone du sucre du CO₂
       </Label>
     </>
   );

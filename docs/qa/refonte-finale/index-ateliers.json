@@ -1,0 +1,82 @@
+[
+  {
+    "key": "le-pilote-qui-corrige",
+    "refs": ["LEC-5372F8D0D18F"],
+    "position": 1,
+    "mobile": "captures/atelier-01-320.jpg",
+    "states": 3,
+    "desktop": "captures/atelier-01-1280.jpg"
+  },
+  {
+    "key": "le-pain-qui-gonfle",
+    "refs": ["LEC-720A3F362CD7"],
+    "position": 1,
+    "mobile": "captures/atelier-02-320.jpg",
+    "states": 3,
+    "desktop": "captures/atelier-02-1280.jpg"
+  },
+  {
+    "key": "la-couleur-dans-le-mur",
+    "refs": ["LEC-D41606E5FFA1"],
+    "position": 1,
+    "mobile": "captures/atelier-03-320.jpg",
+    "states": 6,
+    "desktop": "captures/atelier-03-1280.jpg"
+  },
+  {
+    "key": "la-voix-dans-le-fil",
+    "refs": ["LEC-997C5952E7F9"],
+    "position": 1,
+    "mobile": "captures/atelier-04-320.jpg",
+    "states": 2,
+    "desktop": "captures/atelier-04-1280.jpg"
+  },
+  {
+    "key": "le-voyage-de-l-electricite",
+    "refs": ["LEC-32AFAF771F51"],
+    "position": 1,
+    "mobile": "captures/atelier-05-320.jpg",
+    "states": 6,
+    "desktop": "captures/atelier-05-1280.jpg"
+  },
+  {
+    "key": "la-bouteille-qui-revient",
+    "refs": ["LEC-56A67B4177D5"],
+    "position": 1,
+    "mobile": "captures/atelier-06-320.jpg",
+    "states": 2,
+    "desktop": "captures/atelier-06-1280.jpg"
+  },
+  {
+    "key": "naissance-d-un-cyclone",
+    "refs": ["LEC-6396B8B36718"],
+    "position": 1,
+    "mobile": "captures/atelier-07-320.jpg",
+    "states": 3,
+    "desktop": "captures/atelier-07-1280.jpg"
+  },
+  {
+    "key": "de-la-pate-a-la-feuille",
+    "refs": ["LEC-DB82E70927B9"],
+    "position": 1,
+    "mobile": "captures/atelier-08-320.jpg",
+    "states": 5,
+    "desktop": "captures/atelier-08-1280.jpg"
+  },
+  {
+    "key": "naissance-d-un-sol",
+    "refs": ["LEC-BE94A35A77FE"],
+    "position": 1,
+    "mobile": "captures/atelier-09-320.jpg",
+    "states": 6,
+    "desktop": "captures/atelier-09-1280.jpg"
+  },
+  {
+    "key": "feuille-et-lumiere",
+    "refs": ["LEC-90D2C47CF44E"],
+    "position": 1,
+    "mobile": "captures/atelier-10-320.jpg",
+    "states": 2,
+    "desktop": "captures/atelier-10-1280.jpg"
+  }
+]

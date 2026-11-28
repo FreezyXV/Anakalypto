@@ -1,0 +1,1202 @@
+[
+  {
+    "key": "le-pilote-qui-corrige",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
+    "status": "READY",
+    "visualRefs": ["atelier:le-pilote-qui-corrige"]
+  },
+  {
+    "key": "detailOrganicParcel",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/agriculture-biologique",
+    "status": "READY",
+    "visualRefs": ["schema:detailOrganicParcel"]
+  },
+  {
+    "key": "localChains",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
+    "status": "READY",
+    "visualRefs": ["schema:localChains"]
+  },
+  {
+    "key": "hiddenWater",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/eau-virtuelle",
+    "status": "READY",
+    "visualRefs": ["schema:hiddenWater"]
+  },
+  {
+    "key": "growingSeason",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/saisonnalite-fruits-legumes",
+    "status": "READY",
+    "visualRefs": ["schema:growingSeason"]
+  },
+  {
+    "key": "detailLivingCover",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/agriculture-regeneratrice",
+    "status": "READY",
+    "visualRefs": ["schema:detailLivingCover"]
+  },
+  {
+    "key": "detailAnimalHousing",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/bien-etre-animal",
+    "status": "READY",
+    "visualRefs": ["schema:detailAnimalHousing"]
+  },
+  {
+    "key": "foodWaste",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/gaspillage-alimentaire-mondial",
+    "status": "READY",
+    "visualRefs": ["schema:foodWaste"]
+  },
+  {
+    "key": "solardryer",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-des-aliments-par-sechage-solaire",
+    "status": "READY",
+    "visualRefs": ["schema:solardryer"]
+  },
+  {
+    "key": "fridgezones",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-optimale-des-aliments-au-refrigerateur",
+    "status": "READY",
+    "visualRefs": ["schema:fridgezones"]
+  },
+  {
+    "key": "fishSelectivity",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/peche-durable",
+    "status": "READY",
+    "visualRefs": ["schema:fishSelectivity"]
+  },
+  {
+    "key": "fooddates",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/pourquoi-certains-aliments-ont-ils-une-date-limite-et-d-autres-une-date-conseillee",
+    "status": "READY",
+    "visualRefs": ["schema:fooddates"]
+  },
+  {
+    "key": "detailWaterBalance",
+    "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/besoins-en-eau-et-hydratation",
+    "status": "READY",
+    "visualRefs": ["schema:detailWaterBalance"]
+  },
+  {
+    "key": "detailThirstSignal",
+    "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/pourquoi-a-t-on-soif",
+    "status": "READY",
+    "visualRefs": ["schema:detailThirstSignal"]
+  },
+  {
+    "key": "dietfibre",
+    "path": "/alimentation-et-nutrition/nutriments/fibres-alimentaires/fibres-alimentaires-roles-et-apports",
+    "status": "READY",
+    "visualRefs": ["schema:dietfibre"]
+  },
+  {
+    "key": "editionFibreColon",
+    "path": "/alimentation-et-nutrition/nutriments/microbiote-et-probiotiques/probiotiques-et-prebiotiques",
+    "status": "READY",
+    "visualRefs": ["schema:editionFibreColon"]
+  },
+  {
+    "key": "detailMineralBinding",
+    "path": "/alimentation-et-nutrition/nutriments/micronutriments/antinutriments-phytates-lectines",
+    "status": "READY",
+    "visualRefs": ["schema:detailMineralBinding"]
+  },
+  {
+    "key": "carrotVision",
+    "path": "/alimentation-et-nutrition/nutriments/micronutriments/pourquoi-dit-on-que-les-carottes-font-voir-dans-le-noir",
+    "status": "READY",
+    "visualRefs": ["schema:carrotVision"]
+  },
+  {
+    "key": "detailMicroNutrients",
+    "path": "/alimentation-et-nutrition/nutriments/micronutriments/vitamines-mineraux-essentiels",
+    "status": "READY",
+    "visualRefs": ["schema:detailMicroNutrients"]
+  },
+  {
+    "key": "detailToothFood",
+    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
+    "status": "READY",
+    "visualRefs": ["schema:detailToothFood"]
+  },
+  {
+    "key": "detailBoneMatrix",
+    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-os",
+    "status": "READY",
+    "visualRefs": ["schema:detailBoneMatrix"]
+  },
+  {
+    "key": "detailRetinaNutrients",
+    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-vue",
+    "status": "READY",
+    "visualRefs": ["schema:detailRetinaNutrients"]
+  },
+  {
+    "key": "lactase",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/lactose-et-intolerance",
+    "status": "READY",
+    "visualRefs": ["schema:lactase"]
+  },
+  {
+    "key": "editionMediterraneanTable",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
+    "status": "READY",
+    "visualRefs": ["schema:editionMediterraneanTable"]
+  },
+  {
+    "key": "editionPlantTable",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regimes-vegetariens-et-vegetaliens",
+    "status": "READY",
+    "visualRefs": ["schema:editionPlantTable"]
+  },
+  {
+    "key": "editionMorningMeal",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/le-petit-dejeuner-des-adolescents-et-leurs-apports-en-nutriments",
+    "status": "READY",
+    "visualRefs": ["schema:editionMorningMeal"]
+  },
+  {
+    "key": "detailScoreLabel",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/nutri-score-principe-et-limites",
+    "status": "READY",
+    "visualRefs": ["schema:detailScoreLabel"]
+  },
+  {
+    "key": "editionFoodHazards",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/contaminants-alimentaires-normes-securite",
+    "status": "READY",
+    "visualRefs": ["schema:editionFoodHazards"]
+  },
+  {
+    "key": "editionKitchenSurfaces",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/hygiene-en-cuisine",
+    "status": "READY",
+    "visualRefs": ["schema:editionKitchenSurfaces"]
+  },
+  {
+    "key": "editionPesticideResidue",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pesticides-dans-alimentation",
+    "status": "READY",
+    "visualRefs": ["schema:editionPesticideResidue"]
+  },
+  {
+    "key": "crossboard",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pourquoi-ne-faut-il-pas-couper-la-salade-sur-la-planche-du-poulet-cru",
+    "status": "READY",
+    "visualRefs": ["schema:crossboard"]
+  },
+  {
+    "key": "sealedPreserve",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/appertisation-et-sterilisation",
+    "status": "READY",
+    "visualRefs": ["schema:sealedPreserve"]
+  },
+  {
+    "key": "honeywater",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/comment-le-miel-peut-il-se-conserver-presque-sans-fin",
+    "status": "READY",
+    "visualRefs": ["schema:honeywater"]
+  },
+  {
+    "key": "barrierpack",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/emballages-alimentaires",
+    "status": "READY",
+    "visualRefs": ["schema:barrierpack"]
+  },
+  {
+    "key": "cellarRoots",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/le-stockage-en-cave-des-legumes-racines",
+    "status": "READY",
+    "visualRefs": ["schema:cellarRoots"]
+  },
+  {
+    "key": "freezefood",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/pourquoi-un-aliment-decongele-devient-il-parfois-tout-mou",
+    "status": "READY",
+    "visualRefs": ["schema:freezefood"]
+  },
+  {
+    "key": "dryingSmoking",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/sechage-et-fumage",
+    "status": "READY",
+    "visualRefs": ["schema:dryingSmoking"]
+  },
+  {
+    "key": "editionPreservationModes",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/techniques-conservation-aliments",
+    "status": "READY",
+    "visualRefs": ["schema:editionPreservationModes"]
+  },
+  {
+    "key": "yogurtculture",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-des-bacteries-transforment-elles-le-lait-en-yaourt",
+    "status": "READY",
+    "visualRefs": ["schema:yogurtculture"]
+  },
+  {
+    "key": "le-pain-qui-gonfle",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-levain-fait-il-gonfler-la-pate-a-pain",
+    "status": "READY",
+    "visualRefs": ["atelier:le-pain-qui-gonfle"]
+  },
+  {
+    "key": "vinegarair",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-vin-se-transforme-t-il-en-vinaigre",
+    "status": "READY",
+    "visualRefs": ["schema:vinegarair"]
+  },
+  {
+    "key": "lactojar",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/la-conservation-des-legumes-par-lactofermentation",
+    "status": "READY",
+    "visualRefs": ["schema:lactojar"]
+  },
+  {
+    "key": "seaweedLayers",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/algues-ressource-avenir",
+    "status": "READY",
+    "visualRefs": ["schema:seaweedLayers"]
+  },
+  {
+    "key": "detailIngredientStages",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/aliments-ultra-transformes-classification-nova",
+    "status": "READY",
+    "visualRefs": ["schema:detailIngredientStages"]
+  },
+  {
+    "key": "wheatflour",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/comment-un-grain-de-ble-devient-il-de-la-farine",
+    "status": "READY",
+    "visualRefs": ["schema:wheatflour"]
+  },
+  {
+    "key": "editionSupplementLabel",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/complements-alimentaires",
+    "status": "READY",
+    "visualRefs": ["schema:editionSupplementLabel"]
+  },
+  {
+    "key": "cookingRetention",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/cuisson-et-nutriments",
+    "status": "READY",
+    "visualRefs": ["schema:cookingRetention"]
+  },
+  {
+    "key": "sweetnessDose",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/edulcorants",
+    "status": "READY",
+    "visualRefs": ["schema:sweetnessDose"]
+  },
+  {
+    "key": "palmFruit",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/huile-de-palme",
+    "status": "READY",
+    "visualRefs": ["schema:palmFruit"]
+  },
+  {
+    "key": "pulseRoots",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/legumineuses-aliment-avenir",
+    "status": "READY",
+    "visualRefs": ["schema:pulseRoots"]
+  },
+  {
+    "key": "saltIngredients",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sel-cache",
+    "status": "READY",
+    "visualRefs": ["schema:saltIngredients"]
+  },
+  {
+    "key": "sugarPortion",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sucre-cache-comment-le-reperer",
+    "status": "READY",
+    "visualRefs": ["schema:sugarPortion"]
+  },
+  {
+    "key": "la-couleur-dans-le-mur",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-une-fresque-reste-t-elle-accrochee-au-mur-pendant-des-siecles",
+    "status": "READY",
+    "visualRefs": ["atelier:la-couleur-dans-le-mur"]
+  },
+  {
+    "key": "la-voix-dans-le-fil",
+    "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-le-telephone-fixe-transportait-il-la-voix-par-un-fil",
+    "status": "READY",
+    "visualRefs": ["atelier:la-voix-dans-le-fil"]
+  },
+  {
+    "key": "detailGrowingSkeleton",
+    "path": "/corps-humain-et-sante/anatomie/pourquoi-un-bebe-a-t-il-plus-d-os-qu-un-adulte",
+    "status": "READY",
+    "visualRefs": ["schema:detailGrowingSkeleton"]
+  },
+  {
+    "key": "heartloop",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/coeur-circulation-sanguine",
+    "status": "READY",
+    "visualRefs": ["schema:heartloop"]
+  },
+  {
+    "key": "clotmesh",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/comment-le-sang-s-arrete-t-il-de-couler-tout-seul-apres-une-coupure",
+    "status": "READY",
+    "visualRefs": ["schema:clotmesh"]
+  },
+  {
+    "key": "pulsewave",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/pourquoi-sent-on-son-coeur-battre-au-poignet",
+    "status": "READY",
+    "visualRefs": ["schema:pulsewave"]
+  },
+  {
+    "key": "gutabsorption",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/digestion-et-absorption-des-nutriments",
+    "status": "READY",
+    "visualRefs": ["schema:gutabsorption"]
+  },
+  {
+    "key": "gastricbarrier",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/pourquoi-l-estomac-ne-se-digere-t-il-pas-lui-meme",
+    "status": "READY",
+    "visualRefs": ["schema:gastricbarrier"]
+  },
+  {
+    "key": "liverlobule",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/que-fait-le-foie-l-usine-chimique-du-corps",
+    "status": "READY",
+    "visualRefs": ["schema:liverlobule"]
+  },
+  {
+    "key": "detailPainSignal",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/a-quoi-sert-la-douleur",
+    "status": "READY",
+    "visualRefs": ["schema:detailPainSignal"]
+  },
+  {
+    "key": "thermostatbody",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-le-corps-garde-t-il-une-temperature-proche-de-37-c",
+    "status": "READY",
+    "visualRefs": ["schema:thermostatbody"]
+  },
+  {
+    "key": "neuron",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-un-neurone-envoie-t-il-un-message-a-un-autre-neurone",
+    "status": "READY",
+    "visualRefs": ["schema:neuron"]
+  },
+  {
+    "key": "detailSynapseRemodel",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/plasticite-cerebrale",
+    "status": "READY",
+    "visualRefs": ["schema:detailSynapseRemodel"]
+  },
+  {
+    "key": "withdrawalreflex",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-la-main-se-retire-t-elle-toute-seule-d-une-surface-brulante",
+    "status": "READY",
+    "visualRefs": ["schema:withdrawalreflex"]
+  },
+  {
+    "key": "editionYawnObservation",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-le-baillement-est-il-contagieux-et-est-ce-un-signe-d-empathie",
+    "status": "READY",
+    "visualRefs": ["schema:editionYawnObservation"]
+  },
+  {
+    "key": "neuron",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/systeme-nerveux-structure-fonctionnement",
+    "status": "READY",
+    "visualRefs": ["schema:neuron"]
+  },
+  {
+    "key": "alveoli",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-les-poumons-font-ils-passer-l-oxygene-de-l-air-dans-le-sang",
+    "status": "READY",
+    "visualRefs": ["schema:alveoli"]
+  },
+  {
+    "key": "alveoli",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/echanges-gazeux-et-respiration",
+    "status": "READY",
+    "visualRefs": ["schema:alveoli"]
+  },
+  {
+    "key": "detailAltitudeLung",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/pourquoi-manque-t-on-de-souffle-en-altitude-alors-que-l-air-reste-le-meme",
+    "status": "READY",
+    "visualRefs": ["schema:detailAltitudeLung"]
+  },
+  {
+    "key": "editionCellCycleControl",
+    "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-cellule-normale-devient-elle-une-cellule-cancereuse",
+    "status": "READY",
+    "visualRefs": ["schema:editionCellCycleControl"]
+  },
+  {
+    "key": "dialyser",
+    "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-machine-peut-elle-faire-le-travail-des-reins",
+    "status": "READY",
+    "visualRefs": ["schema:dialyser"]
+  },
+  {
+    "key": "editionDepressionFrames",
+    "path": "/corps-humain-et-sante/maladies/sante-mentale/depression-donnees-et-prise-en-charge",
+    "status": "READY",
+    "visualRefs": ["schema:editionDepressionFrames"]
+  },
+  {
+    "key": "editionExerciseMood",
+    "path": "/corps-humain-et-sante/maladies/sante-mentale/le-role-de-l-exercice-physique-sur-la-sante-mentale",
+    "status": "READY",
+    "visualRefs": ["schema:editionExerciseMood"]
+  },
+  {
+    "key": "editionTraumaTriggers",
+    "path": "/corps-humain-et-sante/maladies/sante-mentale/stress-post-traumatique",
+    "status": "READY",
+    "visualRefs": ["schema:editionTraumaTriggers"]
+  },
+  {
+    "key": "editionThermalBalance",
+    "path": "/corps-humain-et-sante/physiologie/hypothermie-coup-de-chaleur",
+    "status": "READY",
+    "visualRefs": ["schema:editionThermalBalance"]
+  },
+  {
+    "key": "antibodyfit",
+    "path": "/corps-humain-et-sante/physiologie/immunite/comment-un-anticorps-reconnait-il-un-microbe",
+    "status": "READY",
+    "visualRefs": ["schema:antibodyfit"]
+  },
+  {
+    "key": "editionImmuneTimeline",
+    "path": "/corps-humain-et-sante/physiologie/immunite/immunite-innee-et-adaptative",
+    "status": "READY",
+    "visualRefs": ["schema:editionImmuneTimeline"]
+  },
+  {
+    "key": "bodyclock",
+    "path": "/corps-humain-et-sante/physiologie/sommeil/comment-le-corps-sait-il-l-heure-sans-regarder-une-montre",
+    "status": "READY",
+    "visualRefs": ["schema:bodyclock"]
+  },
+  {
+    "key": "detailSleepStart",
+    "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-a-t-on-parfois-l-impression-de-tomber-juste-avant-de-s-endormir",
+    "status": "READY",
+    "visualRefs": ["schema:detailSleepStart"]
+  },
+  {
+    "key": "editionSleepDefenses",
+    "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-manquer-de-sommeil-affaiblit-il-les-defenses-du-corps",
+    "status": "READY",
+    "visualRefs": ["schema:editionSleepDefenses"]
+  },
+  {
+    "key": "detailEarScreen",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-verifie-t-on-qu-un-bebe-entend-bien-des-sa-naissance",
+    "status": "READY",
+    "visualRefs": ["schema:detailEarScreen"]
+  },
+  {
+    "key": "editionScreeningGroups",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/depistage-organise-des-cancers",
+    "status": "READY",
+    "visualRefs": ["schema:editionScreeningGroups"]
+  },
+  {
+    "key": "mrnavaccine",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/vaccins-a-arn-messager",
+    "status": "READY",
+    "visualRefs": ["schema:mrnavaccine"]
+  },
+  {
+    "key": "editionRentedRooms",
+    "path": "/droit-et-justice/droit-prive/droit-civil/bail-habitation",
+    "status": "READY",
+    "visualRefs": ["schema:editionRentedRooms"]
+  },
+  {
+    "key": "detailCivilCode",
+    "path": "/droit-et-justice/droit-prive/droit-civil/code-civil-des-francais-1804",
+    "status": "READY",
+    "visualRefs": ["schema:detailCivilCode"]
+  },
+  {
+    "key": "editionHoldingTitle",
+    "path": "/droit-et-justice/droit-prive/droit-civil/la-possession-et-la-propriete-deux-notions-distinctes",
+    "status": "READY",
+    "visualRefs": ["schema:editionHoldingTitle"]
+  },
+  {
+    "key": "editionSharedRisk",
+    "path": "/droit-et-justice/droit-prive/droit-civil/le-contrat-d-assurance-principes-de-base",
+    "status": "READY",
+    "visualRefs": ["schema:editionSharedRisk"]
+  },
+  {
+    "key": "detailParcelTitle",
+    "path": "/droit-et-justice/droit-prive/droit-civil/propriete-cadastre",
+    "status": "READY",
+    "visualRefs": ["schema:detailParcelTitle"]
+  },
+  {
+    "key": "detailInventionRights",
+    "path": "/droit-et-justice/droit-prive/droit-civil/qu-est-ce-qui-distingue-le-droit-d-auteur-le-brevet-et-la-marque",
+    "status": "READY",
+    "visualRefs": ["schema:detailInventionRights"]
+  },
+  {
+    "key": "editionLiabilityChain",
+    "path": "/droit-et-justice/droit-prive/droit-civil/responsabilite-civile-et-reparation",
+    "status": "READY",
+    "visualRefs": ["schema:editionLiabilityChain"]
+  },
+  {
+    "key": "editionLegalAccess",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/comment-peut-on-aller-en-justice-quand-on-n-a-pas-d-argent",
+    "status": "READY",
+    "visualRefs": ["schema:editionLegalAccess"]
+  },
+  {
+    "key": "editionMediationRoom",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/mediation-arbitrage",
+    "status": "READY",
+    "visualRefs": ["schema:editionMediationRoom"]
+  },
+  {
+    "key": "editionProofBurden",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/presomption-dinnocence-et-charge-de-la-preuve",
+    "status": "READY",
+    "visualRefs": ["schema:editionProofBurden"]
+  },
+  {
+    "key": "editionConstitutionMap",
+    "path": "/droit-et-justice/droit-public/droit-constitutionnel/constitution-du-4-octobre-1958",
+    "status": "READY",
+    "visualRefs": ["schema:editionConstitutionMap"]
+  },
+  {
+    "key": "detailSeparateInstitutions",
+    "path": "/droit-et-justice/droit-public/droit-constitutionnel/separation-des-pouvoirs",
+    "status": "READY",
+    "visualRefs": ["schema:detailSeparateInstitutions"]
+  },
+  {
+    "key": "editionParkZoning",
+    "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/comment-la-loi-protege-t-elle-la-nature-dans-un-parc-national",
+    "status": "READY",
+    "visualRefs": ["schema:editionParkZoning"]
+  },
+  {
+    "key": "editionUncertaintyPrecaution",
+    "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/principe-de-precaution",
+    "status": "READY",
+    "visualRefs": ["schema:editionUncertaintyPrecaution"]
+  },
+  {
+    "key": "editionInternationalCourt",
+    "path": "/droit-et-justice/droit-public/droit-international/cour-penale-internationale-statut-de-rome",
+    "status": "READY",
+    "visualRefs": ["schema:editionInternationalCourt"]
+  },
+  {
+    "key": "editionPersonalData",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/comment-la-loi-protege-t-elle-nos-donnees-personnelles-sur-internet",
+    "status": "READY",
+    "visualRefs": ["schema:editionPersonalData"]
+  },
+  {
+    "key": "editionDeclarationRights",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/declaration-universelle-droits-homme-1948",
+    "status": "READY",
+    "visualRefs": ["schema:editionDeclarationRights"]
+  },
+  {
+    "key": "editionExpressionBounds",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/liberte-dexpression-et-ses-limites",
+    "status": "READY",
+    "visualRefs": ["schema:editionExpressionBounds"]
+  },
+  {
+    "key": "editionIndependentCourt",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/pourquoi-chacun-a-t-il-droit-a-un-tribunal-independant-et-impartial",
+    "status": "READY",
+    "visualRefs": ["schema:editionIndependentCourt"]
+  },
+  {
+    "key": "detailCourtroomRoles",
+    "path": "/droit-et-justice/justice-et-institutions/metiers-du-droit/metiers-de-la-justice",
+    "status": "READY",
+    "visualRefs": ["schema:detailCourtroomRoles"]
+  },
+  {
+    "key": "editionLoanSchedule",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/credit-consommation",
+    "status": "READY",
+    "visualRefs": ["schema:editionLoanSchedule"]
+  },
+  {
+    "key": "editionGoodsConformity",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/la-garantie-legale-de-conformite",
+    "status": "READY",
+    "visualRefs": ["schema:editionGoodsConformity"]
+  },
+  {
+    "key": "editionOrderReturn",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/peut-on-changer-d-avis-apres-un-achat-en-ligne",
+    "status": "READY",
+    "visualRefs": ["schema:editionOrderReturn"]
+  },
+  {
+    "key": "editionAdvertisingClaims",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/pourquoi-une-publicite-n-a-t-elle-pas-le-droit-de-tromper",
+    "status": "READY",
+    "visualRefs": ["schema:editionAdvertisingClaims"]
+  },
+  {
+    "key": "editionEmploymentExchange",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/contrat-de-travail-et-licenciement",
+    "status": "READY",
+    "visualRefs": ["schema:editionEmploymentExchange"]
+  },
+  {
+    "key": "editionStrikeDialogue",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/droit-de-greve",
+    "status": "READY",
+    "visualRefs": ["schema:editionStrikeDialogue"]
+  },
+  {
+    "key": "detailPayslipFlow",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/le-bulletin-de-salaire-comment-le-lire",
+    "status": "READY",
+    "visualRefs": ["schema:detailPayslipFlow"]
+  },
+  {
+    "key": "editionRemoteWork",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/quelles-sont-les-regles-du-teletravail-pour-un-salarie-en-france",
+    "status": "READY",
+    "visualRefs": ["schema:editionRemoteWork"]
+  },
+  {
+    "key": "detailFrenchGridFlows",
+    "path": "/energie/efficacite-et-sobriete/usages-et-consommation/d-ou-vient-l-electricite-que-l-on-consomme-en-france",
+    "status": "READY",
+    "visualRefs": ["schema:detailFrenchGridFlows"]
+  },
+  {
+    "key": "detailCoalSteam",
+    "path": "/energie/energies-fossiles-et-nucleaire/charbon/charbon-premiere-source-delectricite",
+    "status": "READY",
+    "visualRefs": ["schema:detailCoalSteam"]
+  },
+  {
+    "key": "detailFossilInputs",
+    "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/consommation-mondiale-petrole-gaz",
+    "status": "READY",
+    "visualRefs": ["schema:detailFossilInputs"]
+  },
+  {
+    "key": "fission",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/comment-un-atome-qui-se-casse-peut-il-allumer-une-ampoule",
+    "status": "READY",
+    "visualRefs": ["schema:fission"]
+  },
+  {
+    "key": "nuclearwaste",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/dechets-radioactifs-et-stockage",
+    "status": "READY",
+    "visualRefs": ["schema:nuclearwaste"]
+  },
+  {
+    "key": "detailReactorFleet",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/etat-du-parc-nucleaire-mondial",
+    "status": "READY",
+    "visualRefs": ["schema:detailReactorFleet"]
+  },
+  {
+    "key": "fusion",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/fusion-nucleaire-etat-des-recherches",
+    "status": "READY",
+    "visualRefs": ["schema:fusion"]
+  },
+  {
+    "key": "backgroundrad",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/pourquoi-y-a-t-il-de-la-radioactivite-naturelle-tout-autour-de-nous",
+    "status": "READY",
+    "visualRefs": ["schema:backgroundrad"]
+  },
+  {
+    "key": "energyServices",
+    "path": "/energie/energies-renouvelables/capter-transformer-stocker-energie-naturelle",
+    "status": "READY",
+    "visualRefs": ["schema:energyServices"]
+  },
+  {
+    "key": "detailHydrogenDensity",
+    "path": "/energie/reseaux-et-stockage/hydrogene/la-molecule-d-hydrogene-et-ses-proprietes-energetiques",
+    "status": "READY",
+    "visualRefs": ["schema:detailHydrogenDensity"]
+  },
+  {
+    "key": "le-voyage-de-l-electricite",
+    "path": "/energie/reseaux-et-stockage/reseaux-electriques/comment-l-electricite-voyage-t-elle-de-la-centrale-jusqu-a-votre-prise",
+    "status": "READY",
+    "visualRefs": ["atelier:le-voyage-de-l-electricite"]
+  },
+  {
+    "key": "gridcascade",
+    "path": "/energie/reseaux-et-stockage/reseaux-electriques/pourquoi-un-pays-entier-peut-il-se-retrouver-d-un-coup-sans-electricite",
+    "status": "READY",
+    "visualRefs": ["schema:gridcascade"]
+  },
+  {
+    "key": "la-bouteille-qui-revient",
+    "path": "/environnement-et-climat/pollution-et-ressources/dechets-et-recyclage/comment-une-bouteille-en-verre-usagee-redevient-elle-une-bouteille-neuve",
+    "status": "READY",
+    "visualRefs": ["atelier:la-bouteille-qui-revient"]
+  },
+  {
+    "key": "stormcharges",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/comment-nait-un-eclair-pendant-un-orage",
+    "status": "READY",
+    "visualRefs": ["schema:stormcharges"]
+  },
+  {
+    "key": "naissance-d-un-cyclone",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/comment-un-cyclone-tropical-nait-il-au-dessus-d-une-mer-chaude",
+    "status": "READY",
+    "visualRefs": ["atelier:naissance-d-un-cyclone"]
+  },
+  {
+    "key": "canallock",
+    "path": "/geographie-et-territoires/geopolitique/routes-et-detroits/comment-le-canal-de-panama-fait-il-passer-les-navires-d-un-ocean-a-l-autre",
+    "status": "READY",
+    "visualRefs": ["schema:canallock"]
+  },
+  {
+    "key": "ammoniasynthesis",
+    "path": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-des-engrais-avec-l-azote-de-l-air",
+    "status": "READY",
+    "visualRefs": ["schema:ammoniasynthesis"]
+  },
+  {
+    "key": "de-la-pate-a-la-feuille",
+    "path": "/industries/industrie-lourde/chimie-industrielle/comment-le-bois-devient-il-une-feuille-de-papier",
+    "status": "READY",
+    "visualRefs": ["atelier:de-la-pate-a-la-feuille"]
+  },
+  {
+    "key": "editionAlkaliCompare",
+    "path": "/industries/industrie-lourde/chimie-industrielle/soude-potasse",
+    "status": "READY",
+    "visualRefs": ["schema:editionAlkaliCompare"]
+  },
+  {
+    "key": "sharedStandard",
+    "path": "/industries/industrie-manufacturiere/qualite-et-normalisation/pourquoi-le-monde-a-t-il-besoin-de-normes-communes-comme-celles-de-l-iso",
+    "status": "READY",
+    "visualRefs": ["schema:sharedStandard"]
+  },
+  {
+    "key": "magnetLoop",
+    "path": "/industries/materiaux-et-procedes/mise-en-forme/peut-on-recycler-les-aimants-des-eoliennes-et-des-voitures-electriques",
+    "status": "READY",
+    "visualRefs": ["schema:magnetLoop"]
+  },
+  {
+    "key": "arcadelearning",
+    "path": "/intelligence-artificielle/apprentissage-automatique/apprentissage-par-renforcement/comment-une-ia-a-t-elle-appris-seule-a-jouer-a-des-jeux-video-atari",
+    "status": "READY",
+    "visualRefs": ["schema:arcadelearning"]
+  },
+  {
+    "key": "facematching",
+    "path": "/intelligence-artificielle/ethique-et-societe/biais/pourquoi-certains-logiciels-de-reconnaissance-faciale-se-trompent-ils-plus-sur-certains-visages",
+    "status": "READY",
+    "visualRefs": ["schema:facematching"]
+  },
+  {
+    "key": "robotaction",
+    "path": "/intelligence-artificielle/ethique-et-societe/travail-et-usages/comment-un-robot-peut-il-apprendre-a-agir-dans-des-situations-qu-il-n-a-jamais-vues",
+    "status": "READY",
+    "visualRefs": ["schema:robotaction"]
+  },
+  {
+    "key": "syntheticmedia",
+    "path": "/intelligence-artificielle/modeles-de-langage/ia-generative/comment-fabrique-t-on-un-deepfake-et-pourquoi-faut-il-s-en-mefier",
+    "status": "READY",
+    "visualRefs": ["schema:syntheticmedia"]
+  },
+  {
+    "key": "diffusion",
+    "path": "/intelligence-artificielle/modeles-de-langage/ia-generative/comment-une-ia-fabrique-t-elle-une-image-a-partir-d-une-simple-phrase",
+    "status": "READY",
+    "visualRefs": ["schema:diffusion"]
+  },
+  {
+    "key": "detailFarmBalances",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/agriculture-durable-dans-le-monde",
+    "status": "READY",
+    "visualRefs": ["schema:detailFarmBalances"]
+  },
+  {
+    "key": "mulchsoil",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/comment-une-couche-de-paille-protege-t-elle-le-sol-d-un-potager",
+    "status": "READY",
+    "visualRefs": ["schema:mulchsoil"]
+  },
+  {
+    "key": "detailAnimalTraction",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/elevage-traction-animale",
+    "status": "READY",
+    "visualRefs": ["schema:detailAnimalTraction"]
+  },
+  {
+    "key": "dripwater",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/irrigation-econome-eau",
+    "status": "READY",
+    "visualRefs": ["schema:dripwater"]
+  },
+  {
+    "key": "rootnodules",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/legumineuses-azote",
+    "status": "READY",
+    "visualRefs": ["schema:rootnodules"]
+  },
+  {
+    "key": "biocontrol",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/lutte-biologique-contre-ravageurs",
+    "status": "READY",
+    "visualRefs": ["schema:biocontrol"]
+  },
+  {
+    "key": "croprotation",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/rotation-cultures",
+    "status": "READY",
+    "visualRefs": ["schema:croprotation"]
+  },
+  {
+    "key": "maizeSelection",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/comment-une-herbe-sauvage-du-mexique-est-elle-devenue-le-mais",
+    "status": "READY",
+    "visualRefs": ["schema:maizeSelection"]
+  },
+  {
+    "key": "graftunion",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/greffage",
+    "status": "READY",
+    "visualRefs": ["schema:graftunion"]
+  },
+  {
+    "key": "editionNourishmentVariety",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/plantes-nourrissantes",
+    "status": "READY",
+    "visualRefs": ["schema:editionNourishmentVariety"]
+  },
+  {
+    "key": "seedvault",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/pourquoi-garde-t-on-des-millions-de-graines-dans-une-montagne-glacee-pres-du-pole-nord",
+    "status": "READY",
+    "visualRefs": ["schema:seedvault"]
+  },
+  {
+    "key": "rootmicrobes",
+    "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/comment-les-microbes-du-sol-aident-ils-les-plantes-a-pousser",
+    "status": "READY",
+    "visualRefs": ["schema:rootmicrobes"]
+  },
+  {
+    "key": "naissance-d-un-sol",
+    "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/comment-une-roche-se-transforme-t-elle-peu-a-peu-en-sol",
+    "status": "READY",
+    "visualRefs": ["atelier:naissance-d-un-sol"]
+  },
+  {
+    "key": "soilTexture",
+    "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/reconnaitre-sol",
+    "status": "READY",
+    "visualRefs": ["schema:soilTexture"]
+  },
+  {
+    "key": "soilEcosystem",
+    "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/sols-vivants-et-erosion",
+    "status": "READY",
+    "visualRefs": ["schema:soilEcosystem"]
+  },
+  {
+    "key": "quorumlight",
+    "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/comment-des-bacteries-produisent-elles-de-la-lumiere-et-pourquoi-le-font-elles-ensemble",
+    "status": "READY",
+    "visualRefs": ["schema:quorumlight"]
+  },
+  {
+    "key": "detailMaterialAxes",
+    "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/un-plastique-d-origine-vegetale-est-il-forcement-biodegradable",
+    "status": "READY",
+    "visualRefs": ["schema:detailMaterialAxes"]
+  },
+  {
+    "key": "ultrasoundecho",
+    "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/comment-l-echographie-voit-elle-un-bebe-dans-le-ventre-grace-au-son",
+    "status": "READY",
+    "visualRefs": ["schema:ultrasoundecho"]
+  },
+  {
+    "key": "detailListeningTube",
+    "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/comment-un-rouleau-de-papier-a-t-il-donne-naissance-au-stethoscope",
+    "status": "READY",
+    "visualRefs": ["schema:detailListeningTube"]
+  },
+  {
+    "key": "detailPhysicalExam",
+    "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/examiner-patient-sans-machine",
+    "status": "READY",
+    "visualRefs": ["schema:detailPhysicalExam"]
+  },
+  {
+    "key": "detailImagingSlice",
+    "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/techniques-imagerie-medicale",
+    "status": "READY",
+    "visualRefs": ["schema:detailImagingSlice"]
+  },
+  {
+    "key": "editionLindTrial",
+    "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/james-lind-scorbut",
+    "status": "READY",
+    "visualRefs": ["schema:editionLindTrial"]
+  },
+  {
+    "key": "editionBlindTrial",
+    "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/le-double-aveugle-eliminer-les-biais-d-attente",
+    "status": "READY",
+    "visualRefs": ["schema:editionBlindTrial"]
+  },
+  {
+    "key": "editionPlaceboTrial",
+    "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/pourquoi-un-faux-medicament-peut-il-parfois-soulager",
+    "status": "READY",
+    "visualRefs": ["schema:editionPlaceboTrial"]
+  },
+  {
+    "key": "editionHandWashingHistory",
+    "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/semmelweis-lavage-mains",
+    "status": "READY",
+    "visualRefs": ["schema:editionHandWashingHistory"]
+  },
+  {
+    "key": "editionWillowMedicine",
+    "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/ecorce-saule-aspirine",
+    "status": "READY",
+    "visualRefs": ["schema:editionWillowMedicine"]
+  },
+  {
+    "key": "editionPhasesTrial",
+    "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/principes-pharmacologie-essais-cliniques",
+    "status": "READY",
+    "visualRefs": ["schema:editionPhasesTrial"]
+  },
+  {
+    "key": "feuille-et-lumiere",
+    "path": "/sciences-fondamentales/biologie/cellule/comment-une-feuille-fabrique-t-elle-du-sucre-avec-de-la-lumiere",
+    "status": "READY",
+    "visualRefs": ["atelier:feuille-et-lumiere"]
+  },
+  {
+    "key": "cellmap",
+    "path": "/sciences-fondamentales/biologie/cellule/la-cellule-unite-du-vivant",
+    "status": "READY",
+    "visualRefs": ["schema:cellmap"]
+  },
+  {
+    "key": "selectionbeetles",
+    "path": "/sciences-fondamentales/biologie/evolution/theorie-evolution-selection-naturelle",
+    "status": "READY",
+    "visualRefs": ["schema:selectionbeetles"]
+  },
+  {
+    "key": "abomarkers",
+    "path": "/sciences-fondamentales/biologie/genetique/pourquoi-n-avons-nous-pas-tous-le-meme-groupe-sanguin",
+    "status": "READY",
+    "visualRefs": ["schema:abomarkers"]
+  },
+  {
+    "key": "priceBasket",
+    "path": "/sciences-humaines-et-sociales/economie/macroeconomie/inflation-comment-ca-marche",
+    "status": "READY",
+    "visualRefs": ["schema:priceBasket"]
+  },
+  {
+    "key": "editionBodinPrices",
+    "path": "/sciences-humaines-et-sociales/economie/macroeconomie/pourquoi-les-prix-ont-ils-flambe-au-xvie-siecle-selon-jean-bodin",
+    "status": "READY",
+    "visualRefs": ["schema:editionBodinPrices"]
+  },
+  {
+    "key": "barterExchange",
+    "path": "/sciences-humaines-et-sociales/economie/macroeconomie/troc-invention-monnaie",
+    "status": "READY",
+    "visualRefs": ["schema:barterExchange"]
+  },
+  {
+    "key": "marketEntry",
+    "path": "/sciences-humaines-et-sociales/economie/microeconomie/les-monopoles-et-leur-impact-sur-le-fonctionnement-d-un-marche",
+    "status": "READY",
+    "visualRefs": ["schema:marketEntry"]
+  },
+  {
+    "key": "externalCost",
+    "path": "/sciences-humaines-et-sociales/economie/microeconomie/pourquoi-la-pollution-d-une-usine-coute-t-elle-aussi-a-ses-voisins",
+    "status": "READY",
+    "visualRefs": ["schema:externalCost"]
+  },
+  {
+    "key": "industrialTransition",
+    "path": "/sciences-humaines-et-sociales/histoire/epoque-contemporaine/grandes-transformations-epoque-contemporaine",
+    "status": "READY",
+    "visualRefs": ["schema:industrialTransition"]
+  },
+  {
+    "key": "marshallAid",
+    "path": "/sciences-humaines-et-sociales/histoire/epoque-contemporaine/plan-marshall-reconstruction-europe",
+    "status": "READY",
+    "visualRefs": ["schema:marshallAid"]
+  },
+  {
+    "key": "editionLaborWorkshop",
+    "path": "/sciences-humaines-et-sociales/histoire/epoque-contemporaine/pourquoi-la-revolution-industrielle-a-t-elle-provoque-autant-de-revoltes-et-de-lois-sociales",
+    "status": "READY",
+    "visualRefs": ["schema:editionLaborWorkshop"]
+  },
+  {
+    "key": "treeringmatch",
+    "path": "/sciences-humaines-et-sociales/histoire/methode-historique/comment-les-cernes-des-arbres-permettent-ils-de-dater-le-passe",
+    "status": "READY",
+    "visualRefs": ["schema:treeringmatch"]
+  },
+  {
+    "key": "historyEvidence",
+    "path": "/sciences-humaines-et-sociales/histoire/methode-historique/comment-travaille-un-historien",
+    "status": "READY",
+    "visualRefs": ["schema:historyEvidence"]
+  },
+  {
+    "key": "detailChippedStone",
+    "path": "/sciences-humaines-et-sociales/histoire/prehistoire/outils-pierre",
+    "status": "READY",
+    "visualRefs": ["schema:detailChippedStone"]
+  },
+  {
+    "key": "lavauObjects",
+    "path": "/sciences-humaines-et-sociales/histoire/prehistoire/que-revele-la-tombe-intacte-du-prince-celte-de-lavau-sur-ses-liens-avec-la-mediterranee",
+    "status": "READY",
+    "visualRefs": ["schema:lavauObjects"]
+  },
+  {
+    "key": "neolithicVillage",
+    "path": "/sciences-humaines-et-sociales/histoire/prehistoire/revolution-neolithique",
+    "status": "READY",
+    "visualRefs": ["schema:neolithicVillage"]
+  },
+  {
+    "key": "editionEmotionContext",
+    "path": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/comment-nos-emotions-orientent-elles-nos-decisions-sans-qu-on-s-en-rende-compte",
+    "status": "READY",
+    "visualRefs": ["schema:editionEmotionContext"]
+  },
+  {
+    "key": "retrievalPractice",
+    "path": "/sciences-humaines-et-sociales/psychologie/cognition/apprendre-efficacement",
+    "status": "READY",
+    "visualRefs": ["schema:retrievalPractice"]
+  },
+  {
+    "key": "habitCue",
+    "path": "/sciences-humaines-et-sociales/psychologie/cognition/former-de-bonnes-habitudes",
+    "status": "READY",
+    "visualRefs": ["schema:habitCue"]
+  },
+  {
+    "key": "editionClaimRepetition",
+    "path": "/sciences-humaines-et-sociales/psychologie/cognition/pourquoi-croit-on-aux-fausses-informations-meme-quand-on-se-croit-prudent",
+    "status": "READY",
+    "visualRefs": ["schema:editionClaimRepetition"]
+  },
+  {
+    "key": "editionSpacedRecall",
+    "path": "/sciences-humaines-et-sociales/psychologie/cognition/pourquoi-reviser-en-plusieurs-fois-aide-t-il-a-mieux-retenir",
+    "status": "READY",
+    "visualRefs": ["schema:editionSpacedRecall"]
+  },
+  {
+    "key": "objectPermanence",
+    "path": "/sciences-humaines-et-sociales/psychologie/developpement/stades-developpement-enfant-piaget",
+    "status": "READY",
+    "visualRefs": ["schema:objectPermanence"]
+  },
+  {
+    "key": "writingSystems",
+    "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/comment-le-monde-a-t-il-appris-a-lire-et-a-ecrire",
+    "status": "READY",
+    "visualRefs": ["schema:writingSystems"]
+  },
+  {
+    "key": "skillTransfer",
+    "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/transmettre-savoirs",
+    "status": "READY",
+    "visualRefs": ["schema:skillTransfer"]
+  },
+  {
+    "key": "commonResource",
+    "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/cooperation-biens-communs",
+    "status": "READY",
+    "visualRefs": ["schema:commonResource"]
+  },
+  {
+    "key": "activeListening",
+    "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/ecoute-active-communication",
+    "status": "READY",
+    "visualRefs": ["schema:activeListening"]
+  },
+  {
+    "key": "rumorChain",
+    "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/pourquoi-une-rumeur-se-deforme-t-elle-en-passant-de-bouche-en-bouche",
+    "status": "READY",
+    "visualRefs": ["schema:rumorChain"]
+  },
+  {
+    "key": "lock",
+    "path": "/technologies-et-ingenierie/genie-civil/ouvrages-dart/comment-une-ecluse-fait-elle-monter-un-bateau-sans-aucune-pompe",
+    "status": "READY",
+    "visualRefs": ["schema:lock"]
+  },
+  {
+    "key": "editionNanoScale",
+    "path": "/technologies-et-ingenierie/nanotechnologies/applications/applications-nanotechnologies-medecine-industrie",
+    "status": "READY",
+    "visualRefs": ["schema:editionNanoScale"]
+  },
+  {
+    "key": "assistExoskeleton",
+    "path": "/technologies-et-ingenierie/robotique/actionneurs/comment-un-exosquelette-aide-t-il-a-marcher-ou-a-porter-une-charge",
+    "status": "READY",
+    "visualRefs": ["schema:assistExoskeleton"]
+  },
+  {
+    "key": "robotSensing",
+    "path": "/technologies-et-ingenierie/robotique/perception/capteurs-perception-robotique",
+    "status": "READY",
+    "visualRefs": ["schema:robotSensing"]
+  },
+  {
+    "key": "radarecho",
+    "path": "/technologies-et-ingenierie/robotique/perception/comment-un-radar-repere-t-il-un-avion-ou-un-orage-sans-les-voir",
+    "status": "READY",
+    "visualRefs": ["schema:radarecho"]
+  },
+  {
+    "key": "detailJobsiteRobot",
+    "path": "/technologies-et-ingenierie/robotique/robots-mobiles/que-peuvent-faire-les-robots-sur-un-chantier-et-pourquoi-n-y-remplacent-ils-pas-les-ouvriers",
+    "status": "READY",
+    "visualRefs": ["schema:detailJobsiteRobot"]
+  }
+]

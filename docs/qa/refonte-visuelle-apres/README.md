@@ -23,3 +23,5 @@ Chromium a vérifié 51 vues, chacune activée à 320 et 1280 px. La recette cou
 [Mobile 1](vues-320-1.jpg) · [Mobile 2](vues-320-2.jpg) · [Mobile 3](vues-320-3.jpg) · [Ordinateur 1](vues-1280-1.jpg) · [Ordinateur 2](vues-1280-2.jpg) · [Ordinateur 3](vues-1280-3.jpg)
 
 [Reçus de validation de la première série](backend-receipts.json) · [Recette des deux ateliers repris ensuite](../refonte-ateliers-moteurs/README.md)
+
+La dernière série traite les 200 leçons encore signalées dans cet inventaire. Les décisions des 848 lignes comprennent 579 refontes, 265 dessins conservés et les quatre références graphiques. [Recette de la dernière série](../refonte-finale/README.md)

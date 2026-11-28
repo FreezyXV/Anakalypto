@@ -6,7 +6,16 @@ export function PaperDiagram({ state }: DiagramProps) {
     <>
       <Title>Retirer l’eau, garder les fibres</Title>
       <g opacity={s === 0 ? 1 : 0.65}>
-        <path d="M17 54 V115 H63 V54" fill={C.water} stroke={C.ink} strokeWidth="2" />
+        <path d="M17 54 V115 H63 V54" fill="var(--art-water)" stroke={C.ink} strokeWidth="2" />
+        <ellipse
+          cx="40"
+          cy="54"
+          rx="23"
+          ry="6"
+          fill="var(--art-ivory)"
+          stroke="#809183"
+          strokeWidth="1.2"
+        />
         {[0, 1, 2, 3].map((i) => (
           <path
             key={i}
@@ -20,6 +29,12 @@ export function PaperDiagram({ state }: DiagramProps) {
         </Label>
       </g>
       <g opacity={s >= 1 ? 1 : 0.6}>
+        <path
+          d="M74 105l14-8h43l-4 14H77Z"
+          fill="var(--art-stone)"
+          stroke="#789182"
+          strokeWidth="1.1"
+        />
         <path d="M78 108 H128 M78 115 H128" stroke={C.ink} strokeWidth="2" />
         {[80, 89, 98, 107, 116, 125].map((x) => (
           <path key={x} d={`M${x} 108 V115`} stroke={C.ink} />
@@ -33,6 +48,12 @@ export function PaperDiagram({ state }: DiagramProps) {
         </Label>
       </g>
       <g opacity={s >= 2 ? 1 : 0.6}>
+        <path
+          d="M170 69h16q12 4 12 15t-13 15h-16Zm0 35h15q14 2 14 15t-12 15h-17Z"
+          fill="var(--art-stone)"
+          stroke="#6b837c"
+          strokeWidth="1"
+        />
         <circle cx="173" cy="84" r="15" fill="var(--art-metal)" stroke="#617a91" strokeWidth="2" />
         <circle cx="173" cy="119" r="15" fill="var(--art-metal)" stroke="#617a91" strokeWidth="2" />
         <circle cx="173" cy="84" r="4" fill="#8f9faf" />
@@ -43,6 +64,12 @@ export function PaperDiagram({ state }: DiagramProps) {
         </Label>
       </g>
       <g opacity={s >= 3 ? 1 : 0.6}>
+        <path
+          d="M242 76h13q15 9 15 22t-12 23h-17Z"
+          fill="var(--art-clay)"
+          stroke="#8f7956"
+          strokeWidth="1"
+        />
         <circle cx="241" cy="99" r="23" fill="var(--art-gold)" stroke={C.orange} strokeWidth="2" />
         <circle cx="241" cy="99" r="7" fill="#fff3c3" stroke={C.orange} />
         <path

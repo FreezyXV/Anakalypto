@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "82d8331828671926f570f8624e1b2d2a24dfbfaff74400baca923b72c44811fd",
+  "sourceDigest": "72e2b7ee11ac558cf968a8754d32b6cd9801c3103fd81b30567d4cf8667444e7",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -212,11 +212,11 @@
     {
       "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
       "visualRefs": ["atelier:le-pilote-qui-corrige"],
-      "fingerprint": "f612de7c4f32c43a76df9340d4c7dc82da157afda7e02f8a60600de7b4db3076",
+      "fingerprint": "ce073c951293e0b8b33b8351c6b13f621a80e662d4d3d5295baefe724dd8cae6",
       "contentHash": "5ae7b02de84bc4e72bf95f81deb1da050e25e02909b3cc9816c1c029e9af28dd",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:51.414Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:54.499Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-peut-il-trouver-sa-route-sans-gps",
@@ -338,29 +338,29 @@
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/agriculture-biologique",
       "visualRefs": ["schema:detailOrganicParcel"],
-      "fingerprint": "52c70f3e979b679b6b8c61bd837a86d7b55a81d59bf9dd1566ef843d0a1a0001",
+      "fingerprint": "a180bd234cd42508d62c4c64b1dbfa6671ce7f97a3aa97280aafb91853b6e77c",
       "contentHash": "973fe1d22934002fe8fdfa37cc0cd6884b6b2f564e436e43ee1d07d7ed4c9aa1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:17.609Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:54.499Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
       "visualRefs": ["schema:localChains"],
-      "fingerprint": "67129175148611e2129cc83041bba9ca53f775a1dfa9be1300b9ebfed73c8601",
+      "fingerprint": "6c4e431684dff29a497566d836ad161a074a119c1c9ffa26f721dd9c887ffa5a",
       "contentHash": "be56ee098fde6236bac75dc4e2dfdebf33bf6104949aae5b4b2ae613346e6bd5",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:05.817Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:54.499Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/eau-virtuelle",
       "visualRefs": ["schema:hiddenWater"],
-      "fingerprint": "a0585c38d0dbd83ac8de5fb082ac2e9ad33aeade278cef578c1b726effb0a55c",
+      "fingerprint": "81437f81082f2f9b217d91fd38bea94333b95275419cb29f5a35f0e2e1af82b3",
       "contentHash": "665d0f0b5528218ec54746e87fe9d08d6565b4275e671dc913bb3b6984b496f3",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:18:04.240Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:54.856Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/empreinte-carbone-de-lalimentation",
@@ -374,101 +374,101 @@
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/saisonnalite-fruits-legumes",
       "visualRefs": ["schema:growingSeason"],
-      "fingerprint": "24cfbb57a64c32deb27a9101302ffba0c59f309b65f56e2f15e02c268da8fed0",
+      "fingerprint": "9a3c4f86034ac0bc4272a2ebbef7a647f208f8b2328f325b6b0a81f946f5e23b",
       "contentHash": "017bf88df4efcc1157a7934757375728c9a36299373c429109541454830e690d",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:18:04.288Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:54.499Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/agriculture-regeneratrice",
       "visualRefs": ["schema:detailLivingCover"],
-      "fingerprint": "ece651a5dc06fb9c935dd3a48f539daf78983b65bde9d2aba156d1bdfd5bcbbf",
+      "fingerprint": "74d12b29966fe0f727b9eb2670130d9fd03eff4aa49664aecf2d2e2187c0f555",
       "contentHash": "c0cdccff85e9dcb344a4fb6ec7108548ba96619366666ee7ebec441e89f865dc",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:17.592Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:54.743Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/bien-etre-animal",
       "visualRefs": ["schema:detailAnimalHousing"],
-      "fingerprint": "6441ff5a6e537f8ea8ff84354647e268fa0f93c1fc6e4e21ace437daa4dd3996",
+      "fingerprint": "d0d71cfb5fa16dba86fe34bf097c6abf7587ba80a31df243e076d7e329881085",
       "contentHash": "73fdd949563edf27f8959d4c36967ea2875393ec16139567b3dd8abc90339a08",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:17.474Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.630Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/gaspillage-alimentaire-mondial",
       "visualRefs": ["schema:foodWaste"],
-      "fingerprint": "143e377c004d3bdc3bd1a15424cdee3555e0479dc115136e15cebe9d98d06191",
+      "fingerprint": "22529cd20a4eef8f4c02d436dc15619418be4f74fb3533f4f60e92f1beeef9f8",
       "contentHash": "ea881574fff90905594f7e99942c9589f69f3d3b16baa545c8e2066bc4d4ee4b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:05.821Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.523Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-des-aliments-par-sechage-solaire",
       "visualRefs": ["schema:solardryer"],
-      "fingerprint": "79ebeb49722091781939f888ef2ba4a067bf7cbffc8d9cb3655a4e6aa7c4b637",
+      "fingerprint": "36ca34392814857d53d2e0bbe0b9fa31b78467f18fe05b56de76a7c9384e729a",
       "contentHash": "d04616d485f47a81ea9017f82c3e47aba30ab67394c49d2f1d67da8dc94b035f",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:46.532Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.305Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-optimale-des-aliments-au-refrigerateur",
       "visualRefs": ["schema:fridgezones"],
-      "fingerprint": "5cf1dc9bdb641edce20f34dc19cc453860a4bb08ccc062bee87855547de3751f",
+      "fingerprint": "110e5bd4125186fca85d6327ca97cfd77f5f28f317a1e32898e3a12d966ca279",
       "contentHash": "4c85cb8de64dcc9ca90609490c15c26b02158678f490007dce5074e06c07a1a1",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:48.948Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.305Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/peche-durable",
       "visualRefs": ["schema:fishSelectivity"],
-      "fingerprint": "7c84fc0c529d634eca338cfa919121ef19867bf6dc4284a5906d68a086ffe89f",
+      "fingerprint": "adba93ccd2cb02740e89e1d022c1f2a3b33915eff8b44c71b6ac1e912ecb3826",
       "contentHash": "a797703faf03476a124fca7d682e3e0ef7950e2b04e0bf40a4f51a118b2f0544",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:18:04.381Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.560Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/pourquoi-certains-aliments-ont-ils-une-date-limite-et-d-autres-une-date-conseillee",
       "visualRefs": ["schema:fooddates"],
-      "fingerprint": "4d3410865e443ff012163ccdcc6c3534b89f5982d5da2f26e17128e3422025dc",
+      "fingerprint": "fae8d3093e28b823b0bb2059e164c4d7025c7588f5418c12c693e2b17196864d",
       "contentHash": "99c9ccd55b7bf6c7566884630336e6c27ce4ed09b84c943e7573781efb0799e5",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:51.393Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.642Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/besoins-en-eau-et-hydratation",
       "visualRefs": ["schema:detailWaterBalance"],
-      "fingerprint": "8a986a0639e1fdff50bdfb6a1fb779f2696f54bf02c828cbf672875801385e28",
+      "fingerprint": "3d84abda6dc7a3190d1dbba78ec880bd7768109c10d14395142c0df540aa87f3",
       "contentHash": "e835a19b46b366fd0ea4080d7a28bbcdd0512ee58f77ccc973c4450356769c4b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:18.823Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.961Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/pourquoi-a-t-on-soif",
       "visualRefs": ["schema:detailThirstSignal"],
-      "fingerprint": "1933bdfcac157560679b5a84ab2259a5b68eee870d1e2baf499a2fd8e1837625",
+      "fingerprint": "da91a57817573ec971d4b415f755a28d979e8bf5559d21137dddddb933e217c8",
       "contentHash": "6df65a20fc612622f8cc4752fe254b5ded71f37a2e0c5aebca6b5b2a5abfcc8f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:18.827Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:55.984Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/fibres-alimentaires/fibres-alimentaires-roles-et-apports",
       "visualRefs": ["schema:dietfibre"],
-      "fingerprint": "fafd4af2a9533965f9745e94fa1115e42e6d0d44c4c1bf5bdb709ae3f764a2d4",
+      "fingerprint": "60c747bf02e20acbfb5f928ca31c227edecb6e81584a15cd78ab3f01c0aa82c1",
       "contentHash": "d37b6912e80d62244933bdb8007a12f9112cd3f66b7f444706dcf0762626959f",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:09.605Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:56.205Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/macronutriments/acides-gras-essentiels",
@@ -518,20 +518,20 @@
     {
       "path": "/alimentation-et-nutrition/nutriments/microbiote-et-probiotiques/probiotiques-et-prebiotiques",
       "visualRefs": ["schema:editionFibreColon"],
-      "fingerprint": "5fda6df54ef4090770d8730727c3c0a544f86b79969989093f8f5239d4ecc6ed",
+      "fingerprint": "2a5f1bda4ebe4fbb83e6f56c8ec7c240e82e4c323a07b40eb67dceb602782851",
       "contentHash": "393a3e20d49f8b59dcb671b8fa8fa2dc6a72c31bbdf621c3481c61031ab36a41",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:44.143Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:56.395Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/antinutriments-phytates-lectines",
       "visualRefs": ["schema:detailMineralBinding"],
-      "fingerprint": "9567582a9b405acbfd5fb5993730b0802da12543f13eeca83afb51fa34092ac2",
+      "fingerprint": "da40be77fcc58b9c57bd33555e7b9911eff4426bb66eb8fcb5ab5e3b899921c5",
       "contentHash": "ee6ee6bb4939ddee7dc7153d2c5be69fd47c6ea67a06f2932a70ba5d1cddda89",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:18.895Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:56.310Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/carence-en-fer-dans-le-monde",
@@ -545,20 +545,20 @@
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/pourquoi-dit-on-que-les-carottes-font-voir-dans-le-noir",
       "visualRefs": ["schema:carrotVision"],
-      "fingerprint": "07b9776f122e9af1790767bc54f86c35aa5361ba2e9f62e704558304ed2c84ad",
+      "fingerprint": "47760dc9e3676086db501be2b1d7cf7eb12d9dd8be66029bea14a2788786bb65",
       "contentHash": "f09b44a98b3caef5ad04f23a58b35ad51d52d323217729cff0b2e762cdd09ce5",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.002Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:56.334Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/vitamines-mineraux-essentiels",
       "visualRefs": ["schema:detailMicroNutrients"],
-      "fingerprint": "92bf2e791500453e1ff4849f69858489bf90184a9b8ec3e6c90a65159631f3e1",
+      "fingerprint": "a6bf5adb0062ebca1f0f737f7ded20a45ef7db74614fab7946e1f660747a0fd1",
       "contentHash": "41990e93a6a31402bdba3fe2105c6af639e4bbe309c6cea444bd3525d5941e23",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:18.873Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:56.877Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-cheveux",
@@ -572,20 +572,20 @@
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
       "visualRefs": ["schema:detailToothFood"],
-      "fingerprint": "691a2e3723ae03c24574532b71bea9210c59ea808935610721a0ef4e3dd06f8a",
+      "fingerprint": "2766329ea17c71607e3ef57a6924be5e23bca66d4f5279f0e887d2eefa5e8a98",
       "contentHash": "333e11a1d74659303c089d691b00de56dcfa21dd9c79b87bb3487f4f25f55fb1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:19.472Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:56.759Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-os",
       "visualRefs": ["schema:detailBoneMatrix"],
-      "fingerprint": "699d1e0903440927670e6866ac29ec953bb60a1ea252f461ff0dfac5e07a3e75",
+      "fingerprint": "ad9b37d9a324e5a06f0b4b3567b8419b43abbe3683c9e7c811cf97db25e231d1",
       "contentHash": "076e13b7d2865742ff9d4000bd67435d3b8c7d015f2b4615fa3d06b773492b5c",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:19.481Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:56.936Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-peau",
@@ -599,11 +599,11 @@
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-vue",
       "visualRefs": ["schema:detailRetinaNutrients"],
-      "fingerprint": "42a0e28bef95177c3abcd40f0b1f585cf143fb89f9fd9f652e8eebcc92513657",
+      "fingerprint": "790483ddd90658a9c3c650edec3dc5b31b11eccd129b1b0dd60b9b022ed22644",
       "contentHash": "561b500ccc0c12168ea0713d334c48faf4461f1d3c7249cb3b0644e7aba32f55",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:19.494Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.116Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/allergies-et-intolerances-alimentaires",
@@ -626,38 +626,38 @@
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/lactose-et-intolerance",
       "visualRefs": ["schema:lactase"],
-      "fingerprint": "09922df8defedce2d910b9c9780157a46caef89d619430d090f87da42f3f9480",
+      "fingerprint": "e304207f94ea279edf7dc3b30b81c765cd1a4635ab178aad4d2958b6d2a8faf7",
       "contentHash": "c61aadb5669e0f0047c2b13aa3545fbcc384cb81c1e879b0e3aeb06ff584e816",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:50.038Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.302Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
       "visualRefs": ["schema:editionMediterraneanTable"],
-      "fingerprint": "9261a293d18fa09b8c3dfc050aa59f9a965087725ab67afcb1d37616d18b9b67",
+      "fingerprint": "f79f4a5353498707863b76cfb59516e4f633fbf4d654768bb5460aae24085fdd",
       "contentHash": "6bdf849eeec1d48fd53ec469f08042a7f951f5c7524254225532087c30001652",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.102Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.178Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regimes-vegetariens-et-vegetaliens",
       "visualRefs": ["schema:editionPlantTable"],
-      "fingerprint": "857d6f1a982f038deb9a005c3c1210a5a0452b443abea76a99c2bc328ff96fa7",
+      "fingerprint": "28f5c0f0aa8426d741a6197dc298a9f40f05f6a9bef935be3305a29fa08d6ccc",
       "contentHash": "924e3614983c072696c50aae2ade915a14fd6bcadc2c0a01202b3cf24c0ec25b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.084Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.428Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/le-petit-dejeuner-des-adolescents-et-leurs-apports-en-nutriments",
       "visualRefs": ["schema:editionMorningMeal"],
-      "fingerprint": "4ad6eb5957b8c4b99ee60a2832cc6f723f2fe2b4bd58288b1b82837bc79a09df",
+      "fingerprint": "a48c8707a40a97f54d7007b19a85c78a9c98ddc1b4d1688632d556deeae1e1f6",
       "contentHash": "ea48c801b947e1bf53cc8700a9c9272376952e5699b3b431dec60d1c6abc41be",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.275Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.608Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/lecture-etiquettes-alimentaires",
@@ -671,11 +671,11 @@
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/nutri-score-principe-et-limites",
       "visualRefs": ["schema:detailScoreLabel"],
-      "fingerprint": "050f90e6d24621f79c332fbc9b1170907fc4ecdd0a98bf78ba996cb2b4933c64",
+      "fingerprint": "c8f60847a92744ef15560fad0be84cf0b9a597cf64ac887e1bdd1eae67030a24",
       "contentHash": "14a19a340a44b58f8d4a423daa2582909850d7abdef33cca677b51ad34ef4d6a",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:19.516Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.688Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/chaine-du-froid-et-risque-microbiologique",
@@ -689,20 +689,20 @@
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/contaminants-alimentaires-normes-securite",
       "visualRefs": ["schema:editionFoodHazards"],
-      "fingerprint": "78156a9924a9eb7bde12ea6b40a8d93dfacaca09ce6c9739c21d3519817db9c1",
+      "fingerprint": "4771080d4a6c1f1eca716272620b60948ce51ad270a91121e14e8af5fb43ec0c",
       "contentHash": "e8c1e59b06e894f149768db86f3b22a542bb3e49cb7be0db655b44ad118da5b6",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.297Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.809Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/hygiene-en-cuisine",
       "visualRefs": ["schema:editionKitchenSurfaces"],
-      "fingerprint": "18f2ea756063ce5568be100401381879158ea31ccd2021c9de55d6805eaca16c",
+      "fingerprint": "f078fae8ded993b45d54f9d91ce81ce6e444098c494fe5130a8cc24ad5ff4cf0",
       "contentHash": "037970c52d3a43bc6ddbf05393d23b7f961b861506a2abb05cf91aeb1a52fc4a",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.771Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.912Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/metaux-lourds-poissons",
@@ -716,47 +716,47 @@
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pesticides-dans-alimentation",
       "visualRefs": ["schema:editionPesticideResidue"],
-      "fingerprint": "9a8f7ba438bddd7ed2801814707a6e04a8bf81b5e77f4a69d35a7a10fae16d2a",
+      "fingerprint": "bd93aeccd340a226ea14717b1de16fb8e6a29cbedcd1dd82407dc34d400e8af2",
       "contentHash": "56f569983f89bce4e6c6d50e9cbfa64958522c6fa949b4a08530d63e4b806426",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.792Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:57.932Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pourquoi-ne-faut-il-pas-couper-la-salade-sur-la-planche-du-poulet-cru",
       "visualRefs": ["schema:crossboard"],
-      "fingerprint": "063d6bed30e399069296a6a5f4e4c6b7f43372a39e2a53a1eee6431b4df15023",
+      "fingerprint": "c75677219ea184e1b8824b3b5642588064cded6fe13b14abc2183961f2fbf63f",
       "contentHash": "f62f797616440367f1213ef4c74c149ffa3d6d61445c6666fac6d6c7e4dff7d0",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:51.561Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:58.085Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/appertisation-et-sterilisation",
       "visualRefs": ["schema:sealedPreserve"],
-      "fingerprint": "91369d9d614a273c0f99594e1e3c9621be328283cb20e72d9995b548cb2492c7",
+      "fingerprint": "14d690e7a0836ae41c9f78a0f5dcc80523118deae21420f9d957445c5325e2cf",
       "contentHash": "041f9641eb8b07fd3b402c0ff36eaf840129a12d4939044d1f46c9bf7114780b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.019Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:58.256Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/comment-le-miel-peut-il-se-conserver-presque-sans-fin",
       "visualRefs": ["schema:honeywater"],
-      "fingerprint": "fd0de7fbf58b12d210c87fef1f63d076a72f90d0e9b2ababbe23f264aeb1eef6",
+      "fingerprint": "c44be5b68571bb0c19793f7a696d086143787204c77e5c6b0f5713bbd75e2fcb",
       "contentHash": "4f88d9ed6a3bd690fa205e3d3fb8222b12476f6bc99e60d8985256fcbc355d70",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:46.367Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:58.544Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/emballages-alimentaires",
       "visualRefs": ["schema:barrierpack"],
-      "fingerprint": "b1f1417087723387d11fc73651c19681ef13bf24d7755050e91ec0b4bae967e4",
+      "fingerprint": "15a18e250c8f1c91e98ec6370e0fdf7e4d0c76109dbc581b943efd2a89159e86",
       "contentHash": "06632b7a71e51438a98f3dcffbe1606096c3fc037a181647f7022b48d8f0df4e",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:10.547Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:58.766Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/la-conservation-par-le-sel-salaisons-et-saumures",
@@ -770,11 +770,11 @@
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/le-stockage-en-cave-des-legumes-racines",
       "visualRefs": ["schema:cellarRoots"],
-      "fingerprint": "8ad163e514696cf79ef522ea23e5f765dc5126fcaad4fa247f6acbd3f7a76c48",
+      "fingerprint": "5b1a19564c25ba734a4135a72cb5aa63ab36a98f21c5d74dc8ddc7db5f0319bf",
       "contentHash": "a1b49f73470740edc2b8a5f1582c5adb07baf44889ed70fdfea2039280fc7cf1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:05.827Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:58.848Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/pasteurisation-et-sterilisation",
@@ -797,65 +797,65 @@
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/pourquoi-un-aliment-decongele-devient-il-parfois-tout-mou",
       "visualRefs": ["schema:freezefood"],
-      "fingerprint": "1a913124e4baf3ea63d360dc9da69e9cf9e4266b88e43398a0835752002ff056",
+      "fingerprint": "61727891a64107402b4a203ba6858e564b608852c56c8f6493f170d27cb95ff3",
       "contentHash": "69c2ed80c0cd8e49ec8ad7cd836df84dd2b0335a10f35cf8cdc25595124d3e73",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:51.710Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:59.044Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/sechage-et-fumage",
       "visualRefs": ["schema:dryingSmoking"],
-      "fingerprint": "04a4b591720ab8deea4fe7eba42ee1c1415dac490528249f3ece5cbc9a7e1bc2",
+      "fingerprint": "8e2f97f3eff786c88e15627be634478970e5be9f320da22e231a6f7533dfef09",
       "contentHash": "1d53a3c4bea2b8d42bb58c8b4ba359fdf2a6d4566ea3f1785af5cd52e560b2bc",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:05.990Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:59.073Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/techniques-conservation-aliments",
       "visualRefs": ["schema:editionPreservationModes"],
-      "fingerprint": "e3e5474a43cf2822f83bc1033a0ee4770fd3b22440d7f5bada3c6ce81cd2876f",
+      "fingerprint": "a061004d101f6c6a48fc8840b29cf0c4cf8117726a20feea08834f065b50ad05",
       "contentHash": "e24fde92e474bd63ea0e8b45b44e74b9f0642559f0bc97f61fbad50ee74cc316",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.924Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:59.170Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-des-bacteries-transforment-elles-le-lait-en-yaourt",
       "visualRefs": ["schema:yogurtculture"],
-      "fingerprint": "b38b5a9719bf1f274284053765d38336a4f0b039b6ddf1c50ae7d9276e440e6b",
+      "fingerprint": "2d905453eeb1522a146a9c66a17cd46ae91eaeb0feb43b52bccb82680b08ee41",
       "contentHash": "a38a1dc7b8504d7ed51bc4ae861132e882147c9213568c5c8e3c56460027d3ad",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:12.571Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:59.469Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-levain-fait-il-gonfler-la-pate-a-pain",
       "visualRefs": ["atelier:le-pain-qui-gonfle"],
-      "fingerprint": "eff3941ce99039428caff240348c673d5bf8d2f2c936d1d71144711a6b8a8984",
+      "fingerprint": "4c2e90567e95dc296ef8373b537c8e77f95d7d6243bf02df3c4e037342d7f08a",
       "contentHash": "bd3c0f6e435a0d87b3db8d10eb6fd6eab9f964c5fed147d19091ea5ad8c48f07",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:52.808Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:59.916Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-vin-se-transforme-t-il-en-vinaigre",
       "visualRefs": ["schema:vinegarair"],
-      "fingerprint": "756ed0368242f0e6d5cce2e72f36de746f36ae29ba380284218a9b4b0a7a958d",
+      "fingerprint": "58c6c5e27049695abe24c431fea96a35913a50c7b772b8874096d1eb48bc4ab9",
       "contentHash": "eef5cdfb6827d3ab90b474e1b21ecaaaa12aa0e63041d609138f5090b04f23b3",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:49.252Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:04:59.922Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/la-conservation-des-legumes-par-lactofermentation",
       "visualRefs": ["schema:lactojar"],
-      "fingerprint": "3893e4edae0959d39e1ebaf385d573796db7b27e0fd799e9227ca8bdb42bdbb3",
+      "fingerprint": "abc5e7ea018ac6f350772b6e1f2e154802ba92909a526016a3f2bc9c2c918f29",
       "contentHash": "da08bd681c7a11d6bbfd340415a63d7ce59528b17b37987033efa254045ac155",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:50.173Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.019Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/additifs-alimentaires",
@@ -869,56 +869,56 @@
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/algues-ressource-avenir",
       "visualRefs": ["schema:seaweedLayers"],
-      "fingerprint": "fae667cffb1146ba39778868fdbc10977fd69cc86d98c4a73a44a6e4870e909d",
+      "fingerprint": "c21cab8d4bdb1123d2e22ddc7df50e5037fcf0c8d56d91dd67f49e74749462b7",
       "contentHash": "6630def5754a532882987b28bf9206d363d69a2b67078a42a6771545eb9b4930",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.211Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.019Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/aliments-ultra-transformes-classification-nova",
       "visualRefs": ["schema:detailIngredientStages"],
-      "fingerprint": "366e4e7fb77d74f5c555755ec99ae5bda9f993182964fc05dc61a02a96137bac",
+      "fingerprint": "3f7dcc7ea518bef8d0ee7673ec32ee036445e0ab60a0882d1b3f80b62453cbcb",
       "contentHash": "b8240d93b44581c80cedc535f0247cbc33059f4bebf2d0142cb747aa2f57df7f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:19.517Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.019Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/comment-un-grain-de-ble-devient-il-de-la-farine",
       "visualRefs": ["schema:wheatflour"],
-      "fingerprint": "b1fdab20e1a27698ece60b56609f6218686a2fd183a58cb941fde3c3b3423e99",
+      "fingerprint": "1ca35f59e83ea090820094645ea4fe64d4cabbb75af0c5151fd7305f3947c8d6",
       "contentHash": "fab3d3f00f9953d1e8839b7234c5b8eb242d990a3ca4f555e9d4f1efa919a494",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:12.588Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.145Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/complements-alimentaires",
       "visualRefs": ["schema:editionSupplementLabel"],
-      "fingerprint": "aec4589d8abd9ff3d3e51cdadb5483d7aed86df0b289914fd994a70aae15654c",
+      "fingerprint": "a85aab278fd4d25e9ccaa9282f78898a03b907697aee0a7309083322f1ea4bf1",
       "contentHash": "ca4fa35903af6316e0531891d34a15c4e2e5baee2432b57be2a6854d28ec40a0",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:46.075Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.967Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/cuisson-et-nutriments",
       "visualRefs": ["schema:cookingRetention"],
-      "fingerprint": "ac8addab01d862f9dbef6c93152f53deebf86e00d1de570ad281b58588053b58",
+      "fingerprint": "5aeed2f9cc93a818d29779c081f8d4cdb6b62d67bb060de990121177e309f89c",
       "contentHash": "db2dcdee84192cb897682d7bcad44666ea08da49423c763d122a863bcd656474",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.632Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.977Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/edulcorants",
       "visualRefs": ["schema:sweetnessDose"],
-      "fingerprint": "89f272b4dc81c29ed4121f584c0ca908c12865e5ad3e284e44ad92c28f69a3d9",
+      "fingerprint": "ec798ca443bd64b1d46a5a77f796d42cff9160df36d0ebf037182111af023eb3",
       "contentHash": "fcc0b1f65f8a822474ff02c158564b1c435dc6667b94b9a22b735ff8f6ab981f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.617Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.953Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/graisses-trans",
@@ -932,38 +932,38 @@
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/huile-de-palme",
       "visualRefs": ["schema:palmFruit"],
-      "fingerprint": "a8b28b3f2c1d9c70cce25d5a933d47f427e485dff30e0938170b318fb88a7cd5",
+      "fingerprint": "ebf08f88693b9a762ab884e1c2391ff1844b2b707113cf386e577f152f359647",
       "contentHash": "4484d0d40fc547d29a6e25a35451c09f1747551557f6f063428fbb510b5bbe8f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:06.511Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.944Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/legumineuses-aliment-avenir",
       "visualRefs": ["schema:pulseRoots"],
-      "fingerprint": "70e98f0b4e967552f9e3043a3a54a8a2d4bdfbf7eb6f0c9ee7d77905c6a1c743",
+      "fingerprint": "76d12d44053062aff4f051809dc2a308a9a959d45f286f20cf39b6c0faf53c5e",
       "contentHash": "78a497372201022381306209a00ac980e0fba8a29067e2cc07439bdece56a9df",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:06.511Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:00.988Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sel-cache",
       "visualRefs": ["schema:saltIngredients"],
-      "fingerprint": "cec29e0dd595d97759e40b164bdc316ced89c1e8d3c380893f6cdc4c11f193f0",
+      "fingerprint": "44d8f99c80830bb10e5feaf1127e6811f3ff1d1fcdf3e5ff6919f698e1bac582",
       "contentHash": "313be103810bae05a6e97eb0ef9cf3a9cfaa984de47525889e81e565f531b245",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:06.498Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:01.003Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sucre-cache-comment-le-reperer",
       "visualRefs": ["schema:sugarPortion"],
-      "fingerprint": "cb2d426d5341f6312f6cd61e8c92eeba44a7fc0461e89ea476018c4c5dbd38a7",
+      "fingerprint": "003936f77e6c3d803dba9f78274e05f6ad06cf718813b2c68f0a090b9cd5afd6",
       "contentHash": "7362088e6297d6d61e8ca61c6ec1104b4a2598255ec2f3e1892b298fff9a5bc6",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:06.506Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:01.872Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/comment-ecrit-on-de-la-musique-sur-une-partition",
@@ -1103,11 +1103,11 @@
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-une-fresque-reste-t-elle-accrochee-au-mur-pendant-des-siecles",
       "visualRefs": ["atelier:la-couleur-dans-le-mur"],
-      "fingerprint": "de8b297fd95dec83fd91a322a1d84b502382a51f6bca78edf5419852680eaf2e",
+      "fingerprint": "f07c121c2a4a9bfa37a3057e73c167d467cafe88edd89fa4ed6a234c18cf632e",
       "contentHash": "887f33fe0aec3010e2fdb1d61cde5074122c4c70b50fa0b0f1061e62af9fa3c7",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:53.205Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:01.872Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/perspective-lineaire-renaissance",
@@ -2453,11 +2453,11 @@
     {
       "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-le-telephone-fixe-transportait-il-la-voix-par-un-fil",
       "visualRefs": ["atelier:la-voix-dans-le-fil"],
-      "fingerprint": "bbdbb8ec6eb6bddd5d6b14defcaf9c5e4978ec380defad89f60383042b6c32be",
+      "fingerprint": "af659688ec7fe38bfa1d40d325d7cb8e452b7bd8d81596aa21e5d3e76c1a241e",
       "contentHash": "28ac46ca9dfd7d96c83255f541650e9783d7862326101175bce97e9e1db3ae59",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.487Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:01.874Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/fibre-optique-et-reseaux-dacces",
@@ -2552,29 +2552,29 @@
     {
       "path": "/corps-humain-et-sante/anatomie/pourquoi-un-bebe-a-t-il-plus-d-os-qu-un-adulte",
       "visualRefs": ["schema:detailGrowingSkeleton"],
-      "fingerprint": "ec139f24c7417b52d5e682a2323ce073abc066c3d61febe26f7c716b9baea504",
+      "fingerprint": "786b35d1980db372a2b0324b2420a5156eb41445c5ff76c09c0b2dfd01cdda47",
       "contentHash": "ba4c558d986256d16d6030e47bf0d0318fc7ca8c51358066b3439a4e71b3be66",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:25.491Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:01.918Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/coeur-circulation-sanguine",
       "visualRefs": ["schema:heartloop"],
-      "fingerprint": "dd4bf54c8f0bfe901d2fd050f80cca3bd4693a6b9b05b6efae145d5b5a24f539",
+      "fingerprint": "25d22b58c3cacc7dffa4246ea01375451460ab0beba3452208ea46e26dcd53f4",
       "contentHash": "504506cbb046e58ecc87636632c2eba9efbed6850ecc26379f8477e4442ace01",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.291Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:01.874Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/comment-le-sang-s-arrete-t-il-de-couler-tout-seul-apres-une-coupure",
       "visualRefs": ["schema:clotmesh"],
-      "fingerprint": "d43078439f5fb34d4ec16e602cb49658ac13e8b8877b13466b46b9b7a8e45430",
+      "fingerprint": "b6143d958614314846a9893e5f7bcd256a1498fd1411697fad0112695aa2c958",
       "contentHash": "ee0ae500e00a6d1e3bc4202465bd94ac45d7ab9c48a71d6632b935f8e7b8e232",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:30.893Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:01.888Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/comment-un-defibrillateur-remet-il-de-l-ordre-dans-un-coeur-qui-s-emballe",
@@ -2597,11 +2597,11 @@
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/pourquoi-sent-on-son-coeur-battre-au-poignet",
       "visualRefs": ["schema:pulsewave"],
-      "fingerprint": "673b5d7502b015e364f35ee253be08fbf7502c1b8d9be5e697493140eba4bce8",
+      "fingerprint": "71e11186ed55993b9c09645b129a0307c7075766057de4a0c4dfada44f6d986e",
       "contentHash": "b48a9f38fa82565512a2384f60e217c61114a0569c711648583f9fca1bac7a3c",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.490Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:02.687Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/pression-arterielle-et-hypertension",
@@ -2615,29 +2615,29 @@
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/digestion-et-absorption-des-nutriments",
       "visualRefs": ["schema:gutabsorption"],
-      "fingerprint": "6f747e6839ebbf49cccc1ea1b08a5daadda4053735abdebcd7eb807de2012c4d",
+      "fingerprint": "835346b1a9614630c546e0c27108d31f3f83292942c69117cf550d0b8e42226e",
       "contentHash": "856652db34250b07e0133e60d870a00d48c5971e3c0aa72e8f38aabc8a711a19",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.366Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:02.682Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/pourquoi-l-estomac-ne-se-digere-t-il-pas-lui-meme",
       "visualRefs": ["schema:gastricbarrier"],
-      "fingerprint": "e3543007a3f54ceede73712a98e97540ee055317dd110488ff02fe6891871871",
+      "fingerprint": "9fd58ae9f4e35b60b767553d125b7f2d81a0e824461b4a6e57e6b9dbb611e212",
       "contentHash": "2bb5d59c562a734e1a198457c47cead8194dfe9086c4f5eec8143d0d631de4d2",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.555Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:02.730Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/que-fait-le-foie-l-usine-chimique-du-corps",
       "visualRefs": ["schema:liverlobule"],
-      "fingerprint": "e4a4b8285c9f1417b71517acce60b4f81a4c7fa273f4af31991fdbb4d5036720",
+      "fingerprint": "84cc965aac7bd2804f6f61e224fd9ba252c90088bcb0cd29a461518d89c56310",
       "contentHash": "9e61c92d30bcc176efc7234dc0bd80fa4ca6e0b826d1a59974b512cae42cbde9",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:30.619Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:02.684Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/vitamines-carences",
@@ -2651,110 +2651,110 @@
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/a-quoi-sert-la-douleur",
       "visualRefs": ["schema:detailPainSignal"],
-      "fingerprint": "507f2310562efcfd95f067e3f4b116c6f649b0e8dfbf3795ce8196751cb4af7f",
+      "fingerprint": "1ba78258a1051c1d59295a0511183af0b87cb531166312b03d7056f648be8b1b",
       "contentHash": "87ef144d5b6b8db6926c399b655d90b49a4b707e97330f3768d353edc3011e61",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:25.489Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:02.687Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-le-corps-garde-t-il-une-temperature-proche-de-37-c",
       "visualRefs": ["schema:thermostatbody"],
-      "fingerprint": "2705293c26a0d2b175cabecbc3efac2b991459d34aca2284327b59853e42989a",
+      "fingerprint": "a19755b77dba6269cb4101c1a084864b7e409f2d277748da5f84ffcfafdb926d",
       "contentHash": "05751ceb13e21a0940a29b2aec8f0750dceacbbaf7fef7921cebc1e85ad01dde",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.645Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:02.730Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-un-neurone-envoie-t-il-un-message-a-un-autre-neurone",
       "visualRefs": ["schema:neuron"],
-      "fingerprint": "1b4095e49d4c4f6a19ff083215c7bd3129924e0bfcd27f72cc476b4fff2cff60",
+      "fingerprint": "40ebb83d2fed1f74bee9b695118ea1fec600f280dffd51d00b7c837107dd16a8",
       "contentHash": "5974e616916a3e774331512af8d2b71d4ec3d90058174beca62fce28792db73b",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.681Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:03.620Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/plasticite-cerebrale",
       "visualRefs": ["schema:detailSynapseRemodel"],
-      "fingerprint": "c86709523c6a485fc4b61edcd03ba253da04ae265ec0fc339f38fc96f8041541",
+      "fingerprint": "9b4356b4af807d5272d0c12b7f2bbd5d10e747ad8535413622017f467f96f916",
       "contentHash": "640cbc0d281c7d7d54f05373f1916fe9fcb65fb2716750c56d438bcb261ddbe8",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:25.490Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:03.579Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-la-main-se-retire-t-elle-toute-seule-d-une-surface-brulante",
       "visualRefs": ["schema:withdrawalreflex"],
-      "fingerprint": "e76d80844296f70b3b9f03189a3cdc743c863c0ca8a2321d53ba95a18698eeb7",
+      "fingerprint": "b5338ed6f57cc89cd074595978fc1a71d89afed15a5364aa525c2fc45e68b7f5",
       "contentHash": "ae3716a17cd6a1b03c46b9efbae53afd3b499b9f5e54382bcf2074ea5f6c862e",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:30.769Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:03.640Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-le-baillement-est-il-contagieux-et-est-ce-un-signe-d-empathie",
       "visualRefs": ["schema:editionYawnObservation"],
-      "fingerprint": "f23cc86f363368f0e83bb4e891980aae60c72751ff0b18922c4800192fbc4e62",
+      "fingerprint": "b6ef76fe022627b9060b4f168915eb7c334dad721a7642b9be00b8352b2f3594",
       "contentHash": "e844beca83727e40b4f0d964d538c7f6e38773ad2a9746d4ff15f2554eceae8f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:47.380Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:03.647Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/systeme-nerveux-structure-fonctionnement",
       "visualRefs": ["schema:neuron"],
-      "fingerprint": "1b4095e49d4c4f6a19ff083215c7bd3129924e0bfcd27f72cc476b4fff2cff60",
+      "fingerprint": "40ebb83d2fed1f74bee9b695118ea1fec600f280dffd51d00b7c837107dd16a8",
       "contentHash": "798ef81906ef023965bc0bcb101001cc9b1dab26a681cf3184f433b42aafc80e",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.765Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:03.648Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-les-poumons-font-ils-passer-l-oxygene-de-l-air-dans-le-sang",
       "visualRefs": ["schema:alveoli"],
-      "fingerprint": "799b94480939508654b02ce4d8c1c76af7c9f2d624fc36a3cebe323f138b0100",
+      "fingerprint": "4f4b06632034046b4708e4ef145c95399be7c1ff63701dafd35b1b449325737e",
       "contentHash": "68381577bd3b3b8094a31525bebde8f2e594fcd5520a97582994de722651e9dd",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.857Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:03.640Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/echanges-gazeux-et-respiration",
       "visualRefs": ["schema:alveoli"],
-      "fingerprint": "799b94480939508654b02ce4d8c1c76af7c9f2d624fc36a3cebe323f138b0100",
+      "fingerprint": "4f4b06632034046b4708e4ef145c95399be7c1ff63701dafd35b1b449325737e",
       "contentHash": "18a9e46f48e112c311809ed46730b33f3a34f64b733313e153db8b64628d9846",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.949Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:04.465Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/pourquoi-manque-t-on-de-souffle-en-altitude-alors-que-l-air-reste-le-meme",
       "visualRefs": ["schema:detailAltitudeLung"],
-      "fingerprint": "64ebe3fc5a9a271826e83f69afd9e5afa9ccf16c4d3dc6a52bf6d86d08addcfd",
+      "fingerprint": "22ef45fcc3da2ad6366ddde01ed57d0c0e35641518c8dffd1a9e76f789212929",
       "contentHash": "4fd878ac42e280eae9c211414a7c2b3a745d401d75b049961ec01440074519cc",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:25.507Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:04.451Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-cellule-normale-devient-elle-une-cellule-cancereuse",
       "visualRefs": ["schema:editionCellCycleControl"],
-      "fingerprint": "5da5ccda49884b29626ee53647646c74cf3efca516b617f9114ecb0561915b5b",
+      "fingerprint": "39b91bfdc925afa5749e7c7d5d6421c6684a92f6ff32bb817e4e5686342158b5",
       "contentHash": "5db2b0028325c01d3a5a72b374f6ecb6aba456cac32b58b3657b68ddbca3d4a8",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:47.379Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:04.535Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-machine-peut-elle-faire-le-travail-des-reins",
       "visualRefs": ["schema:dialyser"],
-      "fingerprint": "94f5e965291310095313d944f40e16ae7aa49ec7b49f3862d2bc655d44c0f238",
+      "fingerprint": "939d4926817c33ab461c45e15dc21b7dd87323839303de7602dea2b640b249f1",
       "contentHash": "720f6273d64f1983447fd0b56ba3b5368de5d613d8568523edc8b29023bbc7aa",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.052Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:04.775Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-chroniques/diabete-de-type-2-mecanismes-et-prevention",
@@ -2768,20 +2768,20 @@
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/depression-donnees-et-prise-en-charge",
       "visualRefs": ["schema:editionDepressionFrames"],
-      "fingerprint": "b3464bd77133b8e2993d8039b0d1145bb5197703c82add99679144c3b67550ab",
+      "fingerprint": "e18d7b86ceb87bffa39d062b85e0ce943af86b297687f5af6c4557a6d358890a",
       "contentHash": "8a054c6dca56b6408535727ab10e1904f355e305d7c1bcae8c1d4ac876e0b25a",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:48.045Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:04.481Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/le-role-de-l-exercice-physique-sur-la-sante-mentale",
       "visualRefs": ["schema:editionExerciseMood"],
-      "fingerprint": "7b9e3103df5a2c62bede9ea8534968f0a47eb992f33238f063625551e7611802",
+      "fingerprint": "9fae7e820dfad3b5b28b61893be988b1a76dc29da7e7a05446070b9a13be73ff",
       "contentHash": "bd1110ec533fa5517508e2ced4bd0e1e5b14600f041ca87839759f2ed74609b5",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:48.135Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:04.488Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/les-techniques-de-gestion-du-stress-au-quotidien",
@@ -2795,20 +2795,20 @@
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/stress-post-traumatique",
       "visualRefs": ["schema:editionTraumaTriggers"],
-      "fingerprint": "a0e720b23c5f7a6a757b9185fadeaa26e77eacb2e2f05d4c30804ad4105c7d7f",
+      "fingerprint": "353bb8b5883d9859b650571de3470eee3ff6ca305cb2d8a56a5bba8a474f2f8e",
       "contentHash": "2e8bd5e98f3465fb3aaa31d2ec4bdc623bbd8b78f9a7736baa30a7e092fb133b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:48.758Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:05.475Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/hypothermie-coup-de-chaleur",
       "visualRefs": ["schema:editionThermalBalance"],
-      "fingerprint": "9e96f7c1d85d9a4e90485bb37cc130acfe56951d1d16146c650604d87f06f1f6",
+      "fingerprint": "e8d9abcf3a086cd790b0ac1ed233c8db5fb59794efea72b3de38ff618877d3b6",
       "contentHash": "dce1b29805bd104831df5dfc1383b1a5e1d24b2802140327b6597f064903e5ae",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:47.996Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:05.481Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/immunite/allergies-et-hypersensibilite",
@@ -2822,29 +2822,29 @@
     {
       "path": "/corps-humain-et-sante/physiologie/immunite/comment-un-anticorps-reconnait-il-un-microbe",
       "visualRefs": ["schema:antibodyfit"],
-      "fingerprint": "37147e93f4f6b9899b6fae94f0d6b90b03a54f8d3cd9e4cc675dde33d81b9bf8",
+      "fingerprint": "83b774415311f356824cd4a1ca3c337f496c17b967d354f97a594cffb352b6f1",
       "contentHash": "4e3bd509d3fc81abd7bc7cd465bd4169c43b501461af923617c6a161986c34b6",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.775Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:05.505Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/immunite/immunite-innee-et-adaptative",
       "visualRefs": ["schema:editionImmuneTimeline"],
-      "fingerprint": "d873e530ffd66517772cfade9e5c89f4c48c0e03ff037de8185ca0da73f4745a",
+      "fingerprint": "4d009bb6d8d5770aa2150b3463507277acc147ab8e1e207f556c75e68d61428d",
       "contentHash": "4ffe4ea3b0429b3e7bfeb5c945d660070e6258ae1b96e51d17c7fc01cc14fcb6",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:48.007Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:05.542Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/comment-le-corps-sait-il-l-heure-sans-regarder-une-montre",
       "visualRefs": ["schema:bodyclock"],
-      "fingerprint": "d2d1fd34da29c08cd556b0aa5fba7b3e7eccef8157d90668ecf649b70f37b340",
+      "fingerprint": "9c7342c3cb2518437be4de8951378ca956d355e5e7ff87735eb157aca624c2a8",
       "contentHash": "c2929170571112c5b1fd46aa000992afb7c836e761f1ab0adc939ff08861dfc4",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.169Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:05.549Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/cycles-du-sommeil-et-fonction-reparatrice",
@@ -2858,65 +2858,65 @@
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-a-t-on-parfois-l-impression-de-tomber-juste-avant-de-s-endormir",
       "visualRefs": ["schema:detailSleepStart"],
-      "fingerprint": "f151b5eff675efa6c2c8c3ab69f7fe5b98021bea26e5c3e893d98b06ad171336",
+      "fingerprint": "0f728a411f3cde79e961e5f756a2175b34dfe1b866e3d65fa9c35a22b103f298",
       "contentHash": "e70159b3604fa5e4a71e711cb565df20c701f90795cb01f8a9a55c31e23386e5",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:25.492Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:05.605Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-manquer-de-sommeil-affaiblit-il-les-defenses-du-corps",
       "visualRefs": ["schema:editionSleepDefenses"],
-      "fingerprint": "79cf91944e7abccff9e352072db9683e81c37d7901e6266c9191d1c9d08ac720",
+      "fingerprint": "4a27e3fb04fe45e55dadea5d132ad166fe994757e86e0fa813cc3108466b0a6b",
       "contentHash": "86c308995adf44b77d099a37419d1da939fbc6c8cf53f5a1640ab4975213a3c7",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:48.760Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:06.264Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-verifie-t-on-qu-un-bebe-entend-bien-des-sa-naissance",
       "visualRefs": ["schema:detailEarScreen"],
-      "fingerprint": "326807bf61f5393f71421272630a7a4e290ec88cf217d277b290c2fa2765f1b6",
+      "fingerprint": "d64c041f4ab2c172e263881e890079a81f883bd8d8ef4d13961af6ff86f72740",
       "contentHash": "7f1ce2c6061cec1011bd2ac57ef464eddb366b640755397e00d5d8c6eab61cce",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:26.142Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:06.271Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/depistage-organise-des-cancers",
       "visualRefs": ["schema:editionScreeningGroups"],
-      "fingerprint": "440ac84be267fb1e5ad57384d98be108bbb63226b7fc2a6f65a23babccd7b46b",
+      "fingerprint": "4578f17fb36c34bcee8383bb49b9715cc6726216644a157f59b849a4b7e4a491",
       "contentHash": "9cb53fe5863b58dcab9a7618bc177828288fcef14d9e8cfd97f2734e8e961e44",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:48.794Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:06.300Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/vaccins-a-arn-messager",
       "visualRefs": ["schema:mrnavaccine"],
-      "fingerprint": "ef45238fdbf4f24b765c4de9c6c7eb2070dcb8243f8650ecd56073392ee86b27",
+      "fingerprint": "60c491dcb2547e4057c26f6144dbb865afc1844f99e243ece037f399da497765",
       "contentHash": "87760646d536529bc0a23628c7bf5bc1a41d5e6e033ef00521703efd04ac7c4d",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:11.093Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:06.405Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/bail-habitation",
       "visualRefs": ["schema:editionRentedRooms"],
-      "fingerprint": "2df3acb5d63c4011b9963abb60de4817c8d11294a60e3d99c121dd6eef6d2c53",
+      "fingerprint": "7e55e0ae22a3417d39e421f858474e43fa6ee4de575e5952bb10cf7b5421b8a3",
       "contentHash": "64dc059f5c84560f0382f05594aaf74ba4b3f598a486b5fa768b2c5ddfd07408",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:49.456Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:06.405Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/code-civil-des-francais-1804",
       "visualRefs": ["schema:detailCivilCode"],
-      "fingerprint": "9db6e8b2990eb456ed74ab5bdaa10304493ced162c9c6df80ea4abc0ed15a715",
+      "fingerprint": "9b04ef4a0ea207efcca576bd46860408b6cc7ba84c01bf21e2c8f6b63e1853f8",
       "contentHash": "ac011dcbcf02efa6eb8249cb0460989ab01c6eee24f7a3792997e93f306ed33f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:28.736Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:06.429Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/contrat-conditions-de-validite",
@@ -2930,83 +2930,83 @@
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/la-possession-et-la-propriete-deux-notions-distinctes",
       "visualRefs": ["schema:editionHoldingTitle"],
-      "fingerprint": "43a4b67bbff3a815551c0485f9ae283b54c976a32e7c1f61244233d05340fd3c",
+      "fingerprint": "b83ca491bdc034131798b2561076631187e99033045110669d0d6699beb8a630",
       "contentHash": "57853c417f7674a579dab6cf2d14db4d12635cf6fe5a022358096bdbd64d2d7d",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:50.136Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:07.188Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/le-contrat-d-assurance-principes-de-base",
       "visualRefs": ["schema:editionSharedRisk"],
-      "fingerprint": "cb21c69bb11001834dac9d8381a891e5af06e954f73ae6115612a47cc29a28a1",
+      "fingerprint": "e5abac0be48e17bd93094b44ced9eb145c954fc379eba14aa0ccf56f38d7d894",
       "contentHash": "b568e7a55539dbe52e0b26e0267dd420333a1f3aa6db8e36a4415614b318bebf",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:50.129Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:07.188Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/propriete-cadastre",
       "visualRefs": ["schema:detailParcelTitle"],
-      "fingerprint": "ccffade009a8b342b21e2e96c8c26572a1c81b03b75321aa6ccbe3f2c5e61658",
+      "fingerprint": "4324e8b03eb9486e785bb49b474fb584d15c7c4c79d6206e8e2e2716ed790c98",
       "contentHash": "021baa4667dee035c7ffb2205261b597134df48b1aca1c8838fa9eefb5c7abbc",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:28.798Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:07.170Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/qu-est-ce-qui-distingue-le-droit-d-auteur-le-brevet-et-la-marque",
       "visualRefs": ["schema:detailInventionRights"],
-      "fingerprint": "241c99e5ebfd51803c5d93d2cad4f523ba66d95966ef47eca5f8e9790e7d01b4",
+      "fingerprint": "9fbf82900ea28e1ee9e8e74eb5df9923b17767f6eedab36894570e133f191dd3",
       "contentHash": "fb759392abfc3adb0af24c79ea9d316b4209018f0ae6325cb7a09712da5a996b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:28.821Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:07.170Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/responsabilite-civile-et-reparation",
       "visualRefs": ["schema:editionLiabilityChain"],
-      "fingerprint": "7c81848e69e76798209dde8c17d1ed6aa533034efdaaca4f627ee1003ee18342",
+      "fingerprint": "892088fc05512d9a2fa125ab4046e520273a5499d6cfd18325f6c030977f7fc5",
       "contentHash": "d3031e41fa61681f7852ed9c5933acc4a60b4d2ac4f7e804a16aeeac657acd0b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:50.143Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:07.170Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/procedure-et-preuve/comment-peut-on-aller-en-justice-quand-on-n-a-pas-d-argent",
       "visualRefs": ["schema:editionLegalAccess"],
-      "fingerprint": "f23b2b07abc925e5dfb96fdc61a83367673a59d1c06d6220267ef0803b5fe9a3",
+      "fingerprint": "d3e4bdaa687a26f1e6fbd7bcc3f23f16fd522ee134b46e52b16effd0bc0eea4b",
       "contentHash": "560d75cebb2f085f2166fd86cc2eec625007e30e2f34f7569f1a0200456041ca",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:50.143Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:07.243Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/procedure-et-preuve/mediation-arbitrage",
       "visualRefs": ["schema:editionMediationRoom"],
-      "fingerprint": "c6fb7cf134681444ece60b3eada136fe6c6bc6ad7412603dcd42a03b528a509a",
+      "fingerprint": "475d3c7c6cbd394a2a63158c5a94c1d4cadaec18437264fdc71705c241b0dcd1",
       "contentHash": "2a5bfe7c8ebdaf80fe37a817fcc8ff4423a590c202bdb0f1512fd88805f72dd9",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:50.271Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:08.305Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/procedure-et-preuve/presomption-dinnocence-et-charge-de-la-preuve",
       "visualRefs": ["schema:editionProofBurden"],
-      "fingerprint": "6f67d9c3803390a811163ad142315ae81dbf73364d4ae26aad98f688e0762005",
+      "fingerprint": "3740976c1d648fedcfb526e8daa7d9ac9a116922c4acbd57f02c5526ef242ccc",
       "contentHash": "5c01811bd048147a1069fecbb421221dd0993f112028d92c3ac66c8f0a5bf6e2",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.010Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:08.099Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-constitutionnel/constitution-du-4-octobre-1958",
       "visualRefs": ["schema:editionConstitutionMap"],
-      "fingerprint": "956e505e30108bb872ffda6ec858acd46f33664dfdeded75fedbaa235a0b7651",
+      "fingerprint": "541deaee94bc2c68861982ebe0878108ea42b275b029f657fd37e5cb6694b147",
       "contentHash": "3d282c8461337080c82d78b1bdde373d54986179e807637b9768c6ee4865817b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.026Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:08.306Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-constitutionnel/pourquoi-une-loi-ne-peut-elle-pas-contredire-la-constitution",
@@ -3020,83 +3020,83 @@
     {
       "path": "/droit-et-justice/droit-public/droit-constitutionnel/separation-des-pouvoirs",
       "visualRefs": ["schema:detailSeparateInstitutions"],
-      "fingerprint": "24ef07ddd3779c97b73bbe6503c1b14e728fa09778d09fa008559489f1701b1a",
+      "fingerprint": "d474fe8fd15fea5816b796fe2be1fad0545f00af130210746d48e2dfe498346a",
       "contentHash": "f92c14e2747573c85e50b4f447bc98996531d2b86b1e982295bef6bab0ebe345",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:29.432Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:08.090Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/comment-la-loi-protege-t-elle-la-nature-dans-un-parc-national",
       "visualRefs": ["schema:editionParkZoning"],
-      "fingerprint": "0ff335e4c9af1535b0695c599845c52e60ae908cae68aadfa39c2b2527aba906",
+      "fingerprint": "6a19ec75629654afb366d07e5bbd02c45e792dc7fb4933fa4181a081b8e0c5df",
       "contentHash": "18c0bd4ae74fccc64e7388acfc71800ed8a53e14678a01b75a84b46aba300cd1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:50.959Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:08.113Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/principe-de-precaution",
       "visualRefs": ["schema:editionUncertaintyPrecaution"],
-      "fingerprint": "e7b59d562b3690b20fe0dc20fbe1549f0b7c468b166e271cb49cc70df4a98963",
+      "fingerprint": "89d72d3663b219738706e83582d40865878e3401f9714977d3927f743f0277c3",
       "contentHash": "9f604e87bcf4822a7451cb5f3acf7e7e4c9d8264d38a670c8e34e2b5d7ffb046",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.158Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:08.094Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-international/cour-penale-internationale-statut-de-rome",
       "visualRefs": ["schema:editionInternationalCourt"],
-      "fingerprint": "3cd53661c86446e1afffead56f1fb939ca033c26616a96da31a5324e3f9ea685",
+      "fingerprint": "d3ef3eff71a1a1e996e4759a2557c68383d32692ee2d3c4d75eba2c4ee180e84",
       "contentHash": "a75997d9b6066ec696b3cb04c8ef719295ce2e81a90375999f491f323a0c49cd",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.624Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:09.131Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/comment-la-loi-protege-t-elle-nos-donnees-personnelles-sur-internet",
       "visualRefs": ["schema:editionPersonalData"],
-      "fingerprint": "2cafeead7d0e6e8e90dbb2fc05e2b24b2c05359397734fa854020ea9fef70e44",
+      "fingerprint": "49d57e967cbbcfd7a5066ecd336130d70425193a21bd4bbfff87253da0ed0dde",
       "contentHash": "595e2f15a02fcb124b8023ee2e062f7d98831da32163c137121579aa5c6ddae6",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.844Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:09.187Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/declaration-universelle-droits-homme-1948",
       "visualRefs": ["schema:editionDeclarationRights"],
-      "fingerprint": "9d083cf177068e71b62ead04fdd40e1998c76a932403c6b12081d0195ffd80dd",
+      "fingerprint": "cd4e04de6e3bb285a91a050b426a1483e6e8ca907841eb2d8fac3eeec81b769e",
       "contentHash": "b2c240571f7b65fe73c478e5fae032c7e2e103d52f886208094a0b9f580d9568",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.013Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:09.224Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/liberte-dexpression-et-ses-limites",
       "visualRefs": ["schema:editionExpressionBounds"],
-      "fingerprint": "113064bb5b76411dcd80ec81a17b871948a32ed7818405b3e791191ac6c9a532",
+      "fingerprint": "56ed44fd7781625a5e8d20c4a3e4958a125edcf5151a46de5ca5ffcd518e456f",
       "contentHash": "7dd498b87ffe23a385a60e9c844f87ac7bac36ed4f4741d276d634557a2117bf",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.760Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:09.181Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/pourquoi-chacun-a-t-il-droit-a-un-tribunal-independant-et-impartial",
       "visualRefs": ["schema:editionIndependentCourt"],
-      "fingerprint": "eec1de789a4902dc8f6f4d907e426d3f5d0e5e158bb5c70644b240d6b867a33c",
+      "fingerprint": "8b9029540f12f68dfd29ae652bbee6bb301ea202cc3ad7b8e892d2bcd0ebc647",
       "contentHash": "353b876786fa100a3f9876b6d0eadf945943fc0c0d625da92092d5bf8a9dc41f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.780Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:09.205Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/metiers-du-droit/metiers-de-la-justice",
       "visualRefs": ["schema:detailCourtroomRoles"],
-      "fingerprint": "e1618892ddbbeefab41bb769476319b7ed625e7826aafdca169c8bf431b0f339",
+      "fingerprint": "56ddbbd0ddf589755fa7d0bba515cda51aaac7602c13a22ee617b4d9d5f6631b",
       "contentHash": "5a57e8528ed75049a11d96a335bfbf6a2c713b5374c1865eeb12be3649b18de6",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:29.447Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:09.279Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/organisation-tribunaux-en-france",
@@ -3119,38 +3119,38 @@
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/credit-consommation",
       "visualRefs": ["schema:editionLoanSchedule"],
-      "fingerprint": "a18b4a9892aa3dc2106766b1f7e3a6c623f3e091e75e7af9d195eb82d8d9b72b",
+      "fingerprint": "e2a88d1f7be17fa653bed2be62f99dac808786d95c26fbb96e51998eef406488",
       "contentHash": "14512dbcc21041f412d6326b32e8cdcad054639d85b63ccd9268b56fe7bb9380",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:52.489Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:10.287Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/la-garantie-legale-de-conformite",
       "visualRefs": ["schema:editionGoodsConformity"],
-      "fingerprint": "671aaea46a3a255fecfa6196fce71b506b91255e5978bd9cbb9d2eaa70dafa88",
+      "fingerprint": "a65cb3a67871ef53a58fabd0607f354d87f89cd3f0b7a9db703b0ce8e33a42dc",
       "contentHash": "bb48101de5a98e6fc1898d71d7138c1f9e295861f366aded38edf17e9be62a41",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:52.562Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:10.029Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/peut-on-changer-d-avis-apres-un-achat-en-ligne",
       "visualRefs": ["schema:editionOrderReturn"],
-      "fingerprint": "f0253aa606c40c6d22160584115ce0d5f41a51fa38113dd7a240cd74a62da786",
+      "fingerprint": "69d8828c4931ccbace555e8cb77e516c3741444a07d8594c737aecf0be908727",
       "contentHash": "53e9b21de3749cdcacca87d71598d843fa8f4e4482e7ee1ae4865d90253fe72e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:53.029Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:10.054Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/pourquoi-une-publicite-n-a-t-elle-pas-le-droit-de-tromper",
       "visualRefs": ["schema:editionAdvertisingClaims"],
-      "fingerprint": "e7b66c7556c63a4e6ac3f76b496235069069ee9663aee7092c86bac8b196084b",
+      "fingerprint": "6327a5a0489a5885a49e40e40275c6c158a369de2b672dcaab81549406bde79d",
       "contentHash": "6cb0ea0b411ea69d337b08e6677967bea7a86e64f4324deffc80522c5cfdf2c9",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:53.077Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:10.178Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/comment-les-salaries-ont-ils-obtenu-cinq-semaines-de-conges-payes",
@@ -3164,38 +3164,38 @@
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/contrat-de-travail-et-licenciement",
       "visualRefs": ["schema:editionEmploymentExchange"],
-      "fingerprint": "8dc9c5ff1abb0336b4b8ec618fb2d55f44202a20816cf3ec8fdb89a516cfebfd",
+      "fingerprint": "e72cf9d77988365d9ed00a4998a84c4df1545698ed9106516cc2c767d348b880",
       "contentHash": "c5aa4bbe85ca3c59a85e5009fb642ab030ba80fdc19fa7d5554629faeda614d3",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:52.404Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:10.181Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/droit-de-greve",
       "visualRefs": ["schema:editionStrikeDialogue"],
-      "fingerprint": "ac80d34b508d69592fae5a2d6e62f519f57c3bb9c795ea768cd377ef0ff33aad",
+      "fingerprint": "20269096a38d8b7e8ad11bae1571fab3a16556449b86d3925236616435456929",
       "contentHash": "4ac1045add706933db3357f6fda4fb0849de6fbc8d147811a29e56d3ec14ccd2",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:53.149Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:10.078Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/le-bulletin-de-salaire-comment-le-lire",
       "visualRefs": ["schema:detailPayslipFlow"],
-      "fingerprint": "80d0cabeab9efe77a687cf10d5dc839ff9e9dd958ccd16115bbdb21a7f7a67c3",
+      "fingerprint": "32cbeae01af2f61d6ae0854a8518cd6dc835c2066ba7bc285d3993681b6ea707",
       "contentHash": "888c2d9a65ab4e367cfb2f0e632eeb9b4ca4cff229e3c4c4e24df5c9c5480b37",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:29.467Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:11.410Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/quelles-sont-les-regles-du-teletravail-pour-un-salarie-en-france",
       "visualRefs": ["schema:editionRemoteWork"],
-      "fingerprint": "922f7d0d9ce17f6e2b6531adb9e7cf4f9726bd5d6a114e5a9d53cfe711daef70",
+      "fingerprint": "71e66242899af39e47f1c5a33d2bb7474916742e692396e98d4037256bc0796a",
       "contentHash": "7fa14419c8da630181dd9932989a2b23c535c7023dcdb7d264ca9511ed130e08",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:52.481Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:11.440Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/cogeneration",
@@ -3272,11 +3272,11 @@
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/d-ou-vient-l-electricite-que-l-on-consomme-en-france",
       "visualRefs": ["schema:detailFrenchGridFlows"],
-      "fingerprint": "84c831d837691348a789145ff7392d7da3c109e91b9d707f4e015fa75df2f296",
+      "fingerprint": "5e049a358120a14ee1eed633335a6c6d0227355015467511b3ef3b9035fb01a6",
       "contentHash": "74ca3914f7c848125fa5c4cba22d52aede65cbbdf3a89f902294f837e095e566",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:24.180Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:11.442Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/energie-primaire-et-energie-finale",
@@ -3326,11 +3326,11 @@
     {
       "path": "/energie/energies-fossiles-et-nucleaire/charbon/charbon-premiere-source-delectricite",
       "visualRefs": ["schema:detailCoalSteam"],
-      "fingerprint": "b46734543d3ad291c7f7b77a8b71e93d46d30fd5d0c7749ddad5ad6b260d711e",
+      "fingerprint": "fa83995c857309c539bb17a1387930579553ac09bb6147f25ff6c92e6eca89ae",
       "contentHash": "b6e49a3780303f2b6a1a2d84dd95ba6a3e31dab93c5644b188a900d5d9964669",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:24.188Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:11.465Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/charbon/machine-vapeur",
@@ -3353,11 +3353,11 @@
     {
       "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/consommation-mondiale-petrole-gaz",
       "visualRefs": ["schema:detailFossilInputs"],
-      "fingerprint": "140e66d7b79986c98b1ebb4705ba8e53b2cae55e94802d53d4ea1f37e7ae498f",
+      "fingerprint": "befe6ab82dc939e6342ded3df4469349f8936624d29020592a89ea68fd863132",
       "contentHash": "3e86dd2201b055d9d61217bd80fbcd8bc79aafefeab13f585aca221b675c3961",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:24.189Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:11.473Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/pourquoi-trouve-t-on-du-petrole-dans-nos-sacs-nos-vetements-et-nos-medicaments",
@@ -3380,56 +3380,56 @@
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/comment-un-atome-qui-se-casse-peut-il-allumer-une-ampoule",
       "visualRefs": ["schema:fission"],
-      "fingerprint": "9329c1c97ac4e9a1256f1d17ca81edd2f43d6b6a4209dc41606aa2484d887418",
+      "fingerprint": "056933485eed6408409ce57efc301d408ae79df9d6820f5c6e6d1aa6b1b2c403",
       "contentHash": "9efc674903455325e6c734b8e98c45c7b660b4500fc0593519433e19f4a49d6e",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:56.271Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:11.721Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/dechets-radioactifs-et-stockage",
       "visualRefs": ["schema:nuclearwaste"],
-      "fingerprint": "9d45fe8650ededf7b15bb0e56670d946d7ffadd4b100ed981c191e355eaa7aa8",
+      "fingerprint": "cff1b9dde1e04b894a42622a6fdf08cd84730e54f62909094c41991c53591ee0",
       "contentHash": "4294813e494b01e9ed2901146e14cd665dbbb33dd2e89fb4ad8eca7bfde34c90",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:56.614Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:12.795Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/etat-du-parc-nucleaire-mondial",
       "visualRefs": ["schema:detailReactorFleet"],
-      "fingerprint": "9451af616ae35415b113c3984339fe36a031d518f449f595ff1d6bd71f4a159c",
+      "fingerprint": "b9a0d6f34673ad77993ed2301ff569e5e76922560e6f68955c62ee75ef9b05b2",
       "contentHash": "b12226649c83e00de56ff4f9bad8fc352328a991dc352635ce8033e9b7e36b06",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:24.181Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:12.733Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/fusion-nucleaire-etat-des-recherches",
       "visualRefs": ["schema:fusion"],
-      "fingerprint": "52020b979ce09102b219ca9ccd65fc20b1ef95b079bc3b3825dea1af5f56e3f1",
+      "fingerprint": "5a3750638ad23e732a25c7728edd65d5964d78c8f00f0c02474b168bb499e034",
       "contentHash": "88aa289c1d52386902cfd8e44bf582a605a42c724e850aa8d261241a4b184ad5",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:56.699Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:12.772Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/pourquoi-y-a-t-il-de-la-radioactivite-naturelle-tout-autour-de-nous",
       "visualRefs": ["schema:backgroundrad"],
-      "fingerprint": "cf8d47041b5fc797a0154fefcbca028f10ac758d2cd3cc3f72edc3f2f1513900",
+      "fingerprint": "49835ba34a2861041c72f7c7954747c19e691e4767da9486816c1ed0cc64764e",
       "contentHash": "7d987f879b0a4c057fa755b0a15d8efc2bae5527623c94340c6b505658e0166b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-2026-11-19/README.md",
-      "reviewedAt": "2026-11-19T09:10:37.601Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:12.761Z"
     },
     {
       "path": "/energie/energies-renouvelables/capter-transformer-stocker-energie-naturelle",
       "visualRefs": ["schema:energyServices"],
-      "fingerprint": "19af110fbeada71c55473d29aa2ac946786708d1ee9893918be119d59f89550f",
+      "fingerprint": "d9fbddf5ee789e5bd38ce5a402ad7281f33eb662060434a3d0e40b74710c44af",
       "contentHash": "2c71cde82cedfb96454a1580f830f5f133fb3eebfdd4e43e44ab3148c98cf6ca",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:24.183Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:12.761Z"
     },
     {
       "path": "/energie/energies-renouvelables/eolien/comment-fonctionne-une-eolienne",
@@ -3695,20 +3695,20 @@
     {
       "path": "/energie/reseaux-et-stockage/hydrogene/la-molecule-d-hydrogene-et-ses-proprietes-energetiques",
       "visualRefs": ["schema:detailHydrogenDensity"],
-      "fingerprint": "e491f8db91291c1d320c191a48d0842a607de64786c472f593f986c9b75069a3",
+      "fingerprint": "796068db1149f15103666c567fff8850fb74ec1f720ca2fc098f608b8b6f5fd3",
       "contentHash": "f2fdcf60f4a69f12ca95fe0a79516497ae2329b6783a6bd0f0bf1f985e3f7a99",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:22.767Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:12.850Z"
     },
     {
       "path": "/energie/reseaux-et-stockage/reseaux-electriques/comment-l-electricite-voyage-t-elle-de-la-centrale-jusqu-a-votre-prise",
       "visualRefs": ["atelier:le-voyage-de-l-electricite"],
-      "fingerprint": "2d250988eb71fa68b238f77de41b815f34aae0f0a406ba90f10240ac61cd932d",
+      "fingerprint": "2cf0effb449bffa706ad1344487b37ddecd7946f1944b52d28caaa871e29d809",
       "contentHash": "62c1a073221d30d4dfec529a0c3274c86aeb228d5754276107cecbd4326aa745",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:58.398Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:13.724Z"
     },
     {
       "path": "/energie/reseaux-et-stockage/reseaux-electriques/mix-electrique-et-intermittence",
@@ -3722,11 +3722,11 @@
     {
       "path": "/energie/reseaux-et-stockage/reseaux-electriques/pourquoi-un-pays-entier-peut-il-se-retrouver-d-un-coup-sans-electricite",
       "visualRefs": ["schema:gridcascade"],
-      "fingerprint": "9654d609ef6ad52db41eb63748543163d884e99054e2c7a5d2d43c7b73f7d11e",
+      "fingerprint": "2ce2d082308ccda86017e9afbd160d01abb6902a672da3ed9f903d66989beb91",
       "contentHash": "bc5a2e37510e5f2c431be1e3985160f546fd65f979c41da90080a6a7fa5a293d",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:58.589Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:13.705Z"
     },
     {
       "path": "/energie/reseaux-et-stockage/reseaux-electriques/reseaux-electriques-intelligents-smart-grids",
@@ -3974,11 +3974,11 @@
     {
       "path": "/environnement-et-climat/pollution-et-ressources/dechets-et-recyclage/comment-une-bouteille-en-verre-usagee-redevient-elle-une-bouteille-neuve",
       "visualRefs": ["atelier:la-bouteille-qui-revient"],
-      "fingerprint": "05b6d4579b53cd9e9324f4984eb04e88311e888ea7b10e9b3ba5255275779c92",
+      "fingerprint": "70ba98024074542f12dfaa1f0774af16288ac4ad60151ef466e5f7619df7bb48",
       "contentHash": "d72822ca063acb211c81214652bd6b1c135f519a48e972dd0010e96d1a351517",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:59.016Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:13.697Z"
     },
     {
       "path": "/environnement-et-climat/pollution-et-ressources/dechets-et-recyclage/dechets-et-limites-du-recyclage",
@@ -4532,20 +4532,20 @@
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/comment-nait-un-eclair-pendant-un-orage",
       "visualRefs": ["schema:stormcharges"],
-      "fingerprint": "f7b4952cba41516eaaf60d27a5f4c85268937da78d27ce14dd1113aa0123d016",
+      "fingerprint": "8a67ada9fef9cf3b518ab1ad1c02e16883c51cb476356e360ea490ba225f1135",
       "contentHash": "403be34b63240b81af6b7559d3f5e28446967b1a631f7ee086ff1d0c77da3be2",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:48.579Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:13.708Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/comment-un-cyclone-tropical-nait-il-au-dessus-d-une-mer-chaude",
       "visualRefs": ["atelier:naissance-d-un-cyclone"],
-      "fingerprint": "1806bd7c335c7c309ced1ea1db57afcdf6d9adffc1aa5d8a9e52f4e284113946",
+      "fingerprint": "b5d152fd2ffa75ed5112c7b01758f63e5eafc6afb2905beeb47e86e3ecd5e6e4",
       "contentHash": "835acfbdd25360f4fa573de2fd3568af4532a3bde0481ef8a5879ae91df534b7",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:03.045Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:13.726Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/les-nuages-et-ce-qu-ils-annoncent",
@@ -4739,11 +4739,11 @@
     {
       "path": "/geographie-et-territoires/geopolitique/routes-et-detroits/comment-le-canal-de-panama-fait-il-passer-les-navires-d-un-ocean-a-l-autre",
       "visualRefs": ["schema:canallock"],
-      "fingerprint": "46ff9f991246f26ecccd3dc14c786ca3e074c07ca4a86b65a9424d833549781f",
+      "fingerprint": "f585b72660edee7f2b8c8257c9c3bdc901eaf61b75f257f3875d37cacf5a378e",
       "contentHash": "638b9aa9d6439ad518f248241269b36f00bfc0e7ad9d509c8f0508cf05561ca7",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:10.620Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:13.783Z"
     },
     {
       "path": "/geographie-et-territoires/geopolitique/routes-et-detroits/detroits-et-routes-maritimes",
@@ -4784,11 +4784,11 @@
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-des-engrais-avec-l-azote-de-l-air",
       "visualRefs": ["schema:ammoniasynthesis"],
-      "fingerprint": "9295aaf762a42a45c15b846c53ffaac26536f6d1e272b2bfe8169c00245c56de",
+      "fingerprint": "99a55e961c4a185d7b84b996c487c9fb55e353d1d71539db102b59448b8e5afe",
       "contentHash": "143e0ee6c55c4489c37cd97eed8dff59693854ed989b8a66e8bac8ffd623527b",
       "quality": "validee",
-      "evidence": "docs/qa/revue-integrale-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T12:15:09.575Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:14.535Z"
     },
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-un-panneau-solaire-en-silicium",
@@ -4802,11 +4802,11 @@
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/comment-le-bois-devient-il-une-feuille-de-papier",
       "visualRefs": ["atelier:de-la-pate-a-la-feuille"],
-      "fingerprint": "102867193508efe3054935dc3a99442d9664d3695ae18746bf57aa52a67d88e3",
+      "fingerprint": "e40a7a2969a3804e490d3853e028df664b30cd06468693cd4e6944dd6aa09490",
       "contentHash": "18dea0396b2ee60fab60146fd408cbdfb2922afad1ef328ae567b8c937719b6b",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:03.122Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:14.554Z"
     },
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/la-fabrication-du-verre-procede-de-base",
@@ -4829,11 +4829,11 @@
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/soude-potasse",
       "visualRefs": ["schema:editionAlkaliCompare"],
-      "fingerprint": "d527807f3314ee6377ef794a18008dd8b8dcec361969a69d9a36668527ceb1dd",
+      "fingerprint": "b86ce033a0ac3f34d5e8e5f06220ca31ff7f097ed1625aa40cf886b33895a5e9",
       "contentHash": "c758298be97588dbfffba6c554a7754ae11842cd3b0f318e755f8ce6fbcfd499",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:56.045Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:14.571Z"
     },
     {
       "path": "/industries/industrie-lourde/siderurgie/comment-fabrique-t-on-de-l-acier-avec-un-haut-fourneau-ou-un-four-electrique",
@@ -5018,11 +5018,11 @@
     {
       "path": "/industries/industrie-manufacturiere/qualite-et-normalisation/pourquoi-le-monde-a-t-il-besoin-de-normes-communes-comme-celles-de-l-iso",
       "visualRefs": ["schema:sharedStandard"],
-      "fingerprint": "4429c8689f89d001fe781d7134d82b53c2b4302b3f84719b19752f080187a242",
+      "fingerprint": "aa21246c9a3078f91180c24664a2c38775a8ba5077c1d961adab18b4ffe988ab",
       "contentHash": "5412e6ad6a2981aea32be33f7f06aceef46fb1a87be9bb12745ba8d171045fb0",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:24.932Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:14.563Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/qualite-et-normalisation/pourquoi-les-pieces-interchangeables-ont-elles-change-la-fabrication-des-objets",
@@ -5108,11 +5108,11 @@
     {
       "path": "/industries/materiaux-et-procedes/mise-en-forme/peut-on-recycler-les-aimants-des-eoliennes-et-des-voitures-electriques",
       "visualRefs": ["schema:magnetLoop"],
-      "fingerprint": "1a5284bc0a457005140937627e65b024b834feacde0848350ce1d5f555142b37",
+      "fingerprint": "d22281a1e3840c8b4dbe76bd90b2ee425f4ccee2b7ae12eae6cb6991441a19d6",
       "contentHash": "76bdbcd668bca992e6680bd3272d127dff706b9f2e2dbd2abce638870913b6d9",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:25.665Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:14.550Z"
     },
     {
       "path": "/industries/materiaux-et-procedes/mise-en-forme/soudage",
@@ -5135,11 +5135,11 @@
     {
       "path": "/intelligence-artificielle/apprentissage-automatique/apprentissage-par-renforcement/comment-une-ia-a-t-elle-appris-seule-a-jouer-a-des-jeux-video-atari",
       "visualRefs": ["schema:arcadelearning"],
-      "fingerprint": "6c4e13f3f3d7fc362131f7a2357bd2b71d5d2c2ceeca023cc4b402e6020745ff",
+      "fingerprint": "efcdb75c6f7a2d8bd9baa84797c01839fbbe26fa5acf01fe3bd0da8b915dbc23",
       "contentHash": "8b87f6e87b03aeed348d8818a15729b6854116eecd5042b70d59845edfa9f781",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:03.452Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:14.578Z"
     },
     {
       "path": "/intelligence-artificielle/apprentissage-automatique/apprentissage-par-renforcement/pourquoi-une-ia-doit-elle-parfois-tenter-des-choix-au-hasard-pour-mieux-apprendre",
@@ -5207,11 +5207,11 @@
     {
       "path": "/intelligence-artificielle/ethique-et-societe/biais/pourquoi-certains-logiciels-de-reconnaissance-faciale-se-trompent-ils-plus-sur-certains-visages",
       "visualRefs": ["schema:facematching"],
-      "fingerprint": "0054710b741fc2a34742c5d5f6d69730858ffb948dff11b4068f4a8186d6fb02",
+      "fingerprint": "aa1cc79ba842ca44769e76af4a8154f59f44562c8eb3f19a57cd0abb2ffd4800",
       "contentHash": "70d0fd0b1f2361c0a4c324d2b570a5e751add2b505470b9457516cc8f45644a8",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:04.228Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:15.447Z"
     },
     {
       "path": "/intelligence-artificielle/ethique-et-societe/regulation/reglement-europeen-sur-lia-ai-act",
@@ -5234,11 +5234,11 @@
     {
       "path": "/intelligence-artificielle/ethique-et-societe/travail-et-usages/comment-un-robot-peut-il-apprendre-a-agir-dans-des-situations-qu-il-n-a-jamais-vues",
       "visualRefs": ["schema:robotaction"],
-      "fingerprint": "5d55095be2ce1709c0724a5ac4a0f64f6ff9a902fb87297c36f26942a2d1a7c1",
+      "fingerprint": "42a73ff5ee48e1e5649b52b4d8304030a6ee6cc88496286c05adfe3e1ffd5d1b",
       "contentHash": "4689598c65a5d447e11438efeb7d3c1f251052521cacc2277e78bc948660c3fb",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:04.444Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:15.468Z"
     },
     {
       "path": "/intelligence-artificielle/ethique-et-societe/travail-et-usages/ia-et-transformation-du-travail",
@@ -5261,20 +5261,20 @@
     {
       "path": "/intelligence-artificielle/modeles-de-langage/ia-generative/comment-fabrique-t-on-un-deepfake-et-pourquoi-faut-il-s-en-mefier",
       "visualRefs": ["schema:syntheticmedia"],
-      "fingerprint": "6d1614a40bd9e86920ba23e49e8f0f8b0a386fa3bb3a5a1dc7094eb38230405c",
+      "fingerprint": "c0f081661c72dc2e33c3a745343b88024c0d093507f30e606ea10b278856af3b",
       "contentHash": "b9273d8124bfc5cec75dc6a03f1e2cf0f6eb74054bf79d687fcef8af4f2acbb9",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:04.770Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:15.468Z"
     },
     {
       "path": "/intelligence-artificielle/modeles-de-langage/ia-generative/comment-une-ia-fabrique-t-elle-une-image-a-partir-d-une-simple-phrase",
       "visualRefs": ["schema:diffusion"],
-      "fingerprint": "4065ea9b11480b4ed123237a0aeb8ebee6337a97be96cb5d58271afe9231d419",
+      "fingerprint": "d92d6e9483a640acc6cee4f8faa6cbc95b1aa5e6456f54e6bc6b56091811e137",
       "contentHash": "cdc6dbdc5f6cd22de5a207c1198704d404f77b3b47b65679a05d5df6674dc082",
       "quality": "validee",
-      "evidence": "docs/qa/revue-integrale-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T12:15:08.850Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:15.472Z"
     },
     {
       "path": "/intelligence-artificielle/modeles-de-langage/ia-generative/gpt-4o-ia-generative-multimodale",
@@ -5684,20 +5684,20 @@
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/agriculture-durable-dans-le-monde",
       "visualRefs": ["schema:detailFarmBalances"],
-      "fingerprint": "0583e523ccfb0c07f7e80b78b8aa78267d2a4a99bd42602f52938c67d7d8414b",
+      "fingerprint": "01a7c275910634f4f63ea53f96e0a40b36e718b1399181f253123726ba9efddb",
       "contentHash": "ee1b315e3e3abbc9d8a0232709ab0cac40c89dbf381f4163ba37157f5966492e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:18.250Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:15.484Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/comment-une-couche-de-paille-protege-t-elle-le-sol-d-un-potager",
       "visualRefs": ["schema:mulchsoil"],
-      "fingerprint": "01c025a1f5555544418dbedaeedcb9ee6b5d6cf845ec1ba946f6f170bba8aa2a",
+      "fingerprint": "504aba6fecccaeb7b1c2d0f832e55444fca7b351efe4c7f0636f05ae52694422",
       "contentHash": "386377897241cc645fce44d158cc7e29ae130beeda938a7d5a6bf7b6ef572601",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.566Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:15.489Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/conserver-recoltes",
@@ -5711,101 +5711,101 @@
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/elevage-traction-animale",
       "visualRefs": ["schema:detailAnimalTraction"],
-      "fingerprint": "3ecc830484dce160106ef22702d947bf759ca7ff9a1de7878601c6ee862ef0a3",
+      "fingerprint": "fed17d13b6d6bc8d282d600c003730d8337f35736c0660232c710911b3a7e4d8",
       "contentHash": "8a037272bb6d1f92d5c4da557362f305b0a6aa4e3988bf69b35aee1c0547565f",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:18.260Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:16.555Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/irrigation-econome-eau",
       "visualRefs": ["schema:dripwater"],
-      "fingerprint": "6514fbbec22db1ad6b78852efd3a5593e3f07dc26475c78d6ebff617ec88c583",
+      "fingerprint": "3cb0c3e7067d5a7d554133d11eb59f59572fe8f725cc35cdef48e45887232200",
       "contentHash": "dc8ff146530f45ae450c9754bf1fcf49240f75df5be57eef712ff811e5ad6ad0",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.572Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:16.577Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/legumineuses-azote",
       "visualRefs": ["schema:rootnodules"],
-      "fingerprint": "19d7d7118348b244293979212942fe41802ef916f0723e727c3c957862f92868",
+      "fingerprint": "4b2a76b48330aa425e983c19c63bba8cc766bbac837c753f64ca42a05112c625",
       "contentHash": "65a1adf7bf1bbcbdda5abaf32f70d22af291abb6dd3b5f69ecc3f17516ec62f1",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.575Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:16.592Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/lutte-biologique-contre-ravageurs",
       "visualRefs": ["schema:biocontrol"],
-      "fingerprint": "30e24f378e9644bc1669248ee7aa7a5659cd8fb459fb14a6ef4bf80111b7e3ba",
+      "fingerprint": "a9d311645fad164ff790aebf5ef57cd850415a165b99d76e506ea07b30abd55b",
       "contentHash": "f7c57be283308bb543466918bcfa011e323522cd40ded4f4c54cdf74f57ef1da",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.578Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:16.593Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/rotation-cultures",
       "visualRefs": ["schema:croprotation"],
-      "fingerprint": "0ac4eb1f7c79f7026cdf25a645f02bfdc23941cafa8fdc144f24e7265e7dbd3f",
+      "fingerprint": "cfa64be5c494c5b2138d7a3bd99db4940a770211ecfcf02d340a12cf56d58aa7",
       "contentHash": "b0295ad85ce4ba31babf206e99da6a6b8dd3523d673dac45f3479ba264b9bedb",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.581Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:16.599Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/comment-une-herbe-sauvage-du-mexique-est-elle-devenue-le-mais",
       "visualRefs": ["schema:maizeSelection"],
-      "fingerprint": "10aa6e0af1ecd2a78f1b2552dfca636786ce1b6896fe97c02a21e33b40f40a95",
+      "fingerprint": "7f7811c92de3c7ba3adf80880f6d86ba1221806c3f1e1a1b5da944e80497bd20",
       "contentHash": "6a2f9598d12660db611536f4fcfd8b15fde77046416401a84ebfe74081039fff",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:18:05.496Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:16.569Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/greffage",
       "visualRefs": ["schema:graftunion"],
-      "fingerprint": "705c5739eb17b8541e5a97eb299a2333c37095804009217f19ec60d2d801ac46",
+      "fingerprint": "da7c2642f0c64d157390ea2e0527f915dc5d807cb88c0914f290ceb5b3103d6f",
       "contentHash": "9d1288a0dd06594f6c73c57d9deae5e94b773ddd8fea4079ed35c00d4adf0710",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.587Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:17.746Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/plantes-nourrissantes",
       "visualRefs": ["schema:editionNourishmentVariety"],
-      "fingerprint": "788de2f4681ec961d7666797647a05a9419cba2dd64996baf236dbe7673a153b",
+      "fingerprint": "c30313294be380024208ccaa6235a103d74cb89adeec6431ddd6311410be523e",
       "contentHash": "b98616be47511d776e8a2a542e5458d0c0498318b76608980b382c8f9f7064c1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:46.651Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:17.923Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/pourquoi-garde-t-on-des-millions-de-graines-dans-une-montagne-glacee-pres-du-pole-nord",
       "visualRefs": ["schema:seedvault"],
-      "fingerprint": "de4fbf81b7996a659ce1167712d3642e56910195e76cd053baa952cdf9f808e3",
+      "fingerprint": "d05086317436d954168732c56cacbbb55009d6d6bb385b3667389a9ec5838167",
       "contentHash": "4216215f20c09a43f66c34f457ee9413a4d39f5b29a057d987449314438409dd",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.591Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:17.944Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/comment-les-microbes-du-sol-aident-ils-les-plantes-a-pousser",
       "visualRefs": ["schema:rootmicrobes"],
-      "fingerprint": "079d709eefb629c7e4439bbf905cf44f9d62cee22d3891374acb6c7c71a5b2af",
+      "fingerprint": "0426b8391d03ff36b87ef4c5fc6c6db01d03da26e532c76da1e9895437da6a8d",
       "contentHash": "fcb94dd8cc052752feeba7c99c46736838a5570e75efe908d3fed8f289c7156a",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:10.810Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:17.923Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/comment-une-roche-se-transforme-t-elle-peu-a-peu-en-sol",
       "visualRefs": ["atelier:naissance-d-un-sol"],
-      "fingerprint": "f4beef53cb56fa003de38f80a5b39304ad185d0328e475e8659f7d6c4813b5e9",
+      "fingerprint": "905f318ee2132a7862a117d00a0730fd175a10e1bd7f859d50adc5c2f34f7b5f",
       "contentHash": "54a6359c277a7482001f840b4952b7148fec119b559444f43a6c056f8482317e",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:06.008Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:17.934Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/fertiliser-sans-engrais-industriels",
@@ -5819,20 +5819,20 @@
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/reconnaitre-sol",
       "visualRefs": ["schema:soilTexture"],
-      "fingerprint": "cd6c9360fb3cc51cc702b3f91cc2663c7055ddf04b0799d45a9543210ef99515",
+      "fingerprint": "df6b2a30168ec4de7543c0824e234760937c6ed4e725f439a2c91bc78458a2a2",
       "contentHash": "3e7746c5e89236f70fc8b064d6199c5fd353c35e8cff58cd53ae781b4955097c",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:06.591Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:18.109Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/sols-vivants-et-erosion",
       "visualRefs": ["schema:soilEcosystem"],
-      "fingerprint": "f024cb68f1701b47af7bd685bd6550204d115071d91d9db22c24a17ba17fcb63",
+      "fingerprint": "5ffd413de46a2e8cfa2e529f6572ed546a4037b6b47fa0618c9783a56bfbce30",
       "contentHash": "d6e1c1db5c1344c72fb40294c4c291184172cf1d4cd60c16d7c9a1971b2393cb",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:07.152Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:18.909Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/comment-des-bacteries-fabriquent-elles-l-insuline-des-diabetiques",
@@ -5846,11 +5846,11 @@
     {
       "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/comment-des-bacteries-produisent-elles-de-la-lumiere-et-pourquoi-le-font-elles-ensemble",
       "visualRefs": ["schema:quorumlight"],
-      "fingerprint": "793bff1afc3e1ebf543b105067431b2d2eefc843b536e09510626ce4b6d7d8e1",
+      "fingerprint": "4e61a7f7c8193b81db3420b4d463bf3ba45c63c6269c97d73c060c9ea8332b50",
       "contentHash": "88ec4a77b49b5c311d811caa1f64f2ce30cb178795879c9a8171dca7e842b787",
       "quality": "validee",
-      "evidence": "docs/qa/lesson-visuals-batch50/README.md",
-      "reviewedAt": "2026-11-12T08:39:13.612Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:18.745Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/comment-des-enzymes-produites-par-des-microbes-aident-elles-la-lessive-a-laver-a-froid",
@@ -5864,20 +5864,20 @@
     {
       "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/un-plastique-d-origine-vegetale-est-il-forcement-biodegradable",
       "visualRefs": ["schema:detailMaterialAxes"],
-      "fingerprint": "375bd3bf4f8ba8b8bdfa7ce6354eef7363629656c320ab9c254694c770c273c7",
+      "fingerprint": "e80fd5de886c2ac4bef8a444fecb932ef3d8a5450c4c04b0393bd76d5164ea50",
       "contentHash": "2ae1c56c23fa65955262336713eb02f8aa1ee042170ced8a1527debcedb1c3a9",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:24.846Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:18.830Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/comment-l-echographie-voit-elle-un-bebe-dans-le-ventre-grace-au-son",
       "visualRefs": ["schema:ultrasoundecho"],
-      "fingerprint": "1d8e2ca5040c5b25e1b077f5efe6d3ecbd4d7a679845ad37049803f67f9e2eac",
+      "fingerprint": "c2d5c451905626f4fe4740b417073d7c6a1683806c935979c067daeac10cc55e",
       "contentHash": "7a81466178fc6e5a94d880aedda66c88e181256043eac955b5964be4f871cb68",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:13.009Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:18.824Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/comment-un-aimant-geant-et-des-ondes-radio-fabriquent-ils-une-image-de-l-interieur-du-corps",
@@ -5891,47 +5891,47 @@
     {
       "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/comment-un-rouleau-de-papier-a-t-il-donne-naissance-au-stethoscope",
       "visualRefs": ["schema:detailListeningTube"],
-      "fingerprint": "428744993cdf2bb889540d8f0993b7af6c63adaf97a8e8d526fe87b98645f174",
+      "fingerprint": "23db894085b75497742927d4d9873345cd9c20a5d3842467499e9fd7f8a9c69b",
       "contentHash": "e56af2fac15c375ddfca3131e9ffb5df07446a2ad382cd2682dd046134b213e5",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:26.150Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:18.819Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/examiner-patient-sans-machine",
       "visualRefs": ["schema:detailPhysicalExam"],
-      "fingerprint": "1570d679e119b9f24cee1c94b94d20bb072de8fd871b81be5c3aec678e29ebce",
+      "fingerprint": "7df47faa66ac249eb40b5afd6f02940c826672f3843b9bffe0a3d99d618a2e2d",
       "contentHash": "777a518cb542fa9fecf3deab6821fae96e646d979f0e4729236362f361ed4422",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:26.144Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:18.886Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/imagerie-medicale/techniques-imagerie-medicale",
       "visualRefs": ["schema:detailImagingSlice"],
-      "fingerprint": "c173ce3dbd29fdfdbacccac7db3760bdea189b4d00b27436c4cff5aef2d9831b",
+      "fingerprint": "c2e24b650b1b5b6da92e42f6cdfcfeb44624b388b487af400d0e83f9b3b11612",
       "contentHash": "3da4ad8d6e1c519a1f8458077e4e30358a4bf6a8e38ee7bbd71950436d8a2efa",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:26.145Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:19.686Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/james-lind-scorbut",
       "visualRefs": ["schema:editionLindTrial"],
-      "fingerprint": "a2e88f4780a66d5f589fe893f7be8f172b241a51f704bc398296c0ef0c963352",
+      "fingerprint": "61480b9208c0ac394fad69234283fe1187fb5979cb335833c8cef10105c4e117",
       "contentHash": "cae916b907939edaa0be5dcc5c533539f7878cc586a177dab80f921ada155151",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:49.448Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:19.728Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/le-double-aveugle-eliminer-les-biais-d-attente",
       "visualRefs": ["schema:editionBlindTrial"],
-      "fingerprint": "6131dfd94bf2a27f62c970e5ebc7aab15c9026f09361851edb4e345273eac391",
+      "fingerprint": "affa692a226d40982468377fb65940bfddb05e2fbc37f99bcbcb5f41dd846b53",
       "contentHash": "9983538ea6969ba2909dfa6b5c4fdd07adfbddac3d7ad4c88ac96a06c65bff70",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:56.770Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:19.758Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/niveaux-de-preuve-en-medecine",
@@ -5945,20 +5945,20 @@
     {
       "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/pourquoi-un-faux-medicament-peut-il-parfois-soulager",
       "visualRefs": ["schema:editionPlaceboTrial"],
-      "fingerprint": "907fd3684fa334c88e0040f80c5b2baa2f95d6c6c084edcae52bbd55ae60996b",
+      "fingerprint": "17c69b248a9f79a932ae54249317fbaef8986b3bfb41bd6fde6eae66ff378ce7",
       "contentHash": "5de5a0f14160eeb9e1f1987f7356be866044ac968ee19ee9d41d08b25badde56",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:57.430Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:19.750Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/medecine-fondee-sur-les-preuves/semmelweis-lavage-mains",
       "visualRefs": ["schema:editionHandWashingHistory"],
-      "fingerprint": "693aa10f8b46112bbafa93ce5172295257ab442646cc7550c1d2d101c38f1e95",
+      "fingerprint": "6508a7b9f0d57aeb12b5b662cffffa057528787ab9abe885c3eac9f4ab5e4f93",
       "contentHash": "24c31bf72e4309119ab286e15b69c0a28ff066bc58a6174a182bd6e2a51d12a1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:49.474Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:19.768Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/comment-un-antibiotique-tue-t-il-les-bacteries-sans-abimer-nos-cellules",
@@ -5972,38 +5972,38 @@
     {
       "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/ecorce-saule-aspirine",
       "visualRefs": ["schema:editionWillowMedicine"],
-      "fingerprint": "c1b247a7e75c3838c07dea29529e816b0e7105632adea2b0abd89dbc2f9881a6",
+      "fingerprint": "f2843f0765c62ff534bb3b6533adbcb71103fcfb2326c3a8ed02c0325a383269",
       "contentHash": "6f22dc47863b1681745818854ad792f84f424e8607e4478d6110eb1c00564da1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:57.428Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:19.766Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/principes-pharmacologie-essais-cliniques",
       "visualRefs": ["schema:editionPhasesTrial"],
-      "fingerprint": "5dbf2d615bb0c3f1594999b450ff2fc67cd670510739182e9da3f54165658e53",
+      "fingerprint": "e4ae389372dbc778809145149bc83c489dd4b2e2954da96e562e55db4f6f94ee",
       "contentHash": "633ba7a2ca04151f30b2005db58e5d9dde7b84ffb84dc75eff67dcdab5961883",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:57.437Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:20.689Z"
     },
     {
       "path": "/sciences-fondamentales/biologie/cellule/comment-une-feuille-fabrique-t-elle-du-sucre-avec-de-la-lumiere",
       "visualRefs": ["atelier:feuille-et-lumiere"],
-      "fingerprint": "65dd11bb7c891ae28952dc2bb97c71c8d91900d96feaf4fef266450a8a7a0177",
+      "fingerprint": "87838c64b3b46a037bf9b5ce8f4d26460583a884bf9f13683ac4783fa0d44132",
       "contentHash": "9e98ff325da2d4d545df634a1153ae97d00f89a12e6698882405b81da38b262a",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:06.088Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:20.854Z"
     },
     {
       "path": "/sciences-fondamentales/biologie/cellule/la-cellule-unite-du-vivant",
       "visualRefs": ["schema:cellmap"],
-      "fingerprint": "18ece4d59dda784866d5addc4821e52eea5eb55c92bafb88f829e1789ff446fc",
+      "fingerprint": "7ec6d16ed898a79be6f3671cec2e362d57dd894f55f936a093367edfee4ecace",
       "contentHash": "f7f166e279c0f84226ec706db5305609559e193d41d452f9d4315dccda03fa1d",
       "quality": "validee",
-      "evidence": "docs/qa/sciences30/README.md",
-      "reviewedAt": "2026-11-12T19:17:44.699Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:21.098Z"
     },
     {
       "path": "/sciences-fondamentales/biologie/ecologie/chaines-alimentaires-et-ecosystemes",
@@ -6035,11 +6035,11 @@
     {
       "path": "/sciences-fondamentales/biologie/evolution/theorie-evolution-selection-naturelle",
       "visualRefs": ["schema:selectionbeetles"],
-      "fingerprint": "e40809baa90ad6ac0a17c06d0512ab93c3f6179c0c82e275706c31e9f066f337",
+      "fingerprint": "3d22544350d1debd91b71b04c7cf6d70ca692bbcb472a992ebe98e0b3e9742b9",
       "contentHash": "8e04c24daea60dc861f8dd028cf684b9f988152960f4f654c98bdf88133de6dc",
       "quality": "validee",
-      "evidence": "docs/qa/sciences30/README.md",
-      "reviewedAt": "2026-11-12T19:17:45.287Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:21.072Z"
     },
     {
       "path": "/sciences-fondamentales/biologie/genetique/decouverte-structure-adn",
@@ -6053,11 +6053,11 @@
     {
       "path": "/sciences-fondamentales/biologie/genetique/pourquoi-n-avons-nous-pas-tous-le-meme-groupe-sanguin",
       "visualRefs": ["schema:abomarkers"],
-      "fingerprint": "75143012cbd90400073dfebfb28bcdd4477a28df5cda071fb366ee436699d7c5",
+      "fingerprint": "14a961524ba9ca5b29d05a8c6bad1aff613512c9e865ce2248b5e8a70eb24c37",
       "contentHash": "38de7cbc268e1b5cd85dc14ec9b02842a6d049a60e8efd1024229e0cfc057f97",
       "quality": "validee",
-      "evidence": "docs/qa/sciences30/README.md",
-      "reviewedAt": "2026-11-12T19:17:46.080Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:20.962Z"
     },
     {
       "path": "/sciences-fondamentales/chimie/chimie-inorganique/acides-bases",
@@ -6575,11 +6575,11 @@
     {
       "path": "/sciences-humaines-et-sociales/economie/macroeconomie/inflation-comment-ca-marche",
       "visualRefs": ["schema:priceBasket"],
-      "fingerprint": "17739952c17ef7d4778625d3232419f2d575ace9ff9eac80fdc4d9c013a69308",
+      "fingerprint": "b6be7139e0be1598401573c5ce6ac6a7a8730bd291c86c55cffbc4c11948d430",
       "contentHash": "b19d6c00d1c8690d093687e65d7922c353126e49d10b7e2ea2f849871a4e4be8",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:27.056Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:20.974Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/economie/macroeconomie/le-role-du-chomage-comme-indicateur-macroeconomique-majeur",
@@ -6602,20 +6602,20 @@
     {
       "path": "/sciences-humaines-et-sociales/economie/macroeconomie/pourquoi-les-prix-ont-ils-flambe-au-xvie-siecle-selon-jean-bodin",
       "visualRefs": ["schema:editionBodinPrices"],
-      "fingerprint": "248dac1cb23fe8bf724860ac2866d2b3ce2f85c43af32ac379266ffe08a12130",
+      "fingerprint": "881dc0880d9c230f5d949a54c6d42162ccd9a939ccb3cd089c24f5755ee40c6e",
       "contentHash": "985c4327668bd2cbbf61a3d83de4bea3b20c6329cef90c7b7e180e3dd47ae455",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:53.226Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:21.989Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/economie/macroeconomie/troc-invention-monnaie",
       "visualRefs": ["schema:barterExchange"],
-      "fingerprint": "20f1c1d3ea5021575eb5d12e343df42ed016e6f546f3d024b462ccfe64a3705d",
+      "fingerprint": "02b4e095209e87f25ed3e46eb87c53c655e1522c544c971362f22daf82c8f241",
       "contentHash": "d9d1dbd12c3e9ceebdc33b641fa3695302ff637922750020ab4e48d9fd37f925",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:27.749Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:21.805Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/economie/microeconomie/comment-pousser-les-gens-a-mieux-choisir-sans-rien-leur-interdire",
@@ -6665,20 +6665,20 @@
     {
       "path": "/sciences-humaines-et-sociales/economie/microeconomie/les-monopoles-et-leur-impact-sur-le-fonctionnement-d-un-marche",
       "visualRefs": ["schema:marketEntry"],
-      "fingerprint": "6f78a514790237bca3f3f8d5cffd1b5c28769c99f52a560a313902337611dc3d",
+      "fingerprint": "16a795f8fed5862d94547b7b7c6d0500889659a3da44ba44382c8c17647bc9dd",
       "contentHash": "a1632bd9f2de9bdd47da6977f8ce4b3f2bc9dcde0a8428b8fa5c0becd3405936",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:27.754Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:21.859Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/economie/microeconomie/pourquoi-la-pollution-d-une-usine-coute-t-elle-aussi-a-ses-voisins",
       "visualRefs": ["schema:externalCost"],
-      "fingerprint": "0129b2af0127a67af388640a3acdaa133775455dbe48064be250ecdf7790c19b",
+      "fingerprint": "35cf1f008b98825c81a79c32cf9f921e322acef9086c559661a30db37e59caa8",
       "contentHash": "76d167a39478c40517435b7beafe5fb6a5182e7b0ef286d81ddc4d768d832608",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:09.985Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:21.885Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/economie/microeconomie/pourquoi-perdre-une-somme-fait-il-plus-mal-que-gagner-la-meme-somme-ne-fait-plaisir",
@@ -6710,29 +6710,29 @@
     {
       "path": "/sciences-humaines-et-sociales/histoire/epoque-contemporaine/grandes-transformations-epoque-contemporaine",
       "visualRefs": ["schema:industrialTransition"],
-      "fingerprint": "9a9d0151bcd569582ed416c3b02f06d96ebae3eb77b78a268d68e6eeed9a6578",
+      "fingerprint": "49511034d72a9a023a4578bdd6fe16e108a9c67a9cd5d0f59c232b206a04b496",
       "contentHash": "09334080fc1f4f1ab42bbb0a199a94e58d319c75ee3a900f0f0feca04feb79e8",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:27.779Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:21.973Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/histoire/epoque-contemporaine/plan-marshall-reconstruction-europe",
       "visualRefs": ["schema:marshallAid"],
-      "fingerprint": "0c224dd997d0fe70ec61c6f8c510b7a7282dfe9317125fa22eafa1921382b24a",
+      "fingerprint": "58bcb1a37c1a9e77794c400f84e2c09d72f89d2371a3a69c2242ba0d5da44bd3",
       "contentHash": "0ec5a5fc3958154d7e4b77b8d5bc36029d7f483ec35de4add6c42ccacb5d422d",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:28.392Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:22.006Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/histoire/epoque-contemporaine/pourquoi-la-revolution-industrielle-a-t-elle-provoque-autant-de-revoltes-et-de-lois-sociales",
       "visualRefs": ["schema:editionLaborWorkshop"],
-      "fingerprint": "bcbe341bbd479ec9f9cce3181b70c7d0b7a7b9bfb55cbde0a9e1b6b1fb49c8b4",
+      "fingerprint": "7cb62586b1b0de7baa8eddf4f410dc55c9c3d765c20c4125ae4012faf91a172b",
       "contentHash": "c0a3f966c3005b446b8429f531964a5052c2962ef81c4757150e1e8d1211e1f9",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:57.439Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:22.754Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/histoire/methode-historique/comment-le-carbone-14-permet-il-de-dater-un-os-ou-un-morceau-de-bois",
@@ -6746,20 +6746,20 @@
     {
       "path": "/sciences-humaines-et-sociales/histoire/methode-historique/comment-les-cernes-des-arbres-permettent-ils-de-dater-le-passe",
       "visualRefs": ["schema:treeringmatch"],
-      "fingerprint": "fe510daf72d6d9ecce04bcd929116607f3afcb45ba2b0ad393a6f9be644c6d45",
+      "fingerprint": "1b9a9eb943bf0728382f84df1c8cc67be85af92e5d57fee162cb0b1000539a79",
       "contentHash": "0e4ee9a56a920603e8a0f47f91bd81e57875d155903b604976a08a14716811ae",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:31:25.765Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:22.823Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/histoire/methode-historique/comment-travaille-un-historien",
       "visualRefs": ["schema:historyEvidence"],
-      "fingerprint": "93269eefe3c8b1609f568938b372e99121682bbaf4deca4b2f8928b10f5b6918",
+      "fingerprint": "eae646b04b24e018254f51955760ad7f34b6a0a6b7cbc2a7555202bfbf196d15",
       "contentHash": "1858f2b0f595b492cca98d68ee2e23eea661d91aaca8597a515ab38d737ea55c",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:03.595Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:23.074Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/histoire/prehistoire/homo-naledi-species-debattue",
@@ -6773,38 +6773,38 @@
     {
       "path": "/sciences-humaines-et-sociales/histoire/prehistoire/outils-pierre",
       "visualRefs": ["schema:detailChippedStone"],
-      "fingerprint": "ebc0603218fe60d3f60c9f4181877e0fad442623154fe733a1d74e2e7d936543",
+      "fingerprint": "b8117cdb28b4674631bc186d78d70d50df46cc2c769e756b021cc133addbe601",
       "contentHash": "0d6fecded930212747802d1f13cfa12b9982a47c18e62a5c380c23c2336a35e9",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:30.084Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:22.860Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/histoire/prehistoire/que-revele-la-tombe-intacte-du-prince-celte-de-lavau-sur-ses-liens-avec-la-mediterranee",
       "visualRefs": ["schema:lavauObjects"],
-      "fingerprint": "c3e5de56066744ec81458c8321d2dbf8017b12f849044c0e28f18c3d088674fb",
+      "fingerprint": "b6e795b17452cf57021f875d9e8a2ae5142d1b0925b02d1d6f16281305b14245",
       "contentHash": "038ee6e3604c28483cabb2b0ef7b4a982b1cedd4e87590005c5de354f85becde",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:03.925Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:22.902Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/histoire/prehistoire/revolution-neolithique",
       "visualRefs": ["schema:neolithicVillage"],
-      "fingerprint": "31b81224de101758b6194a2d32fd78ee960ec973c6a2d8618922b2337c419157",
+      "fingerprint": "22b4ed288753e0f8f272ac5cbf916b6c35cc44be1f13108bb05641e2c4c126a1",
       "contentHash": "275743a22728f0e9a10c5d0ede3f280586bc8c83bbce277c4db950a4bdc1e60e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:28.488Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:22.878Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/comment-nos-emotions-orientent-elles-nos-decisions-sans-qu-on-s-en-rende-compte",
       "visualRefs": ["schema:editionEmotionContext"],
-      "fingerprint": "bc3413a002412d2de0ceeab7490018e1c4e8fa04e37776a78c5654dd1b7f0aec",
+      "fingerprint": "f34a0539e799337ce55c2bcee3de13bac493e81b98299045a72ac5494ce39255",
       "contentHash": "b5ed4973af22989ca803c74034c08ca34350c354bfe4b0c5e9409271936fcc20",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:57.839Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:23.847Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/l-effet-dunning-kruger-surestimer-sa-propre-competence",
@@ -6836,29 +6836,29 @@
     {
       "path": "/sciences-humaines-et-sociales/psychologie/cognition/apprendre-efficacement",
       "visualRefs": ["schema:retrievalPractice"],
-      "fingerprint": "f3bc37ef60c29cb362418a53fbe88a5fcee9c9664ab67ff73f419bce77acc035",
+      "fingerprint": "39c6426fab52e4c287eb992ea41a436647a44a634e576fe376ca7f0c642cb6ab",
       "contentHash": "6929fdd75ec87e301303e5a119c8ee7a014dd0d97116724ab99e1dd82f00ae7e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:26.339Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:23.880Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/psychologie/cognition/former-de-bonnes-habitudes",
       "visualRefs": ["schema:habitCue"],
-      "fingerprint": "ce61e37798636873878398b45a2ba9ce71ff6bc0eb78b4b38cb84dc6a8f5b8bb",
+      "fingerprint": "3e8e174976f1d908622c90eaacdb5f0ba8bf5dedf97f18d29d00bb90361be027",
       "contentHash": "41473b6bbcbf6c9fe29d130571c547db1ace5030629bf0c120a653a3b55367cc",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:26.431Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:23.670Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/psychologie/cognition/pourquoi-croit-on-aux-fausses-informations-meme-quand-on-se-croit-prudent",
       "visualRefs": ["schema:editionClaimRepetition"],
-      "fingerprint": "9bbac1fe25f27b27d631334175a89e0520c6649229f8ede7b55ff42bc3cf09a8",
+      "fingerprint": "acdf5ebfb4c53b36942fcad342bc4b86fc688f6d35df3db9920cb6997fa10c05",
       "contentHash": "73e4f6c44dee4347fa8743ea7e9e7d641f7aa145587a868dc60c4b9afd1e0e8b",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:58.184Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:23.683Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/psychologie/cognition/pourquoi-ne-peut-on-pas-bien-faire-deux-choses-a-la-fois",
@@ -6872,11 +6872,11 @@
     {
       "path": "/sciences-humaines-et-sociales/psychologie/cognition/pourquoi-reviser-en-plusieurs-fois-aide-t-il-a-mieux-retenir",
       "visualRefs": ["schema:editionSpacedRecall"],
-      "fingerprint": "f729ecf92335b75bfbbff25bed21182050e65c1122be740bd0a3c6db64b18be1",
+      "fingerprint": "c8fc74b80d8a51eb053c571938674fc67252509c67abe854d585eac3cb2515d1",
       "contentHash": "5c2919f66f3dbd71e7deff65102e9bca24d5998feb74183edecab089425d08fa",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:58.161Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:23.681Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/psychologie/cognition/processus-cognitifs-memoire-attention",
@@ -6899,29 +6899,29 @@
     {
       "path": "/sciences-humaines-et-sociales/psychologie/developpement/stades-developpement-enfant-piaget",
       "visualRefs": ["schema:objectPermanence"],
-      "fingerprint": "f28321aa4e248bc78cc81f6cbf96ccad2e3451b4b6358fd2fb229c3997a14ee4",
+      "fingerprint": "fa1072880083a9fae5a5808d2355e87ca9da6097dea92ed3aaf3e3c429f6d582",
       "contentHash": "d597baf9b67dcc685eff4045ee7262dc60a3a081dd84314cb1cf216d9f1a14a8",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:27.077Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:23.878Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/comment-le-monde-a-t-il-appris-a-lire-et-a-ecrire",
       "visualRefs": ["schema:writingSystems"],
-      "fingerprint": "87d408364e1479f0c3600534ec9e33abe4ab0c8e58576c2b5965dfcea4ed56c9",
+      "fingerprint": "b513a0ae1d876ef8445fba5a8e451e714d5863eaa2ec2155355d83ce7b854191",
       "contentHash": "74761efb6183be8c8522722e04b07fd5cc77c2ff546ab3b32a6d8e3301006615",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:28.514Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:24.567Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/transmettre-savoirs",
       "visualRefs": ["schema:skillTransfer"],
-      "fingerprint": "5641a3c87cd9b9c19b81811c19dfcbd8928ca122240b65e9964520ea94041441",
+      "fingerprint": "e76c231cbafdf1d4f2e5e6d75e4c7c059ca6458241e55641f576e32be78b7799",
       "contentHash": "0f774fd0cf4f8f625975a38867b892bb84ce1adbf1379d6cfbb8abc4902d15fa",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:27.051Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:24.621Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/conformite-et-obeissance",
@@ -6935,29 +6935,29 @@
     {
       "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/cooperation-biens-communs",
       "visualRefs": ["schema:commonResource"],
-      "fingerprint": "45dc9f9aec917f49a7769704f2ce12e19ba3e4488bbeb4208cc18ef8166af072",
+      "fingerprint": "29f3926158cdb3122ceaa0d29281e72e3c95ee879ddfe9ed749a8b06f059633c",
       "contentHash": "93cbc1b353b975a6cfc719bd5684078569ed299a6887d234cc58581f8e50f0d0",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:10.628Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:24.574Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/ecoute-active-communication",
       "visualRefs": ["schema:activeListening"],
-      "fingerprint": "2df4fab099434a3b65c2907c5a082484be71f1fdc8d78499fac4c4ecf4accdd6",
+      "fingerprint": "7fd7029e92f62e9cd15dc4987150e2da385a0f5880a4154da1d37131c2666976",
       "contentHash": "f7cb5d6d8ca8dbb21605718ab2d404babda6efbdce5acd67feaa6f1c6785677e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:27.048Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:24.625Z"
     },
     {
       "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/pourquoi-une-rumeur-se-deforme-t-elle-en-passant-de-bouche-en-bouche",
       "visualRefs": ["schema:rumorChain"],
-      "fingerprint": "b5cd2a283e2cdd2073ecc8e7c79abea1575bdf11824ecf240d7c558f2224476e",
+      "fingerprint": "3ee9cc5fd245a01a0920e2f4310ddb3825a3f7fd65b3be88beae3dd6bc390bf5",
       "contentHash": "f913de363751a5380c37423a2df44d8013e8a5f414295a91d8f6237e2f84259e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:18:06.947Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:24.686Z"
     },
     {
       "path": "/sport-et-sciences-du-mouvement/disciplines-sportives/sports-collectifs/big-count-fifa-265-millions-de-joueurs",
@@ -7403,11 +7403,11 @@
     {
       "path": "/technologies-et-ingenierie/genie-civil/ouvrages-dart/comment-une-ecluse-fait-elle-monter-un-bateau-sans-aucune-pompe",
       "visualRefs": ["schema:lock"],
-      "fingerprint": "fb4b94670b3e54fb4ec9d65f97f2db1323d3a144e9372e9cad778fa4cd6abab0",
+      "fingerprint": "1248a1de9e99f56541a860df5610b28abfe1db29daaeb97f9a17d5a5d7791bfb",
       "contentHash": "33e5ee28cdb1068d811802a37db64f14ab9177511128302c82f52f06c42860a9",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:07.424Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:24.711Z"
     },
     {
       "path": "/technologies-et-ingenierie/genie-civil/ouvrages-dart/construire-route-durable",
@@ -7511,11 +7511,11 @@
     {
       "path": "/technologies-et-ingenierie/nanotechnologies/applications/applications-nanotechnologies-medecine-industrie",
       "visualRefs": ["schema:editionNanoScale"],
-      "fingerprint": "b864230e39371798f92ffaff9e4c6e81a9d4cf293ecd7cae6b66ff9e4a58101f",
+      "fingerprint": "51c77e37e900fc6d372fe57e2b902908f35a7c00b7e6f8bdfa17573ee343e4db",
       "contentHash": "a2f7bf0999a1091081bb1e76756222fbe91ca767bdb60d7688533e18791f3378",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:56.770Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:25.414Z"
     },
     {
       "path": "/technologies-et-ingenierie/nanotechnologies/applications/comment-construit-on-des-structures-a-l-echelle-du-milliardieme-de-metre",
@@ -7547,11 +7547,11 @@
     {
       "path": "/technologies-et-ingenierie/robotique/actionneurs/comment-un-exosquelette-aide-t-il-a-marcher-ou-a-porter-une-charge",
       "visualRefs": ["schema:assistExoskeleton"],
-      "fingerprint": "2bf39f8f1e93a1dc807ecd336171438f3d31da88b96e91f5c8c1388a17b708f6",
+      "fingerprint": "429acc30a6191674dbf142095d99a88ed4e0472b8bd1e7438e5bdfec44d89d42",
       "contentHash": "e00ed58c30d30d02a24b38722717ce90c1ee5eac6833aa68eef9772e58b5b0b7",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:18:04.256Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:25.391Z"
     },
     {
       "path": "/technologies-et-ingenierie/robotique/actionneurs/comment-un-moteur-electrique-transforme-t-il-le-courant-en-mouvement",
@@ -7583,11 +7583,11 @@
     {
       "path": "/technologies-et-ingenierie/robotique/perception/capteurs-perception-robotique",
       "visualRefs": ["schema:robotSensing"],
-      "fingerprint": "e37e91e629840d6f0b5ceb103ff3a56dd562fbdfffefc8134a010cafff0c54c3",
+      "fingerprint": "faccd0039c7ec89c0f10c572f1d0e2534e2afcd5334473165e0f08c324bde0ff",
       "contentHash": "0b185865ed4e70477d314d3e31a173731f9dba0fd3c968fd58fce485825a38ec",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:08.497Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:25.472Z"
     },
     {
       "path": "/technologies-et-ingenierie/robotique/perception/comment-un-lidar-permet-il-a-un-robot-de-dessiner-une-carte-de-ce-qui-l-entoure",
@@ -7601,11 +7601,11 @@
     {
       "path": "/technologies-et-ingenierie/robotique/perception/comment-un-radar-repere-t-il-un-avion-ou-un-orage-sans-les-voir",
       "visualRefs": ["schema:radarecho"],
-      "fingerprint": "5f175444f4d0e3935997e5ebe9088dbc7b52835e6be14aed2591c99a404267c8",
+      "fingerprint": "0d02ddfe7e5557578f392385104946169dbdf137601867c99eeac319ac4a36eb",
       "contentHash": "8780561f9d27643523992dd2fcb8767d5e40f681cd039e1362714d7b97991101",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:13.107Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:25.440Z"
     },
     {
       "path": "/technologies-et-ingenierie/robotique/robots-mobiles/comment-un-drone-a-quatre-helices-tient-il-immobile-dans-les-airs",
@@ -7619,11 +7619,11 @@
     {
       "path": "/technologies-et-ingenierie/robotique/robots-mobiles/que-peuvent-faire-les-robots-sur-un-chantier-et-pourquoi-n-y-remplacent-ils-pas-les-ouvriers",
       "visualRefs": ["schema:detailJobsiteRobot"],
-      "fingerprint": "e454b1bd81f99899e6b3fa02221d94046453aab113bf375845e843749c908924",
+      "fingerprint": "cbaf1d387cc7846eaac9bb9307ed26be2e4ec84292e06fc938b708d11713fb5a",
       "contentHash": "7b8a68a689bec703e05d5014b1624f0065e5cf0aba6feae75f8094573d870c4d",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:23.567Z"
+      "evidence": "docs/qa/refonte-finale/README.md",
+      "reviewedAt": "2026-11-28T22:05:25.527Z"
     },
     {
       "path": "/technologies-et-ingenierie/robotique/robots-mobiles/robots-mobiles-et-navigation",

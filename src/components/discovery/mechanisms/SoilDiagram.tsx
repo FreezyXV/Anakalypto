@@ -8,13 +8,19 @@ export function SoilDiagram({ state }: DiagramProps) {
       <Title>
         {erosion ? "La surface d’un sol nu peut être emportée" : "De la roche aux horizons du sol"}
       </Title>
+      <path
+        d="M26 111l20-13h217v41l-19 13H26Z"
+        fill="var(--art-stone)"
+        stroke="#697c72"
+        strokeWidth="1.14"
+      />
       <rect
         x="26"
         y="111"
         width="218"
         height="41"
         rx="4"
-        fill="#a8b2bc"
+        fill="var(--art-stone)"
         stroke={C.ink}
         strokeWidth="2"
       />
@@ -24,6 +30,13 @@ export function SoilDiagram({ state }: DiagramProps) {
         strokeWidth="2"
         strokeLinecap="round"
       />
+      <path
+        d="M29 139l23-16 14 5 19-9m29 28 22-19 29 2 11-9m26 26 17-18 19 2"
+        stroke="#d1d0ad"
+        strokeWidth="1.65"
+        fill="none"
+        opacity=".8"
+      />
       {s >= 1 && (
         <path
           d="M56 113 L78 128 L63 144 M116 113 L130 128 L112 151 M177 112 L163 137 L188 151"
@@ -32,7 +45,9 @@ export function SoilDiagram({ state }: DiagramProps) {
           strokeWidth="2"
         />
       )}
-      {s >= 2 && <rect x="26" y="85" width="218" height="26" fill="#ccb686" stroke={C.ink} />}
+      {s >= 2 && (
+        <rect x="26" y="85" width="218" height="26" fill="var(--art-ivory)" stroke={C.ink} />
+      )}
       {s >= 2 &&
         [45, 78, 114, 161, 196, 227].map((x, i) => (
           <circle key={x} cx={x} cy={95 + (i % 2) * 6} r="3" fill="#8e714a" />
@@ -43,7 +58,7 @@ export function SoilDiagram({ state }: DiagramProps) {
           y={erosion ? 78 : 65}
           width="218"
           height={erosion ? 7 : 20}
-          fill="#78523b"
+          fill="var(--art-clay)"
           stroke={C.ink}
         />
       )}
@@ -54,7 +69,7 @@ export function SoilDiagram({ state }: DiagramProps) {
         ))}
       {s >= 4 && !erosion && (
         <>
-          <rect x="26" y="50" width="218" height="15" fill="#483628" stroke={C.ink} />
+          <rect x="26" y="50" width="218" height="15" fill="#6b573e" stroke={C.ink} />
           <path
             d="M95 50 V37 M95 43 Q74 30 76 44 Q86 49 95 43 M95 39 Q115 27 115 41 Q104 46 95 39"
             fill="#74af6f"

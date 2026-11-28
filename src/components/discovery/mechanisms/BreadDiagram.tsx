@@ -57,6 +57,12 @@ export function BreadDiagram({ state }: DiagramProps) {
         {state.active ? "Des bulles prises dans la pâte" : "La pâte avant l’ajout de levain"}
       </Title>
       <path
+        d="M22 124q77-23 157 0l-17 14H39Z"
+        fill="var(--art-stone)"
+        stroke="#788d7d"
+        strokeWidth="1.25"
+      />
+      <path
         d="M23 122 Q35 174 153 174 Q169 156 177 122 Z"
         fill="var(--art-metal)"
         stroke={C.ink}
@@ -83,10 +89,28 @@ export function BreadDiagram({ state }: DiagramProps) {
         ].map(([x, y], i) => (
           <circle key={i} cx={x} cy={y} r={i % 2 ? 6 : 9} fill="#fff9e9" stroke="#c6a47a" />
         ))}
+      <path
+        d="M37 139q46 34 120 21m-110-14q49 29 104 18"
+        stroke="#d7caa1"
+        strokeWidth="1.45"
+        fill="none"
+      />
+      {state.active &&
+        Array.from({ length: 24 }, (_, i) => (
+          <circle
+            key={i}
+            cx={44 + ((i * 23) % 110)}
+            cy={107 + ((i * 13) % 23)}
+            r={i % 3 ? 1.25 : 2}
+            fill={i % 2 ? "#f1d1a0" : "#976f51"}
+            opacity=".75"
+          />
+        ))}
       <Label x={99} y={191} size={13}>
         {state.active ? "La pâte gonfle" : "La pâte reste plate"}
       </Label>
-      <circle cx="262" cy="110" r="60" fill="#fff" stroke={C.ink} strokeWidth="2" />
+      <circle cx="262" cy="110" r="60" fill="var(--art-ivory)" stroke={C.ink} strokeWidth="2" />
+      <circle cx="262" cy="110" r="55" fill="none" stroke="#b19d75" strokeWidth="1.1" />
       <path d="M168 97 L204 75 M170 124 L204 143" stroke={C.muted} strokeWidth="1.5" />
       {state.active ? (
         <>

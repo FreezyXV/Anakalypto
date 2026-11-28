@@ -1,0 +1,1018 @@
+[
+  {
+    "reference": "LEC-DB82E70927B9",
+    "atelier": "de-la-pate-a-la-feuille",
+    "chemin": "/industries/industrie-lourde/chimie-industrielle/comment-le-bois-devient-il-une-feuille-de-papier",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 0,
+        "legende": "Des fibres sont dispersées dans beaucoup d’eau.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 25,
+        "legende": "L’eau traverse la toile ; les fibres restent et forment un tapis.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 50,
+        "legende": "Les rouleaux pressent la feuille et retirent de l’eau.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 75,
+        "legende": "Les cylindres chauffés font évaporer l’eau restante.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 100,
+        "legende": "La feuille presque sèche est enroulée en bobine.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-DB82E70927B9",
+    "atelier": "de-la-pate-a-la-feuille",
+    "chemin": "/industries/industrie-lourde/chimie-industrielle/comment-le-bois-devient-il-une-feuille-de-papier",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 0,
+        "legende": "Des fibres sont dispersées dans beaucoup d’eau.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 25,
+        "legende": "L’eau traverse la toile ; les fibres restent et forment un tapis.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 50,
+        "legende": "Les rouleaux pressent la feuille et retirent de l’eau.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 75,
+        "legende": "Les cylindres chauffés font évaporer l’eau restante.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire l'eau",
+        "valeurCommande": 100,
+        "legende": "La feuille presque sèche est enroulée en bobine.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-90D2C47CF44E",
+    "atelier": "feuille-et-lumiere",
+    "chemin": "/sciences-fondamentales/biologie/cellule/comment-une-feuille-fabrique-t-elle-du-sucre-avec-de-la-lumiere",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Allume la lumière",
+        "valeurCommande": 0,
+        "legende": "Sans lumière, l’apport d’énergie lumineuse s’arrête. Eau et CO₂ restent des ingrédients ; les réserves d’énergie peuvent encore servir brièvement.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Allume la lumière",
+        "valeurCommande": 100,
+        "legende": "La lumière fournit l’énergie. L’eau libère l’O₂ ; le carbone du CO₂ sert au sucre. Les deux trajets sont distincts.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-90D2C47CF44E",
+    "atelier": "feuille-et-lumiere",
+    "chemin": "/sciences-fondamentales/biologie/cellule/comment-une-feuille-fabrique-t-elle-du-sucre-avec-de-la-lumiere",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Allume la lumière",
+        "valeurCommande": 0,
+        "legende": "Sans lumière, l’apport d’énergie lumineuse s’arrête. Eau et CO₂ restent des ingrédients ; les réserves d’énergie peuvent encore servir brièvement.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Allume la lumière",
+        "valeurCommande": 100,
+        "legende": "La lumière fournit l’énergie. L’eau libère l’O₂ ; le carbone du CO₂ sert au sucre. Les deux trajets sont distincts.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-56A67B4177D5",
+    "atelier": "la-bouteille-qui-revient",
+    "chemin": "/environnement-et-climat/pollution-et-ressources/dechets-et-recyclage/comment-une-bouteille-en-verre-usagee-redevient-elle-une-bouteille-neuve",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Retire les intrus",
+        "valeurCommande": 0,
+        "legende": "Une tasse en céramique est mêlée aux bouteilles. Le lot doit être trié avant d’aller au broyage et au four.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire les intrus",
+        "valeurCommande": 100,
+        "legende": "Les intrus sont écartés. Le verre d’emballage devient du calcin, est refondu et prend la forme d’une nouvelle bouteille.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-56A67B4177D5",
+    "atelier": "la-bouteille-qui-revient",
+    "chemin": "/environnement-et-climat/pollution-et-ressources/dechets-et-recyclage/comment-une-bouteille-en-verre-usagee-redevient-elle-une-bouteille-neuve",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Retire les intrus",
+        "valeurCommande": 0,
+        "legende": "Une tasse en céramique est mêlée aux bouteilles. Le lot doit être trié avant d’aller au broyage et au four.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Retire les intrus",
+        "valeurCommande": 100,
+        "legende": "Les intrus sont écartés. Le verre d’emballage devient du calcin, est refondu et prend la forme d’une nouvelle bouteille.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-D41606E5FFA1",
+    "atelier": "la-couleur-dans-le-mur",
+    "chemin": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-une-fresque-reste-t-elle-accrochee-au-mur-pendant-des-siecles",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 0,
+        "legende": "Enduit de chaux encore frais, avant la couleur.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 25,
+        "legende": "Les grains de pigment sont posés sur l’enduit frais.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 50,
+        "legende": "Le CO₂ de l’air entre dans la réaction de carbonatation.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 75,
+        "legende": "Des cristaux de carbonate de calcium se forment autour des pigments.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 100,
+        "legende": "Les pigments sont fixés dans l’enduit durci. Le dessin distingue carbonatation et simple perte d’eau.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Une retouche le lendemain",
+        "valeurCommande": 100,
+        "legende": "Le nouvel ajout de pigment reste sur l’enduit déjà durci. Il n’est pas incorporé de la même manière qu’un pigment posé sur enduit frais.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-D41606E5FFA1",
+    "atelier": "la-couleur-dans-le-mur",
+    "chemin": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-une-fresque-reste-t-elle-accrochee-au-mur-pendant-des-siecles",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 0,
+        "legende": "Enduit de chaux encore frais, avant la couleur.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 25,
+        "legende": "Les grains de pigment sont posés sur l’enduit frais.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 50,
+        "legende": "Le CO₂ de l’air entre dans la réaction de carbonatation.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 75,
+        "legende": "Des cristaux de carbonate de calcium se forment autour des pigments.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Observe la prise de la chaux",
+        "valeurCommande": 100,
+        "legende": "Les pigments sont fixés dans l’enduit durci. Le dessin distingue carbonatation et simple perte d’eau.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Une retouche le lendemain",
+        "valeurCommande": 100,
+        "legende": "Le nouvel ajout de pigment reste sur l’enduit déjà durci. Il n’est pas incorporé de la même manière qu’un pigment posé sur enduit frais.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-997C5952E7F9",
+    "atelier": "la-voix-dans-le-fil",
+    "chemin": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-le-telephone-fixe-transportait-il-la-voix-par-un-fil",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Parle dans le micro",
+        "valeurCommande": 0,
+        "legende": "Silence : pas de vibration de voix représentée, ni de variation du signal liée à cette voix. La ligne plate ne signifie pas qu’aucun courant électrique ne peut exister.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Parle dans le micro",
+        "valeurCommande": 100,
+        "legende": "Le son fait vibrer la membrane du micro. Le courant varie selon la voix ; l’écouteur recrée des vibrations de l’air. Les courbes sont symboliques.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-997C5952E7F9",
+    "atelier": "la-voix-dans-le-fil",
+    "chemin": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-le-telephone-fixe-transportait-il-la-voix-par-un-fil",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Parle dans le micro",
+        "valeurCommande": 0,
+        "legende": "Silence : pas de vibration de voix représentée, ni de variation du signal liée à cette voix. La ligne plate ne signifie pas qu’aucun courant électrique ne peut exister.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Parle dans le micro",
+        "valeurCommande": 100,
+        "legende": "Le son fait vibrer la membrane du micro. Le courant varie selon la voix ; l’écouteur recrée des vibrations de l’air. Les courbes sont symboliques.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-720A3F362CD7",
+    "atelier": "le-pain-qui-gonfle",
+    "chemin": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-levain-fait-il-gonfler-la-pate-a-pain",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Ajoute le levain",
+        "valeurCommande": 0,
+        "legende": "Pâte avant fermentation : aucune bulle de levée n’est représentée. Le levain n’a pas encore été ajouté dans cette expérience.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Ajoute le levain",
+        "valeurCommande": 100,
+        "legende": "La pâte gonfle avec des bulles de CO₂. Les levures produisent surtout le gaz, les bactéries surtout les acides. Le dessin compare des états, sans mesurer le temps.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Deux équipes",
+        "valeurCommande": 100,
+        "legende": "Deux trajets distinguent les rôles dominants : les levures produisent surtout du CO₂, qui forme les bulles ; les bactéries produisent surtout des acides, qui contribuent au goût. Les symboles ne représentent ni une taille ni un nombre réel de microbes.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-720A3F362CD7",
+    "atelier": "le-pain-qui-gonfle",
+    "chemin": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-levain-fait-il-gonfler-la-pate-a-pain",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Ajoute le levain",
+        "valeurCommande": 0,
+        "legende": "Pâte avant fermentation : aucune bulle de levée n’est représentée. Le levain n’a pas encore été ajouté dans cette expérience.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Ajoute le levain",
+        "valeurCommande": 100,
+        "legende": "La pâte gonfle avec des bulles de CO₂. Les levures produisent surtout le gaz, les bactéries surtout les acides. Le dessin compare des états, sans mesurer le temps.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Deux équipes",
+        "valeurCommande": 100,
+        "legende": "Deux trajets distinguent les rôles dominants : les levures produisent surtout du CO₂, qui forme les bulles ; les bactéries produisent surtout des acides, qui contribuent au goût. Les symboles ne représentent ni une taille ni un nombre réel de microbes.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-5372F8D0D18F",
+    "atelier": "le-pilote-qui-corrige",
+    "chemin": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Engage le pilote automatique",
+        "valeurCommande": 0,
+        "legende": "Consigne et capteurs restent disponibles. La commande automatique des gouvernes est interrompue ; les pilotes tiennent les commandes.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Engage le pilote automatique",
+        "valeurCommande": 100,
+        "legende": "La consigne des pilotes reste choisie. Les capteurs mesurent l’état réel ; le calculateur compare et les servomoteurs commandent les gouvernes. La mesure revient dans la boucle.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Un coup de vent",
+        "valeurCommande": 100,
+        "legende": "Une rafale écarte l’avion de la consigne. Les capteurs mesurent cet écart ; le calculateur commande une correction par les servomoteurs et les gouvernes. La nouvelle mesure revient dans la boucle.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-5372F8D0D18F",
+    "atelier": "le-pilote-qui-corrige",
+    "chemin": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Engage le pilote automatique",
+        "valeurCommande": 0,
+        "legende": "Consigne et capteurs restent disponibles. La commande automatique des gouvernes est interrompue ; les pilotes tiennent les commandes.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Engage le pilote automatique",
+        "valeurCommande": 100,
+        "legende": "La consigne des pilotes reste choisie. Les capteurs mesurent l’état réel ; le calculateur compare et les servomoteurs commandent les gouvernes. La mesure revient dans la boucle.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Un coup de vent",
+        "valeurCommande": 100,
+        "legende": "Une rafale écarte l’avion de la consigne. Les capteurs mesurent cet écart ; le calculateur commande une correction par les servomoteurs et les gouvernes. La nouvelle mesure revient dans la boucle.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-32AFAF771F51",
+    "atelier": "le-voyage-de-l-electricite",
+    "chemin": "/energie/reseaux-et-stockage/reseaux-electriques/comment-l-electricite-voyage-t-elle-de-la-centrale-jusqu-a-votre-prise",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 0,
+        "legende": "Une centrale produit de l’électricité.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 25,
+        "legende": "Un transformateur élève la tension pour le transport.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 50,
+        "legende": "Les grandes lignes transportent l’électricité à haute tension.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 75,
+        "legende": "Des transformateurs abaissent la tension par étapes.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 100,
+        "legende": "La prise domestique représentée est à 230 volts en France. Le curseur suit des étapes, pas le déplacement d’un électron.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Un réseau en équilibre",
+        "valeurCommande": 100,
+        "legende": "Production et consommation sont mises en regard. Le réseau doit maintenir leur équilibre ; les câbles ne sont pas une réserve d’électricité.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-32AFAF771F51",
+    "atelier": "le-voyage-de-l-electricite",
+    "chemin": "/energie/reseaux-et-stockage/reseaux-electriques/comment-l-electricite-voyage-t-elle-de-la-centrale-jusqu-a-votre-prise",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 0,
+        "legende": "Une centrale produit de l’électricité.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 25,
+        "legende": "Un transformateur élève la tension pour le transport.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 50,
+        "legende": "Les grandes lignes transportent l’électricité à haute tension.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 75,
+        "legende": "Des transformateurs abaissent la tension par étapes.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Suis le réseau",
+        "valeurCommande": 100,
+        "legende": "La prise domestique représentée est à 230 volts en France. Le curseur suit des étapes, pas le déplacement d’un électron.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Un réseau en équilibre",
+        "valeurCommande": 100,
+        "legende": "Production et consommation sont mises en regard. Le réseau doit maintenir leur équilibre ; les câbles ne sont pas une réserve d’électricité.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-6396B8B36718",
+    "atelier": "naissance-d-un-cyclone",
+    "chemin": "/geographie-et-territoires/geographie-physique/climatologie/comment-un-cyclone-tropical-nait-il-au-dessus-d-une-mer-chaude",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Réchauffe la mer",
+        "valeurCommande": 0,
+        "legende": "La mer froide s’évapore aussi, mais fournit moins d’énergie. Le dessin ne représente pas de cyclone alimenté dans cet état.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Réchauffe la mer",
+        "valeurCommande": 100,
+        "legende": "L’air humide monte autour de l’œil. La condensation libère de la chaleur. L’œil est une colonne dégagée avec de l’air descendant ; à gauche, la rotation est vue du dessus dans l’hémisphère nord. D’autres conditions sont nécessaires.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Arrivée sur la côte",
+        "valeurCommande": 0,
+        "legende": "Sur terre, l’alimentation par la mer chaude est coupée. Une circulation résiduelle est encore dessinée : le cyclone s’affaiblit progressivement.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-6396B8B36718",
+    "atelier": "naissance-d-un-cyclone",
+    "chemin": "/geographie-et-territoires/geographie-physique/climatologie/comment-un-cyclone-tropical-nait-il-au-dessus-d-une-mer-chaude",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Réchauffe la mer",
+        "valeurCommande": 0,
+        "legende": "La mer froide s’évapore aussi, mais fournit moins d’énergie. Le dessin ne représente pas de cyclone alimenté dans cet état.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Réchauffe la mer",
+        "valeurCommande": 100,
+        "legende": "L’air humide monte autour de l’œil. La condensation libère de la chaleur. L’œil est une colonne dégagée avec de l’air descendant ; à gauche, la rotation est vue du dessus dans l’hémisphère nord. D’autres conditions sont nécessaires.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Arrivée sur la côte",
+        "valeurCommande": 0,
+        "legende": "Sur terre, l’alimentation par la mer chaude est coupée. Une circulation résiduelle est encore dessinée : le cyclone s’affaiblit progressivement.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-BE94A35A77FE",
+    "atelier": "naissance-d-un-sol",
+    "chemin": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/comment-une-roche-se-transforme-t-elle-peu-a-peu-en-sol",
+    "largeur": 320,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 0,
+        "legende": "Roche nue : aucun horizon de sol n’est encore dessiné.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 25,
+        "legende": "Des fissures apparaissent dans la roche.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 50,
+        "legende": "La roche altérée fournit des particules minérales.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 75,
+        "legende": "La matière organique des êtres vivants enrichit la surface et s’y mêle aux particules minérales.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 100,
+        "legende": "Des horizons se développent au-dessus de la roche-mère. La surface mêle matière organique et minéraux. Les processus se chevauchent ; le curseur n’est pas une horloge réelle.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Une ressource fragile",
+        "valeurCommande": 100,
+        "legende": "La pluie emporte une partie de la couche de surface d’un sol nu. La roche reste ; la couche perdue ne se reforme pas immédiatement.",
+        "texteMinPx": 12.27,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  },
+  {
+    "reference": "LEC-BE94A35A77FE",
+    "atelier": "naissance-d-un-sol",
+    "chemin": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/comment-une-roche-se-transforme-t-elle-peu-a-peu-en-sol",
+    "largeur": 1280,
+    "comparaisonConfirmee": true,
+    "vues": [
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 0,
+        "legende": "Roche nue : aucun horizon de sol n’est encore dessiné.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 25,
+        "legende": "Des fissures apparaissent dans la roche.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 50,
+        "legende": "La roche altérée fournit des particules minérales.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 75,
+        "legende": "La matière organique des êtres vivants enrichit la surface et s’y mêle aux particules minérales.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Fais passer le temps",
+        "valeurCommande": 100,
+        "legende": "Des horizons se développent au-dessus de la roche-mère. La surface mêle matière organique et minéraux. Les processus se chevauchent ; le curseur n’est pas une horloge réelle.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      },
+      {
+        "situation": "Une ressource fragile",
+        "valeurCommande": 100,
+        "legende": "La pluie emporte une partie de la couche de surface d’un sol nu. La roche reste ; la couche perdue ne se reforme pas immédiatement.",
+        "texteMinPx": 38.22,
+        "debordementPx": 0,
+        "texteHorsCadre": 0,
+        "texteSuperpose": 0,
+        "renvoisSvgManquants": 0,
+        "identifiantsSvgDupliques": 0
+      }
+    ]
+  }
+]

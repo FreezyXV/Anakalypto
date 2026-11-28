@@ -8,17 +8,43 @@ export function FrescoDiagram({ state }: DiagramProps) {
       <Title>
         {retouch ? "Une retouche reste en surface" : "La chaux fixe les grains de couleur"}
       </Title>
-      <rect x="34" y="55" width="130" height="99" fill="#c8b49a" stroke={C.ink} strokeWidth="2" />
+      <path
+        d="M34 55l22-12h129l-21 12Z"
+        fill="var(--art-ivory)"
+        stroke="#9b8462"
+        strokeWidth="1.1"
+      />
+      <path d="M34 154h176l-13 13H34Z" fill="var(--art-clay)" stroke="#947751" />
+      <rect
+        x="34"
+        y="55"
+        width="130"
+        height="99"
+        fill="var(--art-clay)"
+        stroke={C.ink}
+        strokeWidth="2"
+      />
       <path d="M34 85 H164 M34 122 H164 M73 55 V85 M130 85 V122 M78 122 V154" stroke="#967e64" />
       <rect
         x="145"
         y="55"
         width="64"
         height="99"
-        fill={s >= 3 ? "#e5e0d1" : "#fff6df"}
+        fill={s >= 3 ? "var(--art-stone)" : "var(--art-ivory)"}
         stroke={C.ink}
         strokeWidth="2"
       />
+      {Array.from({ length: 33 }, (_, i) => (
+        <circle
+          key={i}
+          cx={151 + ((i * 17) % 52)}
+          cy={59 + ((i * 13) % 90)}
+          r={i % 4 ? 0.95 : 1.5}
+          fill={i % 2 ? "#a6966b" : "#f2dbad"}
+          opacity=".65"
+        />
+      ))}
+      <path d="M148 64v83m8-86v82" stroke="#f9e3b1" fill="none" strokeWidth="1.35" />
       <Label x={94} y={144} size={12}>
         Mur
       </Label>
