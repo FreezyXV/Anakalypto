@@ -7,10 +7,10 @@ Photographie de la file backend exportée le 2026-11-28. L’export lit les éta
 | Leçons publiées                            |    948 |
 | Leçons avec schéma éditorial               |    948 |
 | Nombre de schémas éditoriaux               |    965 |
-| Leçons avec dessin ou atelier              |    848 |
+| Leçons avec dessin ou atelier              |    948 |
 | Sans aucun visuel                          |      0 |
-| Illustration incluse et vérifiée           |    848 |
-| En attente de dessin spécifique            |    100 |
+| Illustration incluse et vérifiée           |    948 |
+| En attente de dessin spécifique            |      0 |
 | À vérifier                                 |      0 |
 | À améliorer, défaut enregistré             |      0 |
 | Réservées, sous-ensemble non additionnable |      0 |
@@ -18,23 +18,23 @@ Photographie de la file backend exportée le 2026-11-28. L’export lit les éta
 | Domaine                            | Publiées | Prêtes | À améliorer | À vérifier | Sans dessin |
 | ---------------------------------- | -------: | -----: | ----------: | ---------: | ----------: |
 | aeronautique                       |       37 |     37 |           0 |          0 |           0 |
-| alimentation-et-nutrition          |       92 |     70 |           0 |          0 |          22 |
+| alimentation-et-nutrition          |       92 |     92 |           0 |          0 |           0 |
 | arts-et-culture                    |       43 |     43 |           0 |          0 |           0 |
-| automobile                         |       90 |     89 |           0 |          0 |           1 |
-| communication-et-medias            |       45 |     44 |           0 |          0 |           1 |
-| corps-humain-et-sante              |       65 |     39 |           0 |          0 |          26 |
-| droit-et-justice                   |       44 |     33 |           0 |          0 |          11 |
+| automobile                         |       90 |     90 |           0 |          0 |           0 |
+| communication-et-medias            |       45 |     45 |           0 |          0 |           0 |
+| corps-humain-et-sante              |       65 |     65 |           0 |          0 |           0 |
+| droit-et-justice                   |       44 |     44 |           0 |          0 |           0 |
 | energie                            |       60 |     60 |           0 |          0 |           0 |
 | environnement-et-climat            |       40 |     40 |           0 |          0 |           0 |
 | espace-et-astronomie               |       37 |     37 |           0 |          0 |           0 |
 | geographie-et-territoires          |       37 |     37 |           0 |          0 |           0 |
-| industries                         |       41 |     40 |           0 |          0 |           1 |
+| industries                         |       41 |     41 |           0 |          0 |           0 |
 | intelligence-artificielle          |       23 |     23 |           0 |          0 |           0 |
-| micro-informatique-et-informatique |       43 |     39 |           0 |          0 |           4 |
-| sciences-du-vivant-appliquees      |       46 |     34 |           0 |          0 |          12 |
-| sciences-fondamentales             |       67 |     64 |           0 |          0 |           3 |
-| sciences-humaines-et-sociales      |       58 |     44 |           0 |          0 |          14 |
-| sport-et-sciences-du-mouvement     |       36 |     31 |           0 |          0 |           5 |
+| micro-informatique-et-informatique |       43 |     43 |           0 |          0 |           0 |
+| sciences-du-vivant-appliquees      |       46 |     46 |           0 |          0 |           0 |
+| sciences-fondamentales             |       67 |     67 |           0 |          0 |           0 |
+| sciences-humaines-et-sociales      |       58 |     58 |           0 |          0 |           0 |
+| sport-et-sciences-du-mouvement     |       36 |     36 |           0 |          0 |           0 |
 | technologies-et-ingenierie         |       44 |     44 |           0 |          0 |           0 |
 
 [Références complètes](VISUAL_INVENTORY.csv) · [Travail restant](VISUAL_BACKLOG.csv) · [États backend JSON](ILLUSTRATION_STATUS.json) · [Guide des agents](ILLUSTRATION_BACKEND.md).

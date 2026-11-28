@@ -1,0 +1,702 @@
+[
+  {
+    "ref": "LEC-980E5C525198",
+    "key": "potableEmergency",
+    "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/purifier-eau-situation-urgence",
+    "status": "READY",
+    "visualRefs": ["schema:potableEmergency"]
+  },
+  {
+    "ref": "LEC-1DDB2F229E8D",
+    "key": "antioxidantEvidence",
+    "path": "/alimentation-et-nutrition/nutriments/micronutriments/antioxydants-mythes-et-realites",
+    "status": "READY",
+    "visualRefs": ["schema:antioxidantEvidence"]
+  },
+  {
+    "ref": "LEC-55789E1D058E",
+    "key": "nutritionDefense",
+    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
+    "status": "READY",
+    "visualRefs": ["schema:nutritionDefense"]
+  },
+  {
+    "ref": "LEC-DDC4A4D5CCDA",
+    "key": "dietInflammation",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
+    "status": "READY",
+    "visualRefs": ["schema:dietInflammation"]
+  },
+  {
+    "ref": "LEC-C39727B80E83",
+    "key": "childhoodTable",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
+    "status": "READY",
+    "visualRefs": ["schema:childhoodTable"]
+  },
+  {
+    "ref": "LEC-DB227EF4E31A",
+    "key": "athleteFuel",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-du-sportif",
+    "status": "READY",
+    "visualRefs": ["schema:athleteFuel"]
+  },
+  {
+    "ref": "LEC-A2831CA8A799",
+    "key": "dietMentalHealth",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-et-sante-mentale",
+    "status": "READY",
+    "visualRefs": ["schema:dietMentalHealth"]
+  },
+  {
+    "ref": "LEC-D8C3046FF596",
+    "key": "pregnancyNutrition",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-pendant-la-grossesse",
+    "status": "READY",
+    "visualRefs": ["schema:pregnancyNutrition"]
+  },
+  {
+    "ref": "LEC-F6FE0C1C9C97",
+    "key": "fastingWindow",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
+    "status": "READY",
+    "visualRefs": ["schema:fastingWindow"]
+  },
+  {
+    "ref": "LEC-C991C8EC9B9D",
+    "key": "sleepAndMeals",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-sommeil",
+    "status": "READY",
+    "visualRefs": ["schema:sleepAndMeals"]
+  },
+  {
+    "ref": "LEC-FA354970CE26",
+    "key": "ageingNutrition",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-vieillissement",
+    "status": "READY",
+    "visualRefs": ["schema:ageingNutrition"]
+  },
+  {
+    "ref": "LEC-D66DB2E73540",
+    "key": "fodmapReintroduction",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-low-fodmap",
+    "status": "READY",
+    "visualRefs": ["schema:fodmapReintroduction"]
+  },
+  {
+    "ref": "LEC-CD0B8ED04EF4",
+    "key": "weeklyFoodGuide",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/reperes-nutritionnels-anses",
+    "status": "READY",
+    "visualRefs": ["schema:weeklyFoodGuide"]
+  },
+  {
+    "ref": "LEC-A61661744B4A",
+    "key": "foodborneExposure",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
+    "status": "READY",
+    "visualRefs": ["schema:foodborneExposure"]
+  },
+  {
+    "ref": "LEC-82AF200C3CA4",
+    "key": "canningSafety",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
+    "status": "READY",
+    "visualRefs": ["schema:canningSafety"]
+  },
+  {
+    "ref": "LEC-41688B8BAF61",
+    "key": "foragedLookalikes",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-plantes-sauvages-comestibles",
+    "status": "READY",
+    "visualRefs": ["schema:foragedLookalikes"]
+  },
+  {
+    "ref": "LEC-52EF192AAE42",
+    "key": "grainMycotoxins",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/mycotoxines-moisissures-dangereuses",
+    "status": "READY",
+    "visualRefs": ["schema:grainMycotoxins"]
+  },
+  {
+    "ref": "LEC-5786B07AF8D7",
+    "key": "foodContact",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/perturbateurs-endocriniens-alimentation",
+    "status": "READY",
+    "visualRefs": ["schema:foodContact"]
+  },
+  {
+    "ref": "LEC-F180CC231358",
+    "key": "fermentedFoods",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/aliments-fermentes",
+    "status": "READY",
+    "visualRefs": ["schema:fermentedFoods"]
+  },
+  {
+    "ref": "LEC-01149F7FAB6C",
+    "key": "cassavaSafety",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/pourquoi-faut-il-preparer-le-manioc-avant-de-le-manger",
+    "status": "READY",
+    "visualRefs": ["schema:cassavaSafety"]
+  },
+  {
+    "ref": "LEC-7A9B5DE742B8",
+    "key": "edibleInsects",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/insectes-comestibles",
+    "status": "READY",
+    "visualRefs": ["schema:edibleInsects"]
+  },
+  {
+    "ref": "LEC-38453049A0A5",
+    "key": "cellCulturedFood",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
+    "status": "READY",
+    "visualRefs": ["schema:cellCulturedFood"]
+  },
+  {
+    "ref": "LEC-237A849C2111",
+    "key": "vehicleSecurityZones",
+    "path": "/automobile/securite-et-conduite/voitures-connectees-cybersecurite",
+    "status": "READY",
+    "visualRefs": ["schema:vehicleSecurityZones"]
+  },
+  {
+    "ref": "LEC-DC9A5E0E4B2B",
+    "key": "newsFeedDiscovery",
+    "path": "/communication-et-medias/medias-numeriques/reseaux-sociaux/pourquoi-les-jeunes-s-informent-ils-surtout-sur-les-reseaux-sociaux",
+    "status": "READY",
+    "visualRefs": ["schema:newsFeedDiscovery"]
+  },
+  {
+    "ref": "LEC-E3DABE60C04F",
+    "key": "bleedingPressure",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/arreter-hemorragie",
+    "status": "READY",
+    "visualRefs": ["schema:bleedingPressure"]
+  },
+  {
+    "ref": "LEC-97075B97D89B",
+    "key": "tourniquetScope",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/le-garrot-comment-et-quand-l-utiliser",
+    "status": "READY",
+    "visualRefs": ["schema:tourniquetScope"]
+  },
+  {
+    "ref": "LEC-B6F0774887C3",
+    "key": "chestCompression",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/massage-cardiaque",
+    "status": "READY",
+    "visualRefs": ["schema:chestCompression"]
+  },
+  {
+    "ref": "LEC-456D3854E90C",
+    "key": "nutrientUses",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/besoins-nutritionnels-base",
+    "status": "READY",
+    "visualRefs": ["schema:nutrientUses"]
+  },
+  {
+    "ref": "LEC-1F4F91AB987D",
+    "key": "rehydrationUptake",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/la-rehydratation-orale-en-cas-de-diarrhee-severe",
+    "status": "READY",
+    "visualRefs": ["schema:rehydrationUptake"]
+  },
+  {
+    "ref": "LEC-F74E5D08C71E",
+    "key": "coldFluPatterns",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-faire-la-difference-entre-un-rhume-et-une-grippe",
+    "status": "READY",
+    "visualRefs": ["schema:coldFluPatterns"]
+  },
+  {
+    "ref": "LEC-8BE840AB14A9",
+    "key": "airwayObstruction",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/degager-voies-respiratoires",
+    "status": "READY",
+    "visualRefs": ["schema:airwayObstruction"]
+  },
+  {
+    "ref": "LEC-6FBC7FE1D141",
+    "key": "obesityIndicators",
+    "path": "/corps-humain-et-sante/maladies/maladies-chroniques/obesite-dans-le-monde-oms",
+    "status": "READY",
+    "visualRefs": ["schema:obesityIndicators"]
+  },
+  {
+    "ref": "LEC-962A5504CE62",
+    "key": "choleraWaterRoute",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee",
+    "status": "READY",
+    "visualRefs": ["schema:choleraWaterRoute"]
+  },
+  {
+    "ref": "LEC-A79352F79DAB",
+    "key": "tetanusSignal",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/comment-une-simple-echarde-peut-elle-donner-le-tetanos",
+    "status": "READY",
+    "visualRefs": ["schema:tetanusSignal"]
+  },
+  {
+    "ref": "LEC-6C3398D7978F",
+    "key": "drinkingWaterNetwork",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-desinfection-de-l-eau-en-situation-d-epidemie",
+    "status": "READY",
+    "visualRefs": ["schema:drinkingWaterNetwork"]
+  },
+  {
+    "ref": "LEC-C86F1DD38037",
+    "key": "woundBarrier",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-gestion-d-une-plaie-pour-eviter-une-infection",
+    "status": "READY",
+    "visualRefs": ["schema:woundBarrier"]
+  },
+  {
+    "ref": "LEC-06EB33E10433",
+    "key": "foodWaterRoutes",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/maladies-transmises-eau-aliments",
+    "status": "READY",
+    "visualRefs": ["schema:foodWaterRoutes"]
+  },
+  {
+    "ref": "LEC-7AFC38F4E1CF",
+    "key": "latentVaricella",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/pourquoi-le-virus-de-la-varicelle-reste-t-il-cache-dans-le-corps-apres-la-guerison",
+    "status": "READY",
+    "visualRefs": ["schema:latentVaricella"]
+  },
+  {
+    "ref": "LEC-118C47280890",
+    "key": "antibioticSelection",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/resistance-aux-antimicrobiens",
+    "status": "READY",
+    "visualRefs": ["schema:antibioticSelection"]
+  },
+  {
+    "ref": "LEC-C50EA55C78A8",
+    "key": "transmissionRoutes",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/transmission-des-maladies-infectieuses",
+    "status": "READY",
+    "visualRefs": ["schema:transmissionRoutes"]
+  },
+  {
+    "ref": "LEC-5F2F42CC2572",
+    "key": "lowGradeInflammation",
+    "path": "/corps-humain-et-sante/physiologie/immunite/pourquoi-parle-t-on-d-inflammation-de-bas-grade",
+    "status": "READY",
+    "visualRefs": ["schema:lowGradeInflammation"]
+  },
+  {
+    "ref": "LEC-D86BE6ABCB42",
+    "key": "antibioticsGutCommunity",
+    "path": "/corps-humain-et-sante/physiologie/microbiote/antibiotiques-et-microbiote",
+    "status": "READY",
+    "visualRefs": ["schema:antibioticsGutCommunity"]
+  },
+  {
+    "ref": "LEC-2D4C25E93F63",
+    "key": "infantGutCommunity",
+    "path": "/corps-humain-et-sante/physiologie/microbiote/comment-le-microbiote-d-un-bebe-se-met-il-en-place-apres-la-naissance",
+    "status": "READY",
+    "visualRefs": ["schema:infantGutCommunity"]
+  },
+  {
+    "ref": "LEC-6AA69B1C085E",
+    "key": "gutEcosystem",
+    "path": "/corps-humain-et-sante/physiologie/microbiote/microbiote-intestinal-physiologie",
+    "status": "READY",
+    "visualRefs": ["schema:gutEcosystem"]
+  },
+  {
+    "ref": "LEC-BCE5BDBBFD9D",
+    "key": "screeningJourney",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-fonctionne-le-depistage-organise-des-cancers-en-france",
+    "status": "READY",
+    "visualRefs": ["schema:screeningJourney"]
+  },
+  {
+    "ref": "LEC-DA55F469A882",
+    "key": "emergencyKitContents",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/kit-urgence-72-heures",
+    "status": "READY",
+    "visualRefs": ["schema:emergencyKitContents"]
+  },
+  {
+    "ref": "LEC-BD342AB1DE14",
+    "key": "emergencyPriorities",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/regle-des-trois-priorites-survie",
+    "status": "READY",
+    "visualRefs": ["schema:emergencyPriorities"]
+  },
+  {
+    "ref": "LEC-FA30846DCFE5",
+    "key": "smallpoxFieldResponse",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/comment-la-variole-a-t-elle-disparu-de-la-planete",
+    "status": "READY",
+    "visualRefs": ["schema:smallpoxFieldResponse"]
+  },
+  {
+    "ref": "LEC-CD8410044A71",
+    "key": "vaccineRecord",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/le-calendrier-vaccinal-recommande-selon-les-ages-de-la-vie",
+    "status": "READY",
+    "visualRefs": ["schema:vaccineRecord"]
+  },
+  {
+    "ref": "LEC-4EE2C9138F40",
+    "key": "vaccineRecognition",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/principe-de-la-vaccination-et-immunite-collective",
+    "status": "READY",
+    "visualRefs": ["schema:vaccineRecognition"]
+  },
+  {
+    "ref": "LEC-9B2D5B1D3F71",
+    "key": "minorContractPapers",
+    "path": "/droit-et-justice/droit-prive/droit-civil/pourquoi-un-enfant-ne-peut-il-pas-signer-seul-tous-les-contrats",
+    "status": "READY",
+    "visualRefs": ["schema:minorContractPapers"]
+  },
+  {
+    "ref": "LEC-1C7618E0FBD2",
+    "key": "platformResponsibility",
+    "path": "/droit-et-justice/droit-prive/droit-civil/une-plateforme-est-elle-responsable-des-contenus-que-ses-utilisateurs-publient",
+    "status": "READY",
+    "visualRefs": ["schema:platformResponsibility"]
+  },
+  {
+    "ref": "LEC-89F9D3BC2AA1",
+    "key": "deathPenaltyAbolition",
+    "path": "/droit-et-justice/droit-prive/droit-penal/abolition-peine-de-mort-france-1981",
+    "status": "READY",
+    "visualRefs": ["schema:deathPenaltyAbolition"]
+  },
+  {
+    "ref": "LEC-28D9BA2F06E3",
+    "key": "lawfulDefenseEvidence",
+    "path": "/droit-et-justice/droit-prive/droit-penal/comment-la-loi-decide-t-elle-qu-on-avait-le-droit-de-se-defendre",
+    "status": "READY",
+    "visualRefs": ["schema:lawfulDefenseEvidence"]
+  },
+  {
+    "ref": "LEC-FA763CE1D1BE",
+    "key": "limitationTimeline",
+    "path": "/droit-et-justice/droit-prive/droit-penal/prescription-en-matiere-penale",
+    "status": "READY",
+    "visualRefs": ["schema:limitationTimeline"]
+  },
+  {
+    "ref": "LEC-25E0C199082C",
+    "key": "offenceClassification",
+    "path": "/droit-et-justice/droit-prive/droit-penal/principes-du-droit-penal",
+    "status": "READY",
+    "visualRefs": ["schema:offenceClassification"]
+  },
+  {
+    "ref": "LEC-EF950C323765",
+    "key": "custodySafeguards",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/garde-a-vue-et-droits-de-la-defense",
+    "status": "READY",
+    "visualRefs": ["schema:custodySafeguards"]
+  },
+  {
+    "ref": "LEC-73D7AD7AEE0C",
+    "key": "constitutionWorkshop",
+    "path": "/droit-et-justice/droit-public/droit-constitutionnel/ecrire-constitution",
+    "status": "READY",
+    "visualRefs": ["schema:constitutionWorkshop"]
+  },
+  {
+    "ref": "LEC-BEB537947805",
+    "key": "aiDisclosureLayers",
+    "path": "/droit-et-justice/droit-public/droit-international/un-contenu-fabrique-par-une-ia-doit-il-etre-signale-comme-tel",
+    "status": "READY",
+    "visualRefs": ["schema:aiDisclosureLayers"]
+  },
+  {
+    "ref": "LEC-72EC3BEB06B1",
+    "key": "jurySeats",
+    "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-des-citoyens-tires-au-sort-jugent-ils-les-crimes",
+    "status": "READY",
+    "visualRefs": ["schema:jurySeats"]
+  },
+  {
+    "ref": "LEC-4A8424C1CA3C",
+    "key": "youthJusticeTwoTimes",
+    "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-juge-t-on-un-mineur-qui-a-commis-une-infraction",
+    "status": "READY",
+    "visualRefs": ["schema:youthJusticeTwoTimes"]
+  },
+  {
+    "ref": "LEC-0C83AF36CAD8",
+    "key": "chemicalPlantFlow",
+    "path": "/industries/industrie-lourde/chimie-industrielle/chimie-industrielle-mondiale-enjeux",
+    "status": "READY",
+    "visualRefs": ["schema:chemicalPlantFlow"]
+  },
+  {
+    "ref": "LEC-9658643BAD6A",
+    "key": "encryptionViews",
+    "path": "/micro-informatique-et-informatique/reseaux-et-securite/chiffrement/chiffrement-et-vie-privee",
+    "status": "READY",
+    "visualRefs": ["schema:encryptionViews"]
+  },
+  {
+    "ref": "LEC-ACB3B642DF61",
+    "key": "rsaEnvelope",
+    "path": "/micro-informatique-et-informatique/reseaux-et-securite/chiffrement/comment-rsa-permet-il-d-echanger-un-secret-sans-s-etre-vu-avant",
+    "status": "READY",
+    "visualRefs": ["schema:rsaEnvelope"]
+  },
+  {
+    "ref": "LEC-C84ADDC63478",
+    "key": "defensiveSecurityLayers",
+    "path": "/micro-informatique-et-informatique/reseaux-et-securite/cybersecurite/ampleur-cyberattaques-mondiales",
+    "status": "READY",
+    "visualRefs": ["schema:defensiveSecurityLayers"]
+  },
+  {
+    "ref": "LEC-2C1F564985EF",
+    "key": "antivirusSignals",
+    "path": "/micro-informatique-et-informatique/reseaux-et-securite/cybersecurite/comment-un-antivirus-repere-t-il-un-programme-malveillant",
+    "status": "READY",
+    "visualRefs": ["schema:antivirusSignals"]
+  },
+  {
+    "ref": "LEC-106616CD41B6",
+    "key": "rnaCropAssessment",
+    "path": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/comment-un-brin-d-arn-pulverise-sur-une-culture-peut-il-neutraliser-un-ravageur",
+    "status": "READY",
+    "visualRefs": ["schema:rnaCropAssessment"]
+  },
+  {
+    "ref": "LEC-1B928CFBA198",
+    "key": "plantSelectionComparison",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/comment-l-edition-du-genome-change-t-elle-la-facon-de-creer-de-nouvelles-varietes-de-plantes",
+    "status": "READY",
+    "visualRefs": ["schema:plantSelectionComparison"]
+  },
+  {
+    "ref": "LEC-F368E618EAD0",
+    "key": "seedLifeCycle",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/produire-conserver-semences",
+    "status": "READY",
+    "visualRefs": ["schema:seedLifeCycle"]
+  },
+  {
+    "ref": "LEC-7F1AB23B7337",
+    "key": "plantBreedingTrials",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/selection-vegetale-methodes-traditionnelles-modernes",
+    "status": "READY",
+    "visualRefs": ["schema:plantBreedingTrials"]
+  },
+  {
+    "ref": "LEC-5DA30CE12941",
+    "key": "genomicPlantLaw",
+    "path": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/une-plante-modifiee-sans-adn-etranger-est-elle-un-ogm-aux-yeux-de-l-europe",
+    "status": "READY",
+    "visualRefs": ["schema:genomicPlantLaw"]
+  },
+  {
+    "ref": "LEC-8887D4D4886A",
+    "key": "syntheticBiologyGovernance",
+    "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/biologie-de-synthese-applications-recentes",
+    "status": "READY",
+    "visualRefs": ["schema:syntheticBiologyGovernance"]
+  },
+  {
+    "ref": "LEC-3663E2B310F8",
+    "key": "fermentationCarbonPaths",
+    "path": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/fermentation-biotechnologie-ancienne",
+    "status": "READY",
+    "visualRefs": ["schema:fermentationCarbonPaths"]
+  },
+  {
+    "ref": "LEC-465F4209F6BB",
+    "key": "geneTherapyFollowup",
+    "path": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/casgevy-premiere-therapie-crispr",
+    "status": "READY",
+    "visualRefs": ["schema:geneTherapyFollowup"]
+  },
+  {
+    "ref": "LEC-93C783E5C5CB",
+    "key": "crisprOutcomes",
+    "path": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/crispr-comment-ca-marche",
+    "status": "READY",
+    "visualRefs": ["schema:crisprOutcomes"]
+  },
+  {
+    "ref": "LEC-E072003B59BD",
+    "key": "mammothAncientDna",
+    "path": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/la-de-extinction-du-mammouth-promesses-et-limites",
+    "status": "READY",
+    "visualRefs": ["schema:mammothAncientDna"]
+  },
+  {
+    "ref": "LEC-C53BD9428B79",
+    "key": "penicillinObservation",
+    "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/decouverte-penicilline",
+    "status": "READY",
+    "visualRefs": ["schema:penicillinObservation"]
+  },
+  {
+    "ref": "LEC-4F64C5C1BB35",
+    "key": "medicinalPlantEvidence",
+    "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/plantes-medicinales-prouve",
+    "status": "READY",
+    "visualRefs": ["schema:medicinalPlantEvidence"]
+  },
+  {
+    "ref": "LEC-B1C4BBA34DA4",
+    "key": "wrangelGenomes",
+    "path": "/sciences-fondamentales/biologie/genetique/que-revele-le-genome-des-derniers-mammouths-sur-les-dangers-d-une-toute-petite-population",
+    "status": "READY",
+    "visualRefs": ["schema:wrangelGenomes"]
+  },
+  {
+    "ref": "LEC-191A1336538D",
+    "key": "fireConditions",
+    "path": "/sciences-fondamentales/chimie/allumer-entretenir-feu",
+    "status": "READY",
+    "visualRefs": ["schema:fireConditions"]
+  },
+  {
+    "ref": "LEC-EFC34CDD9AC4",
+    "key": "abelPrizeSelection",
+    "path": "/sciences-fondamentales/mathematiques/analyse/prix-abel-2025-kashiwara",
+    "status": "READY",
+    "visualRefs": ["schema:abelPrizeSelection"]
+  },
+  {
+    "ref": "LEC-6F969D06B18F",
+    "key": "campCurrency",
+    "path": "/sciences-humaines-et-sociales/economie/macroeconomie/pourquoi-les-humains-inventent-ils-toujours-une-monnaie-meme-dans-un-camp-de-prisonniers",
+    "status": "READY",
+    "visualRefs": ["schema:campCurrency"]
+  },
+  {
+    "ref": "LEC-32069371EEEF",
+    "key": "portfolioDiversification",
+    "path": "/sciences-humaines-et-sociales/economie/microeconomie/investir-long-terme-diversification",
+    "status": "READY",
+    "visualRefs": ["schema:portfolioDiversification"]
+  },
+  {
+    "ref": "LEC-3034F9C9C8BD",
+    "key": "collapseArchaeologicalEvidence",
+    "path": "/sciences-humaines-et-sociales/histoire/methode-historique/effondrement-civilisations",
+    "status": "READY",
+    "visualRefs": ["schema:collapseArchaeologicalEvidence"]
+  },
+  {
+    "ref": "LEC-0086155885AE",
+    "key": "spearThrowerArtifact",
+    "path": "/sciences-humaines-et-sociales/histoire/prehistoire/comment-le-propulseur-permettait-il-de-lancer-une-sagaie-plus-vite",
+    "status": "READY",
+    "visualRefs": ["schema:spearThrowerArtifact"]
+  },
+  {
+    "ref": "LEC-AC55AA16A4AF",
+    "key": "prehistoricFireEvidence",
+    "path": "/sciences-humaines-et-sociales/histoire/prehistoire/comment-les-humains-de-la-prehistoire-allumaient-ils-un-feu",
+    "status": "READY",
+    "visualRefs": ["schema:prehistoricFireEvidence"]
+  },
+  {
+    "ref": "LEC-D2C1591B810E",
+    "key": "reasoningBiasEvidence",
+    "path": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/pourquoi-notre-cerveau-se-trompe",
+    "status": "READY",
+    "visualRefs": ["schema:reasoningBiasEvidence"]
+  },
+  {
+    "ref": "LEC-762A68D0DC76",
+    "key": "decisionComparison",
+    "path": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/prendre-de-meilleures-decisions",
+    "status": "READY",
+    "visualRefs": ["schema:decisionComparison"]
+  },
+  {
+    "ref": "LEC-6ADFF2D5B72C",
+    "key": "planningWorkload",
+    "path": "/sciences-humaines-et-sociales/psychologie/cognition/gerer-son-temps-priorites",
+    "status": "READY",
+    "visualRefs": ["schema:planningWorkload"]
+  },
+  {
+    "ref": "LEC-C54B3E05F7F4",
+    "key": "networkBridges",
+    "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/construire-son-reseau-professionnel",
+    "status": "READY",
+    "visualRefs": ["schema:networkBridges"]
+  },
+  {
+    "ref": "LEC-292530A1745B",
+    "key": "schoolResources",
+    "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/ecole-et-reproduction-sociale",
+    "status": "READY",
+    "visualRefs": ["schema:schoolResources"]
+  },
+  {
+    "ref": "LEC-C1DD407D0D18",
+    "key": "mobilityTable",
+    "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/l-ecole-aide-t-elle-vraiment-a-monter-dans-l-echelle-sociale",
+    "status": "READY",
+    "visualRefs": ["schema:mobilityTable"]
+  },
+  {
+    "ref": "LEC-A4342D1DDA04",
+    "key": "interviewConcreteExample",
+    "path": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/reussir-entretien-embauche",
+    "status": "READY",
+    "visualRefs": ["schema:interviewConcreteExample"]
+  },
+  {
+    "ref": "LEC-833F983E31A3",
+    "key": "negotiationInterests",
+    "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/negocier-efficacement",
+    "status": "READY",
+    "visualRefs": ["schema:negotiationInterests"]
+  },
+  {
+    "ref": "LEC-431D2C39B1ED",
+    "key": "speakingRehearsal",
+    "path": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/prise-de-parole-en-public",
+    "status": "READY",
+    "visualRefs": ["schema:speakingRehearsal"]
+  },
+  {
+    "ref": "LEC-723794731203",
+    "key": "fractureSupport",
+    "path": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/immobiliser-fracture",
+    "status": "READY",
+    "visualRefs": ["schema:fractureSupport"]
+  },
+  {
+    "ref": "LEC-64E93D90396D",
+    "key": "concussionRecognition",
+    "path": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/pourquoi-un-choc-a-la-tete-oblige-t-il-un-sportif-a-sortir-du-terrain",
+    "status": "READY",
+    "visualRefs": ["schema:concussionRecognition"]
+  },
+  {
+    "ref": "LEC-1FDA0ED04B08",
+    "key": "ankleLigaments",
+    "path": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/soigner-entorse",
+    "status": "READY",
+    "visualRefs": ["schema:ankleLigaments"]
+  },
+  {
+    "ref": "LEC-0C6B6992F7CE",
+    "key": "epoBloodEvidence",
+    "path": "/sport-et-sciences-du-mouvement/sport-et-societe/dopage/comment-l-epo-fait-elle-gagner-des-courses-et-comment-la-detecte-t-on",
+    "status": "READY",
+    "visualRefs": ["schema:epoBloodEvidence"]
+  },
+  {
+    "ref": "LEC-9278398699B1",
+    "key": "dopingControlTrail",
+    "path": "/sport-et-sciences-du-mouvement/sport-et-societe/dopage/rapport-adrv-2023-dopage-ama",
+    "status": "READY",
+    "visualRefs": ["schema:dopingControlTrail"]
+  }
+]
