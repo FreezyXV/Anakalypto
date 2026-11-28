@@ -38,6 +38,18 @@ export function TelephoneDiagram({ state }: DiagramProps) {
         stroke={C.ink}
         strokeWidth="2.5"
       />
+      <path
+        d="M29 118l-8 4v20l9 7m43-30 8 5v18l-8 7"
+        fill="var(--art-stone)"
+        stroke="#67847b"
+        strokeWidth="1.2"
+      />
+      <path
+        d="M33 119q16-7 29-4m-28 30q13 7 28 5"
+        fill="none"
+        stroke="#d9daba"
+        strokeWidth="1.75"
+      />
       <path d="M65 117 V147" stroke={C.blue} strokeWidth="3" />
       <path d="M41 119 v26 M47 117 v30 M53 116 v32" stroke="#a1b1bf" />
       <path
@@ -46,8 +58,21 @@ export function TelephoneDiagram({ state }: DiagramProps) {
         stroke={C.ink}
         strokeWidth="2.5"
       />
+      <path
+        d="M285 119l-7 5v17l7 9m43-32 9 4v20l-8 8"
+        fill="var(--art-stone)"
+        stroke="#67847b"
+        strokeWidth="1.2"
+      />
+      <path
+        d="M297 120q17-9 29-4m-28 30q13 7 28 3"
+        fill="none"
+        stroke="#d9daba"
+        strokeWidth="1.75"
+      />
       <path d="M293 117 V147" stroke={C.blue} strokeWidth="3" />
       <path d="M307 116 v32 M313 117 v30 M319 119 v26" stroke="#a1b1bf" />
+      <path d="M75 129h211m-211 7h211" stroke="#778b79" fill="none" strokeWidth="1.2" />
       <path d="M75 130 H286" stroke={state.active ? C.orange : C.muted} strokeWidth="3" />
       <Arrow
         x={132}
@@ -74,7 +99,7 @@ export function TelephoneDiagram({ state }: DiagramProps) {
       )}
       <Label x={180} y={202} size={13}>
         {state.active
-          ? "Même forme illustrée · signaux différents"
+          ? "Forme comparable · signaux différents"
           : "Silence : pas de variation liée à la voix"}
       </Label>
     </>

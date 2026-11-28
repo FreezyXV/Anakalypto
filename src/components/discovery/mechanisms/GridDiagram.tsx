@@ -9,7 +9,13 @@ function House({ x, y, lit }: { x: number; y: number; lit: boolean }) {
         stroke={C.ink}
         strokeWidth="2"
       />
-      <path d={`M${x - 21} ${y} l21 -18 l21 18 Z`} fill="#d7e5f1" stroke="#68839b" />
+      <path
+        d={`M${x + 21} ${y}l13-8v35l-13 8Z`}
+        fill="var(--art-stone)"
+        stroke="#738678"
+        strokeWidth="1.15"
+      />
+      <path d={`M${x - 21} ${y} l21 -18 l21 18 Z`} fill="var(--art-clay)" stroke="#68839b" />
       <rect
         x={x - 7}
         y={y + 8}
@@ -65,6 +71,13 @@ export function GridDiagram({ state }: DiagramProps) {
           stroke={C.ink}
           strokeWidth="2"
         />
+        <path
+          d="M55 76l10-8v42l-9 9Z"
+          fill="var(--art-stone)"
+          stroke="#698375"
+          strokeWidth="1.05"
+        />
+        <path d="M18 113h35m-31-24h26" stroke="#dfdab5" strokeWidth="1.1" />
         <circle cx="36" cy="99" r="12" fill="#fff" stroke="#8ca1b6" />
         <path d="M27 99 q4 -12 9 0 t9 0" fill="none" stroke={C.blue} strokeWidth="1.5" />
         <Label x={36} y={138} size={11}>
@@ -72,7 +85,7 @@ export function GridDiagram({ state }: DiagramProps) {
         </Label>
       </g>
       <g opacity={s >= 1 ? 1 : 0.6}>
-        <rect x="78" y="89" width="31" height="31" rx="4" fill="#fff1ba" stroke={C.ink} />
+        <rect x="78" y="89" width="31" height="31" rx="4" fill="var(--art-ivory)" stroke={C.ink} />
         <path
           d="M86 96 q7 2 0 5 q7 2 0 5 q7 2 0 5 M98 96 q-7 2 0 5 q-7 2 0 5 q-7 2 0 5"
           fill="none"
@@ -88,6 +101,12 @@ export function GridDiagram({ state }: DiagramProps) {
       </g>
       <g opacity={s >= 2 ? 1 : 0.6}>
         <path
+          d="M159 117 L179 43 L201 117 M159 117 L193 83 L168 82 L186 65"
+          stroke="#8aa095"
+          strokeWidth="1.3"
+          fill="none"
+        />
+        <path
           d="M156 120 L176 46 L197 120 M163 91 H189 M157 69 H196 M151 55 H202 M156 120 L188 91 L163 91 L183 66"
           stroke={C.ink}
           strokeWidth="2"
@@ -98,7 +117,7 @@ export function GridDiagram({ state }: DiagramProps) {
         </Label>
       </g>
       <g opacity={s >= 3 ? 1 : 0.6}>
-        <rect x="233" y="89" width="31" height="31" rx="4" fill="#fff1ba" stroke={C.ink} />
+        <rect x="233" y="89" width="31" height="31" rx="4" fill="var(--art-ivory)" stroke={C.ink} />
         <path
           d="M241 96 q7 2 0 5 q7 2 0 5 q7 2 0 5 M253 96 q-7 2 0 5 q-7 2 0 5 q-7 2 0 5"
           fill="none"

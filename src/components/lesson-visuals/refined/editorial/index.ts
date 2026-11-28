@@ -35,6 +35,26 @@ import { sportMotion } from "./sportMotion";
 import { sportBody } from "./sportBody";
 import { patrimony } from "./patrimony";
 
+import { foodOrigins } from "./foodOrigins";
+import { nutritionStudies } from "./nutritionStudies";
+import { foodPreservation } from "./foodPreservation";
+import { foodComposition } from "./foodComposition";
+
+import { bodySections } from "./bodySections";
+import { mindAndNerves } from "./mindAndNerves";
+import { bodyDefense } from "./bodyDefense";
+
+import { landAndCrops } from "./landAndCrops";
+import { labEvidence } from "./labEvidence";
+
+import { energyIllustrations } from "./energyIllustrations";
+import { technologyFinal } from "./technologyFinal";
+
+import { economyHistory } from "./economyHistory";
+import { learningAndSociety } from "./learningAndSociety";
+import { civilLife } from "./civilLife";
+import { courtAndPublicLife } from "./courtAndPublicLife";
+
 export const editorialStudies: Readonly<Record<string, Study>> = {
   ...autoElectric,
   ...autoRoad,
@@ -61,4 +81,19 @@ export const editorialStudies: Readonly<Record<string, Study>> = {
   ...sportMotion,
   ...sportBody,
   ...patrimony,
+  ...foodOrigins,
+  ...nutritionStudies,
+  ...foodPreservation,
+  ...foodComposition,
+  ...bodySections,
+  ...mindAndNerves,
+  ...bodyDefense,
+  ...landAndCrops,
+  ...labEvidence,
+  ...energyIllustrations,
+  ...technologyFinal,
+  ...economyHistory,
+  ...learningAndSociety,
+  ...civilLife,
+  ...courtAndPublicLife,
 };

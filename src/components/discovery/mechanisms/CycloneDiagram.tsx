@@ -11,13 +11,19 @@ export function CycloneDiagram({ state }: DiagramProps) {
             ? "Une mer chaude alimente la tempête"
             : "Moins d’énergie depuis une mer froide"}
       </Title>
+      <path
+        d="M16 153l21-9h295l12 9v28l-13 8H16Z"
+        fill={land ? "var(--art-clay)" : "var(--art-stone)"}
+        stroke="#889887"
+        strokeWidth=".9"
+      />
       <rect
         x="16"
         y="153"
         width="328"
         height="29"
         rx="5"
-        fill={land ? "#c6ac7c" : "var(--art-water)"}
+        fill={land ? "var(--art-clay)" : "var(--art-water)"}
       />
       {!land && (
         <path
@@ -41,6 +47,12 @@ export function CycloneDiagram({ state }: DiagramProps) {
             fill={land ? "#e0e4e9" : "var(--art-cloud)"}
             stroke={C.ink}
             strokeWidth="2"
+          />
+          <path
+            d="M65 89q32-14 84 0m61 1q47-20 93-2m-205-27q13-5 30 3m104-4q20 9 43 5"
+            stroke="#e2dfbf"
+            strokeWidth="1.45"
+            fill="none"
           />
           {!land && (
             <>
@@ -96,6 +108,14 @@ export function CycloneDiagram({ state }: DiagramProps) {
             Montée
           </Label>
         </>
+      )}
+      {land && (
+        <path
+          d="M26 164q46-13 86-3m142 6q35-12 76-3"
+          stroke="#e3bc85"
+          strokeWidth="1.4"
+          fill="none"
+        />
       )}
       {land && (
         <Label x={180} y={143} size={12}>

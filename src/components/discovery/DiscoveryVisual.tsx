@@ -11,6 +11,19 @@ import { SoapDiagram } from "./SoapDiagram";
 import { CircuitDiagram } from "./CircuitDiagram";
 import { visualCaption } from "@/lib/discovery/visual-caption";
 
+const editorialMechanisms = new Set([
+  "autopilot",
+  "bread",
+  "cyclone",
+  "fresco",
+  "glass",
+  "grid",
+  "paper",
+  "photosynthesis",
+  "soil",
+  "telephone",
+]);
+
 /** Subject-specific, original SVGs. The visible caption follows the represented state. */
 export function DiscoveryVisual({
   visual,
@@ -34,6 +47,7 @@ export function DiscoveryVisual({
     : ["turbo", "piston", "fresco", "glass"].includes(visual.kind)
       ? "#f8f1e8"
       : "#edf4fb";
+  const editorial = editorialMechanisms.has(visual.kind);
   const paints = {
     "--art-metal": `url(#${id}-metal)`,
     "--art-gold": `url(#${id}-gold)`,
@@ -41,11 +55,16 @@ export function DiscoveryVisual({
     "--art-leaf": `url(#${id}-leaf)`,
     "--art-cloud": `url(#${id}-cloud)`,
     "--art-dough": `url(#${id}-dough)`,
+    ...(editorial && {
+      "--art-clay": `url(#${id}-clay)`,
+      "--art-stone": `url(#${id}-stone)`,
+      "--art-ivory": `url(#${id}-ivory)`,
+    }),
   } as CSSProperties;
   return (
     <figure className="discovery-figure" data-subject={visual.kind}>
       <svg viewBox="0 0 360 210" aria-hidden="true" focusable="false" style={paints}>
-        <DiagramSurface id={id} tint={tint} />
+        <DiagramSurface id={id} tint={tint} editorial={editorial} />
         {visual.kind === "soap" && <SoapDiagram active={currentValue > 0} />}
         {visual.kind === "turbo" && <TurboDiagram value={currentValue} />}
         {visual.kind === "circuit" && <CircuitDiagram active={currentValue > 0} />}

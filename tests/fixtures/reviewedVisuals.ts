@@ -1,3 +1,5 @@
+import finalDiagrams from "../../docs/qa/refonte-finale/rendus.json";
+import finalWorkshops from "../../docs/qa/refonte-finale/ateliers-rendus.json";
 import nextHundred from "../../docs/qa/refonte-cent-suivantes/rendus.json";
 import hundred from "../../docs/qa/refonte-cent/rendus.json";
 import editorial from "../../docs/qa/refonte-121/rendus.json";
@@ -16,8 +18,14 @@ export const reviewedDiagramHashes: Readonly<Record<string, string[]>> = {
   ...editorial,
   ...hundred,
   ...nextHundred,
+  ...finalDiagrams,
 };
-export const reviewedWorkshopHashes = { ...review.workshops, ...moteurs, ...flottaison };
+export const reviewedWorkshopHashes = {
+  ...review.workshops,
+  ...moteurs,
+  ...flottaison,
+  ...finalWorkshops,
+};
 
 export function hasReviewedDiagram(id: string) {
   return Object.hasOwn(reviewedDiagramHashes, id);
@@ -30,6 +38,7 @@ export function hasRefinedDiagram(id: string) {
     Object.hasOwn(mecanique, id) ||
     Object.hasOwn(editorial, id) ||
     Object.hasOwn(hundred, id) ||
-    Object.hasOwn(nextHundred, id)
+    Object.hasOwn(nextHundred, id) ||
+    Object.hasOwn(finalDiagrams, id)
   );
 }

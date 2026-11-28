@@ -17,11 +17,18 @@ function Control({
         y="125"
         width={width}
         height="42"
-        rx="7"
+        rx="3"
         fill="var(--art-metal)"
         stroke={C.ink}
         strokeWidth="2"
       />
+      <path
+        d={`M${x + 3} 126l9-5h${width - 15}l5 4v3H${x + 3}Z`}
+        fill="var(--art-stone)"
+        stroke="#6f8075"
+        strokeWidth=".85"
+      />
+      <path d={`M${x + 8} 148v10m${width - 16} -10v10`} stroke="#73887a" strokeWidth="1.05" />
       <path
         d={`M${x + 7} 129 H${x + width - 7}`}
         stroke={label === "Capteurs" ? C.blue : label === "Calculateur" ? C.orange : C.green}
@@ -66,6 +73,12 @@ export function AutopilotDiagram({ state }: DiagramProps) {
           stroke={C.ink}
           strokeWidth="2"
         />
+        <path
+          d="M-6-1l-48 13m60-13 48 13M-10 24l5 5m15-5-5 5"
+          stroke="#d6dec2"
+          strokeWidth="1.55"
+          fill="none"
+        />
         <path d="M0 -13 V22" stroke="#6e93b3" strokeWidth="2" />
         <path d="M-4 -10 H4" stroke="#5b7184" strokeWidth="2.5" />
         <path
@@ -107,7 +120,7 @@ export function AutopilotDiagram({ state }: DiagramProps) {
       <Label x={180} y={189} size={13}>
         {state.active
           ? "Gouvernes → état de l’avion → capteurs"
-          : "Capteurs disponibles · commande manuelle"}
+          : "Capteurs actifs · commande manuelle"}
       </Label>
     </>
   );
