@@ -1,3 +1,4 @@
+import { choleraWaterRoute } from "./waterPlates";
 import {
   block,
   cold,
@@ -586,20 +587,7 @@ export const healthPlates = {
               label(266, 67, "Alimentation", heat),
             ],
   },
-  choleraWaterRoute: {
-    foot: [
-      "La ressource peut être contaminée",
-      "Plusieurs foyers partagent le point d’eau",
-      "Séparer eau sûre et eaux usées",
-    ],
-    draw: (s, id) =>
-      s === 0
-        ? catchment(id, false)
-        : [
-            stonePath(id, s),
-            label(180, 166, s === 1 ? "Source commune" : "Circuits séparés", s === 1 ? heat : cold),
-          ],
-  },
+  choleraWaterRoute,
   tetanusSignal: {
     foot: [
       "La peau ouverte expose les tissus",

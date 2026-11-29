@@ -1,0 +1,30 @@
+[
+  {
+    "key": "choleraWaterRoute",
+    "ref": "LEC-962A5504CE62",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee",
+    "status": "READY",
+    "visualRefs": ["schema:choleraWaterRoute"]
+  },
+  {
+    "key": "cellCulturedFood",
+    "ref": "LEC-38453049A0A5",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
+    "status": "READY",
+    "visualRefs": ["schema:cellCulturedFood"]
+  },
+  {
+    "key": "vehicleSecurityZones",
+    "ref": "LEC-237A849C2111",
+    "path": "/automobile/securite-et-conduite/voitures-connectees-cybersecurite",
+    "status": "READY",
+    "visualRefs": ["schema:vehicleSecurityZones"]
+  },
+  {
+    "key": "penicillinObservation",
+    "ref": "LEC-C53BD9428B79",
+    "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/decouverte-penicilline",
+    "status": "READY",
+    "visualRefs": ["schema:penicillinObservation"]
+  }
+]

@@ -1,5 +1,6 @@
+import { penicillinObservation } from "./laboratoryPlates";
+import { vehicleSecurityZones } from "./vehiclePlates";
 import {
-  automobile,
   block,
   cold,
   dark,
@@ -220,40 +221,6 @@ function flask(id: string, x: number, y: number, tone: TransportTone, bubbles = 
   ]);
 }
 
-function dish(id: string, x: number, y: number, clear: boolean, s = 1) {
-  return moved(
-    x,
-    y,
-    [
-      grounding(id, 0, 41, 64),
-      oval(0, 7, 63, 35, paint(id, "steel"), dark),
-      oval(0, -2, 63, 31, paint(id, "cream"), "#7e8b73"),
-      oval(0, -2, 57, 25, paint(id, "glass"), "#9da88d"),
-      clear && oval(-2, -2, 25, 17, "#e5d8a8", "#c1ae79"),
-      ...Array.from({ length: 28 }, (_, i) => {
-        const theta = i * 2.4,
-          r = 9 + (i % 5) * 9;
-        return (
-          (!clear || r >= 34) &&
-          oval(
-            Math.cos(theta) * r,
-            -2 + Math.sin(theta) * r * 0.47,
-            1.4 + (i % 3) * 0.4,
-            1.4,
-            "#9a8259",
-            "#857454",
-          )
-        );
-      }),
-      clear && [
-        oval(-2, -2, 11, 7, "#87966e", "#536951"),
-        stroke("M-10-1q10-3 17 2m-13-6q9-1 12 0", "#ced0a4", 1),
-      ],
-    ],
-    s,
-  );
-}
-
 function mammoth(id: string, x: number, y: number, s: number, tone: TransportTone = "copper") {
   return moved(
     x,
@@ -350,35 +317,7 @@ function flameSection(id: string, hot: boolean) {
 }
 
 export const sciencePlates = {
-  vehicleSecurityZones: {
-    foot: [
-      "Plusieurs fonctions dans un véhicule",
-      "Une passerelle contrôle les échanges",
-      "La mise à jour peut être vérifiée",
-    ],
-    draw: (s, id) =>
-      s < 2
-        ? [
-            automobile(id, 73, 70, 1.0, false, true, "steel"),
-            chip(id, 137, 125, "glass", 0.39),
-            chip(id, 220, 125, "copper", 0.39),
-            label(105, 61, "Services", cold),
-            label(252, 61, "Fonctions critiques", heat),
-            s === 1 && [
-              stroke("M154 124h46", "#486f78", 2.25),
-              block(173, 116, 14, 18, paint(id, "soot"), dark),
-              link(177, 173, "Passerelle", "M177 162v-24", dark),
-            ],
-          ]
-        : [
-            caseBox(id, 101, 111, "copper"),
-            seal(id, 105, 103),
-            stream(159, 110, 204, 110),
-            chip(id, 251, 112, "glass", 0.88),
-            label(100, 165, "Paquet signé", heat),
-            label(252, 166, "Vérification", cold),
-          ],
-  },
+  vehicleSecurityZones,
   newsFeedDiscovery: {
     foot: [
       "Une nouvelle peut apparaître dans le fil",
@@ -870,30 +809,7 @@ export const sciencePlates = {
               label(260, 165, "Animal disparu", heat),
             ],
   },
-  penicillinObservation: {
-    foot: [
-      "Une zone claire autour de la moisissure",
-      "Comparer après l’observation",
-      "Du premier indice au médicament",
-    ],
-    draw: (s, id) =>
-      s === 0
-        ? [dish(id, 164, 110, true, 1.21), link(264, 71, "Zone claire", "M234 75l-46 28", heat)]
-        : s === 1
-          ? [
-              dish(id, 109, 110, true, 0.89),
-              dish(id, 251, 110, false, 0.89),
-              label(107, 162, "Avec un effet", forest),
-              label(250, 162, "Comparaison", cold),
-            ]
-          : [
-              dish(id, 106, 113, true, 0.78),
-              stream(160, 113, 200, 113),
-              caseBox(id, 254, 108, "cream"),
-              label(105, 166, "Observation", heat),
-              label(253, 166, "Médicament", forest),
-            ],
-  },
+  penicillinObservation,
   medicinalPlantEvidence: {
     foot: [
       "Une plante contient plusieurs composés",

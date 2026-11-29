@@ -1,3 +1,4 @@
+import { cellCulturedFood } from "./laboratoryPlates";
 import {
   block,
   cold,
@@ -51,26 +52,6 @@ function casserole(id: string, x: number, y: number) {
       stroke(`M${a - 3} -28q13-8 5-16t-1-13`, "#93a696", 1.6),
       fillPath(`M${a - 4} 33q-3-6 4-13 1 8 5 10l-2 5Z`, "#ca9960", "#ac714c", 0.7),
     ]),
-  ]);
-}
-
-function cultureVessel(id: string, x: number, y: number) {
-  return moved(x, y, [
-    grounding(id, 0, 55, 49),
-    stroke("M-27 36v15m53-15v15M-43 10h12m66 4h11v-40h-9", "#586e62", 3),
-    surface(id, "M-33-32h66v66q-33 16-66 0Z", "steel"),
-    oval(0, -32, 33, 8, paint(id, "iron"), dark),
-    surface(id, "M-28-26h55v57q-27 13-55 0Z", "glass"),
-    fillPath("M-27 2q24-8 53 0v27q-27 11-53 2Z", "#72958a", "#52726a", 0.85),
-    stroke("M0-37v58m-13 0h26m-36-35v35m45-34v41", "#d9d6aa", 1.8),
-    surface(id, "M-9-43h18v11h-18Z", "iron"),
-    ...[
-      [-15, 9],
-      [-10, 25],
-      [11, 14],
-      [14, 27],
-      [20, 7],
-    ].map(([a, b]) => oval(a!, b!, 2.6, 2.3, "#e8d2a2", "#9c8d64")),
   ]);
 }
 
@@ -947,38 +928,5 @@ export const nutritionPlates = {
               label(252, 164, "Farine", heat),
             ],
   },
-  cellCulturedFood: {
-    foot: [
-      "Un prélèvement contient des cellules",
-      "Le milieu permet leur multiplication",
-      "La structure dépend de l’assemblage",
-    ],
-    draw: (s, id) =>
-      s === 0
-        ? [
-            oval(153, 106, 71, 37, paint(id, "glass"), cold),
-            oval(153, 99, 67, 29, paint(id, "steel"), cold),
-            ...[110, 140, 166, 192].map((x, i) => [
-              oval(x, 99 + (i % 2) * 12, 8, 7, paint(id, "copper"), "#967252"),
-              oval(x, 99 + (i % 2) * 12, 2.5, 2.5, "#937056", dark),
-            ]),
-            link(270, 106, "Cellules", "M242 107l-39-2", heat),
-          ]
-        : s === 1
-          ? [
-              bottle(id, 86, 109, "copper", true),
-              cultureVessel(id, 250, 106),
-              stroke("M111 96h56v20h40m-96-2h46v18h60", forest, 2.6),
-              label(87, 165, "Milieu", forest),
-              label(255, 165, "Culture", heat),
-            ]
-          : [
-              fiber(id, 108, 110, true),
-              surface(id, "M200 131l29-37 46-8 27 16-13 31-63 13Z", "ember"),
-              stroke("M222 131q21-31 61-32m-48 35q22-7 43-21m-38 28q20-4 46-17", "#e4b7a5", 1.5),
-              stream(163, 107, 196, 107),
-              label(113, 161, "Cellules", heat),
-              label(248, 161, "Tissu", heat),
-            ],
-  },
+  cellCulturedFood,
 } satisfies Record<string, Study>;
