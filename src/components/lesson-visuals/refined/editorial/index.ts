@@ -1,3 +1,7 @@
+import { sciencePlates } from "../catalogue/sciences";
+import { societyPlates } from "../catalogue/society";
+import { healthPlates } from "../catalogue/health";
+import { nutritionPlates } from "../catalogue/nutrition";
 import type { Study } from "./art";
 import { autoElectric } from "./autoElectric";
 import { autoRoad } from "./autoRoad";
@@ -96,4 +100,8 @@ export const editorialStudies: Readonly<Record<string, Study>> = {
   ...learningAndSociety,
   ...civilLife,
   ...courtAndPublicLife,
+  ...nutritionPlates,
+  ...healthPlates,
+  ...societyPlates,
+  ...sciencePlates,
 };

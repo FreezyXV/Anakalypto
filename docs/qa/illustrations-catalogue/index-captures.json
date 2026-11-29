@@ -1,0 +1,902 @@
+[
+  {
+    "key": "minorContractPapers",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-9B2D5B1D3F71"]
+  },
+  {
+    "key": "platformResponsibility",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-1C7618E0FBD2"]
+  },
+  {
+    "key": "deathPenaltyAbolition",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 3,
+    "states": 2,
+    "refs": ["LEC-89F9D3BC2AA1"]
+  },
+  {
+    "key": "lawfulDefenseEvidence",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 4,
+    "states": 2,
+    "refs": ["LEC-28D9BA2F06E3"]
+  },
+  {
+    "key": "limitationTimeline",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-FA763CE1D1BE"]
+  },
+  {
+    "key": "offenceClassification",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 6,
+    "states": 3,
+    "refs": ["LEC-25E0C199082C"]
+  },
+  {
+    "key": "custodySafeguards",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 7,
+    "states": 3,
+    "refs": ["LEC-EF950C323765"]
+  },
+  {
+    "key": "constitutionWorkshop",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 8,
+    "states": 3,
+    "refs": ["LEC-73D7AD7AEE0C"]
+  },
+  {
+    "key": "aiDisclosureLayers",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 9,
+    "states": 3,
+    "refs": ["LEC-BEB537947805"]
+  },
+  {
+    "key": "jurySeats",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 10,
+    "states": 3,
+    "refs": ["LEC-72EC3BEB06B1"]
+  },
+  {
+    "key": "youthJusticeTwoTimes",
+    "group": "droit-et-justice",
+    "mobile": "captures/droit-et-justice-320-1.jpg",
+    "desktop": "captures/droit-et-justice-1280-1.jpg",
+    "position": 11,
+    "states": 3,
+    "refs": ["LEC-4A8424C1CA3C"]
+  },
+  {
+    "key": "bleedingPressure",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-E3DABE60C04F"]
+  },
+  {
+    "key": "tourniquetScope",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-97075B97D89B"]
+  },
+  {
+    "key": "chestCompression",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-B6F0774887C3"]
+  },
+  {
+    "key": "nutrientUses",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 4,
+    "states": 3,
+    "refs": ["LEC-456D3854E90C"]
+  },
+  {
+    "key": "rehydrationUptake",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-1F4F91AB987D"]
+  },
+  {
+    "key": "coldFluPatterns",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 6,
+    "states": 3,
+    "refs": ["LEC-F74E5D08C71E"]
+  },
+  {
+    "key": "airwayObstruction",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 7,
+    "states": 3,
+    "refs": ["LEC-8BE840AB14A9"]
+  },
+  {
+    "key": "obesityIndicators",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 8,
+    "states": 3,
+    "refs": ["LEC-6FBC7FE1D141"]
+  },
+  {
+    "key": "choleraWaterRoute",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 9,
+    "states": 3,
+    "refs": ["LEC-962A5504CE62"]
+  },
+  {
+    "key": "tetanusSignal",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 10,
+    "states": 3,
+    "refs": ["LEC-A79352F79DAB"]
+  },
+  {
+    "key": "drinkingWaterNetwork",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 11,
+    "states": 3,
+    "refs": ["LEC-6C3398D7978F"]
+  },
+  {
+    "key": "woundBarrier",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-1.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-1.jpg",
+    "position": 12,
+    "states": 3,
+    "refs": ["LEC-C86F1DD38037"]
+  },
+  {
+    "key": "foodWaterRoutes",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-06EB33E10433"]
+  },
+  {
+    "key": "latentVaricella",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-7AFC38F4E1CF"]
+  },
+  {
+    "key": "antibioticSelection",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-118C47280890"]
+  },
+  {
+    "key": "transmissionRoutes",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 4,
+    "states": 3,
+    "refs": ["LEC-C50EA55C78A8"]
+  },
+  {
+    "key": "lowGradeInflammation",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-5F2F42CC2572"]
+  },
+  {
+    "key": "antibioticsGutCommunity",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 6,
+    "states": 3,
+    "refs": ["LEC-D86BE6ABCB42"]
+  },
+  {
+    "key": "infantGutCommunity",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 7,
+    "states": 3,
+    "refs": ["LEC-2D4C25E93F63"]
+  },
+  {
+    "key": "gutEcosystem",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 8,
+    "states": 3,
+    "refs": ["LEC-6AA69B1C085E"]
+  },
+  {
+    "key": "screeningJourney",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 9,
+    "states": 3,
+    "refs": ["LEC-BCE5BDBBFD9D"]
+  },
+  {
+    "key": "emergencyKitContents",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 10,
+    "states": 3,
+    "refs": ["LEC-DA55F469A882"]
+  },
+  {
+    "key": "emergencyPriorities",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 11,
+    "states": 3,
+    "refs": ["LEC-BD342AB1DE14"]
+  },
+  {
+    "key": "smallpoxFieldResponse",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-2.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-2.jpg",
+    "position": 12,
+    "states": 3,
+    "refs": ["LEC-FA30846DCFE5"]
+  },
+  {
+    "key": "vaccineRecord",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-3.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-3.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-CD8410044A71"]
+  },
+  {
+    "key": "vaccineRecognition",
+    "group": "corps-humain-et-sante",
+    "mobile": "captures/corps-humain-et-sante-320-3.jpg",
+    "desktop": "captures/corps-humain-et-sante-1280-3.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-4EE2C9138F40"]
+  },
+  {
+    "key": "fractureSupport",
+    "group": "sport-et-sciences-du-mouvement",
+    "mobile": "captures/sport-et-sciences-du-mouvement-320-1.jpg",
+    "desktop": "captures/sport-et-sciences-du-mouvement-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-723794731203"]
+  },
+  {
+    "key": "concussionRecognition",
+    "group": "sport-et-sciences-du-mouvement",
+    "mobile": "captures/sport-et-sciences-du-mouvement-320-1.jpg",
+    "desktop": "captures/sport-et-sciences-du-mouvement-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-64E93D90396D"]
+  },
+  {
+    "key": "ankleLigaments",
+    "group": "sport-et-sciences-du-mouvement",
+    "mobile": "captures/sport-et-sciences-du-mouvement-320-1.jpg",
+    "desktop": "captures/sport-et-sciences-du-mouvement-1280-1.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-1FDA0ED04B08"]
+  },
+  {
+    "key": "epoBloodEvidence",
+    "group": "sport-et-sciences-du-mouvement",
+    "mobile": "captures/sport-et-sciences-du-mouvement-320-1.jpg",
+    "desktop": "captures/sport-et-sciences-du-mouvement-1280-1.jpg",
+    "position": 4,
+    "states": 3,
+    "refs": ["LEC-0C6B6992F7CE"]
+  },
+  {
+    "key": "dopingControlTrail",
+    "group": "sport-et-sciences-du-mouvement",
+    "mobile": "captures/sport-et-sciences-du-mouvement-320-1.jpg",
+    "desktop": "captures/sport-et-sciences-du-mouvement-1280-1.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-9278398699B1"]
+  },
+  {
+    "key": "potableEmergency",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-980E5C525198"]
+  },
+  {
+    "key": "antioxidantEvidence",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-1DDB2F229E8D"]
+  },
+  {
+    "key": "nutritionDefense",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-55789E1D058E"]
+  },
+  {
+    "key": "dietInflammation",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 4,
+    "states": 3,
+    "refs": ["LEC-DDC4A4D5CCDA"]
+  },
+  {
+    "key": "childhoodTable",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-C39727B80E83"]
+  },
+  {
+    "key": "athleteFuel",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 6,
+    "states": 3,
+    "refs": ["LEC-DB227EF4E31A"]
+  },
+  {
+    "key": "dietMentalHealth",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 7,
+    "states": 3,
+    "refs": ["LEC-A2831CA8A799"]
+  },
+  {
+    "key": "pregnancyNutrition",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 8,
+    "states": 3,
+    "refs": ["LEC-D8C3046FF596"]
+  },
+  {
+    "key": "fastingWindow",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 9,
+    "states": 3,
+    "refs": ["LEC-F6FE0C1C9C97"]
+  },
+  {
+    "key": "sleepAndMeals",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 10,
+    "states": 3,
+    "refs": ["LEC-C991C8EC9B9D"]
+  },
+  {
+    "key": "ageingNutrition",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 11,
+    "states": 3,
+    "refs": ["LEC-FA354970CE26"]
+  },
+  {
+    "key": "fodmapReintroduction",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-1.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-1.jpg",
+    "position": 12,
+    "states": 3,
+    "refs": ["LEC-D66DB2E73540"]
+  },
+  {
+    "key": "weeklyFoodGuide",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-CD0B8ED04EF4"]
+  },
+  {
+    "key": "foodborneExposure",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-A61661744B4A"]
+  },
+  {
+    "key": "canningSafety",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-82AF200C3CA4"]
+  },
+  {
+    "key": "foragedLookalikes",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 4,
+    "states": 3,
+    "refs": ["LEC-41688B8BAF61"]
+  },
+  {
+    "key": "grainMycotoxins",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-52EF192AAE42"]
+  },
+  {
+    "key": "foodContact",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 6,
+    "states": 3,
+    "refs": ["LEC-5786B07AF8D7"]
+  },
+  {
+    "key": "fermentedFoods",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 7,
+    "states": 3,
+    "refs": ["LEC-F180CC231358"]
+  },
+  {
+    "key": "cassavaSafety",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 8,
+    "states": 3,
+    "refs": ["LEC-01149F7FAB6C"]
+  },
+  {
+    "key": "edibleInsects",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 9,
+    "states": 3,
+    "refs": ["LEC-7A9B5DE742B8"]
+  },
+  {
+    "key": "cellCulturedFood",
+    "group": "alimentation-et-nutrition",
+    "mobile": "captures/alimentation-et-nutrition-320-2.jpg",
+    "desktop": "captures/alimentation-et-nutrition-1280-2.jpg",
+    "position": 10,
+    "states": 3,
+    "refs": ["LEC-38453049A0A5"]
+  },
+  {
+    "key": "vehicleSecurityZones",
+    "group": "automobile",
+    "mobile": "captures/automobile-320-1.jpg",
+    "desktop": "captures/automobile-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-237A849C2111"]
+  },
+  {
+    "key": "newsFeedDiscovery",
+    "group": "communication-et-medias",
+    "mobile": "captures/communication-et-medias-320-1.jpg",
+    "desktop": "captures/communication-et-medias-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-DC9A5E0E4B2B"]
+  },
+  {
+    "key": "chemicalPlantFlow",
+    "group": "industries",
+    "mobile": "captures/industries-320-1.jpg",
+    "desktop": "captures/industries-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-0C83AF36CAD8"]
+  },
+  {
+    "key": "encryptionViews",
+    "group": "micro-informatique-et-informatique",
+    "mobile": "captures/micro-informatique-et-informatique-320-1.jpg",
+    "desktop": "captures/micro-informatique-et-informatique-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-9658643BAD6A"]
+  },
+  {
+    "key": "rsaEnvelope",
+    "group": "micro-informatique-et-informatique",
+    "mobile": "captures/micro-informatique-et-informatique-320-1.jpg",
+    "desktop": "captures/micro-informatique-et-informatique-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-ACB3B642DF61"]
+  },
+  {
+    "key": "defensiveSecurityLayers",
+    "group": "micro-informatique-et-informatique",
+    "mobile": "captures/micro-informatique-et-informatique-320-1.jpg",
+    "desktop": "captures/micro-informatique-et-informatique-1280-1.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-C84ADDC63478"]
+  },
+  {
+    "key": "antivirusSignals",
+    "group": "micro-informatique-et-informatique",
+    "mobile": "captures/micro-informatique-et-informatique-320-1.jpg",
+    "desktop": "captures/micro-informatique-et-informatique-1280-1.jpg",
+    "position": 4,
+    "states": 3,
+    "refs": ["LEC-2C1F564985EF"]
+  },
+  {
+    "key": "rnaCropAssessment",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-106616CD41B6"]
+  },
+  {
+    "key": "plantSelectionComparison",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-1B928CFBA198"]
+  },
+  {
+    "key": "seedLifeCycle",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-F368E618EAD0"]
+  },
+  {
+    "key": "plantBreedingTrials",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 4,
+    "states": 3,
+    "refs": ["LEC-7F1AB23B7337"]
+  },
+  {
+    "key": "genomicPlantLaw",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-5DA30CE12941"]
+  },
+  {
+    "key": "syntheticBiologyGovernance",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 6,
+    "states": 3,
+    "refs": ["LEC-8887D4D4886A"]
+  },
+  {
+    "key": "fermentationCarbonPaths",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 7,
+    "states": 3,
+    "refs": ["LEC-3663E2B310F8"]
+  },
+  {
+    "key": "geneTherapyFollowup",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 8,
+    "states": 3,
+    "refs": ["LEC-465F4209F6BB"]
+  },
+  {
+    "key": "crisprOutcomes",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 9,
+    "states": 3,
+    "refs": ["LEC-93C783E5C5CB"]
+  },
+  {
+    "key": "mammothAncientDna",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 10,
+    "states": 3,
+    "refs": ["LEC-E072003B59BD"]
+  },
+  {
+    "key": "penicillinObservation",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 11,
+    "states": 3,
+    "refs": ["LEC-C53BD9428B79"]
+  },
+  {
+    "key": "medicinalPlantEvidence",
+    "group": "sciences-du-vivant-appliquees",
+    "mobile": "captures/sciences-du-vivant-appliquees-320-1.jpg",
+    "desktop": "captures/sciences-du-vivant-appliquees-1280-1.jpg",
+    "position": 12,
+    "states": 3,
+    "refs": ["LEC-4F64C5C1BB35"]
+  },
+  {
+    "key": "wrangelGenomes",
+    "group": "sciences-fondamentales",
+    "mobile": "captures/sciences-fondamentales-320-1.jpg",
+    "desktop": "captures/sciences-fondamentales-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-B1C4BBA34DA4"]
+  },
+  {
+    "key": "fireConditions",
+    "group": "sciences-fondamentales",
+    "mobile": "captures/sciences-fondamentales-320-1.jpg",
+    "desktop": "captures/sciences-fondamentales-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-191A1336538D"]
+  },
+  {
+    "key": "abelPrizeSelection",
+    "group": "sciences-fondamentales",
+    "mobile": "captures/sciences-fondamentales-320-1.jpg",
+    "desktop": "captures/sciences-fondamentales-1280-1.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-EFC34CDD9AC4"]
+  },
+  {
+    "key": "campCurrency",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-6F969D06B18F"]
+  },
+  {
+    "key": "portfolioDiversification",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-32069371EEEF"]
+  },
+  {
+    "key": "collapseArchaeologicalEvidence",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 3,
+    "states": 3,
+    "refs": ["LEC-3034F9C9C8BD"]
+  },
+  {
+    "key": "spearThrowerArtifact",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 4,
+    "states": 2,
+    "refs": ["LEC-0086155885AE"]
+  },
+  {
+    "key": "prehistoricFireEvidence",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 5,
+    "states": 3,
+    "refs": ["LEC-AC55AA16A4AF"]
+  },
+  {
+    "key": "reasoningBiasEvidence",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 6,
+    "states": 3,
+    "refs": ["LEC-D2C1591B810E"]
+  },
+  {
+    "key": "decisionComparison",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 7,
+    "states": 3,
+    "refs": ["LEC-762A68D0DC76"]
+  },
+  {
+    "key": "planningWorkload",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 8,
+    "states": 3,
+    "refs": ["LEC-6ADFF2D5B72C"]
+  },
+  {
+    "key": "networkBridges",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 9,
+    "states": 3,
+    "refs": ["LEC-C54B3E05F7F4"]
+  },
+  {
+    "key": "schoolResources",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 10,
+    "states": 3,
+    "refs": ["LEC-292530A1745B"]
+  },
+  {
+    "key": "mobilityTable",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 11,
+    "states": 3,
+    "refs": ["LEC-C1DD407D0D18"]
+  },
+  {
+    "key": "interviewConcreteExample",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-1.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-1.jpg",
+    "position": 12,
+    "states": 3,
+    "refs": ["LEC-A4342D1DDA04"]
+  },
+  {
+    "key": "negotiationInterests",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-2.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-2.jpg",
+    "position": 1,
+    "states": 3,
+    "refs": ["LEC-833F983E31A3"]
+  },
+  {
+    "key": "speakingRehearsal",
+    "group": "sciences-humaines-et-sociales",
+    "mobile": "captures/sciences-humaines-et-sociales-320-2.jpg",
+    "desktop": "captures/sciences-humaines-et-sociales-1280-2.jpg",
+    "position": 2,
+    "states": 3,
+    "refs": ["LEC-431D2C39B1ED"]
+  }
+]
