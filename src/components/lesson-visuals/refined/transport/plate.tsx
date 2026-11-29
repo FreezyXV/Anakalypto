@@ -63,6 +63,7 @@ export function technicalPlate(
   footers: readonly string[],
   scene: (step: number, id: string) => ReactNode,
   height = 210,
+  whiteBackground = false,
 ) {
   return function drawPlate(step: number, id: string) {
     const title = titles[step] ?? titles[0];
@@ -89,30 +90,36 @@ export function technicalPlate(
             <stop offset="1" stopColor="#505749" stopOpacity="0" />
           </radialGradient>
         </defs>
-        <rect
-          x="1"
-          y="1"
-          width="358"
-          height={height - 2}
-          rx="13"
-          fill={`url(#${id}-aft-paper)`}
-          stroke="#a9a495"
-          strokeWidth=".8"
-        />
-        <path d="M19 36h322" stroke="#958e7b" strokeWidth=".65" />
+        {whiteBackground ? (
+          <rect width="360" height={height} fill="#fff" />
+        ) : (
+          <>
+            <rect
+              x="1"
+              y="1"
+              width="358"
+              height={height - 2}
+              rx="13"
+              fill={`url(#${id}-aft-paper)`}
+              stroke="#a9a495"
+              strokeWidth=".8"
+            />
+            <path d="M19 36h322" stroke="#958e7b" strokeWidth=".65" />
+          </>
+        )}
         <text
           x="180"
           y="25"
           textAnchor="middle"
-          fill={ink}
-          fontFamily="Georgia, serif"
+          fill={whiteBackground ? "#17212a" : ink}
+          fontFamily={whiteBackground ? "inherit" : "Georgia, serif"}
           fontSize="19"
           fontWeight="700"
         >
           {title}
         </text>
         {layers(scene(step, id))}
-        {label(180, height - 12, footer)}
+        {whiteBackground ? whiteLabel(180, height - 12, footer) : label(180, height - 12, footer)}
       </>
     );
   };
@@ -153,4 +160,27 @@ export function link(x: number, y: number, name: string, line: string, color = d
 
 export function stream(x1: number, y1: number, x2: number, y2: number, color = cold) {
   return [stroke(`M${x1} ${y1}L${x2} ${y2}`, "#fbf2da", 4.4), arrow(x1, y1, x2, y2, color)];
+}
+
+export function whiteLabel(x: number, y: number, text: string) {
+  return (
+    <text
+      x={x}
+      y={y}
+      textAnchor="middle"
+      fontSize="18"
+      fontWeight="650"
+      fill="#17212a"
+      stroke="#fff"
+      strokeWidth="2.5"
+      strokeLinejoin="round"
+      paintOrder="stroke"
+    >
+      {text}
+    </text>
+  );
+}
+
+export function whiteLink(x: number, y: number, text: string, path: string) {
+  return [stroke(path, "#fff", 2.5), stroke(path, "#48535c", 1.15), whiteLabel(x, y, text)];
 }

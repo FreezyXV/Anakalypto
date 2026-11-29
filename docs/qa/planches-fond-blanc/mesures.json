@@ -1,0 +1,258 @@
+[
+  {
+    "ref": "LEC-38453049A0A5",
+    "key": "cellCulturedFood",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
+    "width": 320,
+    "states": [
+      {
+        "label": "Prélever des cellules",
+        "caption": "La culture débute avec des cellules animales prélevées.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Augmenter le nombre",
+        "caption": "Les cellules peuvent se multiplier dans un équipement de culture.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Former le produit",
+        "caption": "La texture dépend de la façon dont on organise les cellules et les autres ingrédients.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  },
+  {
+    "ref": "LEC-38453049A0A5",
+    "key": "cellCulturedFood",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
+    "width": 1280,
+    "states": [
+      {
+        "label": "Prélever des cellules",
+        "caption": "La culture débute avec des cellules animales prélevées.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Augmenter le nombre",
+        "caption": "Les cellules peuvent se multiplier dans un équipement de culture.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Former le produit",
+        "caption": "La texture dépend de la façon dont on organise les cellules et les autres ingrédients.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  },
+  {
+    "ref": "LEC-962A5504CE62",
+    "key": "choleraWaterRoute",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee",
+    "width": 320,
+    "states": [
+      {
+        "label": "Une contamination en amont",
+        "caption": "Le choléra peut se transmettre par l’ingestion d’eau contaminée.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Le même point d’eau",
+        "caption": "Plusieurs foyers peuvent s’approvisionner au même point d’eau.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Séparer les circuits",
+        "caption": "Eau sûre et assainissement contribuent à interrompre la transmission.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  },
+  {
+    "ref": "LEC-962A5504CE62",
+    "key": "choleraWaterRoute",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee",
+    "width": 1280,
+    "states": [
+      {
+        "label": "Une contamination en amont",
+        "caption": "Le choléra peut se transmettre par l’ingestion d’eau contaminée.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Le même point d’eau",
+        "caption": "Plusieurs foyers peuvent s’approvisionner au même point d’eau.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Séparer les circuits",
+        "caption": "Eau sûre et assainissement contribuent à interrompre la transmission.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  },
+  {
+    "ref": "LEC-C53BD9428B79",
+    "key": "penicillinObservation",
+    "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/decouverte-penicilline",
+    "width": 320,
+    "states": [
+      {
+        "label": "Observer une différence",
+        "caption": "En présence d’une moisissure, une zone autour d’elle présentait moins de croissance bactérienne.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Mettre l’idée à l’épreuve",
+        "caption": "Une zone claire suggère un effet à vérifier.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Du résultat au médicament",
+        "caption": "La découverte, la mise au point et l’usage du médicament sont des étapes distinctes.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  },
+  {
+    "ref": "LEC-C53BD9428B79",
+    "key": "penicillinObservation",
+    "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/decouverte-penicilline",
+    "width": 1280,
+    "states": [
+      {
+        "label": "Observer une différence",
+        "caption": "En présence d’une moisissure, une zone autour d’elle présentait moins de croissance bactérienne.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Mettre l’idée à l’épreuve",
+        "caption": "Une zone claire suggère un effet à vérifier.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Du résultat au médicament",
+        "caption": "La découverte, la mise au point et l’usage du médicament sont des étapes distinctes.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  },
+  {
+    "ref": "LEC-237A849C2111",
+    "key": "vehicleSecurityZones",
+    "path": "/automobile/securite-et-conduite/voitures-connectees-cybersecurite",
+    "width": 320,
+    "states": [
+      {
+        "label": "Séparer des fonctions",
+        "caption": "La voiture peut isoler des fonctions de sécurité et des services connectés.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Contrôler les échanges",
+        "caption": "Des échanges entre fonctions peuvent être filtrés.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Vérifier les mises à jour",
+        "caption": "Le véhicule peut vérifier l’origine et l’intégrité d’une mise à jour.",
+        "minTextPx": 12.6,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  },
+  {
+    "ref": "LEC-237A849C2111",
+    "key": "vehicleSecurityZones",
+    "path": "/automobile/securite-et-conduite/voitures-connectees-cybersecurite",
+    "width": 1280,
+    "states": [
+      {
+        "label": "Séparer des fonctions",
+        "caption": "La voiture peut isoler des fonctions de sécurité et des services connectés.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Contrôler les échanges",
+        "caption": "Des échanges entre fonctions peuvent être filtrés.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      },
+      {
+        "label": "Vérifier les mises à jour",
+        "caption": "Le véhicule peut vérifier l’origine et l’intégrité d’une mise à jour.",
+        "minTextPx": 30.76,
+        "overflow": 0,
+        "overlaps": 0,
+        "missingSvgReferences": 0
+      }
+    ]
+  }
+]

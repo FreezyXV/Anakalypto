@@ -41,6 +41,7 @@ export {
 };
 
 export type Study = {
+  whiteBackground?: boolean;
   titles?: readonly string[];
   foot: readonly string[];
   draw: (step: number, id: string) => ReactNode;
@@ -58,6 +59,7 @@ export function renderStudy(
     study.foot,
     (step, id) => moved(0, Math.round((height - 210) / 2), study.draw(step, id)),
     height,
+    study.whiteBackground,
   )(step, id);
 }
 

@@ -1,12 +1,10 @@
+import { whiteLabel, whiteLink } from "../transport/plate";
 import {
   block,
   cold,
   dark,
   fillPath,
   grounding,
-  heat,
-  label,
-  link,
   moved,
   oval,
   paint,
@@ -21,7 +19,6 @@ const chassis =
   "M31 120q4-14 23-23l35-13 31-28q16-14 57-12 38 0 58 18l25 23 42 11q16 5 24 23l-3 16-10 6h-42q-8-25-25-24-21-1-28 24H117q-6-26-25-26-22 1-27 26H42l-13-8Z";
 const socketMetal = "#798c83";
 const networkBlue = "#4b98ac";
-const controlledAmber = "#9a5537";
 
 function vehiclePaint(id: string) {
   return (
@@ -165,9 +162,9 @@ function vehicle(id: string, network: boolean) {
         ],
     module(id, 117, 108, "connectivity", 0.7),
     module(id, 220, 106, "safety", 0.72),
-    link(78, 69, "Services", "M89 73l22 25", cold),
-    link(269, 60, "Fonctions critiques", "M250 66l-25 27", heat),
-    network && link(175, 181, "Passerelle", "M172 163v-33", dark),
+    whiteLink(69, 55, "Services", "M75 61l10 24 26 13"),
+    whiteLink(275, 52, "Fonctions critiques", "M273 58l-16 18-32 17"),
+    network && whiteLink(175, 181, "Passerelle", "M172 163v-33"),
   ];
 }
 
@@ -194,12 +191,13 @@ function updateStation(id: string) {
     ),
     oval(263, 114, 14, 12, paint(id, "glass"), "#58766a"),
     stroke("M255 113l6 5 9-10", "#366254", 2.35),
-    label(91, 182, "Paquet signé", controlledAmber),
-    label(268, 182, "Vérification", cold),
+    whiteLabel(91, 182, "Paquet signé"),
+    whiteLabel(268, 182, "Vérification"),
   ];
 }
 
 export const vehicleSecurityZones: Study = {
+  whiteBackground: true,
   foot: [
     "Les fonctions occupent des zones",
     "La passerelle filtre les échanges",

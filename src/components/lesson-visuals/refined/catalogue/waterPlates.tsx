@@ -1,8 +1,7 @@
+import { whiteLabel, whiteLink } from "../transport/plate";
 import {
   fillPath,
   grounding,
-  label,
-  link,
   moved,
   oval,
   paint,
@@ -171,9 +170,9 @@ function crossSection(id: string) {
     stroke("M118 148q37 7 67 1t43-4", "#9a6a51", 4.8, "4 4"),
     ...pipe("M239 149V101h-12", "#528ca0", "#456c6e", "#a9ced1"),
     well(id, 238, 101, 0.85),
-    link(96, 56, "Eaux usées", "M99 62l-9 43", drain),
-    link(260, 66, "Puits", "M254 70l-13 18", fresh),
-    label(180, 190, "Nappe d’eau", fresh),
+    whiteLink(96, 56, "Eaux usées", "M99 62l-9 43"),
+    whiteLink(260, 66, "Puits", "M254 70l-13 18"),
+    whiteLabel(180, 190, "Nappe d’eau"),
   ];
 }
 
@@ -210,15 +209,15 @@ function settlement(id: string, separated: boolean) {
     farmhouse(id, 211, 119, 0.64),
     separated
       ? [
-          label(100, 65, "Eau sûre", fresh),
-          label(245, 174, "Eaux usées", drain),
-          stroke("M111 70l33 31 27 45m49 18 13-23", "#8d8460", 1.0),
+          whiteLink(72, 60, "Eau sûre", "M75 66l-18 43 9 26"),
+          whiteLink(255, 192, "Eaux usées", "M255 175l-6-28"),
         ]
-      : [link(154, 50, "Point d’eau", "M156 57l14 41", fresh)],
+      : [whiteLink(154, 50, "Point d’eau", "M156 57l14 41")],
   ];
 }
 
 export const choleraWaterRoute: Study = {
+  whiteBackground: true,
   foot: [
     "Une pollution peut atteindre le puits",
     "Les foyers partagent la même eau",
