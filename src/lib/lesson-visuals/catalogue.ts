@@ -589,6 +589,7 @@ export const CATALOGUE_DIAGRAMS = [
   },
   {
     id: "choleraWaterRoute",
+    canvasHeight: 230,
     title: "Une source, plusieurs foyers",
     paths: ["/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee"],
     steps: [
@@ -1980,6 +1981,7 @@ export const CATALOGUE_DIAGRAMS = [
   },
   {
     id: "cellCulturedFood",
+    canvasHeight: 230,
     title: "Des cellules au tissu cultivé",
     paths: [
       "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
@@ -2013,6 +2015,7 @@ export const CATALOGUE_DIAGRAMS = [
   },
   {
     id: "vehicleSecurityZones",
+    canvasHeight: 230,
     title: "Des frontières dans la voiture connectée",
     paths: ["/automobile/securite-et-conduite/voitures-connectees-cybersecurite"],
     steps: [
@@ -2545,6 +2548,7 @@ export const CATALOGUE_DIAGRAMS = [
   },
   {
     id: "penicillinObservation",
+    canvasHeight: 230,
     title: "Ce que Fleming a vu dans une boîte",
     paths: ["/sciences-du-vivant-appliquees/medecine/pharmacologie/decouverte-penicilline"],
     steps: [
