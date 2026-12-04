@@ -59,7 +59,7 @@ import { learningAndSociety } from "./learningAndSociety";
 import { civilLife } from "./civilLife";
 import { courtAndPublicLife } from "./courtAndPublicLife";
 
-export const editorialStudies: Readonly<Record<string, Study>> = {
+const studies: Readonly<Record<string, Study>> = {
   ...autoElectric,
   ...autoRoad,
   ...autoThermal,
@@ -104,4 +104,24 @@ export const editorialStudies: Readonly<Record<string, Study>> = {
   ...healthPlates,
   ...societyPlates,
   ...sciencePlates,
+};
+
+const modernStudies: Readonly<Record<string, Study>> = {
+  ...nutritionPlates,
+  ...healthPlates,
+  ...societyPlates,
+  ...sciencePlates,
+  localChains: foodOrigins.localChains,
+  soilTexture: landAndCrops.soilTexture,
+  radarecho: technologyFinal.radarecho,
+  detailJobsiteRobot: technologyFinal.detailJobsiteRobot,
+};
+
+export const editorialStudies: Readonly<Record<string, Study>> = {
+  ...studies,
+  ...Object.fromEntries(
+    Object.entries(modernStudies)
+      .filter(([, study]) => !study.whiteBackground)
+      .map(([id, study]) => [id, { ...study, modern: true }]),
+  ),
 };

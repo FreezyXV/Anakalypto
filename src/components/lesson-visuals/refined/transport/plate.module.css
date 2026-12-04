@@ -1,0 +1,7 @@
+.modernScene text {
+  fill: #17212a;
+  stroke: #fff;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+}
