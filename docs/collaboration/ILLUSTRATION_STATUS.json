@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:11:46.919Z",
+  "generatedAt": "2026-11-29T07:32:06.854Z",
   "scope": "PUBLISHED_ONLY",
   "counts": {
     "published": 948,
@@ -2076,8 +2076,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:10:59.791Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:03.218Z"
     },
     {
       "ref": "LEC-E979C9B35641",
@@ -3948,8 +3948,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:11:00.654Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:03.824Z"
     },
     {
       "ref": "LEC-C99833BB9D89",
@@ -5452,8 +5452,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:10:59.201Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:02.659Z"
     },
     {
       "ref": "LEC-A79352F79DAB",
@@ -11852,8 +11852,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:11:01.251Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:04.509Z"
     },
     {
       "ref": "LEC-6C37BDB0B91E",

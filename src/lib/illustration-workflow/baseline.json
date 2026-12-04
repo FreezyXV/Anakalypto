@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "5eebb563b8015f5bb8d6e280f740f276fc4bc6e71dfcbd681772ba54524a07c0",
+  "sourceDigest": "ac4308db27281412ff491b54af921540813dabca7afb2db143bd463d068e6366",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -1157,11 +1157,11 @@
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
       "visualRefs": ["schema:cellCulturedFood"],
-      "fingerprint": "81ff793c56f39f3e16302e72102292a84a0a5104e4ca2572cbe6bdae8ea759bb",
+      "fingerprint": "f855631b70bdc5e18aca04cfe4fbaac6239df8ebaf9775676448e42844d510f0",
       "contentHash": "d5b6e41bb98b5266bd283b41f32789da08f24ba74fedf87e1c51989274b3f23f",
       "quality": "validee",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:10:59.791Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:03.218Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/comment-ecrit-on-de-la-musique-sur-une-partition",
@@ -2210,11 +2210,11 @@
     {
       "path": "/automobile/securite-et-conduite/voitures-connectees-cybersecurite",
       "visualRefs": ["schema:vehicleSecurityZones"],
-      "fingerprint": "23873e290cc4c3d229d37b2fc631a31af953d7acffa6a67a718fad4c7e9c856a",
+      "fingerprint": "be5a27246d7c19cd223b24e6959d250b68439c00c6f2122d200fcc66345d32e8",
       "contentHash": "89cd79af4f1451f5356e4d9a920659b5fab5fe8eb1a04e7441152d5a0df2c1e3",
       "quality": "validee",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:11:00.654Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:03.824Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/bruit-routier-sante-et-pneus",
@@ -3056,11 +3056,11 @@
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee",
       "visualRefs": ["schema:choleraWaterRoute"],
-      "fingerprint": "d5b16bf8c488bbdea9583a86b7c6a8a7d682adf92d4901a1784720e674d2a01a",
+      "fingerprint": "86cb3d635a0c6a269574cdd9da7d6fcc00e366710195bed805751a853799aa3a",
       "contentHash": "943e9a5999820bd642216062876dbc417ed2ae8799c3ec0686df24963a7a7792",
       "quality": "validee",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:10:59.201Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:02.659Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/comment-une-simple-echarde-peut-elle-donner-le-tetanos",
@@ -6656,11 +6656,11 @@
     {
       "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/decouverte-penicilline",
       "visualRefs": ["schema:penicillinObservation"],
-      "fingerprint": "2cebaf1d2b680c8bb412d0ddabad93992872364e154bb2b12751e1f4396747ae",
+      "fingerprint": "3ad18d571c0d8a8bfadb766f0e9a46eef0ec39883be541dd52df8b0274bcdafd",
       "contentHash": "eaf908cceb5aedef5e16734ba3f50046f25c9f0912f0083b1988ac1b3aa0a83d",
       "quality": "validee",
-      "evidence": "docs/qa/finitions-planches/README.md",
-      "reviewedAt": "2026-11-29T07:11:01.251Z"
+      "evidence": "docs/qa/planches-fond-blanc/README.md",
+      "reviewedAt": "2026-11-29T07:32:04.509Z"
     },
     {
       "path": "/sciences-du-vivant-appliquees/medecine/pharmacologie/ecorce-saule-aspirine",

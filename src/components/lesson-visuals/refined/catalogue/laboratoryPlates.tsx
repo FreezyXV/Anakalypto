@@ -1,3 +1,4 @@
+import { whiteLabel, whiteLink } from "../transport/plate";
 import {
   block,
   cold,
@@ -5,8 +6,6 @@ import {
   fillPath,
   grounding,
   heat,
-  label,
-  link,
   moved,
   oval,
   paint,
@@ -156,7 +155,7 @@ function sampleDish(id: string) {
       [246, 114, 0.8, 35],
       [186, 120, 0.73, -40],
     ].map(([x, y, r, a]) => cell(id, x!, y!, r!, a)),
-    link(264, 160, "Cellules", "M243 153l-18-34", heat),
+    whiteLink(264, 160, "Cellules", "M243 153l-18-34"),
   ];
 }
 
@@ -176,6 +175,9 @@ function vessel(id: string) {
       `url(#${id}-culture-fluid)`,
       "#57847b",
       1.25,
+    ),
+    ...Array.from({ length: 8 }, (_, i) =>
+      stroke(`M${118 + (i % 2) * 78} ${80 + i * 7}l7 3`, "#c9d7d2", 0.9),
     ),
     stroke("M135 104q28 14 61 0m-61-23v51m55-52v51", "#c9d8bd", 1.25),
     stroke("M161 50v78m-16 0q17 10 34 0", "#d2b893", 3.0),
@@ -197,7 +199,7 @@ function vessel(id: string) {
     surface(id, "M228 99h28v30h-28Z", "iron"),
     oval(247, 82, 12, 12, paint(id, "cream"), "#6a7467"),
     stroke("M243 84l6-6m-9 3h1m9 1h2", "#66766d", 1.15),
-    link(278, 145, "Milieu", "M256 141l-48-13", cold),
+    whiteLink(278, 145, "Milieu", "M256 141l-48-13"),
   ];
 }
 
@@ -330,6 +332,7 @@ function clinicalVial(id: string) {
 }
 
 export const cellCulturedFood: Study = {
+  whiteBackground: true,
   foot: [
     "Un prélèvement fournit des cellules",
     "Le milieu nourrit les cellules",
@@ -345,13 +348,14 @@ export const cellCulturedFood: Study = {
             separateFibres(id),
             tissueSlice(id, 247, 104, 0.88),
             stream(167, 102, 185, 102, heat),
-            link(99, 153, "Fibres", "M101 145l-6-21", heat),
-            link(253, 153, "Tissu", "M251 145l16-24", heat),
+            whiteLink(99, 153, "Fibres", "M101 145l-6-21"),
+            whiteLink(253, 153, "Tissu", "M251 145l16-24"),
           ],
   ],
 };
 
 export const penicillinObservation: Study = {
+  whiteBackground: true,
   foot: [
     "Une zone sans croissance visible",
     "La comparaison aide à tester l’effet",
@@ -362,23 +366,22 @@ export const penicillinObservation: Study = {
     step === 0
       ? [
           cultureDish(id, 151, 107, true, 1.06),
-          link(272, 69, "Moisissure", "M229 73l-72 31", dark),
-          link(270, 148, "Zone claire", "M226 144l-43-21", heat),
+          whiteLink(272, 69, "Moisissure", "M229 73l-72 31"),
+          whiteLink(270, 148, "Zone claire", "M226 144l-43-21"),
         ]
       : step === 1
         ? [
             cultureDish(id, 96, 105, true, 0.82),
             cultureDish(id, 264, 105, false, 0.82),
-            label(96, 173, "Halo présent", forestColor),
-            label(264, 173, "Comparaison", cold),
+            whiteLabel(96, 173, "Halo présent"),
+            whiteLabel(264, 173, "Comparaison"),
           ]
         : [
             cultureDish(id, 100, 112, true, 0.79),
             clinicalVial(id),
             stream(170, 115, 209, 115, cold),
-            label(97, 174, "Observation", forestColor),
-            label(254, 183, "Médicament", heat),
+            whiteLabel(97, 174, "Observation"),
+            whiteLabel(254, 183, "Médicament"),
           ],
   ],
 };
-const forestColor = "#4b6e57";
