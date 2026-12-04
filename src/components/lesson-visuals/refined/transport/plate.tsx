@@ -1,3 +1,4 @@
+import styles from "./plate.module.css";
 import type { ReactNode } from "react";
 import { arrow, fillPath, ink, label, layers, moved, oval, stroke } from "../../detail100/plate";
 import { gradient } from "../material";
@@ -49,6 +50,39 @@ const materials = {
     [1, "#7f4b39"],
   ],
 } as const;
+const modernMaterials = {
+  steel: [
+    [0, "#e1ecef"],
+    [0.55, "#a9bec6"],
+    [1, "#718a95"],
+  ],
+  iron: [
+    [0, "#8ca4ad"],
+    [1, "#465e6a"],
+  ],
+  copper: [
+    [0, "#e8c797"],
+    [0.62, "#bf8551"],
+    [1, "#9a633c"],
+  ],
+  glass: [
+    [0, "#e1f1ed"],
+    [1, "#8bbab2"],
+  ],
+  cream: [
+    [0, "#fff9ec"],
+    [1, "#e1d3b9"],
+  ],
+  soot: [
+    [0, "#465e6a"],
+    [1, "#273f4b"],
+  ],
+  ember: [
+    [0, "#ebb38a"],
+    [1, "#ad6549"],
+  ],
+} as const satisfies Record<keyof typeof materials, ReadonlyArray<readonly [number, string]>>;
+
 export type TransportTone = keyof typeof materials;
 export const paint = (id: string, tone: TransportTone) => `url(#${id}-aft-${tone})`;
 export const surface = (id: string, d: string, tone: TransportTone, width = 1.1) =>
@@ -64,6 +98,7 @@ export function technicalPlate(
   scene: (step: number, id: string) => ReactNode,
   height = 210,
   whiteBackground = false,
+  modern = false,
 ) {
   return function drawPlate(step: number, id: string) {
     const title = titles[step] ?? titles[0];
@@ -72,25 +107,26 @@ export function technicalPlate(
       <>
         <defs>
           {layers(
-            Object.entries(materials).map(([name, stops]) =>
+            Object.entries(modern ? modernMaterials : materials).map(([name, stops]) =>
               gradient(id + "-aft-" + name, stops, true),
             ),
           )}
-          {gradient(
-            id + "-aft-paper",
-            [
-              [0, "#faf5e8"],
-              [0.58, "#f2ebdb"],
-              [1, "#e6e2d4"],
-            ],
-            true,
-          )}
+          {!modern &&
+            gradient(
+              id + "-aft-paper",
+              [
+                [0, "#faf5e8"],
+                [0.58, "#f2ebdb"],
+                [1, "#e6e2d4"],
+              ],
+              true,
+            )}
           <radialGradient id={id + "-aft-ground"}>
-            <stop stopColor="#505749" stopOpacity=".24" />
+            <stop stopColor={modern ? "#324a56" : "#505749"} stopOpacity={modern ? ".13" : ".24"} />
             <stop offset="1" stopColor="#505749" stopOpacity="0" />
           </radialGradient>
         </defs>
-        {whiteBackground ? (
+        {whiteBackground || modern ? (
           <rect width="360" height={height} fill="#fff" />
         ) : (
           <>
@@ -111,15 +147,24 @@ export function technicalPlate(
           x="180"
           y="25"
           textAnchor="middle"
-          fill={whiteBackground ? "#17212a" : ink}
-          fontFamily={whiteBackground ? "inherit" : "Georgia, serif"}
+          fill={whiteBackground || modern ? "#17212a" : ink}
+          fontFamily={whiteBackground || modern ? "inherit" : "Georgia, serif"}
           fontSize="19"
           fontWeight="700"
         >
           {title}
         </text>
-        {layers(scene(step, id))}
-        {whiteBackground ? whiteLabel(180, height - 12, footer) : label(180, height - 12, footer)}
+        {modern ? (
+          <g className={styles.modernScene} data-modern-scene="">
+            {layers(scene(step, id))}
+          </g>
+        ) : (
+          layers(scene(step, id))
+        )}
+        {!modern &&
+          (whiteBackground
+            ? whiteLabel(180, height - 12, footer)
+            : label(180, height - 12, footer))}
       </>
     );
   };

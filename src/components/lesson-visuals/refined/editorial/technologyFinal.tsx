@@ -24,9 +24,36 @@ import {
   tile,
   tire,
 } from "./art";
-import { imagePrint, mast, printedPage, screen } from "./mediaWorkshop";
+import { imagePrint, printedPage, screen } from "./mediaWorkshop";
 import { headProfile } from "./mindAndNerves";
 import { runner } from "./sportMotion";
+
+function radarDish(id: string, emitting: boolean) {
+  return [
+    grounding(id, 83, 153, 49),
+    surface(id, "M43 145h76l8 7H42Z", "iron"),
+    surface(id, "M72 145l11-41h14l9 41Z", "steel"),
+    stroke("M83 112l14 25m-2-26-16 29", "#597a89", 1.4),
+    surface(id, "M56 77q-1 35 33 46l11-9Q74 99 68 70Z", "steel", 1.1),
+    stroke("M67 77q4 22 24 33", "#e7f2f0", 1.8),
+    stroke("M75 91l30-8m-14 17 14-17", "#557583", 1.75),
+    oval(108, 82, 4.5, 4.5, paint(id, "copper"), dark),
+    emitting && [stroke("M118 73q9 9 0 18m6-23q14 14 0 28", cold, 1.3)],
+  ];
+}
+
+function radarAircraft(id: string) {
+  return [
+    surface(
+      id,
+      "M266 99l-20-24 8-3 27 23 25 1 11 8-10 6h-27l-27 21-8-4 20-21-19-2-10 9-7-2 5-11-6-10 7-2 10 10Z",
+      "steel",
+      1.1,
+    ),
+    fillPath("M300 97l8 2 6 5-8 2-6-2Z", "#557783", "#496473", 0.8),
+    stroke("M248 102h46m-25-3-15-17m16 24-16 16", "#edf3ef", 1.05),
+  ];
+}
 
 function atoms(id: string, x: number, y: number, items: "NN" | "HH" | "NHHH") {
   const coords =
@@ -387,16 +414,16 @@ export const technologyFinal = {
       "La distance utilise le temps aller-retour",
     ],
     draw: (s, id) => [
-      mast(id, 96, 105, 0.9, s === 0),
-      surface(id, "M250 103l-19-20 27 9 25-6-10 16 25 12-25 3-19 14Z", "steel", 1.14),
+      radarDish(id, s === 0),
+      radarAircraft(id),
       s === 0
-        ? [stream(126, 88, 235, 88, forest), label(210, 65, "Émission", cold)]
+        ? [stream(137, 83, 228, 90, forest), label(210, 65, "Émission", cold)]
         : s === 1
-          ? [stream(230, 113, 128, 113, heat), label(198, 70, "Écho", heat)]
+          ? [stream(225, 109, 119, 88, heat), label(198, 70, "Écho", heat)]
           : [
-              stream(124, 88, 234, 88, forest),
-              stream(234, 119, 124, 119, heat),
-              label(182, 157, "Aller et retour", cold),
+              stream(136, 81, 227, 89, forest),
+              stream(225, 114, 118, 92, heat),
+              label(182, 169, "Aller et retour", cold),
             ],
     ],
   },

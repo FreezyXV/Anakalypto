@@ -1,0 +1,4378 @@
+[
+  {
+    "key": "localChains",
+    "ref": "LEC-1680A3953B20",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
+    "title": "Les circuits courts",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une vente directe relie la ferme au consommateur sans intermédiaire commercial.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un seul intermédiaire reste compatible avec un circuit court.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un produit qui a parcouru peu de kilomètres peut passer par plusieurs acteurs.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "localChains",
+    "ref": "LEC-1680A3953B20",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
+    "title": "Les circuits courts",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une vente directe relie la ferme au consommateur sans intermédiaire commercial.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un seul intermédiaire reste compatible avec un circuit court.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un produit qui a parcouru peu de kilomètres peut passer par plusieurs acteurs.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "potableEmergency",
+    "ref": "LEC-980E5C525198",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/purifier-eau-situation-urgence",
+    "title": "Purifier l'eau en situation d'urgence",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La décantation laisse descendre une partie des matières en suspension.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’ébullition détruit les microbes susceptibles de rendre malade.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un polluant chimique peut subsister après ébullition.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "potableEmergency",
+    "ref": "LEC-980E5C525198",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/purifier-eau-situation-urgence",
+    "title": "Purifier l'eau en situation d'urgence",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La décantation laisse descendre une partie des matières en suspension.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’ébullition détruit les microbes susceptibles de rendre malade.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un polluant chimique peut subsister après ébullition.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "antioxidantEvidence",
+    "ref": "LEC-1DDB2F229E8D",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/antioxydants-mythes-et-realites",
+    "title": "Les antioxydants, mythes et réalités",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une molécule peut réagir avec un composé oxydant dans un essai.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un fruit apporte plusieurs composés à la fois.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un effet des compléments doit se mesurer chez les personnes étudiées.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "antioxidantEvidence",
+    "ref": "LEC-1DDB2F229E8D",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/antioxydants-mythes-et-realites",
+    "title": "Les antioxydants, mythes et réalités",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une molécule peut réagir avec un composé oxydant dans un essai.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un fruit apporte plusieurs composés à la fois.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un effet des compléments doit se mesurer chez les personnes étudiées.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "nutritionDefense",
+    "ref": "LEC-55789E1D058E",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
+    "title": "Nutrition et immunité",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les aliments apportent notamment des protéines et des micronutriments.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des apports suffisants contribuent au fonctionnement normal de l’immunité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certaines carences peuvent perturber des fonctions immunitaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "nutritionDefense",
+    "ref": "LEC-55789E1D058E",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
+    "title": "Nutrition et immunité",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les aliments apportent notamment des protéines et des micronutriments.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des apports suffisants contribuent au fonctionnement normal de l’immunité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certaines carences peuvent perturber des fonctions immunitaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "dietInflammation",
+    "ref": "LEC-DDC4A4D5CCDA",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
+    "title": "L'alimentation anti-inflammatoire",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une seule assiette donne une image partielle de l’alimentation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les études peuvent comparer les habitudes sur plusieurs repas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un marqueur sanguin permet d’étudier une réponse dans un groupe.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "dietInflammation",
+    "ref": "LEC-DDC4A4D5CCDA",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
+    "title": "L'alimentation anti-inflammatoire",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une seule assiette donne une image partielle de l’alimentation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les études peuvent comparer les habitudes sur plusieurs repas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un marqueur sanguin permet d’étudier une réponse dans un groupe.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "childhoodTable",
+    "ref": "LEC-C39727B80E83",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
+    "title": "L'alimentation des enfants",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les textures et la taille des morceaux évoluent avec l’enfant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "On peut proposer les mêmes aliments à table avec des portions adaptées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’enfant apprend à repérer quand il a faim et quand il est rassasié.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "childhoodTable",
+    "ref": "LEC-C39727B80E83",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
+    "title": "L'alimentation des enfants",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les textures et la taille des morceaux évoluent avec l’enfant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "On peut proposer les mêmes aliments à table avec des portions adaptées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’enfant apprend à repérer quand il a faim et quand il est rassasié.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "athleteFuel",
+    "ref": "LEC-DB227EF4E31A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-du-sportif",
+    "title": "L'alimentation du sportif",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les glucides alimentaires contribuent aux réserves qui alimentent le mouvement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les besoins en eau dépendent entre autres de l’effort et de la chaleur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les apports alimentaires soutiennent la récupération et la réparation des tissus.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "athleteFuel",
+    "ref": "LEC-DB227EF4E31A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-du-sportif",
+    "title": "L'alimentation du sportif",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les glucides alimentaires contribuent aux réserves qui alimentent le mouvement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les besoins en eau dépendent entre autres de l’effort et de la chaleur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les apports alimentaires soutiennent la récupération et la réparation des tissus.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "dietMentalHealth",
+    "ref": "LEC-A2831CA8A799",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-et-sante-mentale",
+    "title": "Alimentation et santé mentale",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les habitudes alimentaires et l’humeur peuvent évoluer ensemble.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un essai compare l’évolution de groupes qui reçoivent des accompagnements différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un résultat d’étude dépend du groupe, du suivi et des mesures utilisés.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "dietMentalHealth",
+    "ref": "LEC-A2831CA8A799",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-et-sante-mentale",
+    "title": "Alimentation et santé mentale",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les habitudes alimentaires et l’humeur peuvent évoluer ensemble.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un essai compare l’évolution de groupes qui reçoivent des accompagnements différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un résultat d’étude dépend du groupe, du suivi et des mesures utilisés.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "pregnancyNutrition",
+    "ref": "LEC-D8C3046FF596",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-pendant-la-grossesse",
+    "title": "L'alimentation pendant la grossesse",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les besoins de la mère et du fœtus changent au cours de la grossesse.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le folate et le fer font partie des sujets discutés avec les professionnels.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les précautions réduisent notamment les risques de listériose et de toxoplasmose.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "pregnancyNutrition",
+    "ref": "LEC-D8C3046FF596",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-pendant-la-grossesse",
+    "title": "L'alimentation pendant la grossesse",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les besoins de la mère et du fœtus changent au cours de la grossesse.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le folate et le fer font partie des sujets discutés avec les professionnels.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les précautions réduisent notamment les risques de listériose et de toxoplasmose.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "fastingWindow",
+    "ref": "LEC-F6FE0C1C9C97",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
+    "title": "Le jeûne intermittent",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une fenêtre alimentaire correspond à des heures possibles de repas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Modifier les horaires peut laisser la quantité totale identique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le nombre et la taille des repas peuvent aussi modifier les apports.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fastingWindow",
+    "ref": "LEC-F6FE0C1C9C97",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
+    "title": "Le jeûne intermittent",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une fenêtre alimentaire correspond à des heures possibles de repas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Modifier les horaires peut laisser la quantité totale identique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le nombre et la taille des repas peuvent aussi modifier les apports.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "sleepAndMeals",
+    "ref": "LEC-C991C8EC9B9D",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-sommeil",
+    "title": "Nutrition et sommeil",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’alternance du jour et de la nuit aide à caler le rythme veille-sommeil.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La caféine peut retarder le sommeil, selon la quantité et l’heure.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le sommeil peut aussi influer sur l’appétit et les choix alimentaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "sleepAndMeals",
+    "ref": "LEC-C991C8EC9B9D",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-sommeil",
+    "title": "Nutrition et sommeil",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’alternance du jour et de la nuit aide à caler le rythme veille-sommeil.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La caféine peut retarder le sommeil, selon la quantité et l’heure.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le sommeil peut aussi influer sur l’appétit et les choix alimentaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "ageingNutrition",
+    "ref": "LEC-FA354970CE26",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-vieillissement",
+    "title": "Nutrition et vieillissement",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une alimentation variée donne plusieurs occasions d’apporter des protéines.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une baisse d’appétit peut réduire les apports au fil des repas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’activité et la nutrition contribuent ensemble au maintien de la force.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "ageingNutrition",
+    "ref": "LEC-FA354970CE26",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-vieillissement",
+    "title": "Nutrition et vieillissement",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une alimentation variée donne plusieurs occasions d’apporter des protéines.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une baisse d’appétit peut réduire les apports au fil des repas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’activité et la nutrition contribuent ensemble au maintien de la force.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "fodmapReintroduction",
+    "ref": "LEC-D66DB2E73540",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-low-fodmap",
+    "title": "Le régime low-FODMAP",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certains glucides sont fermentés par des microbes du côlon, avec production de gaz.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une réintroduction organisée aide à repérer les familles et quantités tolérées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le régime à long terme réintègre ce que la personne tolère.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fodmapReintroduction",
+    "ref": "LEC-D66DB2E73540",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-low-fodmap",
+    "title": "Le régime low-FODMAP",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certains glucides sont fermentés par des microbes du côlon, avec production de gaz.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une réintroduction organisée aide à repérer les familles et quantités tolérées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le régime à long terme réintègre ce que la personne tolère.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "weeklyFoodGuide",
+    "ref": "LEC-CD0B8ED04EF4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/reperes-nutritionnels-anses",
+    "title": "Les repères nutritionnels officiels",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des aliments différents apportent des nutriments et des fibres différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certains repères s’apprécient sur une semaine entière.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Remplacer un aliment dans un repas peut aider à varier l’ensemble.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "weeklyFoodGuide",
+    "ref": "LEC-CD0B8ED04EF4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/reperes-nutritionnels-anses",
+    "title": "Les repères nutritionnels officiels",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des aliments différents apportent des nutriments et des fibres différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certains repères s’apprécient sur une semaine entière.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Remplacer un aliment dans un repas peut aider à varier l’ensemble.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "foodborneExposure",
+    "ref": "LEC-A61661744B4A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
+    "title": "Les intoxications alimentaires",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un aliment peut contenir des agents dangereux malgré son aspect habituel.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Plusieurs personnes peuvent avoir mangé le même plat.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les enquêteurs peuvent comparer les repas et l’heure des symptômes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "foodborneExposure",
+    "ref": "LEC-A61661744B4A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
+    "title": "Les intoxications alimentaires",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un aliment peut contenir des agents dangereux malgré son aspect habituel.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Plusieurs personnes peuvent avoir mangé le même plat.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les enquêteurs peuvent comparer les repas et l’heure des symptômes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "canningSafety",
+    "ref": "LEC-82AF200C3CA4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
+    "title": "La sécurité alimentaire des conserves maison",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un bocal étanche contient peu d’oxygène après conservation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’acidité et le procédé utilisé comptent pour le risque de botulisme.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’aspect, l’odeur et le goût ne permettent pas de déclarer un bocal sûr.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "canningSafety",
+    "ref": "LEC-82AF200C3CA4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
+    "title": "La sécurité alimentaire des conserves maison",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un bocal étanche contient peu d’oxygène après conservation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’acidité et le procédé utilisé comptent pour le risque de botulisme.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’aspect, l’odeur et le goût ne permettent pas de déclarer un bocal sûr.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "foragedLookalikes",
+    "ref": "LEC-41688B8BAF61",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-plantes-sauvages-comestibles",
+    "title": "Les plantes sauvages comestibles et leurs dangers",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’ail des ours et le colchique peuvent être confondus au stade des feuilles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une plante toxique peut être emportée avec des plantes recherchées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une photo de la plante entière peut aider à l’identifier.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "foragedLookalikes",
+    "ref": "LEC-41688B8BAF61",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-plantes-sauvages-comestibles",
+    "title": "Les plantes sauvages comestibles et leurs dangers",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’ail des ours et le colchique peuvent être confondus au stade des feuilles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une plante toxique peut être emportée avec des plantes recherchées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une photo de la plante entière peut aider à l’identifier.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "grainMycotoxins",
+    "ref": "LEC-52EF192AAE42",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/mycotoxines-moisissures-dangereuses",
+    "title": "Les mycotoxines",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certaines moisissures colonisent les grains au champ ou au stockage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une mycotoxine est une substance produite par certains champignons.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le prélèvement et l’analyse servent à contrôler les teneurs.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "grainMycotoxins",
+    "ref": "LEC-52EF192AAE42",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/mycotoxines-moisissures-dangereuses",
+    "title": "Les mycotoxines",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certaines moisissures colonisent les grains au champ ou au stockage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une mycotoxine est une substance produite par certains champignons.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le prélèvement et l’analyse servent à contrôler les teneurs.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "foodContact",
+    "ref": "LEC-5786B07AF8D7",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/perturbateurs-endocriniens-alimentation",
+    "title": "Les perturbateurs endocriniens dans l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des substances provenant d’un matériau peuvent migrer dans un aliment.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Parmi les substances auxquelles on est exposé, certaines peuvent interférer avec le système hormonal.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’exposition totale peut venir de plusieurs sources au fil du temps.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "foodContact",
+    "ref": "LEC-5786B07AF8D7",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/perturbateurs-endocriniens-alimentation",
+    "title": "Les perturbateurs endocriniens dans l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des substances provenant d’un matériau peuvent migrer dans un aliment.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Parmi les substances auxquelles on est exposé, certaines peuvent interférer avec le système hormonal.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’exposition totale peut venir de plusieurs sources au fil du temps.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "fermentedFoods",
+    "ref": "LEC-F180CC231358",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/aliments-fermentes",
+    "title": "Les aliments fermentés",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les aliments de départ donnent des milieux différents aux microbes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des microbes transforment certains composés et modifient l’aliment.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le nombre de microbes vivants peut changer après une transformation ultérieure.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fermentedFoods",
+    "ref": "LEC-F180CC231358",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/aliments-fermentes",
+    "title": "Les aliments fermentés",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les aliments de départ donnent des milieux différents aux microbes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des microbes transforment certains composés et modifient l’aliment.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le nombre de microbes vivants peut changer après une transformation ultérieure.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "cassavaSafety",
+    "ref": "LEC-01149F7FAB6C",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/pourquoi-faut-il-preparer-le-manioc-avant-de-le-manger",
+    "title": "Pourquoi faut-il préparer le manioc avant de le manger ?",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La racine de manioc peut contenir des composés cyanogènes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certains procédés réduisent ces composés par plusieurs mécanismes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La sûreté du produit dépend du procédé complet et du contrôle.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "cassavaSafety",
+    "ref": "LEC-01149F7FAB6C",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/pourquoi-faut-il-preparer-le-manioc-avant-de-le-manger",
+    "title": "Pourquoi faut-il préparer le manioc avant de le manger ?",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La racine de manioc peut contenir des composés cyanogènes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certains procédés réduisent ces composés par plusieurs mécanismes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La sûreté du produit dépend du procédé complet et du contrôle.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "edibleInsects",
+    "ref": "LEC-7A9B5DE742B8",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/insectes-comestibles",
+    "title": "Les insectes comestibles",
+    "group": "alimentation-et-nutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les propriétés d’un insecte alimentaire dépendent notamment de l’espèce.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les ressources varient avec le milieu et les conditions de production.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La forme du produit peut changer, et le risque allergique reste à considérer.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "edibleInsects",
+    "ref": "LEC-7A9B5DE742B8",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/insectes-comestibles",
+    "title": "Les insectes comestibles",
+    "group": "alimentation-et-nutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les propriétés d’un insecte alimentaire dépendent notamment de l’espèce.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les ressources varient avec le milieu et les conditions de production.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La forme du produit peut changer, et le risque allergique reste à considérer.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "newsFeedDiscovery",
+    "ref": "LEC-DC9A5E0E4B2B",
+    "lessonPath": "/communication-et-medias/medias-numeriques/reseaux-sociaux/pourquoi-les-jeunes-s-informent-ils-surtout-sur-les-reseaux-sociaux",
+    "title": "Pourquoi les jeunes s'informent-ils surtout sur les réseaux sociaux ?",
+    "group": "communication-et-medias",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une nouvelle peut apparaître au milieu de contenus de divertissement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une vidéo ou une personne suivie peut servir d’entrée vers l’information.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Consulter le reportage ou le document d’origine permet de retrouver son contexte.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "newsFeedDiscovery",
+    "ref": "LEC-DC9A5E0E4B2B",
+    "lessonPath": "/communication-et-medias/medias-numeriques/reseaux-sociaux/pourquoi-les-jeunes-s-informent-ils-surtout-sur-les-reseaux-sociaux",
+    "title": "Pourquoi les jeunes s'informent-ils surtout sur les réseaux sociaux ?",
+    "group": "communication-et-medias",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une nouvelle peut apparaître au milieu de contenus de divertissement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une vidéo ou une personne suivie peut servir d’entrée vers l’information.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Consulter le reportage ou le document d’origine permet de retrouver son contexte.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "bleedingPressure",
+    "ref": "LEC-E3DABE60C04F",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/arreter-hemorragie",
+    "title": "Arrêter une hémorragie",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le sang s’échappe par un vaisseau abîmé.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une pression directe et maintenue aide à limiter le saignement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La pression reste maintenue selon les consignes des secours.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "bleedingPressure",
+    "ref": "LEC-E3DABE60C04F",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/arreter-hemorragie",
+    "title": "Arrêter une hémorragie",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le sang s’échappe par un vaisseau abîmé.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une pression directe et maintenue aide à limiter le saignement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La pression reste maintenue selon les consignes des secours.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "tourniquetScope",
+    "ref": "LEC-97075B97D89B",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/le-garrot-comment-et-quand-l-utiliser",
+    "title": "Le garrot, comment et quand l'utiliser",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La pression directe agit à l’endroit de la plaie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un garrot peut être nécessaire pour une hémorragie grave d’un membre dans certaines situations.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les secours doivent savoir qu’un garrot a été posé et quand.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "tourniquetScope",
+    "ref": "LEC-97075B97D89B",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/le-garrot-comment-et-quand-l-utiliser",
+    "title": "Le garrot, comment et quand l'utiliser",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La pression directe agit à l’endroit de la plaie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un garrot peut être nécessaire pour une hémorragie grave d’un membre dans certaines situations.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les secours doivent savoir qu’un garrot a été posé et quand.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "chestCompression",
+    "ref": "LEC-B6F0774887C3",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/massage-cardiaque",
+    "title": "Le massage cardiaque",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le sternum protège les structures du thorax, dont le cœur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les compressions puis le relâchement aident le sang à circuler.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le défibrillateur analyse le rythme et indique si un choc est nécessaire.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "chestCompression",
+    "ref": "LEC-B6F0774887C3",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/massage-cardiaque",
+    "title": "Le massage cardiaque",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le sternum protège les structures du thorax, dont le cœur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les compressions puis le relâchement aident le sang à circuler.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le défibrillateur analyse le rythme et indique si un choc est nécessaire.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "nutrientUses",
+    "ref": "LEC-456D3854E90C",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-digestif/besoins-nutritionnels-base",
+    "title": "Les besoins nutritionnels de base",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les glucides et les lipides peuvent contribuer à l’apport d’énergie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les protéines fournissent des acides aminés dont le corps se sert notamment pour renouveler les tissus.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les vitamines et minéraux interviennent dans plusieurs fonctions.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "nutrientUses",
+    "ref": "LEC-456D3854E90C",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-digestif/besoins-nutritionnels-base",
+    "title": "Les besoins nutritionnels de base",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les glucides et les lipides peuvent contribuer à l’apport d’énergie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les protéines fournissent des acides aminés dont le corps se sert notamment pour renouveler les tissus.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les vitamines et minéraux interviennent dans plusieurs fonctions.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "rehydrationUptake",
+    "ref": "LEC-1F4F91AB987D",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-digestif/la-rehydratation-orale-en-cas-de-diarrhee-severe",
+    "title": "La réhydratation orale en cas de diarrhée sévère",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une diarrhée peut entraîner une perte d’eau et de sels.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’équilibre en sels et glucose d’une solution de réhydratation aide l’intestin à absorber l’eau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une personne confuse ou incapable de boire a besoin d’une aide médicale urgente.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "rehydrationUptake",
+    "ref": "LEC-1F4F91AB987D",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-digestif/la-rehydratation-orale-en-cas-de-diarrhee-severe",
+    "title": "La réhydratation orale en cas de diarrhée sévère",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une diarrhée peut entraîner une perte d’eau et de sels.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’équilibre en sels et glucose d’une solution de réhydratation aide l’intestin à absorber l’eau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une personne confuse ou incapable de boire a besoin d’une aide médicale urgente.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "coldFluPatterns",
+    "ref": "LEC-F74E5D08C71E",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-faire-la-difference-entre-un-rhume-et-une-grippe",
+    "title": "Comment faire la différence entre un rhume et une grippe ?",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La grippe commence souvent plus brusquement qu’un rhume.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La grippe s’accompagne plus souvent de fièvre et de courbatures.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Plusieurs virus peuvent donner des symptômes proches.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "coldFluPatterns",
+    "ref": "LEC-F74E5D08C71E",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-faire-la-difference-entre-un-rhume-et-une-grippe",
+    "title": "Comment faire la différence entre un rhume et une grippe ?",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La grippe commence souvent plus brusquement qu’un rhume.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La grippe s’accompagne plus souvent de fièvre et de courbatures.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Plusieurs virus peuvent donner des symptômes proches.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "airwayObstruction",
+    "ref": "LEC-8BE840AB14A9",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-respiratoire/degager-voies-respiratoires",
+    "title": "Dégager les voies respiratoires",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une toux efficace montre que de l’air peut encore circuler.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une obstruction grave peut empêcher de parler, de tousser efficacement ou de respirer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’âge et l’état de conscience changent les gestes appropriés.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "airwayObstruction",
+    "ref": "LEC-8BE840AB14A9",
+    "lessonPath": "/corps-humain-et-sante/anatomie/systeme-respiratoire/degager-voies-respiratoires",
+    "title": "Dégager les voies respiratoires",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une toux efficace montre que de l’air peut encore circuler.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une obstruction grave peut empêcher de parler, de tousser efficacement ou de respirer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’âge et l’état de conscience changent les gestes appropriés.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "obesityIndicators",
+    "ref": "LEC-6FBC7FE1D141",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-chroniques/obesite-dans-le-monde-oms",
+    "title": "L'obésité dans le monde",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les chiffres de l’OMS concernent ici des populations adultes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le pourcentage dépend du nombre de personnes comparé à l’ensemble du groupe.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’alimentation, l’environnement, l’activité et la biologie influencent la santé.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "obesityIndicators",
+    "ref": "LEC-6FBC7FE1D141",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-chroniques/obesite-dans-le-monde-oms",
+    "title": "L'obésité dans le monde",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les chiffres de l’OMS concernent ici des populations adultes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le pourcentage dépend du nombre de personnes comparé à l’ensemble du groupe.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’alimentation, l’environnement, l’activité et la biologie influencent la santé.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "tetanusSignal",
+    "ref": "LEC-A79352F79DAB",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/comment-une-simple-echarde-peut-elle-donner-le-tetanos",
+    "title": "Comment une simple écharde peut-elle donner le tétanos ?",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des spores présentes dans l’environnement peuvent entrer par une plaie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La maladie est liée à une toxine qui perturbe le contrôle de la contraction musculaire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La vaccination et la prise en charge adaptée des plaies contribuent à prévenir le tétanos.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "tetanusSignal",
+    "ref": "LEC-A79352F79DAB",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/comment-une-simple-echarde-peut-elle-donner-le-tetanos",
+    "title": "Comment une simple écharde peut-elle donner le tétanos ?",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des spores présentes dans l’environnement peuvent entrer par une plaie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La maladie est liée à une toxine qui perturbe le contrôle de la contraction musculaire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La vaccination et la prise en charge adaptée des plaies contribuent à prévenir le tétanos.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "drinkingWaterNetwork",
+    "ref": "LEC-6C3398D7978F",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-desinfection-de-l-eau-en-situation-d-epidemie",
+    "title": "L'eau potable, première médecine",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Prévenir la contamination commence avant le captage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le traitement et un réseau bien entretenu constituent des protections complémentaires.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des prélèvements contrôlent la qualité jusqu’au point d’usage.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "drinkingWaterNetwork",
+    "ref": "LEC-6C3398D7978F",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-desinfection-de-l-eau-en-situation-d-epidemie",
+    "title": "L'eau potable, première médecine",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Prévenir la contamination commence avant le captage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le traitement et un réseau bien entretenu constituent des protections complémentaires.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des prélèvements contrôlent la qualité jusqu’au point d’usage.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "woundBarrier",
+    "ref": "LEC-C86F1DD38037",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-gestion-d-une-plaie-pour-eviter-une-infection",
+    "title": "La gestion d'une plaie pour éviter une infection",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une plaie rompt la surface de la peau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le rinçage aide à éliminer des saletés d’une plaie superficielle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un pansement protège la zone pendant la cicatrisation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "woundBarrier",
+    "ref": "LEC-C86F1DD38037",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-gestion-d-une-plaie-pour-eviter-une-infection",
+    "title": "La gestion d'une plaie pour éviter une infection",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une plaie rompt la surface de la peau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le rinçage aide à éliminer des saletés d’une plaie superficielle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un pansement protège la zone pendant la cicatrisation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "foodWaterRoutes",
+    "ref": "LEC-06EB33E10433",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/maladies-transmises-eau-aliments",
+    "title": "Les maladies transmises par l'eau et les aliments",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une ressource d’eau peut être contaminée avant son arrivée au robinet.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une main ou une surface peut transporter des agents infectieux vers un aliment.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une exposition peut se produire quand un aliment contaminé est consommé.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "foodWaterRoutes",
+    "ref": "LEC-06EB33E10433",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/maladies-transmises-eau-aliments",
+    "title": "Les maladies transmises par l'eau et les aliments",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une ressource d’eau peut être contaminée avant son arrivée au robinet.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une main ou une surface peut transporter des agents infectieux vers un aliment.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une exposition peut se produire quand un aliment contaminé est consommé.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "latentVaricella",
+    "ref": "LEC-7AFC38F4E1CF",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/pourquoi-le-virus-de-la-varicelle-reste-t-il-cache-dans-le-corps-apres-la-guerison",
+    "title": "Pourquoi le virus de la varicelle reste-t-il caché dans le corps après la guérison ?",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La varicelle provoque notamment une éruption cutanée.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Après la varicelle, le virus peut rester latent dans des ganglions nerveux.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une réactivation peut provoquer une éruption sur la zone desservie par un nerf.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "latentVaricella",
+    "ref": "LEC-7AFC38F4E1CF",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/pourquoi-le-virus-de-la-varicelle-reste-t-il-cache-dans-le-corps-apres-la-guerison",
+    "title": "Pourquoi le virus de la varicelle reste-t-il caché dans le corps après la guérison ?",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La varicelle provoque notamment une éruption cutanée.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Après la varicelle, le virus peut rester latent dans des ganglions nerveux.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une réactivation peut provoquer une éruption sur la zone desservie par un nerf.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "antibioticSelection",
+    "ref": "LEC-118C47280890",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/resistance-aux-antimicrobiens",
+    "title": "La résistance aux antibiotiques",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Au sein d’une population, certaines bactéries peuvent être résistantes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les bactéries sensibles sont davantage affectées dans le modèle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les bactéries résistantes peuvent se multiplier.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "antibioticSelection",
+    "ref": "LEC-118C47280890",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/resistance-aux-antimicrobiens",
+    "title": "La résistance aux antibiotiques",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Au sein d’une population, certaines bactéries peuvent être résistantes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les bactéries sensibles sont davantage affectées dans le modèle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les bactéries résistantes peuvent se multiplier.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "transmissionRoutes",
+    "ref": "LEC-C50EA55C78A8",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/transmission-des-maladies-infectieuses",
+    "title": "Comment se transmettent les maladies infectieuses",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Selon l’agent, une transmission peut passer par des particules respiratoires.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des contacts directs ou indirects peuvent être en cause selon l’infection.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les protections se choisissent en fonction de la voie de transmission.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "transmissionRoutes",
+    "ref": "LEC-C50EA55C78A8",
+    "lessonPath": "/corps-humain-et-sante/maladies/maladies-infectieuses/transmission-des-maladies-infectieuses",
+    "title": "Comment se transmettent les maladies infectieuses",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Selon l’agent, une transmission peut passer par des particules respiratoires.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des contacts directs ou indirects peuvent être en cause selon l’infection.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les protections se choisissent en fonction de la voie de transmission.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "lowGradeInflammation",
+    "ref": "LEC-5F2F42CC2572",
+    "lessonPath": "/corps-humain-et-sante/physiologie/immunite/pourquoi-parle-t-on-d-inflammation-de-bas-grade",
+    "title": "Pourquoi parle-t-on d'inflammation de bas grade ?",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Après une lésion, certains marqueurs peuvent monter rapidement puis diminuer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une inflammation de bas grade décrit une réponse moins intense qui persiste.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des marqueurs inflammatoires ont plusieurs causes possibles.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "lowGradeInflammation",
+    "ref": "LEC-5F2F42CC2572",
+    "lessonPath": "/corps-humain-et-sante/physiologie/immunite/pourquoi-parle-t-on-d-inflammation-de-bas-grade",
+    "title": "Pourquoi parle-t-on d'inflammation de bas grade ?",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Après une lésion, certains marqueurs peuvent monter rapidement puis diminuer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une inflammation de bas grade décrit une réponse moins intense qui persiste.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des marqueurs inflammatoires ont plusieurs causes possibles.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "antibioticsGutCommunity",
+    "ref": "LEC-D86BE6ABCB42",
+    "lessonPath": "/corps-humain-et-sante/physiologie/microbiote/antibiotiques-et-microbiote",
+    "title": "Les antibiotiques abîment aussi les bonnes bactéries",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le microbiote intestinal rassemble de nombreux types de micro-organismes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un antibiotique peut aussi toucher des bactéries de la communauté qui ne causent pas l’infection.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La composition peut évoluer après le traitement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "antibioticsGutCommunity",
+    "ref": "LEC-D86BE6ABCB42",
+    "lessonPath": "/corps-humain-et-sante/physiologie/microbiote/antibiotiques-et-microbiote",
+    "title": "Les antibiotiques abîment aussi les bonnes bactéries",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le microbiote intestinal rassemble de nombreux types de micro-organismes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un antibiotique peut aussi toucher des bactéries de la communauté qui ne causent pas l’infection.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La composition peut évoluer après le traitement.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "infantGutCommunity",
+    "ref": "LEC-2D4C25E93F63",
+    "lessonPath": "/corps-humain-et-sante/physiologie/microbiote/comment-le-microbiote-d-un-bebe-se-met-il-en-place-apres-la-naissance",
+    "title": "Comment le microbiote d'un bébé se met-il en place après la naissance ?",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’environnement du nourrisson contribue à la mise en place de son microbiote.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le lait et les autres apports contribuent à modeler l’écosystème intestinal.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La composition évolue avec le temps et les aliments rencontrés.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "infantGutCommunity",
+    "ref": "LEC-2D4C25E93F63",
+    "lessonPath": "/corps-humain-et-sante/physiologie/microbiote/comment-le-microbiote-d-un-bebe-se-met-il-en-place-apres-la-naissance",
+    "title": "Comment le microbiote d'un bébé se met-il en place après la naissance ?",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’environnement du nourrisson contribue à la mise en place de son microbiote.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le lait et les autres apports contribuent à modeler l’écosystème intestinal.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La composition évolue avec le temps et les aliments rencontrés.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "gutEcosystem",
+    "ref": "LEC-6AA69B1C085E",
+    "lessonPath": "/corps-humain-et-sante/physiologie/microbiote/microbiote-intestinal-physiologie",
+    "title": "Le microbiote intestinal",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "De nombreuses communautés microbiennes occupent la lumière du côlon.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des microbes peuvent transformer certaines fibres en petites molécules.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Mucus, cellules de la paroi et microbiote interagissent.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "gutEcosystem",
+    "ref": "LEC-6AA69B1C085E",
+    "lessonPath": "/corps-humain-et-sante/physiologie/microbiote/microbiote-intestinal-physiologie",
+    "title": "Le microbiote intestinal",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "De nombreuses communautés microbiennes occupent la lumière du côlon.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des microbes peuvent transformer certaines fibres en petites molécules.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Mucus, cellules de la paroi et microbiote interagissent.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "screeningJourney",
+    "ref": "LEC-BCE5BDBBFD9D",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-fonctionne-le-depistage-organise-des-cancers-en-france",
+    "title": "Comment fonctionne le dépistage organisé des cancers en France ?",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les programmes organisés invitent les personnes selon leur situation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le test recherche des signes précoces chez des personnes du groupe ciblé.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un résultat anormal peut conduire à des examens complémentaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "screeningJourney",
+    "ref": "LEC-BCE5BDBBFD9D",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-fonctionne-le-depistage-organise-des-cancers-en-france",
+    "title": "Comment fonctionne le dépistage organisé des cancers en France ?",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les programmes organisés invitent les personnes selon leur situation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le test recherche des signes précoces chez des personnes du groupe ciblé.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un résultat anormal peut conduire à des examens complémentaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "emergencyKitContents",
+    "ref": "LEC-DA55F469A882",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/kit-urgence-72-heures",
+    "title": "Le kit d'urgence pour tenir 72 heures",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le matériel de première nécessité doit rester accessible.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une lampe et une radio autonomes peuvent servir pendant une panne.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les besoins de chacun changent ce qu’il faut mettre dans le sac.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "emergencyKitContents",
+    "ref": "LEC-DA55F469A882",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/kit-urgence-72-heures",
+    "title": "Le kit d'urgence pour tenir 72 heures",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le matériel de première nécessité doit rester accessible.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une lampe et une radio autonomes peuvent servir pendant une panne.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les besoins de chacun changent ce qu’il faut mettre dans le sac.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "emergencyPriorities",
+    "ref": "LEC-BD342AB1DE14",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/regle-des-trois-priorites-survie",
+    "title": "Les priorités de survie, la règle des trois",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une menace immédiate oblige à se protéger et à alerter.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La météo, l’état des personnes et les ressources disponibles comptent.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une priorité peut changer après la mise en sécurité.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "emergencyPriorities",
+    "ref": "LEC-BD342AB1DE14",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/regle-des-trois-priorites-survie",
+    "title": "Les priorités de survie, la règle des trois",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une menace immédiate oblige à se protéger et à alerter.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La météo, l’état des personnes et les ressources disponibles comptent.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une priorité peut changer après la mise en sécurité.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "smallpoxFieldResponse",
+    "ref": "LEC-FA30846DCFE5",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/comment-la-variole-a-t-elle-disparu-de-la-planete",
+    "title": "Comment la variole a-t-elle disparu de la planète ?",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des équipes recherchaient et documentaient les cas de variole.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Autour des cas, des contacts étaient repérés et pouvaient être vaccinés.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une surveillance prolongée a permis de vérifier la fin de la transmission naturelle.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "smallpoxFieldResponse",
+    "ref": "LEC-FA30846DCFE5",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/comment-la-variole-a-t-elle-disparu-de-la-planete",
+    "title": "Comment la variole a-t-elle disparu de la planète ?",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des équipes recherchaient et documentaient les cas de variole.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Autour des cas, des contacts étaient repérés et pouvaient être vaccinés.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une surveillance prolongée a permis de vérifier la fin de la transmission naturelle.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "vaccineRecord",
+    "ref": "LEC-CD8410044A71",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/le-calendrier-vaccinal-recommande-selon-les-ages-de-la-vie",
+    "title": "Le calendrier vaccinal recommandé selon les âges de la vie",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les recommandations du calendrier français varient selon l’âge et la situation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le carnet garde les dates réellement enregistrées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un professionnel rapproche l’historique des recommandations actuelles et de la situation de la personne.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "vaccineRecord",
+    "ref": "LEC-CD8410044A71",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/le-calendrier-vaccinal-recommande-selon-les-ages-de-la-vie",
+    "title": "Le calendrier vaccinal recommandé selon les âges de la vie",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les recommandations du calendrier français varient selon l’âge et la situation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le carnet garde les dates réellement enregistrées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un professionnel rapproche l’historique des recommandations actuelles et de la situation de la personne.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "vaccineRecognition",
+    "ref": "LEC-4EE2C9138F40",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/principe-de-la-vaccination-et-immunite-collective",
+    "title": "Comment marche un vaccin",
+    "group": "corps-humain-et-sante",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La vaccination expose le système immunitaire à un antigène ou lui permet de le produire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La réponse adaptative fait intervenir des cellules et, selon le cas, la production d’anticorps.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des cellules mémoire peuvent contribuer à une réponse plus rapide lors d’un contact ultérieur.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "vaccineRecognition",
+    "ref": "LEC-4EE2C9138F40",
+    "lessonPath": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/principe-de-la-vaccination-et-immunite-collective",
+    "title": "Comment marche un vaccin",
+    "group": "corps-humain-et-sante",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La vaccination expose le système immunitaire à un antigène ou lui permet de le produire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La réponse adaptative fait intervenir des cellules et, selon le cas, la production d’anticorps.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des cellules mémoire peuvent contribuer à une réponse plus rapide lors d’un contact ultérieur.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "minorContractPapers",
+    "ref": "LEC-9B2D5B1D3F71",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-civil/pourquoi-un-enfant-ne-peut-il-pas-signer-seul-tous-les-contrats",
+    "title": "Pourquoi un enfant ne peut-il pas signer seul tous les contrats ?",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certains actes usuels peuvent être faits seul à des conditions normales.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "D’autres contrats supposent l’intervention du représentant légal.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un acte signé seul peut parfois être contesté.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "minorContractPapers",
+    "ref": "LEC-9B2D5B1D3F71",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-civil/pourquoi-un-enfant-ne-peut-il-pas-signer-seul-tous-les-contrats",
+    "title": "Pourquoi un enfant ne peut-il pas signer seul tous les contrats ?",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certains actes usuels peuvent être faits seul à des conditions normales.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "D’autres contrats supposent l’intervention du représentant légal.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un acte signé seul peut parfois être contesté.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "platformResponsibility",
+    "ref": "LEC-1C7618E0FBD2",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-civil/une-plateforme-est-elle-responsable-des-contenus-que-ses-utilisateurs-publient",
+    "title": "Une plateforme est-elle responsable des contenus que ses utilisateurs publient ?",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une personne peut publier un contenu sur un service qui l’héberge.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un signalement peut porter à la connaissance du service un contenu que l’on estime illicite.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une décision de modération peut être motivée et contestée dans les cas prévus.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "platformResponsibility",
+    "ref": "LEC-1C7618E0FBD2",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-civil/une-plateforme-est-elle-responsable-des-contenus-que-ses-utilisateurs-publient",
+    "title": "Une plateforme est-elle responsable des contenus que ses utilisateurs publient ?",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une personne peut publier un contenu sur un service qui l’héberge.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un signalement peut porter à la connaissance du service un contenu que l’on estime illicite.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une décision de modération peut être motivée et contestée dans les cas prévus.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "deathPenaltyAbolition",
+    "ref": "LEC-89F9D3BC2AA1",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/abolition-peine-de-mort-france-1981",
+    "title": "L'abolition de la peine de mort en France",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La loi du 9 octobre 1981 abolit la peine de mort en France.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’interdiction figure depuis 2007 dans la Constitution française.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "deathPenaltyAbolition",
+    "ref": "LEC-89F9D3BC2AA1",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/abolition-peine-de-mort-france-1981",
+    "title": "L'abolition de la peine de mort en France",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La loi du 9 octobre 1981 abolit la peine de mort en France.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’interdiction figure depuis 2007 dans la Constitution française.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "lawfulDefenseEvidence",
+    "ref": "LEC-28D9BA2F06E3",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/comment-la-loi-decide-t-elle-qu-on-avait-le-droit-de-se-defendre",
+    "title": "Comment la loi décide-t-elle qu'on avait le droit de se défendre ?",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’examen tient compte de la réalité et de l’actualité de l’atteinte.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’autorité examine notamment les conditions de nécessité et de proportionnalité.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "lawfulDefenseEvidence",
+    "ref": "LEC-28D9BA2F06E3",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/comment-la-loi-decide-t-elle-qu-on-avait-le-droit-de-se-defendre",
+    "title": "Comment la loi décide-t-elle qu'on avait le droit de se défendre ?",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’examen tient compte de la réalité et de l’actualité de l’atteinte.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’autorité examine notamment les conditions de nécessité et de proportionnalité.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "limitationTimeline",
+    "ref": "LEC-FA763CE1D1BE",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/prescription-en-matiere-penale",
+    "title": "Pourquoi les infractions se prescrivent",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La loi définit le point de départ du délai et prévoit des règles particulières.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certains événements interrompent ou suspendent le délai selon les règles prévues.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La qualification des faits et leur chronologie déterminent les règles à examiner.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "limitationTimeline",
+    "ref": "LEC-FA763CE1D1BE",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/prescription-en-matiere-penale",
+    "title": "Pourquoi les infractions se prescrivent",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La loi définit le point de départ du délai et prévoit des règles particulières.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certains événements interrompent ou suspendent le délai selon les règles prévues.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La qualification des faits et leur chronologie déterminent les règles à examiner.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "offenceClassification",
+    "ref": "LEC-25E0C199082C",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/principes-du-droit-penal",
+    "title": "Ce que la loi interdit et pourquoi",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le droit pénal désigne des comportements et leur attache des sanctions.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Contravention, délit et crime sont trois catégories légales.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La catégorie de l’infraction participe au choix de la juridiction et de la procédure.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "offenceClassification",
+    "ref": "LEC-25E0C199082C",
+    "lessonPath": "/droit-et-justice/droit-prive/droit-penal/principes-du-droit-penal",
+    "title": "Ce que la loi interdit et pourquoi",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le droit pénal désigne des comportements et leur attache des sanctions.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Contravention, délit et crime sont trois catégories légales.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La catégorie de l’infraction participe au choix de la juridiction et de la procédure.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "custodySafeguards",
+    "ref": "LEC-EF950C323765",
+    "lessonPath": "/droit-et-justice/droit-prive/procedure-et-preuve/garde-a-vue-et-droits-de-la-defense",
+    "title": "La garde à vue",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La personne doit être informée de la mesure et de ses droits selon les règles applicables.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La personne peut demander à être assistée par un avocat selon les conditions prévues.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La personne peut choisir de garder le silence, sous réserve des informations d’identité à donner.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "custodySafeguards",
+    "ref": "LEC-EF950C323765",
+    "lessonPath": "/droit-et-justice/droit-prive/procedure-et-preuve/garde-a-vue-et-droits-de-la-defense",
+    "title": "La garde à vue",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La personne doit être informée de la mesure et de ses droits selon les règles applicables.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La personne peut demander à être assistée par un avocat selon les conditions prévues.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La personne peut choisir de garder le silence, sous réserve des informations d’identité à donner.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "constitutionWorkshop",
+    "ref": "LEC-73D7AD7AEE0C",
+    "lessonPath": "/droit-et-justice/droit-public/droit-constitutionnel/ecrire-constitution",
+    "title": "Écrire une constitution",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une constitution peut répartir les fonctions de décision, d’exécution et de jugement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des institutions peuvent se contrôler ou se limiter mutuellement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Modifier la constitution suit une procédure distincte de celle d’une loi ordinaire.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "constitutionWorkshop",
+    "ref": "LEC-73D7AD7AEE0C",
+    "lessonPath": "/droit-et-justice/droit-public/droit-constitutionnel/ecrire-constitution",
+    "title": "Écrire une constitution",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une constitution peut répartir les fonctions de décision, d’exécution et de jugement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des institutions peuvent se contrôler ou se limiter mutuellement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Modifier la constitution suit une procédure distincte de celle d’une loi ordinaire.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "aiDisclosureLayers",
+    "ref": "LEC-BEB537947805",
+    "lessonPath": "/droit-et-justice/droit-public/droit-international/un-contenu-fabrique-par-une-ia-doit-il-etre-signale-comme-tel",
+    "title": "Un contenu fabriqué par une IA doit-il être signalé comme tel ?",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certains systèmes doivent permettre de savoir que l’on échange avec une IA.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certaines règles prévoient un marquage détectable par machine.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certaines publications, dont des hypertrucages, sont soumises à des obligations de transparence avec des exceptions.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "aiDisclosureLayers",
+    "ref": "LEC-BEB537947805",
+    "lessonPath": "/droit-et-justice/droit-public/droit-international/un-contenu-fabrique-par-une-ia-doit-il-etre-signale-comme-tel",
+    "title": "Un contenu fabriqué par une IA doit-il être signalé comme tel ?",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certains systèmes doivent permettre de savoir que l’on échange avec une IA.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certaines règles prévoient un marquage détectable par machine.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certaines publications, dont des hypertrucages, sont soumises à des obligations de transparence avec des exceptions.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "jurySeats",
+    "ref": "LEC-72EC3BEB06B1",
+    "lessonPath": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-des-citoyens-tires-au-sort-jugent-ils-les-crimes",
+    "title": "Comment des citoyens tirés au sort jugent-ils les crimes ?",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des citoyens sont tirés au sort selon la procédure, puis une sélection a lieu à l’audience.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans une cour d’assises avec jury en premier ressort, trois magistrats siègent avec six jurés.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Magistrats et jurés délibèrent suivant des règles de vote.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "jurySeats",
+    "ref": "LEC-72EC3BEB06B1",
+    "lessonPath": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-des-citoyens-tires-au-sort-jugent-ils-les-crimes",
+    "title": "Comment des citoyens tirés au sort jugent-ils les crimes ?",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des citoyens sont tirés au sort selon la procédure, puis une sélection a lieu à l’audience.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans une cour d’assises avec jury en premier ressort, trois magistrats siègent avec six jurés.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Magistrats et jurés délibèrent suivant des règles de vote.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "youthJusticeTwoTimes",
+    "ref": "LEC-4A8424C1CA3C",
+    "lessonPath": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-juge-t-on-un-mineur-qui-a-commis-une-infraction",
+    "title": "Comment juge-t-on un mineur qui a commis une infraction ?",
+    "group": "droit-et-justice",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une première décision peut porter sur la culpabilité et la responsabilité civile.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un accompagnement peut être mis en place avant la décision sur la sanction.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le juge tient compte des faits et de l’évolution du mineur selon la procédure applicable.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "youthJusticeTwoTimes",
+    "ref": "LEC-4A8424C1CA3C",
+    "lessonPath": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-juge-t-on-un-mineur-qui-a-commis-une-infraction",
+    "title": "Comment juge-t-on un mineur qui a commis une infraction ?",
+    "group": "droit-et-justice",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une première décision peut porter sur la culpabilité et la responsabilité civile.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un accompagnement peut être mis en place avant la décision sur la sanction.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le juge tient compte des faits et de l’évolution du mineur selon la procédure applicable.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "chemicalPlantFlow",
+    "ref": "LEC-0C83AF36CAD8",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/chimie-industrielle-mondiale-enjeux",
+    "title": "La chimie industrielle",
+    "group": "industries",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les matières entrent dans un équipement où une réaction peut les transformer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le mélange obtenu peut comporter des produits et des matières à séparer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certains ateliers récupèrent une matière pour la réutiliser.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "chemicalPlantFlow",
+    "ref": "LEC-0C83AF36CAD8",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/chimie-industrielle-mondiale-enjeux",
+    "title": "La chimie industrielle",
+    "group": "industries",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les matières entrent dans un équipement où une réaction peut les transformer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le mélange obtenu peut comporter des produits et des matières à séparer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certains ateliers récupèrent une matière pour la réutiliser.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "encryptionViews",
+    "ref": "LEC-9658643BAD6A",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/chiffrement/chiffrement-et-vie-privee",
+    "title": "Le chiffrement",
+    "group": "micro-informatique-et-informatique",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un fichier clair peut être lu avec le logiciel approprié.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un système de chiffrement transforme le message pour qu’un destinataire autorisé puisse le récupérer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le destinataire retrouve le message avec le matériel cryptographique approprié.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "encryptionViews",
+    "ref": "LEC-9658643BAD6A",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/chiffrement/chiffrement-et-vie-privee",
+    "title": "Le chiffrement",
+    "group": "micro-informatique-et-informatique",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un fichier clair peut être lu avec le logiciel approprié.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un système de chiffrement transforme le message pour qu’un destinataire autorisé puisse le récupérer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le destinataire retrouve le message avec le matériel cryptographique approprié.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "rsaEnvelope",
+    "ref": "LEC-ACB3B642DF61",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/chiffrement/comment-rsa-permet-il-d-echanger-un-secret-sans-s-etre-vu-avant",
+    "title": "Comment RSA permet-il d'échanger un secret sans s'être vu avant ?",
+    "group": "micro-informatique-et-informatique",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’expéditeur doit pouvoir se fier à la clé publique du destinataire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un mécanisme de chiffrement RSA peut protéger une petite clé de session.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La clé récupérée de l’enveloppe sert ensuite au chiffrement symétrique des données.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "rsaEnvelope",
+    "ref": "LEC-ACB3B642DF61",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/chiffrement/comment-rsa-permet-il-d-echanger-un-secret-sans-s-etre-vu-avant",
+    "title": "Comment RSA permet-il d'échanger un secret sans s'être vu avant ?",
+    "group": "micro-informatique-et-informatique",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’expéditeur doit pouvoir se fier à la clé publique du destinataire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un mécanisme de chiffrement RSA peut protéger une petite clé de session.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La clé récupérée de l’enveloppe sert ensuite au chiffrement symétrique des données.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "defensiveSecurityLayers",
+    "ref": "LEC-C84ADDC63478",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/cybersecurite/ampleur-cyberattaques-mondiales",
+    "title": "Les cyberattaques",
+    "group": "micro-informatique-et-informatique",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les mises à jour corrigent des vulnérabilités connues.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une authentification avec un facteur supplémentaire ajoute une vérification.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une sauvegarde séparée et restaurable aide à récupérer après un incident.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "defensiveSecurityLayers",
+    "ref": "LEC-C84ADDC63478",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/cybersecurite/ampleur-cyberattaques-mondiales",
+    "title": "Les cyberattaques",
+    "group": "micro-informatique-et-informatique",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les mises à jour corrigent des vulnérabilités connues.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une authentification avec un facteur supplémentaire ajoute une vérification.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une sauvegarde séparée et restaurable aide à récupérer après un incident.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "antivirusSignals",
+    "ref": "LEC-2C1F564985EF",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/cybersecurite/comment-un-antivirus-repere-t-il-un-programme-malveillant",
+    "title": "Comment un antivirus repère-t-il un programme malveillant ?",
+    "group": "micro-informatique-et-informatique",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une détection peut reposer sur des correspondances avec des signatures connues.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certains outils examinent aussi le comportement d’un programme.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’outil peut placer un fichier suspect en quarantaine.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "antivirusSignals",
+    "ref": "LEC-2C1F564985EF",
+    "lessonPath": "/micro-informatique-et-informatique/reseaux-et-securite/cybersecurite/comment-un-antivirus-repere-t-il-un-programme-malveillant",
+    "title": "Comment un antivirus repère-t-il un programme malveillant ?",
+    "group": "micro-informatique-et-informatique",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une détection peut reposer sur des correspondances avec des signatures connues.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certains outils examinent aussi le comportement d’un programme.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’outil peut placer un fichier suspect en quarantaine.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "rnaCropAssessment",
+    "ref": "LEC-106616CD41B6",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/comment-un-brin-d-arn-pulverise-sur-une-culture-peut-il-neutraliser-un-ravageur",
+    "title": "Comment un brin d'ARN pulvérisé sur une culture peut-il neutraliser un ravageur ?",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’interférence par ARN peut diminuer l’expression d’un gène dans un organisme sensible.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le devenir du produit et les réponses varient selon les espèces et le contexte.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’évaluation considère aussi le devenir du produit dans le milieu.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "rnaCropAssessment",
+    "ref": "LEC-106616CD41B6",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/agriculture-durable/comment-un-brin-d-arn-pulverise-sur-une-culture-peut-il-neutraliser-un-ravageur",
+    "title": "Comment un brin d'ARN pulvérisé sur une culture peut-il neutraliser un ravageur ?",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’interférence par ARN peut diminuer l’expression d’un gène dans un organisme sensible.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le devenir du produit et les réponses varient selon les espèces et le contexte.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’évaluation considère aussi le devenir du produit dans le milieu.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "plantSelectionComparison",
+    "ref": "LEC-1B928CFBA198",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/comment-l-edition-du-genome-change-t-elle-la-facon-de-creer-de-nouvelles-varietes-de-plantes",
+    "title": "Comment l'édition du génome change-t-elle la façon de créer de nouvelles variétés de plantes ?",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une population végétale peut présenter des caractères différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le croisement mélange des héritages, tandis que l’édition touche une partie ciblée du génome.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les essais comparent les plantes dans plusieurs conditions.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "plantSelectionComparison",
+    "ref": "LEC-1B928CFBA198",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/comment-l-edition-du-genome-change-t-elle-la-facon-de-creer-de-nouvelles-varietes-de-plantes",
+    "title": "Comment l'édition du génome change-t-elle la façon de créer de nouvelles variétés de plantes ?",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une population végétale peut présenter des caractères différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le croisement mélange des héritages, tandis que l’édition touche une partie ciblée du génome.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les essais comparent les plantes dans plusieurs conditions.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "seedLifeCycle",
+    "ref": "LEC-F368E618EAD0",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/produire-conserver-semences",
+    "title": "Produire et conserver ses semences",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une graine se forme dans le fruit après la reproduction de la plante.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’humidité et les conditions de stockage influencent la conservation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un test de germination donne un indice sur la viabilité d’un lot.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "seedLifeCycle",
+    "ref": "LEC-F368E618EAD0",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/produire-conserver-semences",
+    "title": "Produire et conserver ses semences",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une graine se forme dans le fruit après la reproduction de la plante.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’humidité et les conditions de stockage influencent la conservation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un test de germination donne un indice sur la viabilité d’un lot.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "plantBreedingTrials",
+    "ref": "LEC-7F1AB23B7337",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/selection-vegetale-methodes-traditionnelles-modernes",
+    "title": "Comment on améliore les plantes cultivées",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le caractère recherché dépend de l’usage et du milieu.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des essais permettent d’observer les plantes dans des conditions comparables.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un caractère peut changer d’expression avec le milieu.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "plantBreedingTrials",
+    "ref": "LEC-7F1AB23B7337",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/selection-vegetale-methodes-traditionnelles-modernes",
+    "title": "Comment on améliore les plantes cultivées",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le caractère recherché dépend de l’usage et du milieu.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des essais permettent d’observer les plantes dans des conditions comparables.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un caractère peut changer d’expression avec le milieu.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "genomicPlantLaw",
+    "ref": "LEC-5DA30CE12941",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/une-plante-modifiee-sans-adn-etranger-est-elle-un-ogm-aux-yeux-de-l-europe",
+    "title": "Une plante modifiée sans ADN étranger est-elle un OGM aux yeux de l'Europe ?",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’absence d’ADN étranger est un élément de description du produit.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le règlement européen sur certaines NTG distingue des catégories soumises à des règles différentes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une décision dépend du produit, du cadre applicable et de la date.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "genomicPlantLaw",
+    "ref": "LEC-5DA30CE12941",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/selection-vegetale/une-plante-modifiee-sans-adn-etranger-est-elle-un-ogm-aux-yeux-de-l-europe",
+    "title": "Une plante modifiée sans ADN étranger est-elle un OGM aux yeux de l'Europe ?",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’absence d’ADN étranger est un élément de description du produit.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le règlement européen sur certaines NTG distingue des catégories soumises à des règles différentes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une décision dépend du produit, du cadre applicable et de la date.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "soilTexture",
+    "ref": "LEC-3AFA8872C778",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/reconnaitre-sol",
+    "title": "Reconnaître un sol",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les particules minérales se classent par taille, du sable à l’argile.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Mélangées à l’eau, les particules peuvent se répartir un temps dans le volume.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les grains les plus gros forment en général le dépôt le plus rapide.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "soilTexture",
+    "ref": "LEC-3AFA8872C778",
+    "lessonPath": "/sciences-du-vivant-appliquees/agronomie/sols-et-fertilite/reconnaitre-sol",
+    "title": "Reconnaître un sol",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les particules minérales se classent par taille, du sable à l’argile.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Mélangées à l’eau, les particules peuvent se répartir un temps dans le volume.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les grains les plus gros forment en général le dépôt le plus rapide.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "syntheticBiologyGovernance",
+    "ref": "LEC-8887D4D4886A",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/biologie-de-synthese-applications-recentes",
+    "title": "La biologie de synthèse",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La biologie de synthèse étudie ou conçoit des fonctions dans des systèmes biologiques.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un modèle et un résultat expérimental peuvent différer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les risques et l’usage prévu entrent dans l’évaluation de certains travaux.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "syntheticBiologyGovernance",
+    "ref": "LEC-8887D4D4886A",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/biologie-de-synthese-applications-recentes",
+    "title": "La biologie de synthèse",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La biologie de synthèse étudie ou conçoit des fonctions dans des systèmes biologiques.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un modèle et un résultat expérimental peuvent différer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les risques et l’usage prévu entrent dans l’évaluation de certains travaux.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "fermentationCarbonPaths",
+    "ref": "LEC-3663E2B310F8",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/fermentation-biotechnologie-ancienne",
+    "title": "La fermentation, une biotechnologie ancienne",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les microbes peuvent utiliser les sucres d’un aliment.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certaines fermentations produisent du gaz carbonique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une fermentation lactique produit notamment de l’acide lactique.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fermentationCarbonPaths",
+    "ref": "LEC-3663E2B310F8",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/biologie-de-synthese/fermentation-biotechnologie-ancienne",
+    "title": "La fermentation, une biotechnologie ancienne",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les microbes peuvent utiliser les sucres d’un aliment.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certaines fermentations produisent du gaz carbonique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une fermentation lactique produit notamment de l’acide lactique.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "geneTherapyFollowup",
+    "ref": "LEC-465F4209F6BB",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/casgevy-premiere-therapie-crispr",
+    "title": "La première thérapie fondée sur CRISPR",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’hémoglobine fœtale et l’hémoglobine adulte diffèrent.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Casgevy vise à augmenter la production d’hémoglobine fœtale.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’évaluation porte sur l’effet recherché et sur les risques du traitement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "geneTherapyFollowup",
+    "ref": "LEC-465F4209F6BB",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/casgevy-premiere-therapie-crispr",
+    "title": "La première thérapie fondée sur CRISPR",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’hémoglobine fœtale et l’hémoglobine adulte diffèrent.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Casgevy vise à augmenter la production d’hémoglobine fœtale.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’évaluation porte sur l’effet recherché et sur les risques du traitement.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "crisprOutcomes",
+    "ref": "LEC-93C783E5C5CB",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/crispr-comment-ca-marche",
+    "title": "CRISPR, des ciseaux pour l'ADN",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un outil d’édition peut viser une zone définie du génome.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le résultat peut différer selon les cellules et la façon dont l’ADN est réparé.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les chercheurs vérifient les changements observés et leur effet.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "crisprOutcomes",
+    "ref": "LEC-93C783E5C5CB",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/crispr-comment-ca-marche",
+    "title": "CRISPR, des ciseaux pour l'ADN",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un outil d’édition peut viser une zone définie du génome.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le résultat peut différer selon les cellules et la façon dont l’ADN est réparé.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les chercheurs vérifient les changements observés et leur effet.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "mammothAncientDna",
+    "ref": "LEC-E072003B59BD",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/la-de-extinction-du-mammouth-promesses-et-limites",
+    "title": "La dé-extinction du mammouth, promesses et limites",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’ADN conservé dans un fossile est généralement fragmentaire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des fragments peuvent être comparés à d’autres données génétiques.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une reconstitution de génome apporte des connaissances sur un animal disparu.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "mammothAncientDna",
+    "ref": "LEC-E072003B59BD",
+    "lessonPath": "/sciences-du-vivant-appliquees/biotechnologies/genie-genetique/la-de-extinction-du-mammouth-promesses-et-limites",
+    "title": "La dé-extinction du mammouth, promesses et limites",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’ADN conservé dans un fossile est généralement fragmentaire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des fragments peuvent être comparés à d’autres données génétiques.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une reconstitution de génome apporte des connaissances sur un animal disparu.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "medicinalPlantEvidence",
+    "ref": "LEC-4F64C5C1BB35",
+    "lessonPath": "/sciences-du-vivant-appliquees/medecine/pharmacologie/plantes-medicinales-prouve",
+    "title": "Les plantes médicinales, ce qui est prouvé",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une plante contient plusieurs substances.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une substance utilisée dans un traitement fait l’objet d’études dans un contexte défini.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La preuve d’un effet concerne un usage précis.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "medicinalPlantEvidence",
+    "ref": "LEC-4F64C5C1BB35",
+    "lessonPath": "/sciences-du-vivant-appliquees/medecine/pharmacologie/plantes-medicinales-prouve",
+    "title": "Les plantes médicinales, ce qui est prouvé",
+    "group": "sciences-du-vivant-appliquees",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une plante contient plusieurs substances.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une substance utilisée dans un traitement fait l’objet d’études dans un contexte défini.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La preuve d’un effet concerne un usage précis.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "wrangelGenomes",
+    "ref": "LEC-B1C4BBA34DA4",
+    "lessonPath": "/sciences-fondamentales/biologie/genetique/que-revele-le-genome-des-derniers-mammouths-sur-les-dangers-d-une-toute-petite-population",
+    "title": "Que révèle le génome des derniers mammouths sur les dangers d'une toute petite population ?",
+    "group": "sciences-fondamentales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Après leur isolement, les mammouths de Wrangel ont formé une petite population.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des génomes anciens permettent de suivre les effets d’une petite population sur plusieurs générations.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les résultats génétiques renseignent sur la population sans identifier à eux seuls la cause de la disparition.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "wrangelGenomes",
+    "ref": "LEC-B1C4BBA34DA4",
+    "lessonPath": "/sciences-fondamentales/biologie/genetique/que-revele-le-genome-des-derniers-mammouths-sur-les-dangers-d-une-toute-petite-population",
+    "title": "Que révèle le génome des derniers mammouths sur les dangers d'une toute petite population ?",
+    "group": "sciences-fondamentales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Après leur isolement, les mammouths de Wrangel ont formé une petite population.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des génomes anciens permettent de suivre les effets d’une petite population sur plusieurs générations.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les résultats génétiques renseignent sur la population sans identifier à eux seuls la cause de la disparition.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "fireConditions",
+    "ref": "LEC-191A1336538D",
+    "lessonPath": "/sciences-fondamentales/chimie/allumer-entretenir-feu",
+    "title": "Allumer et entretenir un feu",
+    "group": "sciences-fondamentales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une combustion se maintient lorsque les conditions nécessaires restent réunies.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le feu cesse de se maintenir si une condition essentielle manque.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des braises peuvent rester chaudes sans flamme visible.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fireConditions",
+    "ref": "LEC-191A1336538D",
+    "lessonPath": "/sciences-fondamentales/chimie/allumer-entretenir-feu",
+    "title": "Allumer et entretenir un feu",
+    "group": "sciences-fondamentales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une combustion se maintient lorsque les conditions nécessaires restent réunies.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le feu cesse de se maintenir si une condition essentielle manque.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des braises peuvent rester chaudes sans flamme visible.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "abelPrizeSelection",
+    "ref": "LEC-EFC34CDD9AC4",
+    "lessonPath": "/sciences-fondamentales/mathematiques/analyse/prix-abel-2025-kashiwara",
+    "title": "Le prix Abel et les mathématiques contemporaines",
+    "group": "sciences-fondamentales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le prix distingue des contributions majeures aux mathématiques.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un comité examine les candidatures et formule une recommandation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le prix reconnaît un apport à la discipline. La validité d’une preuve se discute avec ses arguments.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "abelPrizeSelection",
+    "ref": "LEC-EFC34CDD9AC4",
+    "lessonPath": "/sciences-fondamentales/mathematiques/analyse/prix-abel-2025-kashiwara",
+    "title": "Le prix Abel et les mathématiques contemporaines",
+    "group": "sciences-fondamentales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le prix distingue des contributions majeures aux mathématiques.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un comité examine les candidatures et formule une recommandation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le prix reconnaît un apport à la discipline. La validité d’une preuve se discute avec ses arguments.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "campCurrency",
+    "ref": "LEC-6F969D06B18F",
+    "lessonPath": "/sciences-humaines-et-sociales/economie/macroeconomie/pourquoi-les-humains-inventent-ils-toujours-une-monnaie-meme-dans-un-camp-de-prisonniers",
+    "title": "Pourquoi les humains inventent-ils toujours une monnaie, même dans un camp de prisonniers ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un troc suppose que chacun trouve chez l’autre quelque chose qui lui convient.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans le camp décrit par Radford, les cigarettes ont servi d’intermédiaire dans les échanges.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une unité commune permet d’exprimer et de comparer des prix.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "campCurrency",
+    "ref": "LEC-6F969D06B18F",
+    "lessonPath": "/sciences-humaines-et-sociales/economie/macroeconomie/pourquoi-les-humains-inventent-ils-toujours-une-monnaie-meme-dans-un-camp-de-prisonniers",
+    "title": "Pourquoi les humains inventent-ils toujours une monnaie, même dans un camp de prisonniers ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un troc suppose que chacun trouve chez l’autre quelque chose qui lui convient.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans le camp décrit par Radford, les cigarettes ont servi d’intermédiaire dans les échanges.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une unité commune permet d’exprimer et de comparer des prix.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "portfolioDiversification",
+    "ref": "LEC-32069371EEEF",
+    "lessonPath": "/sciences-humaines-et-sociales/economie/microeconomie/investir-long-terme-diversification",
+    "title": "Investir sur le long terme et diversifier",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Quand tout est dans un seul placement, sa baisse affecte l’ensemble.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des placements différents peuvent réagir différemment au même événement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le temps disponible pour un projet influence les risques que l’on peut prendre.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "portfolioDiversification",
+    "ref": "LEC-32069371EEEF",
+    "lessonPath": "/sciences-humaines-et-sociales/economie/microeconomie/investir-long-terme-diversification",
+    "title": "Investir sur le long terme et diversifier",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Quand tout est dans un seul placement, sa baisse affecte l’ensemble.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des placements différents peuvent réagir différemment au même événement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le temps disponible pour un projet influence les risques que l’on peut prendre.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "collapseArchaeologicalEvidence",
+    "ref": "LEC-3034F9C9C8BD",
+    "lessonPath": "/sciences-humaines-et-sociales/histoire/methode-historique/effondrement-civilisations",
+    "title": "L'effondrement des civilisations",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des dépôts minéraux peuvent garder un indice des changements de pluie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les dates de construction, les inscriptions et l’occupation des sites donnent d’autres repères.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le calendrier de deux changements peut orienter une hypothèse sans prouver une cause unique.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "collapseArchaeologicalEvidence",
+    "ref": "LEC-3034F9C9C8BD",
+    "lessonPath": "/sciences-humaines-et-sociales/histoire/methode-historique/effondrement-civilisations",
+    "title": "L'effondrement des civilisations",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des dépôts minéraux peuvent garder un indice des changements de pluie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les dates de construction, les inscriptions et l’occupation des sites donnent d’autres repères.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le calendrier de deux changements peut orienter une hypothèse sans prouver une cause unique.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "spearThrowerArtifact",
+    "ref": "LEC-0086155885AE",
+    "lessonPath": "/sciences-humaines-et-sociales/histoire/prehistoire/comment-le-propulseur-permettait-il-de-lancer-une-sagaie-plus-vite",
+    "title": "Comment le propulseur permettait-il de lancer une sagaie plus vite ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des propulseurs préhistoriques sont connus par des pièces conservées et parfois décorées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le principe mécanique augmente la longueur du levier associé au mouvement du bras.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "spearThrowerArtifact",
+    "ref": "LEC-0086155885AE",
+    "lessonPath": "/sciences-humaines-et-sociales/histoire/prehistoire/comment-le-propulseur-permettait-il-de-lancer-une-sagaie-plus-vite",
+    "title": "Comment le propulseur permettait-il de lancer une sagaie plus vite ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des propulseurs préhistoriques sont connus par des pièces conservées et parfois décorées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le principe mécanique augmente la longueur du levier associé au mouvement du bras.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "prehistoricFireEvidence",
+    "ref": "LEC-AC55AA16A4AF",
+    "lessonPath": "/sciences-humaines-et-sociales/histoire/prehistoire/comment-les-humains-de-la-prehistoire-allumaient-ils-un-feu",
+    "title": "Comment les humains de la préhistoire allumaient-ils un feu ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’exposition à la chaleur peut modifier la couleur et la structure de certains vestiges.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un relevé documente la position des charbons et des autres traces.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’association des traces peut faire reconnaître un foyer.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "prehistoricFireEvidence",
+    "ref": "LEC-AC55AA16A4AF",
+    "lessonPath": "/sciences-humaines-et-sociales/histoire/prehistoire/comment-les-humains-de-la-prehistoire-allumaient-ils-un-feu",
+    "title": "Comment les humains de la préhistoire allumaient-ils un feu ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’exposition à la chaleur peut modifier la couleur et la structure de certains vestiges.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un relevé documente la position des charbons et des autres traces.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’association des traces peut faire reconnaître un foyer.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "reasoningBiasEvidence",
+    "ref": "LEC-D2C1591B810E",
+    "lessonPath": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/pourquoi-notre-cerveau-se-trompe",
+    "title": "Pourquoi notre cerveau se trompe",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une première idée oriente souvent ce que l’on regarde.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une recherche qui cherche aussi à contredire l’idée peut révéler d’autres éléments.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des éléments nouveaux peuvent conduire à modifier la confiance dans une hypothèse.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "reasoningBiasEvidence",
+    "ref": "LEC-D2C1591B810E",
+    "lessonPath": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/pourquoi-notre-cerveau-se-trompe",
+    "title": "Pourquoi notre cerveau se trompe",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une première idée oriente souvent ce que l’on regarde.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une recherche qui cherche aussi à contredire l’idée peut révéler d’autres éléments.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des éléments nouveaux peuvent conduire à modifier la confiance dans une hypothèse.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "decisionComparison",
+    "ref": "LEC-762A68D0DC76",
+    "lessonPath": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/prendre-de-meilleures-decisions",
+    "title": "Prendre de meilleures décisions",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Rendre plusieurs options explicites permet de les comparer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certaines décisions peuvent être testées à petite échelle ou annulées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un essai limité peut fournir des informations avant une décision plus durable.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "decisionComparison",
+    "ref": "LEC-762A68D0DC76",
+    "lessonPath": "/sciences-humaines-et-sociales/psychologie/biais-cognitifs/prendre-de-meilleures-decisions",
+    "title": "Prendre de meilleures décisions",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Rendre plusieurs options explicites permet de les comparer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certaines décisions peuvent être testées à petite échelle ou annulées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un essai limité peut fournir des informations avant une décision plus durable.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "planningWorkload",
+    "ref": "LEC-6ADFF2D5B72C",
+    "lessonPath": "/sciences-humaines-et-sociales/psychologie/cognition/gerer-son-temps-priorites",
+    "title": "Gérer son temps et ses priorités",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une tâche peut prendre une place très différente dans la journée selon sa durée.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Réserver une plage pour un travail important lui donne une place dans l’agenda.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un créneau libre peut servir de marge en cas de retard ou d’urgence.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "planningWorkload",
+    "ref": "LEC-6ADFF2D5B72C",
+    "lessonPath": "/sciences-humaines-et-sociales/psychologie/cognition/gerer-son-temps-priorites",
+    "title": "Gérer son temps et ses priorités",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une tâche peut prendre une place très différente dans la journée selon sa durée.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Réserver une plage pour un travail important lui donne une place dans l’agenda.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un créneau libre peut servir de marge en cas de retard ou d’urgence.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "networkBridges",
+    "ref": "LEC-C54B3E05F7F4",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/construire-son-reseau-professionnel",
+    "title": "Construire son réseau professionnel",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des contacts proches peuvent partager beaucoup de liens.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un lien entre deux groupes peut donner accès à des informations différentes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un échange précis peut entretenir la relation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "networkBridges",
+    "ref": "LEC-C54B3E05F7F4",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/construire-son-reseau-professionnel",
+    "title": "Construire son réseau professionnel",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des contacts proches peuvent partager beaucoup de liens.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un lien entre deux groupes peut donner accès à des informations différentes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un échange précis peut entretenir la relation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "schoolResources",
+    "ref": "LEC-292530A1745B",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/ecole-et-reproduction-sociale",
+    "title": "L'école et la reproduction sociale",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La même consigne est donnée à tous dans cette scène fictive.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les conditions pour s’exercer hors de l’école peuvent différer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les enquêtes comparent des groupes et des performances.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "schoolResources",
+    "ref": "LEC-292530A1745B",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/ecole-et-reproduction-sociale",
+    "title": "L'école et la reproduction sociale",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La même consigne est donnée à tous dans cette scène fictive.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les conditions pour s’exercer hors de l’école peuvent différer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les enquêtes comparent des groupes et des performances.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "mobilityTable",
+    "ref": "LEC-C1DD407D0D18",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/l-ecole-aide-t-elle-vraiment-a-monter-dans-l-echelle-sociale",
+    "title": "L'école aide-t-elle vraiment à monter dans l'échelle sociale ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une enquête peut classer les personnes selon la catégorie sociale de leurs parents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’enquête compare la position occupée à l’âge adulte à la position de départ.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le diplôme et l’origine sociale peuvent tous deux être associés à la trajectoire.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "mobilityTable",
+    "ref": "LEC-C1DD407D0D18",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/l-ecole-aide-t-elle-vraiment-a-monter-dans-l-echelle-sociale",
+    "title": "L'école aide-t-elle vraiment à monter dans l'échelle sociale ?",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une enquête peut classer les personnes selon la catégorie sociale de leurs parents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’enquête compare la position occupée à l’âge adulte à la position de départ.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le diplôme et l’origine sociale peuvent tous deux être associés à la trajectoire.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "interviewConcreteExample",
+    "ref": "LEC-A4342D1DDA04",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/reussir-entretien-embauche",
+    "title": "Réussir un entretien d'embauche",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Partir d’une expérience réelle donne un contexte à sa réponse.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Décrire ce que l’on a fait personnellement aide à préciser son rôle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un effet observé rend l’exemple plus concret.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "interviewConcreteExample",
+    "ref": "LEC-A4342D1DDA04",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/education-et-mobilite/reussir-entretien-embauche",
+    "title": "Réussir un entretien d'embauche",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Partir d’une expérience réelle donne un contexte à sa réponse.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Décrire ce que l’on a fait personnellement aide à préciser son rôle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un effet observé rend l’exemple plus concret.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "negotiationInterests",
+    "ref": "LEC-833F983E31A3",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/negocier-efficacement",
+    "title": "Négocier efficacement",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Deux personnes peuvent demander des choses qui semblent incompatibles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les raisons derrière une demande peuvent faire apparaître des marges de discussion.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des options se comparent à des critères partagés et à ce que chacun peut accepter.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "negotiationInterests",
+    "ref": "LEC-833F983E31A3",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/negocier-efficacement",
+    "title": "Négocier efficacement",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Deux personnes peuvent demander des choses qui semblent incompatibles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les raisons derrière une demande peuvent faire apparaître des marges de discussion.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des options se comparent à des critères partagés et à ce que chacun peut accepter.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "speakingRehearsal",
+    "ref": "LEC-431D2C39B1ED",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/prise-de-parole-en-public",
+    "title": "Parler en public sans paniquer",
+    "group": "sciences-humaines-et-sociales",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Répéter une ouverture devant une petite audience aide à prévoir les premiers instants.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "On peut répéter ensuite devant un groupe plus grand ou dans le lieu prévu.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une carte courte peut servir de fil pendant la présentation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "speakingRehearsal",
+    "ref": "LEC-431D2C39B1ED",
+    "lessonPath": "/sciences-humaines-et-sociales/sociologie/groupes-et-normes/prise-de-parole-en-public",
+    "title": "Parler en public sans paniquer",
+    "group": "sciences-humaines-et-sociales",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Répéter une ouverture devant une petite audience aide à prévoir les premiers instants.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "On peut répéter ensuite devant un groupe plus grand ou dans le lieu prévu.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une carte courte peut servir de fil pendant la présentation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "fractureSupport",
+    "ref": "LEC-723794731203",
+    "lessonPath": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/immobiliser-fracture",
+    "title": "Immobiliser une fracture",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une fracture peut rendre douloureux le déplacement du membre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un soutien limite les mouvements en attendant les secours.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une suspicion de fracture est à faire évaluer.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fractureSupport",
+    "ref": "LEC-723794731203",
+    "lessonPath": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/immobiliser-fracture",
+    "title": "Immobiliser une fracture",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une fracture peut rendre douloureux le déplacement du membre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un soutien limite les mouvements en attendant les secours.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une suspicion de fracture est à faire évaluer.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "concussionRecognition",
+    "ref": "LEC-64E93D90396D",
+    "lessonPath": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/pourquoi-un-choc-a-la-tete-oblige-t-il-un-sportif-a-sortir-du-terrain",
+    "title": "Pourquoi un choc à la tête oblige-t-il un sportif à sortir du terrain ?",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un choc de la tête ou du corps peut transmettre une accélération au cerveau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une commotion peut survenir sans perte de connaissance.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une suspicion de commotion impose de sortir de l’activité et d’être évalué.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "concussionRecognition",
+    "ref": "LEC-64E93D90396D",
+    "lessonPath": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/pourquoi-un-choc-a-la-tete-oblige-t-il-un-sportif-a-sortir-du-terrain",
+    "title": "Pourquoi un choc à la tête oblige-t-il un sportif à sortir du terrain ?",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un choc de la tête ou du corps peut transmettre une accélération au cerveau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une commotion peut survenir sans perte de connaissance.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une suspicion de commotion impose de sortir de l’activité et d’être évalué.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "ankleLigaments",
+    "ref": "LEC-1FDA0ED04B08",
+    "lessonPath": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/soigner-entorse",
+    "title": "Soigner une entorse",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les ligaments contribuent à stabiliser les os de la cheville.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une torsion peut distendre ou déchirer un ligament.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le bilan permet d’écarter une fracture et d’adapter la reprise.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "ankleLigaments",
+    "ref": "LEC-1FDA0ED04B08",
+    "lessonPath": "/sport-et-sciences-du-mouvement/physiologie-de-l-effort/blessures-et-prevention/soigner-entorse",
+    "title": "Soigner une entorse",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les ligaments contribuent à stabiliser les os de la cheville.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une torsion peut distendre ou déchirer un ligament.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le bilan permet d’écarter une fracture et d’adapter la reprise.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "epoBloodEvidence",
+    "ref": "LEC-0C6B6992F7CE",
+    "lessonPath": "/sport-et-sciences-du-mouvement/sport-et-societe/dopage/comment-l-epo-fait-elle-gagner-des-courses-et-comment-la-detecte-t-on",
+    "title": "Comment l'EPO fait-elle gagner des courses, et comment la détecte-t-on ?",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’érythropoïétine stimule la production de globules rouges.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les globules rouges transportent l’oxygène grâce à l’hémoglobine.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le contrôle peut s’appuyer sur une analyse et sur des variations biologiques au cours du temps.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "epoBloodEvidence",
+    "ref": "LEC-0C6B6992F7CE",
+    "lessonPath": "/sport-et-sciences-du-mouvement/sport-et-societe/dopage/comment-l-epo-fait-elle-gagner-des-courses-et-comment-la-detecte-t-on",
+    "title": "Comment l'EPO fait-elle gagner des courses, et comment la détecte-t-on ?",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’érythropoïétine stimule la production de globules rouges.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les globules rouges transportent l’oxygène grâce à l’hémoglobine.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le contrôle peut s’appuyer sur une analyse et sur des variations biologiques au cours du temps.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "dopingControlTrail",
+    "ref": "LEC-9278398699B1",
+    "lessonPath": "/sport-et-sciences-du-mouvement/sport-et-societe/dopage/rapport-adrv-2023-dopage-ama",
+    "title": "Le dopage et les contrôles",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un contrôle recueille un échantillon selon une procédure documentée.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le laboratoire applique des méthodes validées à l’échantillon.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La gestion du résultat prend en compte les règles, les vérifications et la procédure.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "dopingControlTrail",
+    "ref": "LEC-9278398699B1",
+    "lessonPath": "/sport-et-sciences-du-mouvement/sport-et-societe/dopage/rapport-adrv-2023-dopage-ama",
+    "title": "Le dopage et les contrôles",
+    "group": "sport-et-sciences-du-mouvement",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un contrôle recueille un échantillon selon une procédure documentée.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le laboratoire applique des méthodes validées à l’échantillon.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La gestion du résultat prend en compte les règles, les vérifications et la procédure.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "radarecho",
+    "ref": "LEC-8161C0B44734",
+    "lessonPath": "/technologies-et-ingenierie/robotique/perception/comment-un-radar-repere-t-il-un-avion-ou-un-orage-sans-les-voir",
+    "title": "Comment un radar repère-t-il un avion ou un orage sans les voir ?",
+    "group": "technologies-et-ingenierie",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le radar émet une impulsion radio vers une cible ; le trajet demande un temps non nul.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une partie de l’énergie est renvoyée vers l’antenne, qui détecte l’écho.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La distance correspond à la vitesse de propagation multipliée par le temps aller-retour, puis divisée par deux.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "radarecho",
+    "ref": "LEC-8161C0B44734",
+    "lessonPath": "/technologies-et-ingenierie/robotique/perception/comment-un-radar-repere-t-il-un-avion-ou-un-orage-sans-les-voir",
+    "title": "Comment un radar repère-t-il un avion ou un orage sans les voir ?",
+    "group": "technologies-et-ingenierie",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le radar émet une impulsion radio vers une cible ; le trajet demande un temps non nul.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une partie de l’énergie est renvoyée vers l’antenne, qui détecte l’écho.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La distance correspond à la vitesse de propagation multipliée par le temps aller-retour, puis divisée par deux.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailJobsiteRobot",
+    "ref": "LEC-86D6AE8C48C7",
+    "lessonPath": "/technologies-et-ingenierie/robotique/robots-mobiles/que-peuvent-faire-les-robots-sur-un-chantier-et-pourquoi-n-y-remplacent-ils-pas-les-ouvriers",
+    "title": "Que peuvent faire les robots sur un chantier, et pourquoi n'y remplacent-ils pas les ouvriers ?",
+    "group": "technologies-et-ingenierie",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le préhenseur déplace un élément d’un emplacement à un autre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un mouvement répétable convient à une partie du travail de pose.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La pose doit être appréciée dans les conditions du chantier.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailJobsiteRobot",
+    "ref": "LEC-86D6AE8C48C7",
+    "lessonPath": "/technologies-et-ingenierie/robotique/robots-mobiles/que-peuvent-faire-les-robots-sur-un-chantier-et-pourquoi-n-y-remplacent-ils-pas-les-ouvriers",
+    "title": "Que peuvent faire les robots sur un chantier, et pourquoi n'y remplacent-ils pas les ouvriers ?",
+    "group": "technologies-et-ingenierie",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le préhenseur déplace un élément d’un emplacement à un autre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un mouvement répétable convient à une partie du travail de pose.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La pose doit être appréciée dans les conditions du chantier.",
+        "minTextPx": 30.76
+      }
+    ]
+  }
+]
