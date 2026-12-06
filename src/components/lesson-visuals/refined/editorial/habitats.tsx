@@ -425,20 +425,19 @@ export const habitats = {
       ...[48, 103, 251].map((x, i) => [
         tile(id, x, 70 + (i % 2) * 15, 58, 73 - (i % 2) * 14, "steel", 10),
         ...[0, 1, 2].map((n) =>
-          stroke(`M${x + 8} ${86 + (i % 2) * 15 + n * 15}h35`, "#d4cda9", 1.38, "5 4"),
+          stroke(`M${x + 8} ${86 + (i % 2) * 15 + n * 15}h35`, "#e2eff1", 2.95, "4 3"),
         ),
       ]),
-      s > 0 && tree(id, 195, 145, 0.84, "city"),
+      <path key="sidewalk" d="M56 155h245" stroke="#c7d7dc" strokeWidth="1.25" />,
+      s === 1 && fillPath("M133 147h75l45 14H105Z", "#809b98", "#607d79", 0.84),
+      s > 0 && tree(id, 195, 145, 0.92, "city"),
       s === 0
         ? [
             ...[152, 177, 203, 229].flatMap((x) => stream(x - 20, 61, x, 134, heat)),
-            label(182, 174, "Sol exposé", heat),
+            link(182, 195, "Sol exposé", "M181 182v-24", heat),
           ]
         : s === 1
-          ? [
-              fillPath("M134 154h67l48 16H100Z", "#6e8270", "#536e5e", 0.84),
-              label(179, 175, "Ombre", forest),
-            ]
+          ? [link(191, 195, "Ombre", "M191 182l-18-28", forest)]
           : [
               ...[166, 193, 217].map((x) => stroke(`M${x} 90q14-9 5-29`, cold, 1.6, "4 3")),
               link(260, 62, "Vapeur", "M248 65l-28 3", cold),

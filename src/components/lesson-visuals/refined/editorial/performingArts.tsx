@@ -182,19 +182,45 @@ export const performingArts = {
       "Les trous fermés allongent la colonne",
       "Un trou ouvert raccourcit la colonne",
     ],
-    draw: (s, id) => [
-      surface(id, "M51 113l18-16h224l18 11v29H51Z", "copper", 1.31),
-      surface(id, "M58 117h248v12H58Z", "iron", 0.8),
-      ...[113, 143, 173, 203, 233, 263].map((p, i) =>
-        oval(p, 111, 5.3, 3.4, paint(id, s === 2 && i === 3 ? "glass" : "soot"), dark),
-      ),
-      stroke(s === 2 ? "M63 122h140" : "M62 122h242", cyanFor(s), 2.1, s === 0 ? "4 3" : undefined),
-      s === 0
-        ? [stream(40, 79, 71, 99, cold), link(142, 71, "Biseau", "M127 76l-49 21", cold)]
-        : s === 2
-          ? [stream(202, 109, 202, 79, cold), label(241, 74, "Trou ouvert", cold)]
-          : label(185, 163, "Tube", heat),
-    ],
+    draw: (step, id) => {
+      const holes = [119, 147, 175, 203, 231, 259];
+      const waveLength = step === 2 ? 110 : 207;
+      return [
+        surface(
+          id,
+          "M47 111l17-15 28 1 11 8 175 2 17-5 14 7v25l-14 8-17-4-201-6-13-7-17-2Z",
+          "copper",
+          1.15,
+        ),
+        fillPath(
+          "M52 112l20-4 18 2 9-2 186 5 17-1v16l-20 1-189-5-23-8H52Z",
+          "#dce9e7",
+          "#627f87",
+          0.9,
+        ),
+        stroke("M73 105l14 1 8 5 12-4m-30 20 24 6 177 5m15-32v31", "#fff1d4", 1.25),
+        fillPath("M91 110l12-5-5 10Z", "#a46d44", "#654738", 0.8),
+        ...holes.map((p, index) => [
+          stroke(`M${p} 108v10`, index === 3 && step === 2 ? "#227995" : "#7f644d", 2.8),
+          oval(p, 108, 4.5, 2.75, paint(id, index === 3 && step === 2 ? "glass" : "soot"), dark),
+        ]),
+        ...(step === 0
+          ? [
+              stream(61, 110, 93, 112, cold),
+              stroke("M99 117q8-11 13 0t13 1", cold, 1.5, "3 2"),
+              link(100, 72, "Biseau", "M102 78l-3 23", cold),
+            ]
+          : [
+              stroke(
+                `M93 119q${waveLength / 6} -10 ${waveLength / 3} 0t${waveLength / 3} 0 ${waveLength / 3} 0`,
+                "#227995",
+                2,
+              ),
+              label(184, 164, "Vibration de l’air", cold),
+              step === 2 && link(238, 76, "Trou ouvert", "M229 82l-24 22", cold),
+            ]),
+      ];
+    },
   },
   pitchfork: {
     foot: [
@@ -555,6 +581,3 @@ export const performingArts = {
     ],
   },
 } satisfies Record<string, Study>;
-function cyanFor(step: number) {
-  return step === 0 ? "#a4c7b1" : "#77a8a2";
-}

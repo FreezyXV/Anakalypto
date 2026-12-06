@@ -58,6 +58,7 @@ import { economyHistory } from "./economyHistory";
 import { learningAndSociety } from "./learningAndSociety";
 import { civilLife } from "./civilLife";
 import { courtAndPublicLife } from "./courtAndPublicLife";
+import { nextModernStudyIds } from "./modernStudyIds";
 
 const studies: Readonly<Record<string, Study>> = {
   ...autoElectric,
@@ -120,7 +121,10 @@ const modernStudies: Readonly<Record<string, Study>> = {
 export const editorialStudies: Readonly<Record<string, Study>> = {
   ...studies,
   ...Object.fromEntries(
-    Object.entries(modernStudies)
+    [
+      ...Object.entries(modernStudies),
+      ...nextModernStudyIds.map((id) => [id, studies[id]!] as const),
+    ]
       .filter(([, study]) => !study.whiteBackground)
       .map(([id, study]) => [id, { ...study, modern: true }]),
   ),

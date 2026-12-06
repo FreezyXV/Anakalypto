@@ -375,17 +375,20 @@ export const geography = {
       "Des filaments à haute altitude",
       "Le sommet peut former une enclume",
     ],
-    draw: (s, id) => [
-      block(30, 53, 298, 114, paint(id, "glass"), "#71877c", 8),
+    draw: (step, id) => [
+      stroke("M49 159h266", "#c5d5db", 1.2),
       cloud(
         id,
-        181,
-        s === 2 ? 142 : 120,
-        s === 1 ? 1.13 : s === 2 ? 0.94 : 0.92,
-        (["cumulus", "cirrus", "tower"] as const)[s]!,
+        step === 2 ? 164 : 178,
+        step === 0 ? 123 : step === 1 ? 103 : 140,
+        step === 2 ? 1.08 : 1.32,
+        (["cumulus", "cirrus", "tower"] as const)[step]!,
       ),
-      stroke("M38 157q48-10 95-5t109-2l76 6", "#adb997", 1.25),
-      label(270, 74, ["Cumulus", "Cirrus", "Enclume"][s]!, dark),
+      step === 0
+        ? link(253, 183, "Base plate", "M246 171l-27-24", cold)
+        : step === 1
+          ? link(243, 139, "Filaments", "M223 122l-18-17", cold)
+          : link(276, 54, "Enclume", "M245 60l-38 12", cold),
     ],
   },
   monsoonwind: {

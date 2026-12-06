@@ -1,0 +1,5042 @@
+[
+  {
+    "key": "fluteair",
+    "ref": "LEC-2912B100D0AF",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/musique/comment-une-flute-transforme-t-elle-un-souffle-en-musique",
+    "title": "Comment une flûte transforme-t-elle un souffle en musique ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un jet d’air oscille autour du biseau et excite l’air du tube.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Tous les trous de ce modèle sont fermés : la longueur acoustique est grande.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Ouvrir un trou peut raccourcir la colonne acoustique et rendre la note plus aiguë.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fluteair",
+    "ref": "LEC-2912B100D0AF",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/musique/comment-une-flute-transforme-t-elle-un-souffle-en-musique",
+    "title": "Comment une flûte transforme-t-elle un souffle en musique ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un jet d’air oscille autour du biseau et excite l’air du tube.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Tous les trous de ce modèle sont fermés : la longueur acoustique est grande.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Ouvrir un trou peut raccourcir la colonne acoustique et rendre la note plus aiguë.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "pitchfork",
+    "ref": "LEC-EE0399309268",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/musique/diapason-a440-norme-internationale",
+    "title": "Pourquoi le la fait 440 hertz",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les branches du diapason vibrent après un choc.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La fréquence du la de référence est de 440 hertz.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’orchestre ajuste ses instruments à une hauteur commune.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "pitchfork",
+    "ref": "LEC-EE0399309268",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/musique/diapason-a440-norme-internationale",
+    "title": "Pourquoi le la fait 440 hertz",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les branches du diapason vibrent après un choc.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La fréquence du la de référence est de 440 hertz.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’orchestre ajuste ses instruments à une hauteur commune.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "operaStage",
+    "ref": "LEC-67B0D253E10F",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/opera-et-arts-lyriques/naissance-de-lopera-en-italie",
+    "title": "L'invention de l'opéra",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Plusieurs lignes chantées peuvent se superposer.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Dans le récitatif, une voix suit les accents du texte.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Le chant devient partie intégrante d’une action jouée.",
+        "minTextPx": 13.3
+      }
+    ]
+  },
+  {
+    "key": "operaStage",
+    "ref": "LEC-67B0D253E10F",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/opera-et-arts-lyriques/naissance-de-lopera-en-italie",
+    "title": "L'invention de l'opéra",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Plusieurs lignes chantées peuvent se superposer.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Dans le récitatif, une voix suit les accents du texte.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Le chant devient partie intégrante d’une action jouée.",
+        "minTextPx": 32.46
+      }
+    ]
+  },
+  {
+    "key": "shadowstage",
+    "ref": "LEC-C138E40A8951",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/d-ou-viennent-les-marionnettes-et-le-theatre-d-ombres",
+    "title": "D'où viennent les marionnettes et le théâtre d'ombres ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une silhouette opaque est placée entre une lampe et un écran.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Rapprocher la silhouette de la lampe agrandit ici son ombre sur l’écran.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une articulation permet de modifier l’ombre en bougeant le bras.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "shadowstage",
+    "ref": "LEC-C138E40A8951",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/d-ou-viennent-les-marionnettes-et-le-theatre-d-ombres",
+    "title": "D'où viennent les marionnettes et le théâtre d'ombres ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une silhouette opaque est placée entre une lampe et un écran.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Rapprocher la silhouette de la lampe agrandit ici son ombre sur l’écran.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une articulation permet de modifier l’ombre en bougeant le bras.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "balletPose",
+    "ref": "LEC-F6478DCE1E67",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/naissance-du-ballet-classique",
+    "title": "La naissance du ballet",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le ballet de cour met en scène des danseurs devant des spectateurs.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Dans la première position, les talons sont rapprochés et les pointes s’ouvrent.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La technique fournit un vocabulaire pour dessiner le mouvement sur scène.",
+        "minTextPx": 13.3
+      }
+    ]
+  },
+  {
+    "key": "balletPose",
+    "ref": "LEC-F6478DCE1E67",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/naissance-du-ballet-classique",
+    "title": "La naissance du ballet",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le ballet de cour met en scène des danseurs devant des spectateurs.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Dans la première position, les talons sont rapprochés et les pointes s’ouvrent.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La technique fournit un vocabulaire pour dessiner le mouvement sur scène.",
+        "minTextPx": 32.46
+      }
+    ]
+  },
+  {
+    "key": "stageChorus",
+    "ref": "LEC-BD4259C7CA75",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/origines-theatre-grec-antique",
+    "title": "Aux origines du théâtre",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le chœur occupe un espace visible entre les spectateurs et le jeu scénique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un acteur peut engager un échange avec le chœur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Plusieurs acteurs peuvent se répondre en présence du chœur.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "stageChorus",
+    "ref": "LEC-BD4259C7CA75",
+    "lessonPath": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/origines-theatre-grec-antique",
+    "title": "Aux origines du théâtre",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le chœur occupe un espace visible entre les spectateurs et le jeu scénique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un acteur peut engager un échange avec le chœur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Plusieurs acteurs peuvent se répondre en présence du chœur.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "leadtype",
+    "ref": "LEC-0A9070E203DF",
+    "lessonPath": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-la-typographie-est-elle-passee-du-plomb-a-l-ecran",
+    "title": "Comment la typographie est-elle passée du plomb à l'écran ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La face encrée d’un caractère mobile porte une lettre en miroir.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des caractères alignés forment une ligne réutilisable.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une police numérique décrit notamment des contours mis à l’échelle.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "leadtype",
+    "ref": "LEC-0A9070E203DF",
+    "lessonPath": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-la-typographie-est-elle-passee-du-plomb-a-l-ecran",
+    "title": "Comment la typographie est-elle passée du plomb à l'écran ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La face encrée d’un caractère mobile porte une lettre en miroir.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des caractères alignés forment une ligne réutilisable.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une police numérique décrit notamment des contours mis à l’échelle.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "engraving",
+    "ref": "LEC-E8B58BA328EB",
+    "lessonPath": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-une-gravure-permet-elle-d-imprimer-la-meme-image-des-dizaines-de-fois",
+    "title": "Comment une gravure permet-elle d'imprimer la même image des dizaines de fois ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 8,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La partie que l’on veut imprimer reste en relief.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le rouleau dépose l’encre sur les zones hautes de la matrice.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Le papier prend l’encre au contact des zones en relief.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "engraving",
+    "ref": "LEC-E8B58BA328EB",
+    "lessonPath": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-une-gravure-permet-elle-d-imprimer-la-meme-image-des-dizaines-de-fois",
+    "title": "Comment une gravure permet-elle d'imprimer la même image des dizaines de fois ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 8,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La partie que l’on veut imprimer reste en relief.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le rouleau dépose l’encre sur les zones hautes de la matrice.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Le papier prend l’encre au contact des zones en relief.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "letterForms",
+    "ref": "LEC-2CBDAA42FE74",
+    "lessonPath": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/histoire-de-la-typographie",
+    "title": "L'histoire des lettres que vous lisez",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 9,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une plume plate produit des largeurs différentes selon l’orientation du geste.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La gravure permet des traits fins et un contraste marqué avec les pleins.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une petite grille oblige à traduire certaines obliques en marches.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "letterForms",
+    "ref": "LEC-2CBDAA42FE74",
+    "lessonPath": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/histoire-de-la-typographie",
+    "title": "L'histoire des lettres que vous lisez",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 9,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une plume plate produit des largeurs différentes selon l’orientation du geste.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La gravure permet des traits fins et un contraste marqué avec les pleins.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une petite grille oblige à traduire certaines obliques en marches.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "claykiln",
+    "ref": "LEC-113051597F4D",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-l-argile-devient-elle-dure-comme-de-la-pierre-dans-un-four",
+    "title": "Comment l'argile devient-elle dure comme de la pierre dans un four ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "De l’eau entre les particules permet de modeler l’argile.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le séchage retire de l’eau libre, mais l’objet non cuit reste sensible à l’eau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La cuisson transforme la matière et peut créer des liaisons entre grains.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "claykiln",
+    "ref": "LEC-113051597F4D",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-l-argile-devient-elle-dure-comme-de-la-pierre-dans-un-four",
+    "title": "Comment l'argile devient-elle dure comme de la pierre dans un four ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "De l’eau entre les particules permet de modeler l’argile.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le séchage retire de l’eau libre, mais l’objet non cuit reste sensible à l’eau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La cuisson transforme la matière et peut créer des liaisons entre grains.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "pigmentbinder",
+    "ref": "LEC-35F7ABD77EBF",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pigments-fabrication-couleurs",
+    "title": "Les pigments et la fabrication des couleurs",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 10,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des grains de pigment apportent la couleur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le liant disperse les grains et peut les fixer au support.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Après la formation du film, le pigment reste retenu dans la couche.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "pigmentbinder",
+    "ref": "LEC-35F7ABD77EBF",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pigments-fabrication-couleurs",
+    "title": "Les pigments et la fabrication des couleurs",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 10,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des grains de pigment apportent la couleur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le liant disperse les grains et peut les fixer au support.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Après la formation du film, le pigment reste retenu dans la couche.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "pigmentLayers",
+    "ref": "LEC-000BCD8AE603",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pourquoi-certains-pigments-des-maitres-anciens-etaient-ils-dangereux",
+    "title": "Pourquoi certains pigments des maîtres anciens étaient-ils dangereux ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le pigment donne sa couleur à une couche de peinture.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une couche dégradée peut libérer des particules.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le danger de la substance et l’exposition à celle-ci sont deux questions distinctes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "pigmentLayers",
+    "ref": "LEC-000BCD8AE603",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pourquoi-certains-pigments-des-maitres-anciens-etaient-ils-dangereux",
+    "title": "Pourquoi certains pigments des maîtres anciens étaient-ils dangereux ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le pigment donne sa couleur à une couche de peinture.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une couche dégradée peut libérer des particules.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le danger de la substance et l’exposition à celle-ci sont deux questions distinctes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "paintingAuction",
+    "ref": "LEC-DD6C127313B7",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/salvator-mundi-record-denchere",
+    "title": "Le tableau à 450 millions de dollars",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 11,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le même objet peut changer de propriétaires et d’interprétation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une attribution change les attentes autour d’une œuvre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une vente enchérit jusqu’au prix retenu par le mécanisme de vente.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "paintingAuction",
+    "ref": "LEC-DD6C127313B7",
+    "lessonPath": "/arts-et-culture/arts-visuels/peinture-et-sculpture/salvator-mundi-record-denchere",
+    "title": "Le tableau à 450 millions de dollars",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 11,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le même objet peut changer de propriétaires et d’interprétation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une attribution change les attentes autour d’une œuvre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une vente enchérit jusqu’au prix retenu par le mécanisme de vente.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "syncsound",
+    "ref": "LEC-85C0925E7820",
+    "lessonPath": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-le-cinema-a-t-il-appris-a-parler",
+    "title": "Comment le cinéma a-t-il appris à parler ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 12,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un film et un disque peuvent démarrer ensemble.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un décalage se voit lorsqu’on compare le même événement sur les deux pistes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une piste sonore optique inscrite sur le film avance avec les images.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "syncsound",
+    "ref": "LEC-85C0925E7820",
+    "lessonPath": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-le-cinema-a-t-il-appris-a-parler",
+    "title": "Comment le cinéma a-t-il appris à parler ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-1.jpg",
+    "previousCase": 12,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un film et un disque peuvent démarrer ensemble.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un décalage se voit lorsqu’on compare le même événement sur les deux pistes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une piste sonore optique inscrite sur le film avance avec les images.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "earlyCinema",
+    "ref": "LEC-97D96F55D39D",
+    "lessonPath": "/arts-et-culture/arts-visuels/photographie-et-cinema/premiere-projection-cinematographe-lumiere",
+    "title": "La première séance de cinéma",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’appareil enregistre une succession d’images sur une pellicule.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le mécanisme déplace le film d’un cadre au suivant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une lumière traverse la pellicule et l’objectif forme une image agrandie.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "earlyCinema",
+    "ref": "LEC-97D96F55D39D",
+    "lessonPath": "/arts-et-culture/arts-visuels/photographie-et-cinema/premiere-projection-cinematographe-lumiere",
+    "title": "La première séance de cinéma",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’appareil enregistre une succession d’images sur une pellicule.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le mécanisme déplace le film d’un cadre au suivant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une lumière traverse la pellicule et l’objectif forme une image agrandie.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "novelReaders",
+    "ref": "LEC-89AB300B1BFA",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/genres-litteraires/naissance-du-roman-moderne",
+    "title": "Comment le roman est devenu un genre",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un roman dispose d’espace pour suivre des aventures et des personnages dans le temps.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Le récit peut montrer la même situation à travers différents personnages.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Lettres, récits enchâssés et registres différents peuvent cohabiter dans un seul roman.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "novelReaders",
+    "ref": "LEC-89AB300B1BFA",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/genres-litteraires/naissance-du-roman-moderne",
+    "title": "Comment le roman est devenu un genre",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un roman dispose d’espace pour suivre des aventures et des personnages dans le temps.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Le récit peut montrer la même situation à travers différents personnages.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Lettres, récits enchâssés et registres différents peuvent cohabiter dans un seul roman.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "papyrussheet",
+    "ref": "LEC-BF0D9C1CC3DD",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-les-egyptiens-fabriquaient-ils-des-feuilles-avec-une-plante",
+    "title": "Comment les Égyptiens fabriquaient-ils des feuilles avec une plante ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des lamelles sont prélevées dans la moelle de la tige de papyrus.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une seconde couche de lamelles est placée perpendiculairement à la première.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les couches pressées puis séchées forment un support d’écriture.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "papyrussheet",
+    "ref": "LEC-BF0D9C1CC3DD",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-les-egyptiens-fabriquaient-ils-des-feuilles-avec-une-plante",
+    "title": "Comment les Égyptiens fabriquaient-ils des feuilles avec une plante ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des lamelles sont prélevées dans la moelle de la tige de papyrus.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une seconde couche de lamelles est placée perpendiculairement à la première.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les couches pressées puis séchées forment un support d’écriture.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "inkTools",
+    "ref": "LEC-C6384D81D6B1",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/encre-outils-ecriture",
+    "title": "L'encre et les outils d'écriture",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des particules fines de carbone donnent sa couleur à l’encre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une encre ferro-gallique peut prendre une teinte brune en vieillissant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le contour du trait dépend de l’outil autant que de l’encre.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "inkTools",
+    "ref": "LEC-C6384D81D6B1",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/encre-outils-ecriture",
+    "title": "L'encre et les outils d'écriture",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des particules fines de carbone donnent sa couleur à l’encre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une encre ferro-gallique peut prendre une teinte brune en vieillissant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le contour du trait dépend de l’outil autant que de l’encre.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "paperfibres",
+    "ref": "LEC-C94A4ED4EA09",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/fabriquer-papier",
+    "title": "Fabriquer du papier",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les fibres préparées sont dispersées dans l’eau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un tamis retient les fibres tandis que l’eau passe au travers.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le retrait d’eau rapproche les fibres et consolide une feuille.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "paperfibres",
+    "ref": "LEC-C94A4ED4EA09",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/fabriquer-papier",
+    "title": "Fabriquer du papier",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les fibres préparées sont dispersées dans l’eau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un tamis retient les fibres tandis que l’eau passe au travers.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le retrait d’eau rapproche les fibres et consolide une feuille.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "printing",
+    "ref": "LEC-41D6FCE26309",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/invention-de-limprimerie-a-caracteres-mobiles",
+    "title": "L'imprimerie de Gutenberg",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des caractères séparés forment une ligne prête à imprimer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La vis abaisse une platine qui presse le papier sur les caractères encrés.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "La feuille est retirée ; la composition peut être réencrée pour une autre impression.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "printing",
+    "ref": "LEC-41D6FCE26309",
+    "lessonPath": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/invention-de-limprimerie-a-caracteres-mobiles",
+    "title": "L'imprimerie de Gutenberg",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des caractères séparés forment une ligne prête à imprimer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La vis abaisse une platine qui presse le papier sur les caractères encrés.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "La feuille est retirée ; la composition peut être réencrée pour une autre impression.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "vernacularHouse",
+    "ref": "LEC-87A24594C2C7",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/architecture-vernaculaire",
+    "title": "L'architecture vernaculaire",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un mur massif en terre peut amortir les variations de température.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un toit incliné aide à évacuer l’eau de pluie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un espace sous la maison peut éloigner le plancher d’un sol humide.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "vernacularHouse",
+    "ref": "LEC-87A24594C2C7",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/architecture-vernaculaire",
+    "title": "L'architecture vernaculaire",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un mur massif en terre peut amortir les variations de température.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un toit incliné aide à évacuer l’eau de pluie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un espace sous la maison peut éloigner le plancher d’un sol humide.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "gothicvault",
+    "ref": "LEC-58AF670F6257",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/art-gothique-et-croisee-dogives",
+    "title": "Comment le gothique a fait entrer la lumière",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 8,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La voûte transmet des charges vers ses appuis.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Un arc-boutant conduit une partie des poussées vers un contrefort extérieur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Cette organisation permet d’ouvrir davantage certaines parties du mur.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "gothicvault",
+    "ref": "LEC-58AF670F6257",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/art-gothique-et-croisee-dogives",
+    "title": "Comment le gothique a fait entrer la lumière",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 8,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La voûte transmet des charges vers ses appuis.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Un arc-boutant conduit une partie des poussées vers un contrefort extérieur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Cette organisation permet d’ouvrir davantage certaines parties du mur.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "towerWind",
+    "ref": "LEC-3DBC941D2DC2",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/burj-khalifa-exemple-architectural",
+    "title": "Le Burj Khalifa et la résistance au vent",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 9,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le vent peut se séparer autour d’une tour et former des tourbillons.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Trois ailes épaulent le noyau central de la tour.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les ailes se retirent progressivement et la largeur varie avec la hauteur.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "towerWind",
+    "ref": "LEC-3DBC941D2DC2",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/burj-khalifa-exemple-architectural",
+    "title": "Le Burj Khalifa et la résistance au vent",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 9,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le vent peut se séparer autour d’une tour et former des tourbillons.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Trois ailes épaulent le noyau central de la tour.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les ailes se retirent progressivement et la largeur varie avec la hauteur.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "capitals",
+    "ref": "LEC-49870EA70E08",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/ordres-architecturaux-grecs",
+    "title": "Les trois ordres de l'architecture grecque",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 10,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le chapiteau dorique présente un coussin et une dalle carrée.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les volutes enroulées distinguent le chapiteau ionique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le chapiteau corinthien se reconnaît à ses feuilles d’acanthe stylisées.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "capitals",
+    "ref": "LEC-49870EA70E08",
+    "lessonPath": "/arts-et-culture/patrimoine/architecture/ordres-architecturaux-grecs",
+    "title": "Les trois ordres de l'architecture grecque",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 10,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le chapiteau dorique présente un coussin et une dalle carrée.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les volutes enroulées distinguent le chapiteau ionique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le chapiteau corinthien se reconnaît à ses feuilles d’acanthe stylisées.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "archivesClimate",
+    "ref": "LEC-674EF3E46931",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/archives-bibliotheques-preservation",
+    "title": "Les archives et bibliothèques de préservation",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 11,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des boîtes adaptées et une lumière maîtrisée protègent des documents sensibles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les archives surveillent la température et l’humidité selon les supports.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un support facilite l’ouverture d’un volume fragile.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "archivesClimate",
+    "ref": "LEC-674EF3E46931",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/archives-bibliotheques-preservation",
+    "title": "Les archives et bibliothèques de préservation",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 11,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des boîtes adaptées et une lumière maîtrisée protègent des documents sensibles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les archives surveillent la température et l’humidité selon les supports.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un support facilite l’ouverture d’un volume fragile.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "artRestoration",
+    "ref": "LEC-671435110C25",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/comment-decide-t-on-de-restaurer-une-uvre-sans-la-trahir",
+    "title": "Comment décide-t-on de restaurer une œuvre sans la trahir ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 12,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le restaurateur commence par examiner et documenter l’état de l’œuvre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un petit essai aide à évaluer les effets d’une intervention.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le traitement peut être limité à la zone qui le justifie.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "artRestoration",
+    "ref": "LEC-671435110C25",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/comment-decide-t-on-de-restaurer-une-uvre-sans-la-trahir",
+    "title": "Comment décide-t-on de restaurer une œuvre sans la trahir ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-2.jpg",
+    "previousCase": 12,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le restaurateur commence par examiner et documenter l’état de l’œuvre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un petit essai aide à évaluer les effets d’une intervention.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le traitement peut être limité à la zone qui le justifie.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "heritageListing",
+    "ref": "LEC-4DBFDA420D41",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/liste-du-patrimoine-mondial-unesco",
+    "title": "La Liste du patrimoine mondial",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un dossier expose ce qui rend le bien significatif et comment il est géré.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une proposition d’inscription est examinée selon des critères communs.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’inscription s’accompagne d’un suivi des conditions de protection.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "heritageListing",
+    "ref": "LEC-4DBFDA420D41",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/liste-du-patrimoine-mondial-unesco",
+    "title": "La Liste du patrimoine mondial",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un dossier expose ce qui rend le bien significatif et comment il est géré.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une proposition d’inscription est examinée selon des critères communs.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’inscription s’accompagne d’un suivi des conditions de protection.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "diglayers",
+    "ref": "LEC-CFAE218AC7F1",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-fouille-t-on-avant-de-construire-une-route",
+    "title": "Pourquoi fouille-t-on avant de construire une route ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-3.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des tranchées de diagnostic révèlent une partie du sous-sol.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Lors d’une fouille, les couches et la position des objets sont enregistrées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les plans et les prélèvements documentent les vestiges étudiés.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "diglayers",
+    "ref": "LEC-CFAE218AC7F1",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-fouille-t-on-avant-de-construire-une-route",
+    "title": "Pourquoi fouille-t-on avant de construire une route ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/arts-320-3.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des tranchées de diagnostic révèlent une partie du sous-sol.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Lors d’une fouille, les couches et la position des objets sont enregistrées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les plans et les prélèvements documentent les vestiges étudiés.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "curiosityCabinet",
+    "ref": "LEC-A760EDF1B221",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-les-princes-collectionnaient-ils-des-objets-etranges",
+    "title": "Pourquoi les princes collectionnaient-ils des objets étranges ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Coquillages, instruments et objets fabriqués pouvaient partager le même meuble.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une fiche permet d’identifier un objet et de garder une trace de ce qu’on en sait.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Classer et légender les pièces change ce que le visiteur peut en comprendre.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "curiosityCabinet",
+    "ref": "LEC-A760EDF1B221",
+    "lessonPath": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-les-princes-collectionnaient-ils-des-objets-etranges",
+    "title": "Pourquoi les princes collectionnaient-ils des objets étranges ?",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Coquillages, instruments et objets fabriqués pouvaient partager le même meuble.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une fiche permet d’identifier un objet et de garder une trace de ce qu’on en sait.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Classer et légender les pièces change ce que le visiteur peut en comprendre.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "livingHeritage",
+    "ref": "LEC-F2C6B12D6B0A",
+    "lessonPath": "/arts-et-culture/patrimoine/patrimoine-immateriel/patrimoine-culturel-immateriel",
+    "title": "Le patrimoine qui ne se touche pas",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un chant, une danse ou un récit prend vie quand une communauté le pratique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un nouveau participant apprend les gestes, les mots et les circonstances.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La transmission continue quand une autre génération reprend la pratique.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "livingHeritage",
+    "ref": "LEC-F2C6B12D6B0A",
+    "lessonPath": "/arts-et-culture/patrimoine/patrimoine-immateriel/patrimoine-culturel-immateriel",
+    "title": "Le patrimoine qui ne se touche pas",
+    "group": "arts-et-culture",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/arts-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un chant, une danse ou un récit prend vie quand une communauté le pratique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un nouveau participant apprend les gestes, les mots et les circonstances.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La transmission continue quand une autre génération reprend la pratique.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "autoInnovations",
+    "ref": "LEC-DFC1986DCB95",
+    "lessonPath": "/automobile/industrie-automobile/histoire-innovations-automobiles",
+    "title": "L'histoire des grandes innovations automobiles",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La ceinture limite le déplacement du corps lors d’un choc.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "L’ABS module la pression de freinage pour limiter le blocage des roues.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un coussin gonflable peut atténuer certains contacts lors d’un choc.",
+        "minTextPx": 13.3
+      }
+    ]
+  },
+  {
+    "key": "autoInnovations",
+    "ref": "LEC-DFC1986DCB95",
+    "lessonPath": "/automobile/industrie-automobile/histoire-innovations-automobiles",
+    "title": "L'histoire des grandes innovations automobiles",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La ceinture limite le déplacement du corps lors d’un choc.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "L’ABS module la pression de freinage pour limiter le blocage des roues.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un coussin gonflable peut atténuer certains contacts lors d’un choc.",
+        "minTextPx": 32.46
+      }
+    ]
+  },
+  {
+    "key": "detailOwnershipCosts",
+    "ref": "LEC-9CDAD179B541",
+    "lessonPath": "/automobile/industrie-automobile/marche/cout-total-possession-voiture",
+    "title": "Comment calculer le coût total d'une voiture",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le prix d’achat fixe le montant payé au départ.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La décote est l’écart entre le prix d’achat et la valeur de revente.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’énergie, l’assurance et l’entretien s’ajoutent selon l’usage.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailOwnershipCosts",
+    "ref": "LEC-9CDAD179B541",
+    "lessonPath": "/automobile/industrie-automobile/marche/cout-total-possession-voiture",
+    "title": "Comment calculer le coût total d'une voiture",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le prix d’achat fixe le montant payé au départ.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La décote est l’écart entre le prix d’achat et la valeur de revente.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’énergie, l’assurance et l’entretien s’ajoutent selon l’usage.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailLeaseReturn",
+    "ref": "LEC-13F3A436ECB4",
+    "lessonPath": "/automobile/industrie-automobile/marche/location-longue-duree-propriete-automobile",
+    "title": "La location longue durée et la propriété automobile",
+    "group": "automobile",
+    "views": 4,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le contrat fixe une durée et des conditions d’usage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le kilométrage fait partie des éléments à vérifier pendant l’usage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "En fin de location longue durée, le véhicule est généralement rendu.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un propriétaire peut généralement revendre son véhicule.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailLeaseReturn",
+    "ref": "LEC-13F3A436ECB4",
+    "lessonPath": "/automobile/industrie-automobile/marche/location-longue-duree-propriete-automobile",
+    "title": "La location longue durée et la propriété automobile",
+    "group": "automobile",
+    "views": 4,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le contrat fixe une durée et des conditions d’usage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le kilométrage fait partie des éléments à vérifier pendant l’usage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "En fin de location longue durée, le véhicule est généralement rendu.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un propriétaire peut généralement revendre son véhicule.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailCarMarket",
+    "ref": "LEC-F9318CB235BD",
+    "lessonPath": "/automobile/industrie-automobile/marche/marche-automobile-mondial-regions",
+    "title": "Le marché automobile mondial",
+    "group": "automobile",
+    "views": 4,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Plusieurs marchés se concentrent dans de grandes régions de vente.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une région regroupe des marchés aux profils différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La Chine constitue un marché majeur de l’automobile.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La croissance et le renouvellement du parc changent selon les lieux.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailCarMarket",
+    "ref": "LEC-F9318CB235BD",
+    "lessonPath": "/automobile/industrie-automobile/marche/marche-automobile-mondial-regions",
+    "title": "Le marché automobile mondial",
+    "group": "automobile",
+    "views": 4,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Plusieurs marchés se concentrent dans de grandes régions de vente.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une région regroupe des marchés aux profils différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La Chine constitue un marché majeur de l’automobile.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La croissance et le renouvellement du parc changent selon les lieux.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "movingAssembly",
+    "ref": "LEC-BBC4E8A00244",
+    "lessonPath": "/automobile/industrie-automobile/production/comment-la-chaine-de-montage-de-ford-a-t-elle-change-la-fabrication-des-voitures",
+    "title": "Comment la chaîne de montage de Ford a-t-elle changé la fabrication des voitures ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La pièce à assembler avance jusqu’au premier poste.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Chaque poste effectue une opération définie pendant le passage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le châssis arrive au poste suivant avec la pièce déjà montée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "movingAssembly",
+    "ref": "LEC-BBC4E8A00244",
+    "lessonPath": "/automobile/industrie-automobile/production/comment-la-chaine-de-montage-de-ford-a-t-elle-change-la-fabrication-des-voitures",
+    "title": "Comment la chaîne de montage de Ford a-t-elle changé la fabrication des voitures ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La pièce à assembler avance jusqu’au premier poste.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Chaque poste effectue une opération définie pendant le passage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le châssis arrive au poste suivant avec la pièce déjà montée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "carMaterials",
+    "ref": "LEC-692AED93C6B7",
+    "lessonPath": "/automobile/industrie-automobile/production/materiaux-automobile-acier-aluminium-composites",
+    "title": "Les matériaux d'une voiture moderne",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’acier constitue souvent une grande part de la structure de sécurité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’aluminium peut réduire la masse d’une pièce à fonction comparable.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des plastiques sont présents dans des garnitures et certaines pièces extérieures.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "carMaterials",
+    "ref": "LEC-692AED93C6B7",
+    "lessonPath": "/automobile/industrie-automobile/production/materiaux-automobile-acier-aluminium-composites",
+    "title": "Les matériaux d'une voiture moderne",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’acier constitue souvent une grande part de la structure de sécurité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’aluminium peut réduire la masse d’une pièce à fonction comparable.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des plastiques sont présents dans des garnitures et certaines pièces extérieures.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "carMaterialChain",
+    "ref": "LEC-568E40F7249A",
+    "lessonPath": "/automobile/industrie-automobile/production/matieres-premieres-automobile-lithium-cobalt-nickel",
+    "title": "La chaîne de valeur des matières premières automobiles",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un minerai contient des éléments recherchés mêlés à d’autres matières.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La transformation puis le raffinage fournissent des matières répondant à certains niveaux de qualité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les fabricants utilisent des matières adaptées à une pièce ou à un circuit.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "carMaterialChain",
+    "ref": "LEC-568E40F7249A",
+    "lessonPath": "/automobile/industrie-automobile/production/matieres-premieres-automobile-lithium-cobalt-nickel",
+    "title": "La chaîne de valeur des matières premières automobiles",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un minerai contient des éléments recherchés mêlés à d’autres matières.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La transformation puis le raffinage fournissent des matières répondant à certains niveaux de qualité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les fabricants utilisent des matières adaptées à une pièce ou à un circuit.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "sharedPlatform",
+    "ref": "LEC-CCCD632F4288",
+    "lessonPath": "/automobile/industrie-automobile/production/plateformes-modulaires-et-standardisation",
+    "title": "Une plateforme, dix modèles",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une plateforme donne un ensemble de points d’ancrage et de sous-ensembles réutilisables.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une carrosserie basse peut partager des choix techniques avec d’autres modèles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un véhicule plus haut peut reprendre la même architecture de base.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "sharedPlatform",
+    "ref": "LEC-CCCD632F4288",
+    "lessonPath": "/automobile/industrie-automobile/production/plateformes-modulaires-et-standardisation",
+    "title": "Une plateforme, dix modèles",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une plateforme donne un ensemble de points d’ancrage et de sous-ensembles réutilisables.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une carrosserie basse peut partager des choix techniques avec d’autres modèles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un véhicule plus haut peut reprendre la même architecture de base.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "carFactoryNetwork",
+    "ref": "LEC-4578EE5D9BE3",
+    "lessonPath": "/automobile/industrie-automobile/production/production-automobile-mondiale",
+    "title": "Où l'on fabrique les voitures",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une voiture regroupe des pièces de sites différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les composants rejoignent un site d’assemblage selon des délais coordonnés.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les véhicules finis rejoignent les marchés par plusieurs modes de transport.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "carFactoryNetwork",
+    "ref": "LEC-4578EE5D9BE3",
+    "lessonPath": "/automobile/industrie-automobile/production/production-automobile-mondiale",
+    "title": "Où l'on fabrique les voitures",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une voiture regroupe des pièces de sites différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les composants rejoignent un site d’assemblage selon des délais coordonnés.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les véhicules finis rejoignent les marchés par plusieurs modes de transport.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "autoChipSupply",
+    "ref": "LEC-848F45B0FF56",
+    "lessonPath": "/automobile/industrie-automobile/production/semi-conducteurs-automobile",
+    "title": "Pourquoi les puces sont devenues stratégiques pour l'automobile",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des puces entrent dans la fabrication de modules électroniques.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un module permet à un véhicule d’exécuter certaines mesures ou commandes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une référence manquante peut empêcher d’achever le module et la voiture.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "autoChipSupply",
+    "ref": "LEC-848F45B0FF56",
+    "lessonPath": "/automobile/industrie-automobile/production/semi-conducteurs-automobile",
+    "title": "Pourquoi les puces sont devenues stratégiques pour l'automobile",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des puces entrent dans la fabrication de modules électroniques.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un module permet à un véhicule d’exécuter certaines mesures ou commandes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une référence manquante peut empêcher d’achever le module et la voiture.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailInspectionBench",
+    "ref": "LEC-59644BB0E4E8",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/controle-technique-securite-pollution",
+    "title": "Le contrôle technique et ce qu'il révèle",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le pont rend certaines parties du véhicule accessibles au contrôle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les roues et les éléments qui les relient au véhicule font partie de l’examen.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le document indique les défauts constatés lors de l’examen.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailInspectionBench",
+    "ref": "LEC-59644BB0E4E8",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/controle-technique-securite-pollution",
+    "title": "Le contrôle technique et ce qu'il révèle",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le pont rend certaines parties du véhicule accessibles au contrôle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les roues et les éléments qui les relient au véhicule font partie de l’examen.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le document indique les défauts constatés lors de l’examen.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "editionEmissionsTest",
+    "ref": "LEC-3C95F002E8F4",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/normes-demissions-euro",
+    "title": "Les normes d'émissions européennes",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 8,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les émissions d’un véhicule peuvent être mesurées pendant un cycle de conduite défini.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les règles peuvent viser des polluants différents selon le véhicule et la procédure.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La mesure s’interprète au regard des limites et de la procédure applicables.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "editionEmissionsTest",
+    "ref": "LEC-3C95F002E8F4",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/normes-demissions-euro",
+    "title": "Les normes d'émissions européennes",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 8,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les émissions d’un véhicule peuvent être mesurées pendant un cycle de conduite défini.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les règles peuvent viser des polluants différents selon le véhicule et la procédure.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La mesure s’interprète au regard des limites et de la procédure applicables.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailAbrasionSources",
+    "ref": "LEC-3D99A40316C9",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/pourquoi-la-norme-euro-7-s-interesse-t-elle-aussi-aux-freins-et-aux-pneus",
+    "title": "Pourquoi la norme Euro 7 s'intéresse-t-elle aussi aux freins et aux pneus ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les gaz quittent le moteur par la ligne d’échappement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le frottement entre le disque et les plaquettes produit de l’usure.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le contact du pneu avec la chaussée enlève de la matière.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailAbrasionSources",
+    "ref": "LEC-3D99A40316C9",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/pourquoi-la-norme-euro-7-s-interesse-t-elle-aussi-aux-freins-et-aux-pneus",
+    "title": "Pourquoi la norme Euro 7 s'intéresse-t-elle aussi aux freins et aux pneus ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les gaz quittent le moteur par la ligne d’échappement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le frottement entre le disque et les plaquettes produit de l’usure.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le contact du pneu avec la chaussée enlève de la matière.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "recallTrace",
+    "ref": "LEC-1855A6CA729A",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/rappels-automobiles-securite",
+    "title": "Les rappels automobiles et la traçabilité",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 9,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un défaut détecté peut concerner un ensemble de véhicules identifiables.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les références d’un véhicule aident à le rapprocher de la série concernée.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le suivi indique si la correction prévue a été appliquée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "recallTrace",
+    "ref": "LEC-1855A6CA729A",
+    "lessonPath": "/automobile/industrie-automobile/reglementation-automobile/rappels-automobiles-securite",
+    "title": "Les rappels automobiles et la traçabilité",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 9,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un défaut détecté peut concerner un ensemble de véhicules identifiables.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les références d’un véhicule aident à le rapprocher de la série concernée.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le suivi indique si la correction prévue a été appliquée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "editionFuelOrigins",
+    "ref": "LEC-4F206208EFF3",
+    "lessonPath": "/automobile/motorisations/carburants-alternatifs/biocarburants-et-carburants-de-synthese",
+    "title": "Biocarburants et carburants de synthèse",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 10,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un biocarburant utilise une matière première d’origine biologique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une voie de synthèse peut associer de l’hydrogène et une source de carbone.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le bilan dépend aussi de la production, du transport et de l’énergie utilisée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "editionFuelOrigins",
+    "ref": "LEC-4F206208EFF3",
+    "lessonPath": "/automobile/motorisations/carburants-alternatifs/biocarburants-et-carburants-de-synthese",
+    "title": "Biocarburants et carburants de synthèse",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 10,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un biocarburant utilise une matière première d’origine biologique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une voie de synthèse peut associer de l’hydrogène et une source de carbone.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le bilan dépend aussi de la production, du transport et de l’énergie utilisée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "editionOilToFuel",
+    "ref": "LEC-9ACB599879BB",
+    "lessonPath": "/automobile/motorisations/carburants-alternatifs/comment-transforme-t-on-de-l-huile-de-friture-usagee-en-carburant",
+    "title": "Comment transforme-t-on de l'huile de friture usagée en carburant ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’huile de friture usagée est récupérée comme matière première.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une installation transforme des composants de l’huile pour produire un carburant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La filière vérifie les caractéristiques du carburant obtenu avant son usage.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "editionOilToFuel",
+    "ref": "LEC-9ACB599879BB",
+    "lessonPath": "/automobile/motorisations/carburants-alternatifs/comment-transforme-t-on-de-l-huile-de-friture-usagee-en-carburant",
+    "title": "Comment transforme-t-on de l'huile de friture usagée en carburant ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’huile de friture usagée est récupérée comme matière première.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une installation transforme des composants de l’huile pour produire un carburant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La filière vérifie les caractéristiques du carburant obtenu avant son usage.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "energyRange",
+    "ref": "LEC-DBC53D5DC3BC",
+    "lessonPath": "/automobile/motorisations/electrique/autonomie-reelle-et-cycle-dhomologation",
+    "title": "Pourquoi l'autonomie annoncée n'est jamais celle qu'on obtient",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 11,
+    "width": 320,
+    "states": [
+      {
+        "caption": "On fixe l’indice de dépense aérodynamique par kilomètre à 1,00.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La traînée augmente avec le carré de la vitesse dans ce modèle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’indice passe de 1,00 à environ 1,40 pour la part aérodynamique.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "energyRange",
+    "ref": "LEC-DBC53D5DC3BC",
+    "lessonPath": "/automobile/motorisations/electrique/autonomie-reelle-et-cycle-dhomologation",
+    "title": "Pourquoi l'autonomie annoncée n'est jamais celle qu'on obtient",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/automobile-320-1.jpg",
+    "previousCase": 11,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "On fixe l’indice de dépense aérodynamique par kilomètre à 1,00.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La traînée augmente avec le carré de la vitesse dans ce modèle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’indice passe de 1,00 à environ 1,40 pour la part aérodynamique.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailHotCellPack",
+    "ref": "LEC-9839A47BA625",
+    "lessonPath": "/automobile/motorisations/electrique/emballement-thermique-batterie-electrique",
+    "title": "Le risque d'emballement thermique des batteries",
+    "group": "automobile",
+    "views": 4,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un pack combine plusieurs cellules et des dispositifs de protection.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans une cellule, des réactions peuvent entretenir un échauffement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une cellule chaude peut transmettre de la chaleur à une cellule proche.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’espacement et les barrières peuvent retarder un transfert de chaleur.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailHotCellPack",
+    "ref": "LEC-9839A47BA625",
+    "lessonPath": "/automobile/motorisations/electrique/emballement-thermique-batterie-electrique",
+    "title": "Le risque d'emballement thermique des batteries",
+    "group": "automobile",
+    "views": 4,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un pack combine plusieurs cellules et des dispositifs de protection.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans une cellule, des réactions peuvent entretenir un échauffement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une cellule chaude peut transmettre de la chaleur à une cellule proche.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’espacement et les barrières peuvent retarder un transfert de chaleur.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "motorMagnets",
+    "ref": "LEC-439B2DAC5A15",
+    "lessonPath": "/automobile/motorisations/electrique/pourquoi-les-moteurs-de-voitures-electriques-ont-ils-besoin-de-terres-rares",
+    "title": "Pourquoi les moteurs de voitures électriques ont-ils besoin de terres rares ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 8,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les bobines du stator créent un champ magnétique tournant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les aimants du rotor interagissent avec le champ pour fournir du couple.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un moteur à induction est un exemple de moteur dépourvu d’aimants permanents.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "motorMagnets",
+    "ref": "LEC-439B2DAC5A15",
+    "lessonPath": "/automobile/motorisations/electrique/pourquoi-les-moteurs-de-voitures-electriques-ont-ils-besoin-de-terres-rares",
+    "title": "Pourquoi les moteurs de voitures électriques ont-ils besoin de terres rares ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 8,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les bobines du stator créent un champ magnétique tournant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les aimants du rotor interagissent avec le champ pour fournir du couple.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un moteur à induction est un exemple de moteur dépourvu d’aimants permanents.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "dcfastcharge",
+    "ref": "LEC-1E87DF67DADE",
+    "lessonPath": "/automobile/motorisations/electrique/pourquoi-une-borne-de-recharge-rapide-charge-t-elle-une-voiture-electrique-bien-plus-vite",
+    "title": "Pourquoi une borne de recharge rapide charge-t-elle une voiture électrique bien plus vite ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 9,
+    "width": 320,
+    "states": [
+      {
+        "caption": "En courant alternatif, le chargeur embarqué transforme l’électricité avant de charger la batterie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La borne rapide effectue la conversion ; le courant continu contourne le chargeur embarqué.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le véhicule ajuste la puissance acceptée selon l’état de charge, la température et ses limites techniques.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "dcfastcharge",
+    "ref": "LEC-1E87DF67DADE",
+    "lessonPath": "/automobile/motorisations/electrique/pourquoi-une-borne-de-recharge-rapide-charge-t-elle-une-voiture-electrique-bien-plus-vite",
+    "title": "Pourquoi une borne de recharge rapide charge-t-elle une voiture électrique bien plus vite ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 9,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "En courant alternatif, le chargeur embarqué transforme l’électricité avant de charger la batterie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La borne rapide effectue la conversion ; le courant continu contourne le chargeur embarqué.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le véhicule ajuste la puissance acceptée selon l’état de charge, la température et ses limites techniques.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "vehicleGrid",
+    "ref": "LEC-9DE2FC0E4A4F",
+    "lessonPath": "/automobile/motorisations/electrique/recharge-bidirectionnelle-vehicule-reseau",
+    "title": "La recharge bidirectionnelle et le véhicule-réseau",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 10,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La voiture reçoit de l’énergie par un équipement de recharge.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une installation compatible peut faire circuler l’énergie dans l’autre sens vers la maison.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le véhicule peut également restituer de l’énergie au réseau avec une installation compatible.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "vehicleGrid",
+    "ref": "LEC-9DE2FC0E4A4F",
+    "lessonPath": "/automobile/motorisations/electrique/recharge-bidirectionnelle-vehicule-reseau",
+    "title": "La recharge bidirectionnelle et le véhicule-réseau",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 10,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La voiture reçoit de l’énergie par un équipement de recharge.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une installation compatible peut faire circuler l’énergie dans l’autre sens vers la maison.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le véhicule peut également restituer de l’énergie au réseau avec une installation compatible.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "evPower",
+    "ref": "LEC-686FF4DBA7CB",
+    "lessonPath": "/automobile/motorisations/electrique/voiture-electrique",
+    "title": "La voiture électrique",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 11,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La batterie de traction conserve de l’énergie sous forme chimique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’électronique de puissance adapte l’énergie électrique au moteur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une décélération peut permettre au moteur de fonctionner comme génératrice.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "evPower",
+    "ref": "LEC-686FF4DBA7CB",
+    "lessonPath": "/automobile/motorisations/electrique/voiture-electrique",
+    "title": "La voiture électrique",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 11,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La batterie de traction conserve de l’énergie sous forme chimique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’électronique de puissance adapte l’énergie électrique au moteur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une décélération peut permettre au moteur de fonctionner comme génératrice.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "regenbrake",
+    "ref": "LEC-A69CBB0BF74B",
+    "lessonPath": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-electrique-recupere-t-elle-de-l-energie-en-freinant",
+    "title": "Comment une voiture électrique récupère-t-elle de l'énergie en freinant ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 12,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La batterie fournit de l’énergie électrique au moteur qui entraîne les roues.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Au ralentissement, les roues entraînent le moteur utilisé en génératrice.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les freins à friction restent nécessaires quand la récupération est limitée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "regenbrake",
+    "ref": "LEC-A69CBB0BF74B",
+    "lessonPath": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-electrique-recupere-t-elle-de-l-energie-en-freinant",
+    "title": "Comment une voiture électrique récupère-t-elle de l'énergie en freinant ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-1.jpg",
+    "previousCase": 12,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La batterie fournit de l’énergie électrique au moteur qui entraîne les roues.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Au ralentissement, les roues entraînent le moteur utilisé en génératrice.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les freins à friction restent nécessaires quand la récupération est limitée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "mildhybrid",
+    "ref": "LEC-D839C3151DD0",
+    "lessonPath": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-hybride-legere-aide-t-elle-son-moteur-a-essence",
+    "title": "Comment une voiture hybride légère aide-t-elle son moteur à essence ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-2.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "En décélération, la machine électrique peut produire de l’électricité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La batterie alimente la machine pour aider le moteur thermique lors d’une accélération.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La machine électrique peut relancer le moteur thermique après un arrêt.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "mildhybrid",
+    "ref": "LEC-D839C3151DD0",
+    "lessonPath": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-hybride-legere-aide-t-elle-son-moteur-a-essence",
+    "title": "Comment une voiture hybride légère aide-t-elle son moteur à essence ?",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-2.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "En décélération, la machine électrique peut produire de l’électricité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La batterie alimente la machine pour aider le moteur thermique lors d’une accélération.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La machine électrique peut relancer le moteur thermique après un arrêt.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "hybridPower",
+    "ref": "LEC-339F23BFAA8C",
+    "lessonPath": "/automobile/motorisations/motorisations-hybrides/motorisations-hybrides-architectures",
+    "title": "Les motorisations hybrides",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-2.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Dans une architecture série, le moteur thermique entraîne une génératrice.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une architecture parallèle peut entraîner les roues par une liaison mécanique depuis le moteur thermique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le moteur électrique peut servir de génératrice pendant une décélération.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "hybridPower",
+    "ref": "LEC-339F23BFAA8C",
+    "lessonPath": "/automobile/motorisations/motorisations-hybrides/motorisations-hybrides-architectures",
+    "title": "Les motorisations hybrides",
+    "group": "automobile",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/automobile-320-2.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Dans une architecture série, le moteur thermique entraîne une génératrice.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une architecture parallèle peut entraîner les roues par une liaison mécanique depuis le moteur thermique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le moteur électrique peut servir de génératrice pendant une décélération.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "mangroveroots",
+    "ref": "LEC-027FE0393F3A",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-mangroves-protegent-elles-les-cotes-des-vagues",
+    "title": "Comment les mangroves protègent-elles les côtes des vagues ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une vague arrive depuis la mer vers une mangrove.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le réseau de racines dissipe une partie de l’énergie des vagues et ralentit l’eau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’eau ralentie favorise le dépôt de sédiments autour des racines.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "mangroveroots",
+    "ref": "LEC-027FE0393F3A",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-mangroves-protegent-elles-les-cotes-des-vagues",
+    "title": "Comment les mangroves protègent-elles les côtes des vagues ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une vague arrive depuis la mer vers une mangrove.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le réseau de racines dissipe une partie de l’énergie des vagues et ralentit l’eau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’eau ralentie favorise le dépôt de sédiments autour des racines.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "wormsoil",
+    "ref": "LEC-51038463BCDB",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-vers-de-terre-rendent-ils-le-sol-fertile",
+    "title": "Comment les vers de terre rendent-ils le sol fertile ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un ver anécique peut tirer un débris de feuille vers son terrier.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "La galerie ouvre un passage dans le sol pour l’air et l’eau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le ver rejette des mélanges de matière organique et minérale appelés turricules.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "wormsoil",
+    "ref": "LEC-51038463BCDB",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-vers-de-terre-rendent-ils-le-sol-fertile",
+    "title": "Comment les vers de terre rendent-ils le sol fertile ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un ver anécique peut tirer un débris de feuille vers son terrier.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "La galerie ouvre un passage dans le sol pour l’air et l’eau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le ver rejette des mélanges de matière organique et minérale appelés turricules.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "hedgerows",
+    "ref": "LEC-1365D448F288",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/haies-bocage",
+    "title": "Les haies et le bocage",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une haie perméable ralentit le vent derrière elle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une haie en travers d’une pente freine l’écoulement et retient une partie de la terre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des arbres et arbustes variés offrent abris et continuités aux êtres vivants.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "hedgerows",
+    "ref": "LEC-1365D448F288",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/haies-bocage",
+    "title": "Les haies et le bocage",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une haie perméable ralentit le vent derrière elle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une haie en travers d’une pente freine l’écoulement et retient une partie de la terre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des arbres et arbustes variés offrent abris et continuités aux êtres vivants.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "flowerpollination",
+    "ref": "LEC-2CE7EB458037",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/pourquoi-les-abeilles-sauvages-et-autres-pollinisateurs-sont-ils-precieux-pour-nos-cultures",
+    "title": "Pourquoi les abeilles sauvages et autres pollinisateurs sont-ils précieux pour nos cultures ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un insecte visite une fleur et peut emporter du pollen des étamines.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Du pollen compatible peut se déposer sur le stigmate d’une autre fleur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Après fécondation, des ovules deviennent des graines et l’ovaire peut former un fruit.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "flowerpollination",
+    "ref": "LEC-2CE7EB458037",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/pourquoi-les-abeilles-sauvages-et-autres-pollinisateurs-sont-ils-precieux-pour-nos-cultures",
+    "title": "Pourquoi les abeilles sauvages et autres pollinisateurs sont-ils précieux pour nos cultures ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un insecte visite une fleur et peut emporter du pollen des étamines.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Du pollen compatible peut se déposer sur le stigmate d’une autre fleur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Après fécondation, des ovules deviennent des graines et l’ovaire peut former un fruit.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "natureServices",
+    "ref": "LEC-04CA586E1DB6",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/services-ecosystemiques-biodiversite",
+    "title": "Ce que la nature nous fournit gratuitement",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des insectes déplacent du pollen d’une fleur à une autre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une zone végétalisée ou humide peut retenir une partie de l’eau et ralentir son écoulement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La végétation et les sols peuvent conserver du carbone pendant des périodes variables.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "natureServices",
+    "ref": "LEC-04CA586E1DB6",
+    "lessonPath": "/environnement-et-climat/biodiversite/ecosystemes/services-ecosystemiques-biodiversite",
+    "title": "Ce que la nature nous fournit gratuitement",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des insectes déplacent du pollen d’une fleur à une autre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une zone végétalisée ou humide peut retenir une partie de l’eau et ralentir son écoulement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La végétation et les sols peuvent conserver du carbone pendant des périodes variables.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "editionWildfireLandscape",
+    "ref": "LEC-D95D399BB328",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/comment-lutte-t-on-contre-un-feu-de-foret",
+    "title": "Comment lutte-t-on contre un feu de forêt ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La végétation et le relief influencent le comportement d’un feu.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le vent peut faire évoluer le front du feu et la direction des fumées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La protection des personnes et des lieux exposés oriente l’intervention.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "editionWildfireLandscape",
+    "ref": "LEC-D95D399BB328",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/comment-lutte-t-on-contre-un-feu-de-foret",
+    "title": "Comment lutte-t-on contre un feu de forêt ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La végétation et le relief influencent le comportement d’un feu.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le vent peut faire évoluer le front du feu et la direction des fumées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La protection des personnes et des lieux exposés oriente l’intervention.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailForestMosaic",
+    "ref": "LEC-B4BB75EA3261",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/forets-du-monde-et-deforestation",
+    "title": "Les forêts du monde",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le bois vivant et les sols contiennent déjà du carbone.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La croissance contribue aux échanges de carbone avec l’air.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une perte d’arbres change à la fois le stock et les échanges.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailForestMosaic",
+    "ref": "LEC-B4BB75EA3261",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/forets-du-monde-et-deforestation",
+    "title": "Les forêts du monde",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le bois vivant et les sols contiennent déjà du carbone.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La croissance contribue aux échanges de carbone avec l’air.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une perte d’arbres change à la fois le stock et les échanges.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "forestRenewal",
+    "ref": "LEC-953CCEA6C721",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/gerer-durablement-foret",
+    "title": "Gérer durablement une forêt",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le peuplement contient ici des arbres de hauteurs et d’âges différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une coupe choisie peut ouvrir de l’espace et laisser arriver davantage de lumière.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des semis ou de jeunes plantations peuvent renouveler le peuplement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "forestRenewal",
+    "ref": "LEC-953CCEA6C721",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/gerer-durablement-foret",
+    "title": "Gérer durablement une forêt",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le peuplement contient ici des arbres de hauteurs et d’âges différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une coupe choisie peut ouvrir de l’espace et laisser arriver davantage de lumière.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des semis ou de jeunes plantations peuvent renouveler le peuplement.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "agroforestrows",
+    "ref": "LEC-C080879D0E3B",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/l-agroforesterie-combiner-arbres-et-cultures",
+    "title": "L'agroforesterie, combiner arbres et cultures",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des rangées d’arbres alternent avec des bandes cultivées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les arbres peuvent créer de l’ombre et réduire localement le vent.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Racines et feuilles peuvent enrichir le système, mais les plantes peuvent aussi se concurrencer.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "agroforestrows",
+    "ref": "LEC-C080879D0E3B",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/l-agroforesterie-combiner-arbres-et-cultures",
+    "title": "L'agroforesterie, combiner arbres et cultures",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des rangées d’arbres alternent avec des bandes cultivées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les arbres peuvent créer de l’ombre et réduire localement le vent.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Racines et feuilles peuvent enrichir le système, mais les plantes peuvent aussi se concurrencer.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "coralbleach",
+    "ref": "LEC-579CE2C8CCBC",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/le-blanchissement-des-coraux",
+    "title": "Le blanchissement des coraux",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des algues microscopiques vivent dans les tissus du polype corallien.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un stress thermique peut entraîner la perte d’algues et de coloration.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le squelette clair devient davantage visible à travers le tissu appauvri.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "coralbleach",
+    "ref": "LEC-579CE2C8CCBC",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/le-blanchissement-des-coraux",
+    "title": "Le blanchissement des coraux",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des algues microscopiques vivent dans les tissus du polype corallien.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un stress thermique peut entraîner la perte d’algues et de coloration.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le squelette clair devient davantage visible à travers le tissu appauvri.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "seacarbon",
+    "ref": "LEC-EE7263911EC5",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/oceans-et-absorption-du-carbone",
+    "title": "L'océan, régulateur du climat",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Du CO₂ circule entre l’eau et l’air dans les deux sens.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les courants et le brassage peuvent transférer du carbone dissous en profondeur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’absorption de CO₂ modifie l’équilibre chimique de l’eau et fait baisser son pH.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "seacarbon",
+    "ref": "LEC-EE7263911EC5",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/oceans-et-absorption-du-carbone",
+    "title": "L'océan, régulateur du climat",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Du CO₂ circule entre l’eau et l’air dans les deux sens.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les courants et le brassage peuvent transférer du carbone dissous en profondeur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’absorption de CO₂ modifie l’équilibre chimique de l’eau et fait baisser son pH.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "oceanacid",
+    "ref": "LEC-AF86C8B75BC1",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/pourquoi-l-acidification-des-oceans-menace-t-elle-les-recifs-coralliens",
+    "title": "Pourquoi l'acidification des océans menace-t-elle les récifs coralliens ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Du dioxyde de carbone de l’air se dissout dans l’eau de mer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le CO₂ dissous modifie les équilibres chimiques et fait baisser le pH.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Moins de carbonate disponible peut compliquer la formation de structures calcaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "oceanacid",
+    "ref": "LEC-AF86C8B75BC1",
+    "lessonPath": "/environnement-et-climat/biodiversite/forets-et-oceans/pourquoi-l-acidification-des-oceans-menace-t-elle-les-recifs-coralliens",
+    "title": "Pourquoi l'acidification des océans menace-t-elle les récifs coralliens ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Du dioxyde de carbone de l’air se dissout dans l’eau de mer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le CO₂ dissous modifie les équilibres chimiques et fait baisser le pH.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Moins de carbonate disponible peut compliquer la formation de structures calcaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "floodAdaptation",
+    "ref": "LEC-64BC916366EE",
+    "lessonPath": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/adaptation-au-changement-climatique",
+    "title": "S'adapter à ce qui est déjà engagé",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un espace bâti peut se trouver sur le passage d’une crue.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une zone d’expansion ou de rétention peut laisser une place à l’eau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un événement plus important peut dépasser les capacités prévues.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "floodAdaptation",
+    "ref": "LEC-64BC916366EE",
+    "lessonPath": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/adaptation-au-changement-climatique",
+    "title": "S'adapter à ce qui est déjà engagé",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-cent-suivantes/captures/environnement-320-1.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un espace bâti peut se trouver sur le passage d’une crue.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une zone d’expansion ou de rétention peut laisser une place à l’eau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un événement plus important peut dépasser les capacités prévues.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "citycanopy",
+    "ref": "LEC-26EAB4A19BE4",
+    "lessonPath": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/comment-les-arbres-rafraichissent-ils-une-ville-en-ete",
+    "title": "Comment les arbres rafraîchissent-ils une ville en été ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 8,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le rayonnement solaire atteint le sol minéral exposé.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le feuillage intercepte une partie du rayonnement avant qu’il n’atteigne le sol.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’eau puisée par les racines passe aussi en vapeur par les feuilles.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "citycanopy",
+    "ref": "LEC-26EAB4A19BE4",
+    "lessonPath": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/comment-les-arbres-rafraichissent-ils-une-ville-en-ete",
+    "title": "Comment les arbres rafraîchissent-ils une ville en été ?",
+    "group": "environnement-et-climat",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/milieux-320-1.jpg",
+    "previousCase": 8,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le rayonnement solaire atteint le sol minéral exposé.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le feuillage intercepte une partie du rayonnement avant qu’il n’atteigne le sol.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’eau puisée par les racines passe aussi en vapeur par les feuilles.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "migrationStock",
+    "ref": "LEC-134EBA83577F",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/migrations/migrations-realites-et-idees-recues",
+    "title": "Les migrations, chiffres et idées reçues",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un déplacement peut avoir lieu à l’intérieur d’un pays.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une migration internationale implique un changement de pays de résidence dans la définition statistique utilisée.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un stock compte des personnes selon une définition, à une date précise.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "migrationStock",
+    "ref": "LEC-134EBA83577F",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/migrations/migrations-realites-et-idees-recues",
+    "title": "Les migrations, chiffres et idées reçues",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un déplacement peut avoir lieu à l’intérieur d’un pays.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une migration internationale implique un changement de pays de résidence dans la définition statistique utilisée.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un stock compte des personnes selon une définition, à une date précise.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "crowdedCoast",
+    "ref": "LEC-7541C10D2DBA",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/pourquoi-tant-de-monde-vit-il-sur-un-si-petit-bout-de-cote-en-france",
+    "title": "Pourquoi tant de monde vit-il sur un si petit bout de côte en France ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La rencontre de la terre et de la mer attire des activités variées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une concentration de bâtiments peut apparaître dans une bande étroite.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le trait de côte peut se déplacer selon les conditions locales.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "crowdedCoast",
+    "ref": "LEC-7541C10D2DBA",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/pourquoi-tant-de-monde-vit-il-sur-un-si-petit-bout-de-cote-en-france",
+    "title": "Pourquoi tant de monde vit-il sur un si petit bout de côte en France ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La rencontre de la terre et de la mer attire des activités variées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une concentration de bâtiments peut apparaître dans une bande étroite.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le trait de côte peut se déplacer selon les conditions locales.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "cityWaste",
+    "ref": "LEC-9A64E7A09F65",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/urbanisation/comment-une-grande-ville-se-debarrasse-t-elle-de-ses-dechets",
+    "title": "Comment une grande ville se débarrasse-t-elle de ses déchets ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La collecte rapproche les déchets de sites où ils peuvent être traités.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des installations trient certaines matières selon leur nature et leur qualité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Selon leur nature, les déchets prennent des chemins différents.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "cityWaste",
+    "ref": "LEC-9A64E7A09F65",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/urbanisation/comment-une-grande-ville-se-debarrasse-t-elle-de-ses-dechets",
+    "title": "Comment une grande ville se débarrasse-t-elle de ses déchets ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La collecte rapproche les déchets de sites où ils peuvent être traités.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des installations trient certaines matières selon leur nature et leur qualité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Selon leur nature, les déchets prennent des chemins différents.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailVillageServices",
+    "ref": "LEC-EC10B4112D84",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/urbanisation/organiser-village-autonome",
+    "title": "Organiser un village autonome",
+    "group": "geographie-et-territoires",
+    "views": 4,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La ressource, le stockage et la distribution remplissent des fonctions distinctes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une partie du territoire est affectée aux cultures.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un équipement local peut alimenter une partie des usages.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les activités produisent des flux qui doivent être traités.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailVillageServices",
+    "ref": "LEC-EC10B4112D84",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/urbanisation/organiser-village-autonome",
+    "title": "Organiser un village autonome",
+    "group": "geographie-et-territoires",
+    "views": 4,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La ressource, le stockage et la distribution remplissent des fonctions distinctes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une partie du territoire est affectée aux cultures.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un équipement local peut alimenter une partie des usages.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les activités produisent des flux qui doivent être traités.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "cityGrowth",
+    "ref": "LEC-EB7119BA1527",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/urbanisation/urbanisation-mondiale-onu",
+    "title": "L'urbanisation du monde",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un noyau d’habitat et d’activités peut concentrer les constructions.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le bâti peut se prolonger le long de routes ou de transports.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’urbanisation est une hausse de la part de la population vivant en ville.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "cityGrowth",
+    "ref": "LEC-EB7119BA1527",
+    "lessonPath": "/geographie-et-territoires/geographie-humaine/urbanisation/urbanisation-mondiale-onu",
+    "title": "L'urbanisation du monde",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un noyau d’habitat et d’activités peut concentrer les constructions.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le bâti peut se prolonger le long de routes ou de transports.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’urbanisation est une hausse de la part de la population vivant en ville.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailSeasonalBeds",
+    "ref": "LEC-1E107DC95DE9",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/calendrier-saisons-cultures",
+    "title": "Le calendrier des saisons et des cultures",
+    "group": "geographie-et-territoires",
+    "views": 4,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le risque de gel limite les dates adaptées à certaines cultures.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le sol peut se réchauffer au fil de la saison.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’ensoleillement et la chaleur modifient la période de croissance.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La même date peut correspondre à des conditions différentes selon le lieu.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailSeasonalBeds",
+    "ref": "LEC-1E107DC95DE9",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/calendrier-saisons-cultures",
+    "title": "Le calendrier des saisons et des cultures",
+    "group": "geographie-et-territoires",
+    "views": 4,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le risque de gel limite les dates adaptées à certaines cultures.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le sol peut se réchauffer au fil de la saison.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’ensoleillement et la chaleur modifient la période de croissance.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La même date peut correspondre à des conditions différentes selon le lieu.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "stormcharges",
+    "ref": "LEC-BBB986E053CC",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/comment-nait-un-eclair-pendant-un-orage",
+    "title": "Comment naît un éclair pendant un orage ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-finale/captures/geographie-et-territoires-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Glace et grésil se rencontrent dans un nuage animé de mouvements d’air.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une grande région négative peut se trouver sous une région positive.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un canal conducteur permet une décharge entre nuage et sol.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "stormcharges",
+    "ref": "LEC-BBB986E053CC",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/comment-nait-un-eclair-pendant-un-orage",
+    "title": "Comment naît un éclair pendant un orage ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-finale/captures/geographie-et-territoires-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Glace et grésil se rencontrent dans un nuage animé de mouvements d’air.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une grande région négative peut se trouver sous une région positive.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un canal conducteur permet une décharge entre nuage et sol.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "cloudtypes",
+    "ref": "LEC-8EFA7FDFF634",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/les-nuages-et-ce-qu-ils-annoncent",
+    "title": "Les nuages et ce qu'ils annoncent",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le cumulus a souvent une base assez plate et des bourgeons arrondis.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le cirrus forme des filaments à haute altitude.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le cumulonimbus s’étend fortement en hauteur et peut s’étaler en enclume.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "cloudtypes",
+    "ref": "LEC-8EFA7FDFF634",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/les-nuages-et-ce-qu-ils-annoncent",
+    "title": "Les nuages et ce qu'ils annoncent",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le cumulus a souvent une base assez plate et des bourgeons arrondis.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le cirrus forme des filaments à haute altitude.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le cumulonimbus s’étend fortement en hauteur et peut s’étaler en enclume.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "monsoonwind",
+    "ref": "LEC-5A3184CC6A96",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-mousson-apporte-t-elle-des-pluies-torrentielles-en-inde-chaque-ete",
+    "title": "Pourquoi la mousson apporte-t-elle des pluies torrentielles en Inde chaque été ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 8,
+    "width": 320,
+    "states": [
+      {
+        "caption": "En été, le continent se réchauffe davantage que l’océan voisin ; la circulation atmosphérique se modifie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le vent d’été transporte de l’air humide depuis l’océan vers le continent.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "En hiver, le contraste thermique s’inverse et les vents dominants changent de direction.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "monsoonwind",
+    "ref": "LEC-5A3184CC6A96",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-mousson-apporte-t-elle-des-pluies-torrentielles-en-inde-chaque-ete",
+    "title": "Pourquoi la mousson apporte-t-elle des pluies torrentielles en Inde chaque été ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 8,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "En été, le continent se réchauffe davantage que l’océan voisin ; la circulation atmosphérique se modifie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le vent d’été transporte de l’air humide depuis l’océan vers le continent.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "En hiver, le contraste thermique s’inverse et les vents dominants changent de direction.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "pressureair",
+    "ref": "LEC-22450D29A0D0",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-pression-de-l-air-annonce-t-elle-la-pluie-ou-le-beau-temps",
+    "title": "Pourquoi la pression de l'air annonce-t-elle la pluie ou le beau temps ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 9,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Dans une dépression, la circulation près du sol peut converger et être associée à de l’air ascendant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’air qui monte se détend et se refroidit ; s’il devient saturé, des gouttelettes peuvent se former.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Dans un anticyclone, l’air descendant se comprime et se réchauffe, ce qui tend à limiter les nuages.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "pressureair",
+    "ref": "LEC-22450D29A0D0",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-pression-de-l-air-annonce-t-elle-la-pluie-ou-le-beau-temps",
+    "title": "Pourquoi la pression de l'air annonce-t-elle la pluie ou le beau temps ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 9,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Dans une dépression, la circulation près du sol peut converger et être associée à de l’air ascendant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’air qui monte se détend et se refroidit ; s’il devient saturé, des gouttelettes peuvent se former.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Dans un anticyclone, l’air descendant se comprime et se réchauffe, ce qui tend à limiter les nuages.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "timezone",
+    "ref": "LEC-D1C2A218EF7C",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-terre-est-elle-decoupee-en-24-fuseaux-horaires",
+    "title": "Pourquoi la Terre est-elle découpée en 24 fuseaux horaires ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 10,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La région tournée vers le Soleil se trouve du côté éclairé.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un découpage régulier de 360 degrés en 24 donne des tranches de 15 degrés.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les États adoptent des zones horaires selon leurs besoins.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "timezone",
+    "ref": "LEC-D1C2A218EF7C",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-terre-est-elle-decoupee-en-24-fuseaux-horaires",
+    "title": "Pourquoi la Terre est-elle découpée en 24 fuseaux horaires ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 10,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La région tournée vers le Soleil se trouve du côté éclairé.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un découpage régulier de 360 degrés en 24 donne des tranches de 15 degrés.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les États adoptent des zones horaires selon leurs besoins.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "detailFutureClouds",
+    "ref": "LEC-7544E84CCEDE",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/prevoir-temps-sans-instruments",
+    "title": "Prévoir le temps sans instruments",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 11,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des filaments élevés signalent de l’humidité en altitude.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des nuages épais peuvent se développer vers le haut.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le brouillard se forme près du sol et réduit la visibilité.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "detailFutureClouds",
+    "ref": "LEC-7544E84CCEDE",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/climatologie/prevoir-temps-sans-instruments",
+    "title": "Prévoir le temps sans instruments",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 11,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des filaments élevés signalent de l’humidité en altitude.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des nuages épais peuvent se développer vers le haut.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le brouillard se forme près du sol et réduit la visibilité.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "waterjourney",
+    "ref": "LEC-62F05D5DCBE6",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/hydrographie/comment-la-meme-eau-voyage-t-elle-sans-fin-entre-la-mer-le-ciel-et-la-terre",
+    "title": "Comment la même eau voyage-t-elle sans fin entre la mer, le ciel et la terre ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 12,
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’énergie solaire permet à de l’eau liquide de passer en vapeur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des gouttelettes ou cristaux forment des nuages et peuvent retomber.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une partie de l’eau rejoint les cours d’eau et une autre s’infiltre.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "waterjourney",
+    "ref": "LEC-62F05D5DCBE6",
+    "lessonPath": "/geographie-et-territoires/geographie-physique/hydrographie/comment-la-meme-eau-voyage-t-elle-sans-fin-entre-la-mer-le-ciel-et-la-terre",
+    "title": "Comment la même eau voyage-t-elle sans fin entre la mer, le ciel et la terre ?",
+    "group": "geographie-et-territoires",
+    "views": 3,
+    "previousCapture": "../refonte-cent/captures/geographie-320-1.jpg",
+    "previousCase": 12,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’énergie solaire permet à de l’eau liquide de passer en vapeur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des gouttelettes ou cristaux forment des nuages et peuvent retomber.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une partie de l’eau rejoint les cours d’eau et une autre s’infiltre.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "ammoniasynthesis",
+    "ref": "LEC-E66366BEA079",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-des-engrais-avec-l-azote-de-l-air",
+    "title": "Comment fabrique-t-on des engrais avec l'azote de l'air ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-finale/captures/industries-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une molécule de diazote et trois molécules de dihydrogène apportent les atomes nécessaires.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La réaction catalysée peut former deux molécules d’ammoniac en conservant les atomes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’ammoniac est séparé ; les gaz qui n’ont pas réagi retournent dans la boucle de synthèse.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "ammoniasynthesis",
+    "ref": "LEC-E66366BEA079",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-des-engrais-avec-l-azote-de-l-air",
+    "title": "Comment fabrique-t-on des engrais avec l'azote de l'air ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-finale/captures/industries-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une molécule de diazote et trois molécules de dihydrogène apportent les atomes nécessaires.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La réaction catalysée peut former deux molécules d’ammoniac en conservant les atomes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’ammoniac est séparé ; les gaz qui n’ont pas réagi retournent dans la boucle de synthèse.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "floatglass",
+    "ref": "LEC-D6A5A0713C29",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/la-fabrication-du-verre-procede-de-base",
+    "title": "Refaire du verre après l'effondrement",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le sable apporte la silice, le fondant facilite la fusion et la chaux stabilise le verre courant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Au four, le mélange devient une masse fondue ; l’affinage permet notamment d’évacuer des bulles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une masse de verre est soufflée puis soumise à une recuisson contrôlée pour limiter les contraintes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "floatglass",
+    "ref": "LEC-D6A5A0713C29",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/la-fabrication-du-verre-procede-de-base",
+    "title": "Refaire du verre après l'effondrement",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le sable apporte la silice, le fondant facilite la fusion et la chaux stabilise le verre courant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Au four, le mélange devient une masse fondue ; l’affinage permet notamment d’évacuer des bulles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une masse de verre est soufflée puis soumise à une recuisson contrôlée pour limiter les contraintes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "editionAlkaliCompare",
+    "ref": "LEC-EC9B216E9513",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/soude-potasse",
+    "title": "La soude et la potasse",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-finale/captures/industries-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le carbonate de sodium et le carbonate de potassium ont l’ion carbonate en commun.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Deux ions sodium ou deux ions potassium compensent la charge du carbonate.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les carbonates ont des usages industriels différents selon le sel et le procédé.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "editionAlkaliCompare",
+    "ref": "LEC-EC9B216E9513",
+    "lessonPath": "/industries/industrie-lourde/chimie-industrielle/soude-potasse",
+    "title": "La soude et la potasse",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-finale/captures/industries-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le carbonate de sodium et le carbonate de potassium ont l’ion carbonate en commun.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Deux ions sodium ou deux ions potassium compensent la charge du carbonate.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les carbonates ont des usages industriels différents selon le sel et le procédé.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "steelroutes",
+    "ref": "LEC-DE84E84AEC2F",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/comment-fabrique-t-on-de-l-acier-avec-un-haut-fourneau-ou-un-four-electrique",
+    "title": "Comment fabrique-t-on de l'acier, avec un haut-fourneau ou un four électrique ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le haut-fourneau transforme le minerai en fonte grâce aux réactions avec les gaz issus du coke.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le convertisseur à oxygène réduit la teneur en carbone de la fonte pour produire de l’acier.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans une autre filière, un four à arc électrique peut fondre des ferrailles pour produire de l’acier.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "steelroutes",
+    "ref": "LEC-DE84E84AEC2F",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/comment-fabrique-t-on-de-l-acier-avec-un-haut-fourneau-ou-un-four-electrique",
+    "title": "Comment fabrique-t-on de l'acier, avec un haut-fourneau ou un four électrique ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le haut-fourneau transforme le minerai en fonte grâce aux réactions avec les gaz issus du coke.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le convertisseur à oxygène réduit la teneur en carbone de la fonte pour produire de l’acier.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans une autre filière, un four à arc électrique peut fondre des ferrailles pour produire de l’acier.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "anvilforge",
+    "ref": "LEC-F27C9CD4A48D",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/forge-travail-fer",
+    "title": "La forge et le travail du fer",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La chaleur facilite la déformation du métal à façonner.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les coups de marteau déforment la pièce sur l’enclume.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le profil obtenu se compare à la forme voulue.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "anvilforge",
+    "ref": "LEC-F27C9CD4A48D",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/forge-travail-fer",
+    "title": "La forge et le travail du fer",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La chaleur facilite la déformation du métal à façonner.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les coups de marteau déforment la pièce sur l’enclume.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le profil obtenu se compare à la forme voulue.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "ironReduction",
+    "ref": "LEC-884FA96123B1",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/lacier-bas-carbone-reduction-directe-hydrogene",
+    "title": "L'acier sans charbon",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Dans un minerai de fer courant, le fer est lié à l’oxygène.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un gaz réducteur contenant du carbone peut emporter l’oxygène en formant du CO₂.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’hydrogène peut emporter cet oxygène sous forme d’eau.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "ironReduction",
+    "ref": "LEC-884FA96123B1",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/lacier-bas-carbone-reduction-directe-hydrogene",
+    "title": "L'acier sans charbon",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Dans un minerai de fer courant, le fer est lié à l’oxygène.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un gaz réducteur contenant du carbone peut emporter l’oxygène en formant du CO₂.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’hydrogène peut emporter cet oxygène sous forme d’eau.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "bloomFurnace",
+    "ref": "LEC-962AAB02731C",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/minerai-fer-bas-fourneau",
+    "title": "Du minerai au fer, le bas fourneau",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 5,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Minerai de fer et charbon de bois entrent dans la cuve.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le gaz réducteur retire de l’oxygène des oxydes du minerai.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une masse de fer mêlée de scories peut être extraite du fourneau.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "bloomFurnace",
+    "ref": "LEC-962AAB02731C",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/minerai-fer-bas-fourneau",
+    "title": "Du minerai au fer, le bas fourneau",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 5,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Minerai de fer et charbon de bois entrent dans la cuve.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le gaz réducteur retire de l’oxygène des oxydes du minerai.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une masse de fer mêlée de scories peut être extraite du fourneau.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "ironCarbon",
+    "ref": "LEC-E900A0F1D402",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/pourquoi-la-fonte-le-fer-et-l-acier-ne-se-comportent-ils-pas-de-la-meme-facon",
+    "title": "Pourquoi la fonte, le fer et l'acier ne se comportent-ils pas de la même façon ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 6,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le fer forgé historique contient très peu de carbone.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La teneur en carbone de l’acier varie selon la nuance.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les fontes sont en général plus riches en carbone que les aciers.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "ironCarbon",
+    "ref": "LEC-E900A0F1D402",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/pourquoi-la-fonte-le-fer-et-l-acier-ne-se-comportent-ils-pas-de-la-meme-facon",
+    "title": "Pourquoi la fonte, le fer et l'acier ne se comportent-ils pas de la même façon ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 6,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le fer forgé historique contient très peu de carbone.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La teneur en carbone de l’acier varie selon la nuance.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les fontes sont en général plus riches en carbone que les aciers.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "steeltemper",
+    "ref": "LEC-1BE8E15DC109",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/trempe-revenu",
+    "title": "La trempe et le revenu",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 7,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un acier adapté est chauffé pour préparer sa transformation structurale.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un refroidissement rapide peut former une structure dure, la martensite.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un réchauffage modéré ajuste ensuite le compromis entre dureté et ténacité.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "steeltemper",
+    "ref": "LEC-1BE8E15DC109",
+    "lessonPath": "/industries/industrie-lourde/siderurgie/trempe-revenu",
+    "title": "La trempe et le revenu",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 7,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un acier adapté est chauffé pour préparer sa transformation structurale.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un refroidissement rapide peut former une structure dure, la martensite.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un réchauffage modéré ajuste ensuite le compromis entre dureté et ténacité.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "factoryArm",
+    "ref": "LEC-F53CE0E78763",
+    "lessonPath": "/industries/industrie-manufacturiere/automatisation/automatisation-industrielle-robotique-production",
+    "title": "Les robots dans les usines",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 8,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Plusieurs articulations permettent au robot de positionner son outil.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La commande coordonne les articulations pour suivre une trajectoire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un autre outil et une autre trajectoire permettent une autre opération.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "factoryArm",
+    "ref": "LEC-F53CE0E78763",
+    "lessonPath": "/industries/industrie-manufacturiere/automatisation/automatisation-industrielle-robotique-production",
+    "title": "Les robots dans les usines",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 8,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Plusieurs articulations permettent au robot de positionner son outil.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La commande coordonne les articulations pour suivre une trajectoire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un autre outil et une autre trajectoire permettent une autre opération.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "factoryNavigation",
+    "ref": "LEC-2F4C38CA7D42",
+    "lessonPath": "/industries/industrie-manufacturiere/automatisation/comment-des-chariots-sans-conducteur-trouvent-ils-leur-chemin-dans-une-usine",
+    "title": "Comment des chariots sans conducteur trouvent-ils leur chemin dans une usine ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 9,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un repère continu peut donner le chemin à suivre au chariot.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des repères espacés peuvent servir à identifier des positions dans l’atelier.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un chariot qui se localise sur une carte peut, selon sa conception, recalculer une route.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "factoryNavigation",
+    "ref": "LEC-2F4C38CA7D42",
+    "lessonPath": "/industries/industrie-manufacturiere/automatisation/comment-des-chariots-sans-conducteur-trouvent-ils-leur-chemin-dans-une-usine",
+    "title": "Comment des chariots sans conducteur trouvent-ils leur chemin dans une usine ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 9,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un repère continu peut donner le chemin à suivre au chariot.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des repères espacés peuvent servir à identifier des positions dans l’atelier.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un chariot qui se localise sur une carte peut, selon sa conception, recalculer une route.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "visionreject",
+    "ref": "LEC-FAE0F24FDECA",
+    "lessonPath": "/industries/industrie-manufacturiere/automatisation/comment-une-camera-repere-t-elle-une-piece-defectueuse-sur-une-chaine-de-production",
+    "title": "Comment une caméra repère-t-elle une pièce défectueuse sur une chaîne de production ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 10,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une caméra et un éclairage adapté acquièrent l’image d’une pièce sur le convoyeur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le logiciel mesure une caractéristique visible et la compare à une référence ou à une tolérance.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Si le critère choisi échoue, le système peut commander l’éjection de la pièce identifiée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "visionreject",
+    "ref": "LEC-FAE0F24FDECA",
+    "lessonPath": "/industries/industrie-manufacturiere/automatisation/comment-une-camera-repere-t-elle-une-piece-defectueuse-sur-une-chaine-de-production",
+    "title": "Comment une caméra repère-t-elle une pièce défectueuse sur une chaîne de production ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 10,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une caméra et un éclairage adapté acquièrent l’image d’une pièce sur le convoyeur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le logiciel mesure une caractéristique visible et la compare à une référence ou à une tolérance.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Si le critère choisi échoue, le système peut commander l’éjection de la pièce identifiée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "coldlogistics",
+    "ref": "LEC-5E738B9A0AE8",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/comment-la-chaine-du-froid-garde-t-elle-les-aliments-frais-pendant-leur-voyage",
+    "title": "Comment la chaîne du froid garde-t-elle les aliments frais pendant leur voyage ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 11,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le chargement relie l’entrepôt au transport réfrigéré.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un enregistreur conserve des mesures le long du trajet.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une rupture laisse une trace même si le produit refroidit ensuite.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "coldlogistics",
+    "ref": "LEC-5E738B9A0AE8",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/comment-la-chaine-du-froid-garde-t-elle-les-aliments-frais-pendant-leur-voyage",
+    "title": "Comment la chaîne du froid garde-t-elle les aliments frais pendant leur voyage ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 11,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le chargement relie l’entrepôt au transport réfrigéré.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un enregistreur conserve des mesures le long du trajet.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une rupture laisse une trace même si le produit refroidit ensuite.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "barcode",
+    "ref": "LEC-4751CD3A227C",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-caisse-lit-elle-un-code-barres",
+    "title": "Comment une caisse lit-elle un code-barres ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 12,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un lecteur éclaire les barres et les espaces du code.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les espaces clairs renvoient davantage de lumière que les barres sombres.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le lecteur décode un identifiant ; la caisse consulte ensuite sa base.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "barcode",
+    "ref": "LEC-4751CD3A227C",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-caisse-lit-elle-un-code-barres",
+    "title": "Comment une caisse lit-elle un code-barres ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-1.jpg",
+    "previousCase": 12,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un lecteur éclaire les barres et les espaces du code.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les espaces clairs renvoient davantage de lumière que les barres sombres.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le lecteur décode un identifiant ; la caisse consulte ensuite sa base.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "intermodal",
+    "ref": "LEC-E64DC17D5B6E",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-simple-boite-en-acier-a-t-elle-change-la-facon-dont-voyagent-les-objets",
+    "title": "Comment une simple boîte en acier a-t-elle changé la façon dont voyagent les objets ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 1,
+    "width": 320,
+    "states": [
+      {
+        "caption": "La grue saisit les coins renforcés du conteneur pour le déplacer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le caisson se fixe au wagon sans ouvrir ses portes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un châssis routier adapté reçoit les mêmes points de fixation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "intermodal",
+    "ref": "LEC-E64DC17D5B6E",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-simple-boite-en-acier-a-t-elle-change-la-facon-dont-voyagent-les-objets",
+    "title": "Comment une simple boîte en acier a-t-elle changé la façon dont voyagent les objets ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 1,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La grue saisit les coins renforcés du conteneur pour le déplacer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le caisson se fixe au wagon sans ouvrir ses portes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un châssis routier adapté reçoit les mêmes points de fixation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "fabPrototype",
+    "ref": "LEC-30CAF01D2F8E",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/qu-est-ce-qu-un-fab-lab-et-que-peut-on-y-fabriquer",
+    "title": "Qu'est-ce qu'un fab lab, et que peut-on y fabriquer ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 2,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un modèle numérique décrit certains contours et dimensions de la pièce.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’atelier produit une première version avec un procédé adapté.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Le premier essai permet de vérifier où la pièce répond au besoin.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "fabPrototype",
+    "ref": "LEC-30CAF01D2F8E",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/qu-est-ce-qu-un-fab-lab-et-que-peut-on-y-fabriquer",
+    "title": "Qu'est-ce qu'un fab lab, et que peut-on y fabriquer ?",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 2,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un modèle numérique décrit certains contours et dimensions de la pièce.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’atelier produit une première version avec un procédé adapté.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Le premier essai permet de vérifier où la pièce répond au besoin.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "warehouseFlow",
+    "ref": "LEC-81E745FA9DAE",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/stocker-conserver-marchandises",
+    "title": "Stocker et conserver les marchandises",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 3,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les marchandises peuvent être suivies par emplacements ou par lots.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Sortir d’abord ce qui est entré en premier est une règle de rotation possible.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une échéance plus proche peut donner la priorité à un lot entré plus tard.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "warehouseFlow",
+    "ref": "LEC-81E745FA9DAE",
+    "lessonPath": "/industries/industrie-manufacturiere/chaine-logistique/stocker-conserver-marchandises",
+    "title": "Stocker et conserver les marchandises",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 3,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les marchandises peuvent être suivies par emplacements ou par lots.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Sortir d’abord ce qui est entré en premier est une règle de rotation possible.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une échéance plus proche peut donner la priorité à un lot entré plus tard.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "key": "threadFit",
+    "ref": "LEC-F5DDF56ED110",
+    "lessonPath": "/industries/industrie-manufacturiere/qualite-et-normalisation/normalisation-et-controle-qualite",
+    "title": "Pourquoi une vis se visse partout pareil",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 4,
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le pas est la distance entre deux crêtes voisines mesurée dans l’axe.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un pas et un diamètre compatibles permettent aux filets de s’engager.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’écart entre les filets s’accumule si les pas sont différents.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "key": "threadFit",
+    "ref": "LEC-F5DDF56ED110",
+    "lessonPath": "/industries/industrie-manufacturiere/qualite-et-normalisation/normalisation-et-controle-qualite",
+    "title": "Pourquoi une vis se visse partout pareil",
+    "group": "industries",
+    "views": 3,
+    "previousCapture": "../refonte-121/captures/industries-320-2.jpg",
+    "previousCase": 4,
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le pas est la distance entre deux crêtes voisines mesurée dans l’axe.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un pas et un diamètre compatibles permettent aux filets de s’engager.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’écart entre les filets s’accumule si les pas sont différents.",
+        "minTextPx": 30.76
+      }
+    ]
+  }
+]
