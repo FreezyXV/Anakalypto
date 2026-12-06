@@ -15,7 +15,7 @@ import {
   stroke,
 } from "../detail100/plate";
 import { plate } from "../edition100/craft";
-import { clip, gradient, pin, position } from "./material";
+import { clip, gradient, pin, position, textureCoordinate } from "./material";
 
 function microscopeColors(id: string) {
   return (
@@ -107,7 +107,7 @@ const vesselOuter = "M36 115q143 16 283-2v92q-142 31-283 0Z";
 const vesselInner = "M36 134q143 15 283-3v53q-145 34-283 1Z";
 const plaque = "M175 198c19-20 32-35 47-36 17-2 29 10 42 21l17 11q-49 14-106 4Z";
 
-function artery(id: string, plaquePresent: boolean) {
+function artery(id: string, plaquePresent: boolean, stableTexture = false) {
   return [
     microscopeColors(id),
     shadow(id, 179, 221, 152, 10),
@@ -143,7 +143,14 @@ function artery(id: string, plaquePresent: boolean) {
           Array.from({ length: 33 }, (_, i) => {
             const x = 175 + position(i, 2) * 100,
               y = 162 + position(i, 6) * 41;
-            return oval(x, y, 1.35, 1.05, i % 2 ? "#eac48b" : "#b88560", "#ad7b66");
+            return oval(
+              stableTexture ? textureCoordinate(x) : x,
+              stableTexture ? textureCoordinate(y) : y,
+              1.35,
+              1.05,
+              i % 2 ? "#eac48b" : "#b88560",
+              "#ad7b66",
+            );
           }),
         ),
       ),
@@ -155,7 +162,10 @@ function artery(id: string, plaquePresent: boolean) {
 const lipidRoutes = plate(
   ["LDL vers les tissus", "HDL vers le foie", "Des lipides dans la paroi"],
   (s, id) => [
-    ...artery(id, s === 2),
+    ...artery(id, s === 2, true),
+    erythrocyte(id, 107, 184, 0.65, -7),
+    erythrocyte(id, 203, 176, 0.65, 13),
+    erythrocyte(id, 292, 179, 0.6, -8),
     ...[
       [80, 161],
       [126, 174],
@@ -172,6 +182,7 @@ const lipidRoutes = plate(
     s === 1 && [arrow(240, 103, 116, 103, flow), call(230, 81, "HDL", "M231 88l30 57", flow)],
     s === 2 && [call(239, 82, "Plaque", "M234 89l-11 69", harm), pin(223, 160, harm)],
   ],
+  false,
 );
 
 const vesselRisks = plate(
@@ -225,6 +236,7 @@ const ironCarrier = plate(
         harm,
         1.05,
       ),
+      stroke("M219 89q30-16 45-5m-38 21q16-19 41-15m-15 6 20 0m-37 12 9 10", "#cf9279", 1.25),
       ...[228, 250, 278].map((x, i) => pin(x, 87 + (i % 2) * 10, "#b88343")),
       call(105, 79, "Réserves du foie", "M109 86l103 8", active),
     ],
@@ -247,6 +259,7 @@ const ironCarrier = plate(
       ),
     ],
   ],
+  false,
 );
 
 function proteins(id: string, x: number, y: number, highlighted: boolean) {
@@ -315,9 +328,10 @@ const glucoseGates = plate(
   ],
 );
 
-function mastCell(id: string, x: number, y: number, activated: boolean) {
+function mastCell(id: string, x: number, y: number, activated: boolean, stableTexture = false) {
   const membrane =
     "M-50 6c-6-21 7-40 29-47 20-7 44-1 61 11 14 10 18 27 9 43-12 21-42 28-68 20-16-5-26-14-31-27Z";
+  const coordinate = stableTexture ? textureCoordinate : (value: number) => value;
   return moved(x, y, [
     fillPath(membrane, `url(#${id}-immune)`, "#526e6b", 1.5),
     oval(1, 1, 16, 13, "#729391", "#506f70"),
@@ -326,9 +340,9 @@ function mastCell(id: string, x: number, y: number, activated: boolean) {
       const a = (i / 27) * 2 * Math.PI,
         r = 21 + position(i, 7) * 13;
       return oval(
-        Math.cos(a) * r * 1.25,
-        Math.sin(a) * r,
-        2.2 + position(i, 3) * 1.5,
+        coordinate(Math.cos(a) * r * 1.25),
+        coordinate(Math.sin(a) * r),
+        coordinate(2.2 + position(i, 3) * 1.5),
         2.1,
         activated ? "#c3976b" : "#9ea88c",
         "#627a70",
@@ -367,8 +381,11 @@ const foodReactions = plate(
   (s, id) => [
     microscopeColors(id),
     ...intestinalEdge(id),
+    ...[49, 72, 95, 118, 141, 164, 187, 210, 233, 256, 279, 302].map((x, i) =>
+      stroke(`M${x} ${176 + 2 * Math.cos(i)}l1-5m3 5v-6m3 5 1-4`, "#be7764", 0.92),
+    ),
     s === 0 && [
-      mastCell(id, 230, 124, false),
+      mastCell(id, 230, 124, false, true),
       fillPath("M64 109q14-14 21 0t20 8q-8 17-24 13T64 109Z", `url(#${id}-vesicle)`, "#9e714c"),
       arrow(105, 119, 164, 119, harm),
       call(80, 77, "Protéine", "M79 83v23", active),
@@ -386,7 +403,7 @@ const foodReactions = plate(
       label(270, 85, "Deux sucres", active),
     ],
     s === 2 && [
-      mastCell(id, 96, 123, false),
+      mastCell(id, 96, 123, false, true),
       ...[220, 241, 281, 302].map((x, i) =>
         oval(x, 126 + (i % 2) * 9, 7.5, 6.1, `url(#${id}-vesicle)`, active),
       ),
@@ -395,6 +412,7 @@ const foodReactions = plate(
       label(259, 76, "Digestion", active),
     ],
   ],
+  false,
 );
 
 const allergyResponse = plate(

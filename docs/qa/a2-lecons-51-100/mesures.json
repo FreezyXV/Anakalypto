@@ -1,0 +1,2470 @@
+[
+  {
+    "rank": 51,
+    "key": "detailThirstSignal",
+    "ref": "LEC-7C189A4CB065",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/pourquoi-a-t-on-soif",
+    "title": "Pourquoi a-t-on soif ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailThirstSignal",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Quand la quantité d’eau relative diminue, certains solutés deviennent plus concentrés.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des circuits cérébraux contribuent au déclenchement de la soif.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La sensation peut diminuer avant que toute l’eau ingérée soit absorbée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 51,
+    "key": "detailThirstSignal",
+    "ref": "LEC-7C189A4CB065",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/pourquoi-a-t-on-soif",
+    "title": "Pourquoi a-t-on soif ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailThirstSignal",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Quand la quantité d’eau relative diminue, certains solutés deviennent plus concentrés.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des circuits cérébraux contribuent au déclenchement de la soif.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La sensation peut diminuer avant que toute l’eau ingérée soit absorbée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 52,
+    "key": "potableEmergency",
+    "ref": "LEC-980E5C525198",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/purifier-eau-situation-urgence",
+    "title": "Purifier l'eau en situation d'urgence",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:potableEmergency",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La décantation laisse descendre une partie des matières en suspension.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’ébullition détruit les microbes susceptibles de rendre malade.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un polluant chimique peut subsister après ébullition.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 52,
+    "key": "potableEmergency",
+    "ref": "LEC-980E5C525198",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/purifier-eau-situation-urgence",
+    "title": "Purifier l'eau en situation d'urgence",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:potableEmergency",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La décantation laisse descendre une partie des matières en suspension.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’ébullition détruit les microbes susceptibles de rendre malade.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un polluant chimique peut subsister après ébullition.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 53,
+    "key": "dietfibre",
+    "ref": "LEC-F0AF40B5F4E1",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/fibres-alimentaires/fibres-alimentaires-roles-et-apports",
+    "title": "Les fibres, ce que le corps ne digère pas",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:dietfibre",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les enzymes digestives humaines ne décomposent pas les fibres comme elles décomposent l’amidon.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans le côlon, certains microbes peuvent transformer des fibres fermentescibles en petites molécules.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Parmi les produits de fermentation, des acides gras à chaîne courte peuvent être utilisés par les cellules du côlon.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 53,
+    "key": "dietfibre",
+    "ref": "LEC-F0AF40B5F4E1",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/fibres-alimentaires/fibres-alimentaires-roles-et-apports",
+    "title": "Les fibres, ce que le corps ne digère pas",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:dietfibre",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les enzymes digestives humaines ne décomposent pas les fibres comme elles décomposent l’amidon.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans le côlon, certains microbes peuvent transformer des fibres fermentescibles en petites molécules.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Parmi les produits de fermentation, des acides gras à chaîne courte peuvent être utilisés par les cellules du côlon.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 54,
+    "key": "essentialFat",
+    "ref": "LEC-048270A75542",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/acides-gras-essentiels",
+    "title": "Les acides gras essentiels",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:essentialFat",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le nom oméga désigne la position d’une liaison double à partir d’une extrémité précise.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La première liaison double est au carbone 3 pour n-3 et au carbone 6 pour n-6.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’acide alpha-linolénique et l’acide linoléique sont essentiels chez l’humain.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 54,
+    "key": "essentialFat",
+    "ref": "LEC-048270A75542",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/acides-gras-essentiels",
+    "title": "Les acides gras essentiels",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:essentialFat",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le nom oméga désigne la position d’une liaison double à partir d’une extrémité précise.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La première liaison double est au carbone 3 pour n-3 et au carbone 6 pour n-6.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’acide alpha-linolénique et l’acide linoléique sont essentiels chez l’humain.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 55,
+    "key": "editionLipidRoutes",
+    "ref": "LEC-F175768216B2",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/cholesterol-ami-ou-ennemi",
+    "title": "Le cholestérol, ami ou ennemi ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionLipidRoutes",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des particules LDL transportent du cholestérol dans le sang.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les particules HDL participent au retour d’une partie du cholestérol vers le foie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une plaque peut se former dans la paroi d’une artère.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 55,
+    "key": "editionLipidRoutes",
+    "ref": "LEC-F175768216B2",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/cholesterol-ami-ou-ennemi",
+    "title": "Le cholestérol, ami ou ennemi ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionLipidRoutes",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des particules LDL transportent du cholestérol dans le sang.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les particules HDL participent au retour d’une partie du cholestérol vers le foie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une plaque peut se former dans la paroi d’une artère.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 56,
+    "key": "detailGlycemicCurve",
+    "ref": "LEC-D3DF63E50315",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/index-et-charge-glycemiques",
+    "title": "L'index glycémique, une mesure mal comprise",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailGlycemicCurve",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une courbe suit la variation de la glycémie après ingestion.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’index compare des réponses pour une quantité comparable de glucides disponibles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La quantité de glucides d’une portion compte aussi.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 56,
+    "key": "detailGlycemicCurve",
+    "ref": "LEC-D3DF63E50315",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/index-et-charge-glycemiques",
+    "title": "L'index glycémique, une mesure mal comprise",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailGlycemicCurve",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une courbe suit la variation de la glycémie après ingestion.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’index compare des réponses pour une quantité comparable de glucides disponibles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La quantité de glucides d’une portion compte aussi.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 57,
+    "key": "essentialamino",
+    "ref": "LEC-0AFC50DA3C49",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/pourquoi-certains-acides-amines-doivent-ils-venir-de-notre-assiette",
+    "title": "Pourquoi certains acides aminés doivent-ils venir de notre assiette ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:essentialamino",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les protéines alimentaires sont découpées en acides aminés avant leur absorption.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les acides aminés issus de la digestion sont absorbés et deviennent disponibles pour les cellules.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les cellules réassemblent des protéines ; neuf acides aminés indispensables doivent venir de l’alimentation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 57,
+    "key": "essentialamino",
+    "ref": "LEC-0AFC50DA3C49",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/pourquoi-certains-acides-amines-doivent-ils-venir-de-notre-assiette",
+    "title": "Pourquoi certains acides aminés doivent-ils venir de notre assiette ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:essentialamino",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les protéines alimentaires sont découpées en acides aminés avant leur absorption.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les acides aminés issus de la digestion sont absorbés et deviennent disponibles pour les cellules.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les cellules réassemblent des protéines ; neuf acides aminés indispensables doivent venir de l’alimentation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 58,
+    "key": "macroNutrients",
+    "ref": "LEC-09CBDC481C70",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/role-glucides-lipides-proteines",
+    "title": "Glucides, lipides et protéines",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:macroNutrients",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les glucides comprennent des sucres simples et des assemblages plus longs.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "De nombreux lipides alimentaires comportent des chaînes d’acides gras.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une protéine est une chaîne d’acides aminés qui adopte une ou plusieurs formes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 58,
+    "key": "macroNutrients",
+    "ref": "LEC-09CBDC481C70",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/macronutriments/role-glucides-lipides-proteines",
+    "title": "Glucides, lipides et protéines",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:macroNutrients",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les glucides comprennent des sucres simples et des assemblages plus longs.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "De nombreux lipides alimentaires comportent des chaînes d’acides gras.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une protéine est une chaîne d’acides aminés qui adopte une ou plusieurs formes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 59,
+    "key": "editionFibreColon",
+    "ref": "LEC-892417BE920B",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/microbiote-et-probiotiques/probiotiques-et-prebiotiques",
+    "title": "Probiotiques et prébiotiques, quelle différence ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFibreColon",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certains microbes utilisent un substrat qui peut avoir un effet bénéfique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un probiotique contient des micro-organismes vivants dont un bénéfice a été démontré dans certaines conditions.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un prébiotique fournit un substrat et un probiotique apporte des micro-organismes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 59,
+    "key": "editionFibreColon",
+    "ref": "LEC-892417BE920B",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/microbiote-et-probiotiques/probiotiques-et-prebiotiques",
+    "title": "Probiotiques et prébiotiques, quelle différence ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFibreColon",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certains microbes utilisent un substrat qui peut avoir un effet bénéfique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un probiotique contient des micro-organismes vivants dont un bénéfice a été démontré dans certaines conditions.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un prébiotique fournit un substrat et un probiotique apporte des micro-organismes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 60,
+    "key": "detailMineralBinding",
+    "ref": "LEC-6F044460879A",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/antinutriments-phytates-lectines",
+    "title": "Les antinutriments, amis ou ennemis ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailMineralBinding",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certains grains contiennent à la fois des phytates et des minéraux.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les phytates peuvent s’associer à des minéraux.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le bilan dépend de ce qui compose le repas.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 60,
+    "key": "detailMineralBinding",
+    "ref": "LEC-6F044460879A",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/antinutriments-phytates-lectines",
+    "title": "Les antinutriments, amis ou ennemis ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailMineralBinding",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certains grains contiennent à la fois des phytates et des minéraux.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les phytates peuvent s’associer à des minéraux.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le bilan dépend de ce qui compose le repas.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 61,
+    "key": "antioxidantEvidence",
+    "ref": "LEC-1DDB2F229E8D",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/antioxydants-mythes-et-realites",
+    "title": "Les antioxydants, mythes et réalités",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:antioxidantEvidence",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une molécule peut réagir avec un composé oxydant dans un essai.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un fruit apporte plusieurs composés à la fois.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un effet des compléments doit se mesurer chez les personnes étudiées.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 61,
+    "key": "antioxidantEvidence",
+    "ref": "LEC-1DDB2F229E8D",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/antioxydants-mythes-et-realites",
+    "title": "Les antioxydants, mythes et réalités",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:antioxidantEvidence",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une molécule peut réagir avec un composé oxydant dans un essai.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un fruit apporte plusieurs composés à la fois.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un effet des compléments doit se mesurer chez les personnes étudiées.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 62,
+    "key": "editionIronCarrier",
+    "ref": "LEC-1A604325ED55",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/carence-en-fer-dans-le-monde",
+    "title": "Le manque de fer, première carence mondiale",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionIronCarrier",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une partie du fer du corps est mise en réserve.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’hémoglobine des globules rouges contient du fer et fixe l’oxygène.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les réserves peuvent diminuer avant que le transport d’oxygène soit atteint.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 62,
+    "key": "editionIronCarrier",
+    "ref": "LEC-1A604325ED55",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/carence-en-fer-dans-le-monde",
+    "title": "Le manque de fer, première carence mondiale",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionIronCarrier",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une partie du fer du corps est mise en réserve.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’hémoglobine des globules rouges contient du fer et fixe l’oxygène.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les réserves peuvent diminuer avant que le transport d’oxygène soit atteint.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 63,
+    "key": "carrotVision",
+    "ref": "LEC-98F1343111FA",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/pourquoi-dit-on-que-les-carottes-font-voir-dans-le-noir",
+    "title": "Pourquoi dit-on que les carottes font voir dans le noir ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:carrotVision",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La carotte contient du bêta-carotène, un pigment que le corps peut convertir en vitamine A.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un dérivé de la vitamine A participe au fonctionnement des pigments visuels.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les yeux ont besoin d’un signal lumineux, même faible.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 63,
+    "key": "carrotVision",
+    "ref": "LEC-98F1343111FA",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/pourquoi-dit-on-que-les-carottes-font-voir-dans-le-noir",
+    "title": "Pourquoi dit-on que les carottes font voir dans le noir ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:carrotVision",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La carotte contient du bêta-carotène, un pigment que le corps peut convertir en vitamine A.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un dérivé de la vitamine A participe au fonctionnement des pigments visuels.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les yeux ont besoin d’un signal lumineux, même faible.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 64,
+    "key": "detailMicroNutrients",
+    "ref": "LEC-D67D487590BA",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/vitamines-mineraux-essentiels",
+    "title": "Les vitamines et les minéraux",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailMicroNutrients",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les vitamines B et C appartiennent au groupe hydrosoluble.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les vitamines A, D, E et K sont liposolubles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le fer et le calcium sont des éléments minéraux.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 64,
+    "key": "detailMicroNutrients",
+    "ref": "LEC-D67D487590BA",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/micronutriments/vitamines-mineraux-essentiels",
+    "title": "Les vitamines et les minéraux",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailMicroNutrients",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les vitamines B et C appartiennent au groupe hydrosoluble.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les vitamines A, D, E et K sont liposolubles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le fer et le calcium sont des éléments minéraux.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 65,
+    "key": "editionHairFollicle",
+    "ref": "LEC-3FCFD9FEC7E7",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-cheveux",
+    "title": "Nutrition et cheveux",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:editionHairFollicle",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La racine est logée dans un follicule vivant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La fibre produite à la base ressort à la surface de la peau.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 65,
+    "key": "editionHairFollicle",
+    "ref": "LEC-3FCFD9FEC7E7",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-cheveux",
+    "title": "Nutrition et cheveux",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:editionHairFollicle",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La racine est logée dans un follicule vivant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La fibre produite à la base ressort à la surface de la peau.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 66,
+    "key": "detailToothFood",
+    "ref": "LEC-87FBDE021629",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
+    "title": "Nutrition et dents",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailToothFood",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La couche externe dure recouvre la couronne.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des acides peuvent favoriser la perte de minéraux à la surface.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La surface dentaire échange des minéraux avec son environnement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 66,
+    "key": "detailToothFood",
+    "ref": "LEC-87FBDE021629",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
+    "title": "Nutrition et dents",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailToothFood",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La couche externe dure recouvre la couronne.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des acides peuvent favoriser la perte de minéraux à la surface.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La surface dentaire échange des minéraux avec son environnement.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 67,
+    "key": "nutritionDefense",
+    "ref": "LEC-55789E1D058E",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
+    "title": "Nutrition et immunité",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:nutritionDefense",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les aliments apportent notamment des protéines et des micronutriments.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des apports suffisants contribuent au fonctionnement normal de l’immunité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certaines carences peuvent perturber des fonctions immunitaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 67,
+    "key": "nutritionDefense",
+    "ref": "LEC-55789E1D058E",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
+    "title": "Nutrition et immunité",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:nutritionDefense",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les aliments apportent notamment des protéines et des micronutriments.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des apports suffisants contribuent au fonctionnement normal de l’immunité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certaines carences peuvent perturber des fonctions immunitaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 68,
+    "key": "detailBoneMatrix",
+    "ref": "LEC-5897B71C56E3",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-os",
+    "title": "Nutrition et os",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailBoneMatrix",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le tissu osseux est un assemblage de matrice et de minéraux.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La phase minérale contribue à la rigidité de l’os.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La vitamine D joue un rôle dans l’absorption du calcium.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 68,
+    "key": "detailBoneMatrix",
+    "ref": "LEC-5897B71C56E3",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-os",
+    "title": "Nutrition et os",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailBoneMatrix",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le tissu osseux est un assemblage de matrice et de minéraux.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La phase minérale contribue à la rigidité de l’os.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La vitamine D joue un rôle dans l’absorption du calcium.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 69,
+    "key": "editionSkinBarrier",
+    "ref": "LEC-F34407601DBB",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-peau",
+    "title": "Nutrition et peau",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionSkinBarrier",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La couche superficielle protège les tissus des échanges excessifs avec l’extérieur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des cellules produites en profondeur se déplacent vers la surface.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La peau est exposée à plusieurs facteurs à la fois.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 69,
+    "key": "editionSkinBarrier",
+    "ref": "LEC-F34407601DBB",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-peau",
+    "title": "Nutrition et peau",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionSkinBarrier",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La couche superficielle protège les tissus des échanges excessifs avec l’extérieur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des cellules produites en profondeur se déplacent vers la surface.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La peau est exposée à plusieurs facteurs à la fois.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 70,
+    "key": "detailRetinaNutrients",
+    "ref": "LEC-27F220496A4D",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-vue",
+    "title": "Nutrition et vue",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:detailRetinaNutrients",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La rétine tapisse le fond de l’œil.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La macula contient notamment les pigments lutéine et zéaxanthine.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 70,
+    "key": "detailRetinaNutrients",
+    "ref": "LEC-27F220496A4D",
+    "lessonPath": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-vue",
+    "title": "Nutrition et vue",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:detailRetinaNutrients",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La rétine tapisse le fond de l’œil.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La macula contient notamment les pigments lutéine et zéaxanthine.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 71,
+    "key": "dietInflammation",
+    "ref": "LEC-DDC4A4D5CCDA",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
+    "title": "L'alimentation anti-inflammatoire",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:dietInflammation",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une seule assiette donne une image partielle de l’alimentation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les études peuvent comparer les habitudes sur plusieurs repas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un marqueur sanguin permet d’étudier une réponse dans un groupe.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 71,
+    "key": "dietInflammation",
+    "ref": "LEC-DDC4A4D5CCDA",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
+    "title": "L'alimentation anti-inflammatoire",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:dietInflammation",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une seule assiette donne une image partielle de l’alimentation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les études peuvent comparer les habitudes sur plusieurs repas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un marqueur sanguin permet d’étudier une réponse dans un groupe.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 72,
+    "key": "childhoodTable",
+    "ref": "LEC-C39727B80E83",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
+    "title": "L'alimentation des enfants",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:childhoodTable",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les textures et la taille des morceaux évoluent avec l’enfant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "On peut proposer les mêmes aliments à table avec des portions adaptées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’enfant apprend à repérer quand il a faim et quand il est rassasié.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 72,
+    "key": "childhoodTable",
+    "ref": "LEC-C39727B80E83",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
+    "title": "L'alimentation des enfants",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:childhoodTable",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les textures et la taille des morceaux évoluent avec l’enfant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "On peut proposer les mêmes aliments à table avec des portions adaptées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’enfant apprend à repérer quand il a faim et quand il est rassasié.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 73,
+    "key": "athleteFuel",
+    "ref": "LEC-DB227EF4E31A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-du-sportif",
+    "title": "L'alimentation du sportif",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:athleteFuel",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les glucides alimentaires contribuent aux réserves qui alimentent le mouvement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les besoins en eau dépendent entre autres de l’effort et de la chaleur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les apports alimentaires soutiennent la récupération et la réparation des tissus.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 73,
+    "key": "athleteFuel",
+    "ref": "LEC-DB227EF4E31A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-du-sportif",
+    "title": "L'alimentation du sportif",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:athleteFuel",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les glucides alimentaires contribuent aux réserves qui alimentent le mouvement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les besoins en eau dépendent entre autres de l’effort et de la chaleur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les apports alimentaires soutiennent la récupération et la réparation des tissus.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 74,
+    "key": "dietMentalHealth",
+    "ref": "LEC-A2831CA8A799",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-et-sante-mentale",
+    "title": "Alimentation et santé mentale",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:dietMentalHealth",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les habitudes alimentaires et l’humeur peuvent évoluer ensemble.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un essai compare l’évolution de groupes qui reçoivent des accompagnements différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un résultat d’étude dépend du groupe, du suivi et des mesures utilisés.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 74,
+    "key": "dietMentalHealth",
+    "ref": "LEC-A2831CA8A799",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-et-sante-mentale",
+    "title": "Alimentation et santé mentale",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:dietMentalHealth",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les habitudes alimentaires et l’humeur peuvent évoluer ensemble.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un essai compare l’évolution de groupes qui reçoivent des accompagnements différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un résultat d’étude dépend du groupe, du suivi et des mesures utilisés.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 75,
+    "key": "pregnancyNutrition",
+    "ref": "LEC-D8C3046FF596",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-pendant-la-grossesse",
+    "title": "L'alimentation pendant la grossesse",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:pregnancyNutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les besoins de la mère et du fœtus changent au cours de la grossesse.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le folate et le fer font partie des sujets discutés avec les professionnels.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les précautions réduisent notamment les risques de listériose et de toxoplasmose.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 75,
+    "key": "pregnancyNutrition",
+    "ref": "LEC-D8C3046FF596",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-pendant-la-grossesse",
+    "title": "L'alimentation pendant la grossesse",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:pregnancyNutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les besoins de la mère et du fœtus changent au cours de la grossesse.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le folate et le fer font partie des sujets discutés avec les professionnels.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les précautions réduisent notamment les risques de listériose et de toxoplasmose.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 76,
+    "key": "editionFoodReactions",
+    "ref": "LEC-1FBFC46B7C72",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/allergies-et-intolerances-alimentaires",
+    "title": "Les allergies et intolérances alimentaires",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFoodReactions",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Dans certaines allergies, le système immunitaire réagit à une protéine alimentaire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Quand l’activité de la lactase est insuffisante, du lactose reste mal digéré.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une digestion incomplète du lactose et une allergie au lait ont des causes différentes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 76,
+    "key": "editionFoodReactions",
+    "ref": "LEC-1FBFC46B7C72",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/allergies-et-intolerances-alimentaires",
+    "title": "Les allergies et intolérances alimentaires",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFoodReactions",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Dans certaines allergies, le système immunitaire réagit à une protéine alimentaire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Quand l’activité de la lactase est insuffisante, du lactose reste mal digéré.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une digestion incomplète du lactose et une allergie au lait ont des causes différentes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 77,
+    "key": "editionGlutenVillous",
+    "ref": "LEC-B4709FED2182",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/gluten-mythes-et-realites",
+    "title": "Le gluten, entre mythe et réalité",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:editionGlutenVillous",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les villosités augmentent la surface d’absorption de l’intestin grêle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans la maladie cœliaque, la réaction au gluten peut abîmer et aplatir les villosités.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 77,
+    "key": "editionGlutenVillous",
+    "ref": "LEC-B4709FED2182",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/gluten-mythes-et-realites",
+    "title": "Le gluten, entre mythe et réalité",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:editionGlutenVillous",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les villosités augmentent la surface d’absorption de l’intestin grêle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans la maladie cœliaque, la réaction au gluten peut abîmer et aplatir les villosités.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 78,
+    "key": "fastingWindow",
+    "ref": "LEC-F6FE0C1C9C97",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
+    "title": "Le jeûne intermittent",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fastingWindow",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une fenêtre alimentaire correspond à des heures possibles de repas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Modifier les horaires peut laisser la quantité totale identique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le nombre et la taille des repas peuvent aussi modifier les apports.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 78,
+    "key": "fastingWindow",
+    "ref": "LEC-F6FE0C1C9C97",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
+    "title": "Le jeûne intermittent",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fastingWindow",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une fenêtre alimentaire correspond à des heures possibles de repas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Modifier les horaires peut laisser la quantité totale identique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le nombre et la taille des repas peuvent aussi modifier les apports.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 79,
+    "key": "lactase",
+    "ref": "LEC-E5C719AB5918",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/lactose-et-intolerance",
+    "title": "Le lactose et l'intolérance",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:lactase",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le lactose est un sucre composé de deux unités liées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La lactase permet de séparer ces deux unités dans l’intestin grêle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Du lactose non absorbé peut rejoindre le côlon et être fermenté.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 79,
+    "key": "lactase",
+    "ref": "LEC-E5C719AB5918",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/lactose-et-intolerance",
+    "title": "Le lactose et l'intolérance",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:lactase",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le lactose est un sucre composé de deux unités liées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La lactase permet de séparer ces deux unités dans l’intestin grêle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Du lactose non absorbé peut rejoindre le côlon et être fermenté.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 80,
+    "key": "sleepAndMeals",
+    "ref": "LEC-C991C8EC9B9D",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-sommeil",
+    "title": "Nutrition et sommeil",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:sleepAndMeals",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’alternance du jour et de la nuit aide à caler le rythme veille-sommeil.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La caféine peut retarder le sommeil, selon la quantité et l’heure.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le sommeil peut aussi influer sur l’appétit et les choix alimentaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 80,
+    "key": "sleepAndMeals",
+    "ref": "LEC-C991C8EC9B9D",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-sommeil",
+    "title": "Nutrition et sommeil",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:sleepAndMeals",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’alternance du jour et de la nuit aide à caler le rythme veille-sommeil.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La caféine peut retarder le sommeil, selon la quantité et l’heure.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le sommeil peut aussi influer sur l’appétit et les choix alimentaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 81,
+    "key": "ageingNutrition",
+    "ref": "LEC-FA354970CE26",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-vieillissement",
+    "title": "Nutrition et vieillissement",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:ageingNutrition",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une alimentation variée donne plusieurs occasions d’apporter des protéines.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une baisse d’appétit peut réduire les apports au fil des repas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’activité et la nutrition contribuent ensemble au maintien de la force.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 81,
+    "key": "ageingNutrition",
+    "ref": "LEC-FA354970CE26",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-vieillissement",
+    "title": "Nutrition et vieillissement",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:ageingNutrition",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une alimentation variée donne plusieurs occasions d’apporter des protéines.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une baisse d’appétit peut réduire les apports au fil des repas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’activité et la nutrition contribuent ensemble au maintien de la force.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 82,
+    "key": "fodmapReintroduction",
+    "ref": "LEC-D66DB2E73540",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-low-fodmap",
+    "title": "Le régime low-FODMAP",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fodmapReintroduction",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certains glucides sont fermentés par des microbes du côlon, avec production de gaz.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une réintroduction organisée aide à repérer les familles et quantités tolérées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le régime à long terme réintègre ce que la personne tolère.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 82,
+    "key": "fodmapReintroduction",
+    "ref": "LEC-D66DB2E73540",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-low-fodmap",
+    "title": "Le régime low-FODMAP",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fodmapReintroduction",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certains glucides sont fermentés par des microbes du côlon, avec production de gaz.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une réintroduction organisée aide à repérer les familles et quantités tolérées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le régime à long terme réintègre ce que la personne tolère.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 83,
+    "key": "editionMediterraneanTable",
+    "ref": "LEC-CC99DA5B45E7",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
+    "title": "Le régime méditerranéen",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionMediterraneanTable",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Légumes, fruits, légumineuses et céréales occupent une place importante.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’huile d’olive est une matière grasse habituelle. Le poisson est un des aliments possibles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Deux repas peuvent être différents tout en relevant du même modèle alimentaire.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 83,
+    "key": "editionMediterraneanTable",
+    "ref": "LEC-CC99DA5B45E7",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
+    "title": "Le régime méditerranéen",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionMediterraneanTable",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Légumes, fruits, légumineuses et céréales occupent une place importante.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’huile d’olive est une matière grasse habituelle. Le poisson est un des aliments possibles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Deux repas peuvent être différents tout en relevant du même modèle alimentaire.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 84,
+    "key": "editionPlantTable",
+    "ref": "LEC-C1A6640E6E76",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regimes-vegetariens-et-vegetaliens",
+    "title": "Les régimes végétariens et végétaliens",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionPlantTable",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un repas végétarien peut contenir un œuf. Un repas végétalien exclut les aliments d’origine animale.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’équilibre dépend de l’ensemble des aliments et de leur variété.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La vitamine B12 demande une attention particulière dans une alimentation végétalienne.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 84,
+    "key": "editionPlantTable",
+    "ref": "LEC-C1A6640E6E76",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regimes-vegetariens-et-vegetaliens",
+    "title": "Les régimes végétariens et végétaliens",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionPlantTable",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un repas végétarien peut contenir un œuf. Un repas végétalien exclut les aliments d’origine animale.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’équilibre dépend de l’ensemble des aliments et de leur variété.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La vitamine B12 demande une attention particulière dans une alimentation végétalienne.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 85,
+    "key": "editionMorningMeal",
+    "ref": "LEC-C0405D50853C",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/le-petit-dejeuner-des-adolescents-et-leurs-apports-en-nutriments",
+    "title": "Le petit-déjeuner des adolescents et leurs apports en nutriments",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:editionMorningMeal",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un repas peut apporter plusieurs types de nutriments selon sa composition.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un repas ne représente qu’une partie des apports alimentaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 85,
+    "key": "editionMorningMeal",
+    "ref": "LEC-C0405D50853C",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/le-petit-dejeuner-des-adolescents-et-leurs-apports-en-nutriments",
+    "title": "Le petit-déjeuner des adolescents et leurs apports en nutriments",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:editionMorningMeal",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un repas peut apporter plusieurs types de nutriments selon sa composition.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un repas ne représente qu’une partie des apports alimentaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 86,
+    "key": "nutritionlabel",
+    "ref": "LEC-352914E9DF78",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/lecture-etiquettes-alimentaires",
+    "title": "Lecture des étiquettes alimentaires",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:nutritionlabel",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Deux produits fictifs affichent leur teneur en sucres pour une même quantité de 100 g.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Pour comparer deux produits, les valeurs exprimées pour 100 g fournissent une même base de quantité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une portion de 30 g d’un produit contenant 10 g de sucres pour 100 g apporte 3 g de sucres.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 86,
+    "key": "nutritionlabel",
+    "ref": "LEC-352914E9DF78",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/lecture-etiquettes-alimentaires",
+    "title": "Lecture des étiquettes alimentaires",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:nutritionlabel",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Deux produits fictifs affichent leur teneur en sucres pour une même quantité de 100 g.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Pour comparer deux produits, les valeurs exprimées pour 100 g fournissent une même base de quantité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une portion de 30 g d’un produit contenant 10 g de sucres pour 100 g apporte 3 g de sucres.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 87,
+    "key": "detailScoreLabel",
+    "ref": "LEC-BDFC00540978",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/nutri-score-principe-et-limites",
+    "title": "Le Nutri-Score et ce qu'il ne dit pas",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailScoreLabel",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Deux emballages fictifs représentent des produits d’une même famille.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le calcul synthétise certaines caractéristiques nutritionnelles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La liste d’ingrédients fournit une autre information.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 87,
+    "key": "detailScoreLabel",
+    "ref": "LEC-BDFC00540978",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/nutri-score-principe-et-limites",
+    "title": "Le Nutri-Score et ce qu'il ne dit pas",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailScoreLabel",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Deux emballages fictifs représentent des produits d’une même famille.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le calcul synthétise certaines caractéristiques nutritionnelles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La liste d’ingrédients fournit une autre information.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 88,
+    "key": "weeklyFoodGuide",
+    "ref": "LEC-CD0B8ED04EF4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/reperes-nutritionnels-anses",
+    "title": "Les repères nutritionnels officiels",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:weeklyFoodGuide",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des aliments différents apportent des nutriments et des fibres différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Certains repères s’apprécient sur une semaine entière.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Remplacer un aliment dans un repas peut aider à varier l’ensemble.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 88,
+    "key": "weeklyFoodGuide",
+    "ref": "LEC-CD0B8ED04EF4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/reperes-nutritionnels-anses",
+    "title": "Les repères nutritionnels officiels",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:weeklyFoodGuide",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des aliments différents apportent des nutriments et des fibres différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Certains repères s’apprécient sur une semaine entière.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Remplacer un aliment dans un repas peut aider à varier l’ensemble.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 89,
+    "key": "coldContinuity",
+    "ref": "LEC-577D65EF695A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/chaine-du-froid-et-risque-microbiologique",
+    "title": "La chaîne du froid",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:coldContinuity",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le produit passe par plusieurs moments de stockage et de transport.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un pic montre qu’une phase moins froide a interrompu le trajet dans cet exemple.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Refroidir de nouveau modifie la suite du trajet, tandis que l’exposition précédente a déjà eu lieu.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 89,
+    "key": "coldContinuity",
+    "ref": "LEC-577D65EF695A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/chaine-du-froid-et-risque-microbiologique",
+    "title": "La chaîne du froid",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:coldContinuity",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le produit passe par plusieurs moments de stockage et de transport.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un pic montre qu’une phase moins froide a interrompu le trajet dans cet exemple.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Refroidir de nouveau modifie la suite du trajet, tandis que l’exposition précédente a déjà eu lieu.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 90,
+    "key": "editionFoodHazards",
+    "ref": "LEC-E226209F712F",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/contaminants-alimentaires-normes-securite",
+    "title": "Ce qui peut rendre un aliment dangereux",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFoodHazards",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des bactéries, des virus ou des parasites peuvent être à l’origine d’un danger alimentaire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une substance chimique indésirable peut atteindre un aliment.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un fragment dur ou coupant peut blesser si on l’avale.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 90,
+    "key": "editionFoodHazards",
+    "ref": "LEC-E226209F712F",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/contaminants-alimentaires-normes-securite",
+    "title": "Ce qui peut rendre un aliment dangereux",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFoodHazards",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des bactéries, des virus ou des parasites peuvent être à l’origine d’un danger alimentaire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une substance chimique indésirable peut atteindre un aliment.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un fragment dur ou coupant peut blesser si on l’avale.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 91,
+    "key": "editionKitchenSurfaces",
+    "ref": "LEC-C63853B07C47",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/hygiene-en-cuisine",
+    "title": "L'hygiène en cuisine",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionKitchenSurfaces",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une surface commune peut transférer une contamination d’un aliment à un autre.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Séparer les préparations limite certains contacts entre le cru et le prêt à consommer.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Nettoyer les surfaces interrompt certains trajets de contamination.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 91,
+    "key": "editionKitchenSurfaces",
+    "ref": "LEC-C63853B07C47",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/hygiene-en-cuisine",
+    "title": "L'hygiène en cuisine",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionKitchenSurfaces",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une surface commune peut transférer une contamination d’un aliment à un autre.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Séparer les préparations limite certains contacts entre le cru et le prêt à consommer.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Nettoyer les surfaces interrompt certains trajets de contamination.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 92,
+    "key": "foodborneExposure",
+    "ref": "LEC-A61661744B4A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
+    "title": "Les intoxications alimentaires",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foodborneExposure",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un aliment peut contenir des agents dangereux malgré son aspect habituel.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Plusieurs personnes peuvent avoir mangé le même plat.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les enquêteurs peuvent comparer les repas et l’heure des symptômes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 92,
+    "key": "foodborneExposure",
+    "ref": "LEC-A61661744B4A",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
+    "title": "Les intoxications alimentaires",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foodborneExposure",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un aliment peut contenir des agents dangereux malgré son aspect habituel.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Plusieurs personnes peuvent avoir mangé le même plat.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les enquêteurs peuvent comparer les repas et l’heure des symptômes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 93,
+    "key": "canningSafety",
+    "ref": "LEC-82AF200C3CA4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
+    "title": "La sécurité alimentaire des conserves maison",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:canningSafety",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un bocal étanche contient peu d’oxygène après conservation.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’acidité et le procédé utilisé comptent pour le risque de botulisme.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’aspect, l’odeur et le goût ne permettent pas de déclarer un bocal sûr.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 93,
+    "key": "canningSafety",
+    "ref": "LEC-82AF200C3CA4",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
+    "title": "La sécurité alimentaire des conserves maison",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:canningSafety",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un bocal étanche contient peu d’oxygène après conservation.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’acidité et le procédé utilisé comptent pour le risque de botulisme.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’aspect, l’odeur et le goût ne permettent pas de déclarer un bocal sûr.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 94,
+    "key": "foragedLookalikes",
+    "ref": "LEC-41688B8BAF61",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-plantes-sauvages-comestibles",
+    "title": "Les plantes sauvages comestibles et leurs dangers",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foragedLookalikes",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’ail des ours et le colchique peuvent être confondus au stade des feuilles.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une plante toxique peut être emportée avec des plantes recherchées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une photo de la plante entière peut aider à l’identifier.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 94,
+    "key": "foragedLookalikes",
+    "ref": "LEC-41688B8BAF61",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-plantes-sauvages-comestibles",
+    "title": "Les plantes sauvages comestibles et leurs dangers",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foragedLookalikes",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’ail des ours et le colchique peuvent être confondus au stade des feuilles.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une plante toxique peut être emportée avec des plantes recherchées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une photo de la plante entière peut aider à l’identifier.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 95,
+    "key": "editionFishTrophic",
+    "ref": "LEC-E5117A86F0EC",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/metaux-lourds-poissons",
+    "title": "Les métaux lourds dans les poissons",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFishTrophic",
+    "width": 320,
+    "states": [
+      {
+        "caption": "De petits organismes font partie de l’alimentation d’espèces plus grandes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le méthylmercure peut s’accumuler dans les tissus et sa concentration augmenter aux niveaux trophiques élevés.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les concentrations varient avec l’espèce, le milieu, l’âge et l’alimentation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 95,
+    "key": "editionFishTrophic",
+    "ref": "LEC-E5117A86F0EC",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/metaux-lourds-poissons",
+    "title": "Les métaux lourds dans les poissons",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionFishTrophic",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "De petits organismes font partie de l’alimentation d’espèces plus grandes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le méthylmercure peut s’accumuler dans les tissus et sa concentration augmenter aux niveaux trophiques élevés.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les concentrations varient avec l’espèce, le milieu, l’âge et l’alimentation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 96,
+    "key": "grainMycotoxins",
+    "ref": "LEC-52EF192AAE42",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/mycotoxines-moisissures-dangereuses",
+    "title": "Les mycotoxines",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:grainMycotoxins",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Certaines moisissures colonisent les grains au champ ou au stockage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une mycotoxine est une substance produite par certains champignons.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le prélèvement et l’analyse servent à contrôler les teneurs.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 96,
+    "key": "grainMycotoxins",
+    "ref": "LEC-52EF192AAE42",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/mycotoxines-moisissures-dangereuses",
+    "title": "Les mycotoxines",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:grainMycotoxins",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Certaines moisissures colonisent les grains au champ ou au stockage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une mycotoxine est une substance produite par certains champignons.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le prélèvement et l’analyse servent à contrôler les teneurs.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 97,
+    "key": "foodContact",
+    "ref": "LEC-5786B07AF8D7",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/perturbateurs-endocriniens-alimentation",
+    "title": "Les perturbateurs endocriniens dans l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foodContact",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des substances provenant d’un matériau peuvent migrer dans un aliment.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Parmi les substances auxquelles on est exposé, certaines peuvent interférer avec le système hormonal.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’exposition totale peut venir de plusieurs sources au fil du temps.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 97,
+    "key": "foodContact",
+    "ref": "LEC-5786B07AF8D7",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/perturbateurs-endocriniens-alimentation",
+    "title": "Les perturbateurs endocriniens dans l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foodContact",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des substances provenant d’un matériau peuvent migrer dans un aliment.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Parmi les substances auxquelles on est exposé, certaines peuvent interférer avec le système hormonal.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’exposition totale peut venir de plusieurs sources au fil du temps.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 98,
+    "key": "editionPesticideResidue",
+    "ref": "LEC-57351428123E",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pesticides-dans-alimentation",
+    "title": "Les pesticides dans l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionPesticideResidue",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un échantillon d’aliment est prélevé pour être analysé.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le laboratoire cherche et mesure des résidus déterminés.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La limite maximale s’applique à un couple substance et denrée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 98,
+    "key": "editionPesticideResidue",
+    "ref": "LEC-57351428123E",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pesticides-dans-alimentation",
+    "title": "Les pesticides dans l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:editionPesticideResidue",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un échantillon d’aliment est prélevé pour être analysé.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le laboratoire cherche et mesure des résidus déterminés.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La limite maximale s’applique à un couple substance et denrée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 99,
+    "key": "crossboard",
+    "ref": "LEC-176021342F8F",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pourquoi-ne-faut-il-pas-couper-la-salade-sur-la-planche-du-poulet-cru",
+    "title": "Pourquoi ne faut-il pas couper la salade sur la planche du poulet cru ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:crossboard",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des microbes peuvent passer du poulet cru à une planche.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Réutiliser cette planche non nettoyée peut contaminer une salade.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Des planches distinctes et une hygiène adaptée interrompent ce trajet.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 99,
+    "key": "crossboard",
+    "ref": "LEC-176021342F8F",
+    "lessonPath": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pourquoi-ne-faut-il-pas-couper-la-salade-sur-la-planche-du-poulet-cru",
+    "title": "Pourquoi ne faut-il pas couper la salade sur la planche du poulet cru ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:crossboard",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des microbes peuvent passer du poulet cru à une planche.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Réutiliser cette planche non nettoyée peut contaminer une salade.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Des planches distinctes et une hygiène adaptée interrompent ce trajet.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 100,
+    "key": "sealedPreserve",
+    "ref": "LEC-96E7E95BAF9C",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/conservation/appertisation-et-sterilisation",
+    "title": "La conserve, une invention de guerre",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:sealedPreserve",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un récipient contient le produit et peut l’isoler du milieu extérieur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un traitement validé pour le produit est destiné à maîtriser certains micro-organismes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une fermeture étanche limite la recontamination après traitement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 100,
+    "key": "sealedPreserve",
+    "ref": "LEC-96E7E95BAF9C",
+    "lessonPath": "/alimentation-et-nutrition/technologies-alimentaires/conservation/appertisation-et-sterilisation",
+    "title": "La conserve, une invention de guerre",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:sealedPreserve",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un récipient contient le produit et peut l’isoler du milieu extérieur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un traitement validé pour le produit est destiné à maîtriser certains micro-organismes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une fermeture étanche limite la recontamination après traitement.",
+        "minTextPx": 30.76
+      }
+    ]
+  }
+]

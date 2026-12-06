@@ -17,7 +17,7 @@ import {
   stroke,
 } from "../detail100/plate";
 import { plate } from "../edition100/craft";
-import { clip, gradient, pin, position } from "./material";
+import { clip, gradient, pin, position, textureCoordinate } from "./material";
 
 function fish(id: string, x: number, y: number, scale: number, predator = false) {
   const shape = predator
@@ -47,6 +47,12 @@ function fish(id: string, x: number, y: number, scale: number, predator = false)
         ),
       ),
       stroke("M-34-18q17 19-1 35m-29-11 13-1M-16 0q28-6 68 3", "#334e53", 1.24),
+      stroke(
+        "M-43-13q13 2 11 14m-9-13q9 7 8 15m92 1q14-10 25-18m-24 20q10 3 25 14m-26-16 21 5",
+        "#91aaab",
+        1.11,
+      ),
+      stroke("M-16-9q30-12 52-4m-45 20q18 5 43-2", "#c6bd9d", 0.85),
       fillPath("M-17 6q14-8 22-1-8 8-20 11Z", `url(#${id}-fin)`, "#4f6b6b", 0.85),
       oval(-44, -6, 5.3, 4.4, "#beaa79", "#455652"),
       oval(-45, -6, 2.4, 2.5, "#293f42", "#33494b"),
@@ -98,7 +104,7 @@ const fishTrophic = plate(
     ...Array.from({ length: 32 }, (_, i) => {
       const x = 29 + position(i, 2) * 300,
         y = 105 + position(i, 5) * 115;
-      return oval(x, y, 0.8, 0.8, "#9eb6a1", "#759689");
+      return oval(textureCoordinate(x), textureCoordinate(y), 0.8, 0.8, "#9eb6a1", "#759689");
     }),
     fish(id, 60, 182, 0.24),
     fish(id, 91, 190, 0.23),
@@ -132,6 +138,7 @@ const fishTrophic = plate(
       stroke("M216 181q45 13 81-1", "#ead4a6", 1.85, "4 4"),
     ],
   ],
+  false,
 );
 
 const soilOutline = "M25 129q41-12 77-6t79 3q38-15 80-4l53 2v107H25Z";

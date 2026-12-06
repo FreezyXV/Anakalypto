@@ -42,6 +42,7 @@ function jar(
   kind: TransportTone,
   open = false,
   solids = 0,
+  naturalist = false,
 ) {
   return moved(
     x,
@@ -64,6 +65,13 @@ function jar(
         1.08,
       ),
       !open && stroke("M-39-33h80", "#d5ceab", 1.12, "3 2"),
+      naturalist && [
+        stroke("M-45-24v58l5 8h75m4-67v62l-8 9m-71-75q40 7 76 0m-74 5q39 5 78 0", "#e7f2ef", 1.24),
+        stroke("M-45 38l4 4m5 4h64m10-68q-37 6-74 2m4-9q14-3 31-4m-31 45v22", "#729193", 1.13),
+        ...[-34, -26, -18, -10, -2, 6, 14, 22, 30].map((x) =>
+          stroke(`M${x} -38v8`, "#829ba8", 1.12),
+        ),
+      ],
     ],
     s,
   );
@@ -77,6 +85,10 @@ function cuttingBoard(id: string, x: number, y: number, s: number, tone: Transpo
       surface(id, "M-65 5l19-36H58l11 14-16 42H-58Z", tone, 1.1),
       stroke("M-60 7h118m-107 10h98m-91-38h90m-100 18h99", "#dac29a", 1.15),
       oval(-48, -6, 5, 3, "#8b7c58"),
+      stroke("M-63 7l7 14H52m-96-49h99m-95 37q35 4 82 0m-87 5q34-4 90-1", "#a57e59", 1.05),
+      ...[-20, -2, 12].map((v, i) =>
+        stroke(`M${-35 + i * 6} ${v}q30-2 64 0`, i % 2 ? "#be986c" : "#e7c89b", 0.9),
+      ),
     ],
     s,
   );
@@ -86,13 +98,41 @@ function rawMeat(id: string, x: number, y: number, s: number) {
     x,
     y,
     [
+      grounding(id, 0, 20, 36),
       fillPath(
-        "M-32 5q-4-13 7-22 8-12 24-7 5 8 18 7 13 0 20 11-7 17-35 22-22 0-34-11Z",
-        "#c6967e",
-        "#906c5d",
-        1.1,
+        "M-12 5q-7 0-13 9l-8 12q-10 4-13-3-9-5-3-11 5-6 10-1l6-11 8-7Z",
+        "#e8d0b1",
+        "#a4836b",
+        1.17,
       ),
-      stroke("M-18 7q13-5 28-4 11 1 22-10m-41-6q-10-2-13 9", "#dabb98", 1.82),
+      surface(
+        id,
+        "M-27 4q-5-9 4-15l8-5q3-13 17-17 20-7 34 8 9 10 2 24-10 12-29 12L-7 8Z",
+        "ember",
+        1.24,
+      ),
+      fillPath(
+        "M-17 1q-5-5 4-9l7-3q3-14 17-17 13-1 22 8 4 5 1 11-2 12-20 14L-4 4Z",
+        "#db9e8d",
+        "#b47c6d",
+        0.86,
+      ),
+      stroke(
+        "M2-22q10-8 20-1m-28 15q13-9 27-4m-33 10q8-2 20 1m11-5q9-4 11-9m-17 23 14-4",
+        "#efbca9",
+        1.25,
+      ),
+      ...[
+        [6, -24],
+        [13, -20],
+        [22, -23],
+        [26, -16],
+        [-1, -12],
+        [10, -10],
+        [17, -7],
+        [28, -8],
+        [2, -3],
+      ].map(([u, v]) => oval(u!, v!, 0.94, 0.76, "#b47a6c", "#ddad9a", 0.57)),
     ],
     s,
   );
@@ -171,6 +211,7 @@ function comparisonTable(id: string, s: number) {
 }
 export const foodPreservation = {
   editionFoodHazards: {
+    naturalist: true,
     foot: [
       "Un organisme peut être en cause",
       "Une substance peut atteindre l’aliment",
@@ -181,6 +222,9 @@ export const foodPreservation = {
       produce(id, 120, 112, 0.92, "apple"),
       oval(249, 108, 49, 44, paint(id, "cream"), "#928164"),
       stroke("M283 140l25 23", "#a78d5b", 5),
+      oval(249, 108, 46.8, 41.8, "none", "#f9f1dc", 1.2),
+      oval(249, 108, 41.5, 37.5, "none", "#9daaaa", 1.06),
+      stroke("M213 89q14-17 37-19m8 74q22-4 31-20m-5 17 20 18", "#fffff5", 1.28),
       s === 0
         ? [
             microbe(id, 241, 104, 1.15, "ember", -23),
@@ -197,6 +241,7 @@ export const foodPreservation = {
     ],
   },
   editionKitchenSurfaces: {
+    naturalist: true,
     foot: [
       "Une surface peut transférer des microbes",
       "Séparer limite les contacts",
@@ -208,12 +253,17 @@ export const foodPreservation = {
         : [
             cuttingBoard(id, 137, 122, 1.15, "steel"),
             block(110, 99, 57, 18, paint(id, "copper"), heat, 4),
+            stroke("M113 105h50m-49 10h49", "#ab754c", 1.05),
+            ...[116, 124, 132, 142, 151, 159].map((a, i) =>
+              oval(a, 103 + (i % 2) * 5, 1.15, 0.85, "#e8c690", "#ae8558", 0.7),
+            ),
             ...[188, 212, 236].map((a, i) => droplet(a, 94 + i * 13, 0.44)),
             stream(170, 111, 206, 111, cold),
             label(232, 66, "Nettoyage", cold),
           ],
   },
   editionPesticideResidue: {
+    naturalist: true,
     foot: [
       "Le contrôle part d’un échantillon",
       "Le laboratoire mesure un résidu",
@@ -223,19 +273,30 @@ export const foodPreservation = {
       ...(s === 0
         ? [
             produce(id, 125, 106, 1.1, "apple"),
-            jar(id, 255, 116, 0.76, "cream", false, 2),
+            jar(id, 255, 116, 0.76, "cream", false, 2, true),
             stream(161, 113, 212, 113, forest),
             label(252, 65, "Échantillon", cold),
           ]
         : [
             panel(id, 66, 69, 235, 85, "iron"),
-            stroke("M78 130h44l9-15 11 14h28l12-31 11 32h91", "#c3d0ae", 2),
-            s === 2 && stroke("M76 110h211", "#c99b69", 1.63, "5 3"),
-            label(249, s === 1 ? 59 : 99, s === 1 ? "Résidu" : "Limite", cold),
+            surface(id, "M76 79h213v66H76Z", "cream", 0.98),
+            stroke("M86 89v47h193m-194-18h193m-193-16h193", "#9aaaac", 0.93),
+            s === 1
+              ? [
+                  stroke("M85 130h36l9-15 11 14h28l12-31 11 32h88", cold, 2.1),
+                  link(249, 62, "Résidu", "M233 67l-50 30", cold),
+                ]
+              : [
+                  fillPath("M139 135v-26h38v26Z", "#749eac", "#4c7283", 1.25),
+                  stroke("M86 104h192", heat, 1.65, "5 3"),
+                  label(158, 167, "Mesure", cold),
+                  link(259, 64, "Limite", "M255 70v32", heat),
+                ],
           ]),
     ],
   },
   crossboard: {
+    naturalist: true,
     foot: [
       "Du cru à la planche",
       "De la planche à la salade",
@@ -244,13 +305,14 @@ export const foodPreservation = {
     draw: (s, id) => comparisonTable(id, s),
   },
   sealedPreserve: {
+    naturalist: true,
     foot: [
       "Le récipient isole son contenu",
       "Un procédé validé maîtrise des microbes",
       "La fermeture protège après traitement",
     ],
     draw: (s, id) => [
-      jar(id, s === 1 ? 183 : 144, 108, 1.12, "copper", false, 6),
+      jar(id, s === 1 ? 183 : 144, 108, 1.12, "copper", false, 6, true),
       s === 0
         ? link(262, 100, "Récipient", "M228 105l-34 9", cold)
         : s === 1
@@ -260,7 +322,7 @@ export const foodPreservation = {
                 "#a78251",
                 2.1,
               ),
-              label(178, 166, "Traitement", heat),
+              label(183, 185, "Traitement", heat),
             ]
           : [
               link(262, 71, "Fermeture", "M222 75l-35-8", cold),

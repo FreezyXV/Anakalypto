@@ -2,6 +2,7 @@ import { sciencePlates } from "../catalogue/sciences";
 import { societyPlates } from "../catalogue/society";
 import { healthPlates } from "../catalogue/health";
 import { nutritionPlates } from "../catalogue/nutrition";
+import { foodMechanisms } from "../naturalist/foodMechanisms";
 import type { Study } from "./art";
 import { autoElectric } from "./autoElectric";
 import { autoRoad } from "./autoRoad";
@@ -87,6 +88,7 @@ const studies: Readonly<Record<string, Study>> = {
   ...sportBody,
   ...patrimony,
   ...foodOrigins,
+  ...foodMechanisms,
   ...nutritionStudies,
   ...foodPreservation,
   ...foodComposition,

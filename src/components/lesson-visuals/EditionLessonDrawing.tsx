@@ -13,6 +13,7 @@ import { PlateSurface, type Plate } from "./detail100/plate";
 import { anatomyRefinements } from "./refined/anatomy";
 import { industryRefinements } from "./refined/industry";
 import { fieldRefinements } from "./refined/field";
+import plateStyles from "./refined/transport/plate.module.css";
 import { microscopyRefinements } from "./refined/microscopy";
 
 const plates: Readonly<Record<(typeof EDITION_LESSON_DIAGRAMS)[number]["id"], Plate>> = {
@@ -32,8 +33,20 @@ const plates: Readonly<Record<(typeof EDITION_LESSON_DIAGRAMS)[number]["id"], Pl
   ...microscopyRefinements,
 };
 
+const a2 = new Set([
+  "editionLipidRoutes",
+  "editionIronCarrier",
+  "editionFoodReactions",
+  "editionHairFollicle",
+  "editionSkinBarrier",
+  "editionGlutenVillous",
+  "editionFishTrophic",
+]);
+
 const entries = new Map(
-  EDITION_LESSON_DIAGRAMS.map(({ id, steps }) => [id, { steps, render: plates[id] }] as const),
+  EDITION_LESSON_DIAGRAMS.map(
+    ({ id, steps, canvasHeight }) => [id, { steps, canvasHeight, render: plates[id] }] as const,
+  ),
 );
 
 type Kind = Parameters<typeof entries.has>[0];
@@ -52,10 +65,21 @@ export function EditionLessonDrawing({
   const entry = entries.get(kind as Kind);
   const view = entry?.steps[step];
   if (!entry || !view) throw new Error(`Planche absente pour ${kind}, vue ${step}`);
+  const naturalist = a2.has(kind);
   return (
     <>
-      <PlateSurface id={id} label={view.label} />
-      {entry.render(step, id)}
+      <PlateSurface
+        id={id}
+        label={view.label}
+        naturalistHeight={naturalist ? entry.canvasHeight : undefined}
+      />
+      {naturalist ? (
+        <g data-a2-scene="" className={plateStyles.modernScene}>
+          {entry.render(step, id)}
+        </g>
+      ) : (
+        entry.render(step, id)
+      )}
     </>
   );
 }
