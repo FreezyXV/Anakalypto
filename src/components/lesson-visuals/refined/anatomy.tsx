@@ -15,7 +15,7 @@ import {
   stroke,
 } from "../detail100/plate";
 import { plate } from "../edition100/craft";
-import { clip, gradient, pin, position } from "./material";
+import { clip, gradient, pin, position, textureCoordinate } from "./material";
 
 const heartOutline =
   "M95 115C69 92 44 117 44 143c0 25 12 50 38 66 23 14 49 18 70 27 17 7 28-14 28-41 0-23-9-53-25-67-18-15-39-21-60-13Z";
@@ -289,7 +289,14 @@ const glutenVillous = plate(
             ...Array.from({ length: 31 }, (_, j) => {
               const a = x + position(j + i * 31, 3) * 42,
                 b = apex - 7 + position(j + i * 31, 1) * (212 - apex);
-              return oval(a, b, 1.1, 0.8, "#af7365", "#cc8f7b");
+              return oval(
+                textureCoordinate(a),
+                textureCoordinate(b),
+                1.1,
+                0.8,
+                "#af7365",
+                "#cc8f7b",
+              );
             }),
             stroke(
               `M${x + 15} 205q-1-${s === 0 ? 36 : 13} 7-${s === 0 ? 67 : 29}q7 1 5 ${s === 0 ? 35 : 13}l3 ${s === 0 ? 35 : 20}`,

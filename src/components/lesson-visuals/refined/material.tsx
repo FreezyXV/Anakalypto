@@ -30,6 +30,11 @@ export function position(index: number, seed: number) {
   return phase - Math.floor(phase);
 }
 
+/** Serialize fine texture without retaining platform-specific trigonometric drift. */
+export function textureCoordinate(value: number) {
+  return Number(value.toFixed(3));
+}
+
 export function pin(x: number, y: number, color: string) {
   return <circle cx={x} cy={y} r={2.2} fill={color} stroke="#fbf4e3" strokeWidth="0.9" />;
 }

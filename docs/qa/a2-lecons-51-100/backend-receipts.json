@@ -1,12 +1,5 @@
 [
   {
-    "key": "editionLipidRoutes",
-    "ref": "LEC-F175768216B2",
-    "path": "/alimentation-et-nutrition/nutriments/macronutriments/cholesterol-ami-ou-ennemi",
-    "status": "READY",
-    "visualRefs": ["schema:editionLipidRoutes"]
-  },
-  {
     "key": "detailThirstSignal",
     "ref": "LEC-7C189A4CB065",
     "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/pourquoi-a-t-on-soif",
@@ -35,6 +28,13 @@
     "visualRefs": ["schema:essentialFat"]
   },
   {
+    "key": "editionLipidRoutes",
+    "ref": "LEC-F175768216B2",
+    "path": "/alimentation-et-nutrition/nutriments/macronutriments/cholesterol-ami-ou-ennemi",
+    "status": "READY",
+    "visualRefs": ["schema:editionLipidRoutes"]
+  },
+  {
     "key": "detailGlycemicCurve",
     "ref": "LEC-D3DF63E50315",
     "path": "/alimentation-et-nutrition/nutriments/macronutriments/index-et-charge-glycemiques",
@@ -56,18 +56,18 @@
     "visualRefs": ["schema:macroNutrients"]
   },
   {
-    "key": "detailMineralBinding",
-    "ref": "LEC-6F044460879A",
-    "path": "/alimentation-et-nutrition/nutriments/micronutriments/antinutriments-phytates-lectines",
-    "status": "READY",
-    "visualRefs": ["schema:detailMineralBinding"]
-  },
-  {
     "key": "editionFibreColon",
     "ref": "LEC-892417BE920B",
     "path": "/alimentation-et-nutrition/nutriments/microbiote-et-probiotiques/probiotiques-et-prebiotiques",
     "status": "READY",
     "visualRefs": ["schema:editionFibreColon"]
+  },
+  {
+    "key": "detailMineralBinding",
+    "ref": "LEC-6F044460879A",
+    "path": "/alimentation-et-nutrition/nutriments/micronutriments/antinutriments-phytates-lectines",
+    "status": "READY",
+    "visualRefs": ["schema:detailMineralBinding"]
   },
   {
     "key": "antioxidantEvidence",
@@ -91,13 +91,6 @@
     "visualRefs": ["schema:carrotVision"]
   },
   {
-    "key": "detailToothFood",
-    "ref": "LEC-87FBDE021629",
-    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
-    "status": "READY",
-    "visualRefs": ["schema:detailToothFood"]
-  },
-  {
     "key": "detailMicroNutrients",
     "ref": "LEC-D67D487590BA",
     "path": "/alimentation-et-nutrition/nutriments/micronutriments/vitamines-mineraux-essentiels",
@@ -110,6 +103,13 @@
     "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-cheveux",
     "status": "READY",
     "visualRefs": ["schema:editionHairFollicle"]
+  },
+  {
+    "key": "detailToothFood",
+    "ref": "LEC-87FBDE021629",
+    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
+    "status": "READY",
+    "visualRefs": ["schema:detailToothFood"]
   },
   {
     "key": "nutritionDefense",
@@ -126,13 +126,6 @@
     "visualRefs": ["schema:detailBoneMatrix"]
   },
   {
-    "key": "childhoodTable",
-    "ref": "LEC-C39727B80E83",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
-    "status": "READY",
-    "visualRefs": ["schema:childhoodTable"]
-  },
-  {
     "key": "editionSkinBarrier",
     "ref": "LEC-F34407601DBB",
     "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-peau",
@@ -145,6 +138,20 @@
     "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-vue",
     "status": "READY",
     "visualRefs": ["schema:detailRetinaNutrients"]
+  },
+  {
+    "key": "dietInflammation",
+    "ref": "LEC-DDC4A4D5CCDA",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
+    "status": "READY",
+    "visualRefs": ["schema:dietInflammation"]
+  },
+  {
+    "key": "childhoodTable",
+    "ref": "LEC-C39727B80E83",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
+    "status": "READY",
+    "visualRefs": ["schema:childhoodTable"]
   },
   {
     "key": "athleteFuel",
@@ -161,13 +168,6 @@
     "visualRefs": ["schema:dietMentalHealth"]
   },
   {
-    "key": "dietInflammation",
-    "ref": "LEC-DDC4A4D5CCDA",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
-    "status": "READY",
-    "visualRefs": ["schema:dietInflammation"]
-  },
-  {
     "key": "pregnancyNutrition",
     "ref": "LEC-D8C3046FF596",
     "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-pendant-la-grossesse",
@@ -175,18 +175,11 @@
     "visualRefs": ["schema:pregnancyNutrition"]
   },
   {
-    "key": "lactase",
-    "ref": "LEC-E5C719AB5918",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/lactose-et-intolerance",
+    "key": "editionFoodReactions",
+    "ref": "LEC-1FBFC46B7C72",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/allergies-et-intolerances-alimentaires",
     "status": "READY",
-    "visualRefs": ["schema:lactase"]
-  },
-  {
-    "key": "fastingWindow",
-    "ref": "LEC-F6FE0C1C9C97",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
-    "status": "READY",
-    "visualRefs": ["schema:fastingWindow"]
+    "visualRefs": ["schema:editionFoodReactions"]
   },
   {
     "key": "editionGlutenVillous",
@@ -196,11 +189,18 @@
     "visualRefs": ["schema:editionGlutenVillous"]
   },
   {
-    "key": "editionFoodReactions",
-    "ref": "LEC-1FBFC46B7C72",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/allergies-et-intolerances-alimentaires",
+    "key": "fastingWindow",
+    "ref": "LEC-F6FE0C1C9C97",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
     "status": "READY",
-    "visualRefs": ["schema:editionFoodReactions"]
+    "visualRefs": ["schema:fastingWindow"]
+  },
+  {
+    "key": "lactase",
+    "ref": "LEC-E5C719AB5918",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/lactose-et-intolerance",
+    "status": "READY",
+    "visualRefs": ["schema:lactase"]
   },
   {
     "key": "sleepAndMeals",
@@ -259,20 +259,6 @@
     "visualRefs": ["schema:detailScoreLabel"]
   },
   {
-    "key": "coldContinuity",
-    "ref": "LEC-577D65EF695A",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/chaine-du-froid-et-risque-microbiologique",
-    "status": "READY",
-    "visualRefs": ["schema:coldContinuity"]
-  },
-  {
-    "key": "editionKitchenSurfaces",
-    "ref": "LEC-C63853B07C47",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/hygiene-en-cuisine",
-    "status": "READY",
-    "visualRefs": ["schema:editionKitchenSurfaces"]
-  },
-  {
     "key": "weeklyFoodGuide",
     "ref": "LEC-CD0B8ED04EF4",
     "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/reperes-nutritionnels-anses",
@@ -280,11 +266,11 @@
     "visualRefs": ["schema:weeklyFoodGuide"]
   },
   {
-    "key": "foodborneExposure",
-    "ref": "LEC-A61661744B4A",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
+    "key": "coldContinuity",
+    "ref": "LEC-577D65EF695A",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/chaine-du-froid-et-risque-microbiologique",
     "status": "READY",
-    "visualRefs": ["schema:foodborneExposure"]
+    "visualRefs": ["schema:coldContinuity"]
   },
   {
     "key": "editionFoodHazards",
@@ -294,18 +280,32 @@
     "visualRefs": ["schema:editionFoodHazards"]
   },
   {
+    "key": "editionKitchenSurfaces",
+    "ref": "LEC-C63853B07C47",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/hygiene-en-cuisine",
+    "status": "READY",
+    "visualRefs": ["schema:editionKitchenSurfaces"]
+  },
+  {
+    "key": "foodborneExposure",
+    "ref": "LEC-A61661744B4A",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
+    "status": "READY",
+    "visualRefs": ["schema:foodborneExposure"]
+  },
+  {
+    "key": "canningSafety",
+    "ref": "LEC-82AF200C3CA4",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
+    "status": "READY",
+    "visualRefs": ["schema:canningSafety"]
+  },
+  {
     "key": "foragedLookalikes",
     "ref": "LEC-41688B8BAF61",
     "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-plantes-sauvages-comestibles",
     "status": "READY",
     "visualRefs": ["schema:foragedLookalikes"]
-  },
-  {
-    "key": "editionPesticideResidue",
-    "ref": "LEC-57351428123E",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pesticides-dans-alimentation",
-    "status": "READY",
-    "visualRefs": ["schema:editionPesticideResidue"]
   },
   {
     "key": "editionFishTrophic",
@@ -329,11 +329,11 @@
     "visualRefs": ["schema:foodContact"]
   },
   {
-    "key": "canningSafety",
-    "ref": "LEC-82AF200C3CA4",
-    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
+    "key": "editionPesticideResidue",
+    "ref": "LEC-57351428123E",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pesticides-dans-alimentation",
     "status": "READY",
-    "visualRefs": ["schema:canningSafety"]
+    "visualRefs": ["schema:editionPesticideResidue"]
   },
   {
     "key": "crossboard",

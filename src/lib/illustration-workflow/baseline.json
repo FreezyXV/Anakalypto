@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "202c240dd9016637d35c01a9880f25a5872d548b3b1741cfa7fd16bbe03adcab",
+  "sourceDigest": "abf8b104b3208cdf7bd03e8a35d4283fd3d6e4ea57a75953074f208e306660f1",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -455,452 +455,452 @@
     {
       "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/pourquoi-a-t-on-soif",
       "visualRefs": ["schema:detailThirstSignal"],
-      "fingerprint": "47f0003f64fe9d421cc829b60acdd7dffbc0e5670fea9ba1fe24b5aaaa2ffd03",
+      "fingerprint": "628c5772408fa8a867f0a958cd8355548a7812820a1be054cbbc01acf826cb37",
       "contentHash": "6df65a20fc612622f8cc4752fe254b5ded71f37a2e0c5aebca6b5b2a5abfcc8f",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:23.460Z"
+      "reviewedAt": "2026-12-06T22:28:23.068Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/purifier-eau-situation-urgence",
       "visualRefs": ["schema:potableEmergency"],
-      "fingerprint": "7477c30b37eb106d320f47cc8a281e3958c7945e096574cc280de244e5a456ad",
+      "fingerprint": "d0c01e6e7037435f59f04f8ab0b78ef525587eee0b7e399e0717a09feaf29c38",
       "contentHash": "af89a1d59374761906acce9a0a4bffd4007eec78389c70eee046b63eb0411c62",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:23.455Z"
+      "reviewedAt": "2026-12-06T22:28:23.011Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/fibres-alimentaires/fibres-alimentaires-roles-et-apports",
       "visualRefs": ["schema:dietfibre"],
-      "fingerprint": "d74a94a6151078ce92b30a69d244499889bbc118bac43f29531e84a581e5ab27",
+      "fingerprint": "42135a81b59f00db2b96d9f638a2d59fcb96330325ccbba7cfb964748ddfc990",
       "contentHash": "d37b6912e80d62244933bdb8007a12f9112cd3f66b7f444706dcf0762626959f",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:23.454Z"
+      "reviewedAt": "2026-12-06T22:28:23.100Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/macronutriments/acides-gras-essentiels",
       "visualRefs": ["schema:essentialFat"],
-      "fingerprint": "76ac1ebdbd3541f14cfd4457e409f141a34517a0b919e73a2174caa999548ee0",
+      "fingerprint": "f1a756d435af1a3d53d1a407b377683c3695b33cc554e9d2097776c107ce026e",
       "contentHash": "0116f840b027ea3d7114a0e4adefea56a2ea2732c15a9190e61b88def1638a93",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:23.492Z"
+      "reviewedAt": "2026-12-06T22:28:22.982Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/macronutriments/cholesterol-ami-ou-ennemi",
       "visualRefs": ["schema:editionLipidRoutes"],
-      "fingerprint": "4668883bdffe47a29cf26b044a0dc5d493dde0d46aa32a2461d918e0252a99bc",
+      "fingerprint": "d565a6d5c4a56fcf84fe6b5d271782868915520bd779e95c2ad5685f4d5bcd9a",
       "contentHash": "00945c7ef5a9dbcbd22d39a382fd1aa04629e39743550870915d4a6f1c43a820",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:23.452Z"
+      "reviewedAt": "2026-12-06T22:28:22.991Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/macronutriments/index-et-charge-glycemiques",
       "visualRefs": ["schema:detailGlycemicCurve"],
-      "fingerprint": "6f30f9cb4224c55f951778f6ab072d030f3a2df9c4b7270591019b1f3c909a92",
+      "fingerprint": "b28dfa5f7c306a3528551de5bb7707ef024a67656051cc3e7d17c7200226614a",
       "contentHash": "42df69f5db0938a09e0d9b82623d7ec28153c2a1815141bf90aef2277b9e0880",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:23.511Z"
+      "reviewedAt": "2026-12-06T22:28:22.991Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/macronutriments/pourquoi-certains-acides-amines-doivent-ils-venir-de-notre-assiette",
       "visualRefs": ["schema:essentialamino"],
-      "fingerprint": "4c41da6b27ba39d0295104ba9afd4701d3bfe2cb839491ad0b159b9d8986c351",
+      "fingerprint": "d5424775ba3a1494c323385c3e159bc99c1ce20864d0f8bc478b366d2111007f",
       "contentHash": "747ea0164a1ba136dacd1cad35e031a23b7e704f21cca833ba69574246955e84",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:24.376Z"
+      "reviewedAt": "2026-12-06T22:28:24.351Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/macronutriments/role-glucides-lipides-proteines",
       "visualRefs": ["schema:macroNutrients"],
-      "fingerprint": "7023edfe13bc96fc3dbceacb0162db5020340fadda1f28dffa48c1935ea527c6",
+      "fingerprint": "deeb083bf2486f67f4efc6a12134a9061dc2b4159866583f4166fc2bb4867da6",
       "contentHash": "19cf9e54a2a9aa2c043689af5ce9b4310fcf8a2f247dbe52d231e68431029e19",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:24.404Z"
+      "reviewedAt": "2026-12-06T22:28:24.269Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/microbiote-et-probiotiques/probiotiques-et-prebiotiques",
       "visualRefs": ["schema:editionFibreColon"],
-      "fingerprint": "b67ddd5ca27519ac4aa30b390d960aa26b55cec021b533b834bf10e051083356",
+      "fingerprint": "25f7d81453fe9f34bc3765d597dacd276979d28fe40f5b38193cb394eeca16e9",
       "contentHash": "393a3e20d49f8b59dcb671b8fa8fa2dc6a72c31bbdf621c3481c61031ab36a41",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:24.405Z"
+      "reviewedAt": "2026-12-06T22:28:24.157Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/antinutriments-phytates-lectines",
       "visualRefs": ["schema:detailMineralBinding"],
-      "fingerprint": "80d94aeb71c6991dddeb085db02be5a363fd4c048acbd7b089d8b492b321efb9",
+      "fingerprint": "16fb5f09d98499d34812413206af38514aa1c28590885e911a087932944123c7",
       "contentHash": "ee6ee6bb4939ddee7dc7153d2c5be69fd47c6ea67a06f2932a70ba5d1cddda89",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:24.404Z"
+      "reviewedAt": "2026-12-06T22:28:24.231Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/antioxydants-mythes-et-realites",
       "visualRefs": ["schema:antioxidantEvidence"],
-      "fingerprint": "7deff8cd02560f30996d5b29d5a3cfdcdcdee19ea213f6af55d109834ad8d6d9",
+      "fingerprint": "6ef0d8a5974ab7b452ae28c571a5ae35b237e025f50e3e0fd2b4d810ffd262eb",
       "contentHash": "1737ff5074d0c073218b2a48df28bd4aa7379e9432756c7417ef2eeecd0bafdf",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:24.411Z"
+      "reviewedAt": "2026-12-06T22:28:24.252Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/carence-en-fer-dans-le-monde",
       "visualRefs": ["schema:editionIronCarrier"],
-      "fingerprint": "bb4aef63aa87ba9bee5c0db2c9f103f0e017fa508f5f403fa54b75fdb171435f",
+      "fingerprint": "f8c003264f7ef6acd110967f0d6ab595f252a7979ee73173d66018ccc73b455e",
       "contentHash": "2319c6543d339cceca62021b992ce98bf63797610c67a063fe7aa95bac99a126",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:24.440Z"
+      "reviewedAt": "2026-12-06T22:28:24.289Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/pourquoi-dit-on-que-les-carottes-font-voir-dans-le-noir",
       "visualRefs": ["schema:carrotVision"],
-      "fingerprint": "95f9e6e6c521c4361208084612aa6dd308f94deb561c87394dd3d151bee29769",
+      "fingerprint": "7dc430315b8ba5ebd8fc9a7007cc70802f6ef1118b0dd906123f8e1dc5f0fc77",
       "contentHash": "f09b44a98b3caef5ad04f23a58b35ad51d52d323217729cff0b2e762cdd09ce5",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:25.179Z"
+      "reviewedAt": "2026-12-06T22:28:25.018Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/micronutriments/vitamines-mineraux-essentiels",
       "visualRefs": ["schema:detailMicroNutrients"],
-      "fingerprint": "d12924dde31e988c18b3881e420a020dcb7f63414aabf62882c1b75f6da489be",
+      "fingerprint": "955bbcfd5bfb93e3ef96d43867a6bce7e1a6f17ea8f754b416c9fd3a1c8e3280",
       "contentHash": "41990e93a6a31402bdba3fe2105c6af639e4bbe309c6cea444bd3525d5941e23",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:25.284Z"
+      "reviewedAt": "2026-12-06T22:28:25.245Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-cheveux",
       "visualRefs": ["schema:editionHairFollicle"],
-      "fingerprint": "9a10b2a505d13bc551aeb6a8ebfc677940d65e45700693fe22c1f89a7003f9aa",
+      "fingerprint": "8bce93230e5942f457e60588995196d4258eda7ac31a535a38308dc881d5254b",
       "contentHash": "ccc1196881ad86fbc50b5d387a574c53b3d3e8627367960aae24b7c11b116816",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:25.287Z"
+      "reviewedAt": "2026-12-06T22:28:25.287Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
       "visualRefs": ["schema:detailToothFood"],
-      "fingerprint": "5b55ea4d0a0749ea3938ee3a5c311aa0b5df06d4619de838e832e98e86d0dc95",
+      "fingerprint": "62befa97ff2627d4ad05a3abfe4a8fa11849f5442eae0802cbdf9dcef5ae4252",
       "contentHash": "333e11a1d74659303c089d691b00de56dcfa21dd9c79b87bb3487f4f25f55fb1",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:25.183Z"
+      "reviewedAt": "2026-12-06T22:28:25.204Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
       "visualRefs": ["schema:nutritionDefense"],
-      "fingerprint": "fd0888846c38d4b0d959c7f4c7964ffa05ad8bb74ce00b899b6a3079452fe07d",
+      "fingerprint": "c7b369211320a101acb0cc2590f3b04f9344c9377a64d2dfae796b90f6372e7c",
       "contentHash": "bd166c5ad08ddf298d6bbc1f1056b5bff441c2f7809adf05aacba0ca90222638",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:25.299Z"
+      "reviewedAt": "2026-12-06T22:28:25.262Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-os",
       "visualRefs": ["schema:detailBoneMatrix"],
-      "fingerprint": "e938ffba5df103ecfe933470cfe22b94d6b6a27fc476a4d03b318c20adaeded9",
+      "fingerprint": "dfa029011a2b6512438c6e938f36d35e4f10f74d2acaaef513b0c3578ed32efb",
       "contentHash": "076e13b7d2865742ff9d4000bd67435d3b8c7d015f2b4615fa3d06b773492b5c",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:25.362Z"
+      "reviewedAt": "2026-12-06T22:28:25.332Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-peau",
       "visualRefs": ["schema:editionSkinBarrier"],
-      "fingerprint": "674633906e1d4206d9ae4c15a06fa6c6decc8cad873a3c7c9860ca4840ee8d77",
+      "fingerprint": "ef349fde026b7bf602f535b20818b2117c24fb7dd0e0685e2ef5d4b5072da151",
       "contentHash": "2f4911c1ed4ff411c57313040b53e3433f6f77aeeb64c6e2b45ef27212825d3c",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:26.564Z"
+      "reviewedAt": "2026-12-06T22:28:25.955Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-vue",
       "visualRefs": ["schema:detailRetinaNutrients"],
-      "fingerprint": "bb09625e3e8f96a73a5561bb50c4a303d3a46b4ef5808a798300b9d03854fa2e",
+      "fingerprint": "a5686c69f565ffff67f0fdd2ea080633f9847d0e82a45025a37678b36336776c",
       "contentHash": "561b500ccc0c12168ea0713d334c48faf4461f1d3c7249cb3b0644e7aba32f55",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:26.564Z"
+      "reviewedAt": "2026-12-06T22:28:26.135Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-anti-inflammatoire",
       "visualRefs": ["schema:dietInflammation"],
-      "fingerprint": "a5ce0e718830261b80c12b75359e62fb1e73328b3022654ef72fea6358d78d26",
+      "fingerprint": "6f6217ec5bea9ec540a38c72ec62be83cc0de7910b8332474ccdc7c549772d91",
       "contentHash": "8d2dd3e974020997a149068a33abc5a16552ca1a2193bd53415e160bb77b1feb",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:26.814Z"
+      "reviewedAt": "2026-12-06T22:28:26.167Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-des-enfants",
       "visualRefs": ["schema:childhoodTable"],
-      "fingerprint": "3d8f2a52282d162da813ce92b3947478c5acd364791c0e72e26cb77a9cc307c6",
+      "fingerprint": "1f094c3dca09be22360a68490f1053920e12c423dc69b8d2975aef6522e49dea",
       "contentHash": "e9bc0bdd62c37601451d5c2bc96c39ceff8bd408168e6e219e66ec87370992f5",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:26.508Z"
+      "reviewedAt": "2026-12-06T22:28:26.209Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-du-sportif",
       "visualRefs": ["schema:athleteFuel"],
-      "fingerprint": "8e784ef7750814038485dd2e9781c48db28984a03ce3ed788173b41dec886db2",
+      "fingerprint": "4d70952740ba8361b00b5e1800d2d1e589c1cf59595603e77ab79d49bbc00dd6",
       "contentHash": "3ee77286bbfb80306cb1dbb8977652a227257563580088c131f2d3458729d51d",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:26.565Z"
+      "reviewedAt": "2026-12-06T22:28:26.204Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-et-sante-mentale",
       "visualRefs": ["schema:dietMentalHealth"],
-      "fingerprint": "02f7259f5bcc731c5af6d6e40a1fb6934c3dd7b0683b002d9ccd6591637dadde",
+      "fingerprint": "035050fd653271f8adf520b31e3c7172417178cfafeaf36b91885d9992913e82",
       "contentHash": "a2e7857ad217af06c38ba48e5456ed83e7b1db99fae96d758232a726a6bbb7bd",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:26.591Z"
+      "reviewedAt": "2026-12-06T22:28:26.262Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/alimentation-pendant-la-grossesse",
       "visualRefs": ["schema:pregnancyNutrition"],
-      "fingerprint": "df61d345e12c6a221260632fe80a88ec3ff6a73cb46615b4906ca4b0c283a8c3",
+      "fingerprint": "aed8e000f87dd78bbc4005e1fd5f31c5835bec312069f5f682a0ad35dc79d790",
       "contentHash": "c7ef8a67c5efcfd99df9651d41dccc4a92158b2bcbdfafb0f83bf2cf9cf46af3",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:27.465Z"
+      "reviewedAt": "2026-12-06T22:28:26.943Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/allergies-et-intolerances-alimentaires",
       "visualRefs": ["schema:editionFoodReactions"],
-      "fingerprint": "d43eb68e902f2b63ade1a575936e889b0c0b8d44ea73166e9d6473e9e9316eca",
+      "fingerprint": "4af66b6e053637bcb25ca5b3d07fb0963cc4e3804f0e98b8d1a15a2c6cba19c0",
       "contentHash": "15b2e5c52fd666e8102d9dad69f31fc81858371d9353dae76b1cc2cdc6de5b89",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:27.589Z"
+      "reviewedAt": "2026-12-06T22:28:27.142Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/gluten-mythes-et-realites",
       "visualRefs": ["schema:editionGlutenVillous"],
-      "fingerprint": "5c6ec0a48fd7d1b43df8d87ecb4005cc7bc43bd6dd641d70b548aedf0a748308",
+      "fingerprint": "e600b4b97916256b16c157965824ca79d4cf903b33820adbc01ca32f5e38a27c",
       "contentHash": "7dc1492169e424ed703611781ba5719f947a4de74d7a61c3b68101ab17a8aea0",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:27.589Z"
+      "reviewedAt": "2026-12-06T22:28:27.152Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/jeune-intermittent",
       "visualRefs": ["schema:fastingWindow"],
-      "fingerprint": "127954b3eeabbe5115a051c8c1acf1db0e4e0ee8161d323ca73ded6141608d3a",
+      "fingerprint": "0b6e93b744957344a18111e76766158500c5dbefb0c34a65aaec1c0df5892783",
       "contentHash": "79e6ca7a5b197c99c60dbfa895e03b38c1b5c8883caf28ed53e53917a91f88fd",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:27.589Z"
+      "reviewedAt": "2026-12-06T22:28:27.155Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/lactose-et-intolerance",
       "visualRefs": ["schema:lactase"],
-      "fingerprint": "96a0db59cfd583fa00ea4e35dd5d9fc55484d44d3f20d6ac92cd37d426457fde",
+      "fingerprint": "f76eb0323869fbee6df5b36e06b26525ce798b4c6eb6236158128b4ee650f9da",
       "contentHash": "c61aadb5669e0f0047c2b13aa3545fbcc384cb81c1e879b0e3aeb06ff584e816",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:27.589Z"
+      "reviewedAt": "2026-12-06T22:28:27.143Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-sommeil",
       "visualRefs": ["schema:sleepAndMeals"],
-      "fingerprint": "1005200d6d54ef02db7115aab7a11ddc9cb0b2a2cb121f2f0c9210fabf5459ab",
+      "fingerprint": "47b4d97f8e9ee2e082f87b2aa10e295e86fd5ff821839eacba5fd6740df36393",
       "contentHash": "61b1697d18c1db0898197fd72f48da2a8f9397815e4b4e29d7ce7767148a516e",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:27.702Z"
+      "reviewedAt": "2026-12-06T22:28:27.222Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/nutrition-et-vieillissement",
       "visualRefs": ["schema:ageingNutrition"],
-      "fingerprint": "83c2e380723e9e2b5714169dabb579147213369f2fcc8dd1fa54525b9748438a",
+      "fingerprint": "3ec60680e953f46645236e2659530d6595451b71079632e2f136ee423575825e",
       "contentHash": "6d3a685c8d047607e7eac9a89675d105e9f8f93c07526c9b46cf371b2e5a9a95",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:28.509Z"
+      "reviewedAt": "2026-12-06T22:28:27.792Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-low-fodmap",
       "visualRefs": ["schema:fodmapReintroduction"],
-      "fingerprint": "9a7d81e87588637f41d3f67791baf1e83d02f096c60161c1e3fc6ada00932e98",
+      "fingerprint": "c7eff2b02f67d69261b6c528761ddee27a4f062e7a7142dc5e7e8bd5676cdfac",
       "contentHash": "660ca6a743d480a7c6067ba669ebe348cd2e4e6d70995afb3ea89b95968a3d91",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:28.604Z"
+      "reviewedAt": "2026-12-06T22:28:28.104Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
       "visualRefs": ["schema:editionMediterraneanTable"],
-      "fingerprint": "77e28b2660058e9b9ea8b0681229c81358fe5bfc9d262034611aced651713b32",
+      "fingerprint": "5264413c64958d90e903f31366d64d434edcccc1b2c5637333ace3987735a038",
       "contentHash": "6bdf849eeec1d48fd53ec469f08042a7f951f5c7524254225532087c30001652",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:28.605Z"
+      "reviewedAt": "2026-12-06T22:28:28.086Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regimes-vegetariens-et-vegetaliens",
       "visualRefs": ["schema:editionPlantTable"],
-      "fingerprint": "0e13939176c3de6ef0acbb778e4627bce3026c00dccbc4b42b9155bcb0fdaa57",
+      "fingerprint": "30ab212cd7838723d31b6d20cf654cb2790b6d31f06e54f6d8defe7289d18657",
       "contentHash": "924e3614983c072696c50aae2ade915a14fd6bcadc2c0a01202b3cf24c0ec25b",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:28.609Z"
+      "reviewedAt": "2026-12-06T22:28:28.079Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/le-petit-dejeuner-des-adolescents-et-leurs-apports-en-nutriments",
       "visualRefs": ["schema:editionMorningMeal"],
-      "fingerprint": "c93825430544b62c34aac83513d586d7379486aeb259b461cd1471782d559dae",
+      "fingerprint": "cc4dcbd8817cc5600e8277c14ae172c7cb52c1d92d1e8a68dedef629adeff92a",
       "contentHash": "ea48c801b947e1bf53cc8700a9c9272376952e5699b3b431dec60d1c6abc41be",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:28.609Z"
+      "reviewedAt": "2026-12-06T22:28:28.058Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/lecture-etiquettes-alimentaires",
       "visualRefs": ["schema:nutritionlabel"],
-      "fingerprint": "df8f19feb4f8b9ac674325f70eeb93dbb0b9a7f383ed38167b4e11781e3a69df",
+      "fingerprint": "913be2ed6eaf956e2438a0054ad002966b7bfce630bf9ca0063c40797bccf725",
       "contentHash": "c3365b33f24b91df296e2545949cb26db6639b30ccc8c3c140c58d976c9327ce",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:28.721Z"
+      "reviewedAt": "2026-12-06T22:28:28.138Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/nutri-score-principe-et-limites",
       "visualRefs": ["schema:detailScoreLabel"],
-      "fingerprint": "512f64f0c28f6b857ea7e41e1abadaa5d6ff88e3ae191e575952ec9992849896",
+      "fingerprint": "59e5b39f6bde94ac9bf4ccbf77c9ce58b2e4c387fcdf4fea3a00571afbabb80e",
       "contentHash": "14a19a340a44b58f8d4a423daa2582909850d7abdef33cca677b51ad34ef4d6a",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:29.547Z"
+      "reviewedAt": "2026-12-06T22:28:28.532Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/reperes-nutritionnels/reperes-nutritionnels-anses",
       "visualRefs": ["schema:weeklyFoodGuide"],
-      "fingerprint": "a6707bf891bf741c6768c8bf0ec0d06ade33ffb1d3a4bfe079c41099bef92f0c",
+      "fingerprint": "92245150f66f8084261aca4703a7c4e2ffe95244e9f6b91085654f1b57f4c0df",
       "contentHash": "e921d13695d3b6ea2d13baeb1f19692538b170268cb1aea67988be0afcc76ef0",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:29.698Z"
+      "reviewedAt": "2026-12-06T22:28:29.075Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/chaine-du-froid-et-risque-microbiologique",
       "visualRefs": ["schema:coldContinuity"],
-      "fingerprint": "9d74fa15df01b831af79d5b1f761de6da8f7c5cd97c116d4c281cf0b0608f913",
+      "fingerprint": "19b448df9b217981fd2981405a5d590c136cb104f135799e9422402614a1b443",
       "contentHash": "4c3be978b964e6049bb4e6d96e228a43e6683b3bf671316d1b1c1ca25dbbc7c1",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:29.615Z"
+      "reviewedAt": "2026-12-06T22:28:29.036Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/contaminants-alimentaires-normes-securite",
       "visualRefs": ["schema:editionFoodHazards"],
-      "fingerprint": "2a5773c85dc2958b50e8bc5eecdf2fa5c8a3f0ac6a007976ce94cf51c525ed2b",
+      "fingerprint": "fe7f41d8497de8c871a54818aed0bc1883d21d0c51340710aeee835b62a4495e",
       "contentHash": "e8c1e59b06e894f149768db86f3b22a542bb3e49cb7be0db655b44ad118da5b6",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:29.698Z"
+      "reviewedAt": "2026-12-06T22:28:29.242Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/hygiene-en-cuisine",
       "visualRefs": ["schema:editionKitchenSurfaces"],
-      "fingerprint": "999b357d318c6399222794e96cc76829d1b577f1a38824ec8f0dc6d9eab4e99f",
+      "fingerprint": "13381d796dc85bc94936460094ec4d2591223ab661ed9f60cc39bd7aec1aee86",
       "contentHash": "037970c52d3a43bc6ddbf05393d23b7f961b861506a2abb05cf91aeb1a52fc4a",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:29.698Z"
+      "reviewedAt": "2026-12-06T22:28:29.411Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/intoxications-alimentaires",
       "visualRefs": ["schema:foodborneExposure"],
-      "fingerprint": "ba407c1fcbd652a25deb1a5f90ef351766548a3f4e724d59344396419c59ea5c",
+      "fingerprint": "f521eb0bc1debe366e7cef2c970be82ee4e3ec84abfe51552cb5f1f8ac100e91",
       "contentHash": "caeef3b2d0d7c8179b25a86a6662ca46765dbb95c22be12d6f029f1c7a67f9fc",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:29.698Z"
+      "reviewedAt": "2026-12-06T22:28:29.377Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-conserves-maison",
       "visualRefs": ["schema:canningSafety"],
-      "fingerprint": "c775b11044ed4f55aeb739bafd8a1c03dd69963df320aaae73811cae2cf20463",
+      "fingerprint": "b20d0c51ff628eff7b69aecffaf3feb180f8120502da0643fe0eca81cb0d7d26",
       "contentHash": "7d1ecd90873ddda17bd420e7bef05637a7670b7c74411022b6ae1eed21f9cb9f",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:30.695Z"
+      "reviewedAt": "2026-12-06T22:28:29.605Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/la-securite-alimentaire-des-plantes-sauvages-comestibles",
       "visualRefs": ["schema:foragedLookalikes"],
-      "fingerprint": "e1ca68075d1aedd20a9dc14d91bd77754b20baf27f5567c8d797dc0920d4128f",
+      "fingerprint": "04606d928caf59ce2506b47e72999e69a025aa9e45e5cde16c101514b294b753",
       "contentHash": "91390a6a43094f5feaf5f5892063992dc4d7f7ca9b3acc2e4bf7719710688824",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:30.659Z"
+      "reviewedAt": "2026-12-06T22:28:29.855Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/metaux-lourds-poissons",
       "visualRefs": ["schema:editionFishTrophic"],
-      "fingerprint": "f9491752e6229a3d71ec2c5450fb0a6a3be7fbd3f2a7bffe175ee7bc9ff83f86",
+      "fingerprint": "565c05e2b5ab02c1d93d8eb25dbf0479ddf4ce6e2c8cd3aad2ebfa6a7c0b8fcd",
       "contentHash": "d3580fcb8df1c95e398c32a40229c93d4340ea45d871eb9c480076a5f2b7302b",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:30.668Z"
+      "reviewedAt": "2026-12-06T22:28:30.052Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/mycotoxines-moisissures-dangereuses",
       "visualRefs": ["schema:grainMycotoxins"],
-      "fingerprint": "29093e647d57479bce3dc32699ac5ba7048005cfb9f188d830a8e586576702d3",
+      "fingerprint": "acd452ff62679763178e8f1ec73532257344d4ba0ff65eee37b6fcc564034d11",
       "contentHash": "fccea44f4910afd845248f5b6bdaa8a11e312f4886b9ec175ec05d9fcb63b80f",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:30.686Z"
+      "reviewedAt": "2026-12-06T22:28:30.215Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/perturbateurs-endocriniens-alimentation",
       "visualRefs": ["schema:foodContact"],
-      "fingerprint": "f4042c547c4c493d9b997a4add3dcbd3495ac6bce686ea397db25ae241b36694",
+      "fingerprint": "a1acc6b50f5d395bb504f24b3da60b89c317da683bb51f8f5b7054b6fbd9e8ca",
       "contentHash": "6840a999b41a609978ed960a827aa9be595b14576031367374c8cd7dc47974c2",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:30.686Z"
+      "reviewedAt": "2026-12-06T22:28:30.350Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pesticides-dans-alimentation",
       "visualRefs": ["schema:editionPesticideResidue"],
-      "fingerprint": "9e8c34ff952e934d2d0a7f92171decb7cc791dc1289d2026e4e0c9df366b4574",
+      "fingerprint": "079da9a4096e19f04384dc926ae71c79a693919b79366ab96823831a0511086c",
       "contentHash": "56f569983f89bce4e6c6d50e9cbfa64958522c6fa949b4a08530d63e4b806426",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:30.670Z"
+      "reviewedAt": "2026-12-06T22:28:30.357Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/securite-alimentaire/pourquoi-ne-faut-il-pas-couper-la-salade-sur-la-planche-du-poulet-cru",
       "visualRefs": ["schema:crossboard"],
-      "fingerprint": "ec774b8ede84a219c3ad14360e852331e0ebc36dc642fbbf7b93d1670324c177",
+      "fingerprint": "5c1605fc3707a3f5528ef8bad5a9bf1c8eb33e87fafea76ddde585d8fd4a86be",
       "contentHash": "f62f797616440367f1213ef4c74c149ffa3d6d61445c6666fac6d6c7e4dff7d0",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:31.606Z"
+      "reviewedAt": "2026-12-06T22:28:30.598Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/appertisation-et-sterilisation",
       "visualRefs": ["schema:sealedPreserve"],
-      "fingerprint": "2d948b765ebbb01912c41e4a04e27366b726d6d9a5cc7fb34ec68f11a306038c",
+      "fingerprint": "56a20d854481f7b12a3e047115c383d507d1eb206aefdb12e495fd058df60dc7",
       "contentHash": "041f9641eb8b07fd3b402c0ff36eaf840129a12d4939044d1f46c9bf7114780b",
       "quality": "validee",
       "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:17:31.727Z"
+      "reviewedAt": "2026-12-06T22:28:30.607Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/comment-le-miel-peut-il-se-conserver-presque-sans-fin",

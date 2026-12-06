@@ -21,7 +21,7 @@ import {
 } from "./art";
 import { produce } from "./foodOrigins";
 import { naturalistMeal, grainSection } from "../naturalist/foodArt";
-import { clip, gradient, position } from "../material";
+import { clip, gradient, position, textureCoordinate } from "../material";
 
 export function plateFood(id: string, x: number, y: number, s: number, kind: number) {
   return moved(
@@ -368,8 +368,8 @@ export const nutritionStudies = {
             ]),
             ...Array.from({ length: 32 }, (_, i) =>
               oval(
-                63 + position(i, 4) * 234,
-                95 + position(i, 2) * 43,
+                textureCoordinate(63 + position(i, 4) * 234),
+                textureCoordinate(95 + position(i, 2) * 43),
                 1.6,
                 1.5,
                 "#edd3a3",

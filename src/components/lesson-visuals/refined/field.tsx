@@ -17,7 +17,7 @@ import {
   stroke,
 } from "../detail100/plate";
 import { plate } from "../edition100/craft";
-import { clip, gradient, pin, position } from "./material";
+import { clip, gradient, pin, position, textureCoordinate } from "./material";
 
 function fish(id: string, x: number, y: number, scale: number, predator = false) {
   const shape = predator
@@ -104,7 +104,7 @@ const fishTrophic = plate(
     ...Array.from({ length: 32 }, (_, i) => {
       const x = 29 + position(i, 2) * 300,
         y = 105 + position(i, 5) * 115;
-      return oval(x, y, 0.8, 0.8, "#9eb6a1", "#759689");
+      return oval(textureCoordinate(x), textureCoordinate(y), 0.8, 0.8, "#9eb6a1", "#759689");
     }),
     fish(id, 60, 182, 0.24),
     fish(id, 91, 190, 0.23),

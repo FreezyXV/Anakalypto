@@ -1,5 +1,5 @@
 import { fillPath, layers, moved, oval, stroke } from "../../detail100/plate";
-import { clip, gradient, position } from "../material";
+import { clip, gradient, position, textureCoordinate } from "../material";
 import { grounding, paint, surface } from "../transport/plate";
 
 function leaves(id: string, x: number, y: number) {
@@ -204,8 +204,8 @@ export function grainSection(id: string, x: number, y: number, scale = 1) {
         layers(
           Array.from({ length: 37 }, (_, i) =>
             oval(
-              -39 + position(i, 6) * 79,
-              -29 + position(i, 4) * 62,
+              textureCoordinate(-39 + position(i, 6) * 79),
+              textureCoordinate(-29 + position(i, 4) * 62),
               0.84,
               0.69,
               i % 3 ? "#c79863" : "#f9e3b7",
@@ -256,8 +256,8 @@ export function appleSection(id: string, x: number, y: number) {
       layers(
         Array.from({ length: 44 }, (_, i) =>
           oval(
-            -39 + position(i, 2) * 78,
-            -29 + position(i, 6) * 57,
+            textureCoordinate(-39 + position(i, 2) * 78),
+            textureCoordinate(-29 + position(i, 6) * 57),
             0.94,
             0.7,
             i % 3 ? "#e1c48b" : "#fff0ce",
