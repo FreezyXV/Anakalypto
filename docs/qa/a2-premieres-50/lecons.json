@@ -1,0 +1,402 @@
+[
+  {
+    "rank": 1,
+    "ref": "LEC-0047C98BA43C",
+    "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
+    "title": "Comment une soufflerie permet-elle de tester un avion sans le faire voler ?",
+    "visualRef": "schema:windtunnel",
+    "views": 3
+  },
+  {
+    "rank": 2,
+    "ref": "LEC-7725E1B057C6",
+    "path": "/aeronautique/aerodynamique/ecoulements/couche-limite-transition-laminaire-turbulent",
+    "title": "La couche limite, la peau d'air invisible",
+    "visualRef": "schema:boundary",
+    "views": 3
+  },
+  {
+    "rank": 3,
+    "ref": "LEC-400E76EF53DA",
+    "path": "/aeronautique/aerodynamique/ecoulements/le-mur-du-son-et-le-bang-supersonique",
+    "title": "Le mur du son et le bang supersonique",
+    "visualRef": "schema:sonicboom",
+    "views": 3
+  },
+  {
+    "rank": 4,
+    "ref": "LEC-2E0DBB790BD6",
+    "path": "/aeronautique/aerodynamique/ecoulements/le-planeur-voler-sans-moteur",
+    "title": "Le planeur, voler sans moteur",
+    "visualRef": "schema:glide",
+    "views": 3
+  },
+  {
+    "rank": 5,
+    "ref": "LEC-7BEE0D298DE0",
+    "path": "/aeronautique/aerodynamique/ecoulements/vol-transsonique-onde-de-choc",
+    "title": "Le mur du son et l'onde de choc",
+    "visualRef": "schema:transonic",
+    "views": 3
+  },
+  {
+    "rank": 6,
+    "ref": "LEC-75F4C1F8A08B",
+    "path": "/aeronautique/aerodynamique/portance/comment-les-pales-d-un-helicoptere-creent-la-portance",
+    "title": "Comment les pales d'un hélicoptère créent la portance",
+    "visualRef": "schema:helicopter",
+    "views": 3
+  },
+  {
+    "rank": 7,
+    "ref": "LEC-38AABE6F2161",
+    "path": "/aeronautique/aerodynamique/portance/comment-un-avion-de-ligne-peut-il-planer-quand-ses-moteurs-s-arretent",
+    "title": "Comment un avion de ligne peut-il planer quand ses moteurs s'arrêtent ?",
+    "visualRef": "schema:glide",
+    "views": 3
+  },
+  {
+    "rank": 8,
+    "ref": "LEC-D30C4A205DD4",
+    "path": "/aeronautique/aerodynamique/portance/decrochage-aerodynamique",
+    "title": "Le décrochage aérodynamique",
+    "visualRef": "schema:lift",
+    "views": 3
+  },
+  {
+    "rank": 9,
+    "ref": "LEC-CFF66E0B44CE",
+    "path": "/aeronautique/aerodynamique/portance/pourquoi-les-ailes-d-un-avion-changent-elles-de-forme-au-decollage-et-a-l-atterrissage",
+    "title": "Pourquoi les ailes d'un avion changent-elles de forme au décollage et à l'atterrissage ?",
+    "visualRef": "schema:flaps",
+    "views": 3
+  },
+  {
+    "rank": 10,
+    "ref": "LEC-BF0D20E9B8E7",
+    "path": "/aeronautique/aerodynamique/portance/pourquoi-un-avion-vole-portance-et-ecoulement-de-l-air",
+    "title": "Pourquoi un avion vole, portance et écoulement de l'air",
+    "visualRef": "schema:lift",
+    "views": 3
+  },
+  {
+    "rank": 11,
+    "ref": "LEC-614911E00F36",
+    "path": "/aeronautique/aerodynamique/trainee/les-winglets-petits-ailerons-contre-la-trainee",
+    "title": "Les winglets, petits ailerons contre la traînée",
+    "visualRef": "schema:winglet",
+    "views": 3
+  },
+  {
+    "rank": 12,
+    "ref": "LEC-68F4AE34C548",
+    "path": "/aeronautique/aerodynamique/trainee/pourquoi-le-givre-est-il-dangereux-pour-les-ailes-d-un-avion",
+    "title": "Pourquoi le givre est-il dangereux pour les ailes d'un avion ?",
+    "visualRef": "schema:icing",
+    "views": 3
+  },
+  {
+    "rank": 13,
+    "ref": "LEC-486BC98F43EC",
+    "path": "/aeronautique/aerodynamique/trainee/trainee-aerodynamique-reduction",
+    "title": "Tout ce qui freine un avion",
+    "visualRef": "schema:drag",
+    "views": 3
+  },
+  {
+    "rank": 14,
+    "ref": "LEC-E1CB5DFE6FBA",
+    "path": "/aeronautique/aviation-civile/certification-aeronautique/certification-avion-de-transport",
+    "title": "Comment un avion est autorisé à voler",
+    "visualRef": "schema:certification",
+    "views": 3
+  },
+  {
+    "rank": 15,
+    "ref": "LEC-7008E1840428",
+    "path": "/aeronautique/aviation-civile/decarbonation/carburants-aviation-durables-saf",
+    "title": "Les carburants d'aviation durables",
+    "visualRef": "schema:saf",
+    "views": 3
+  },
+  {
+    "rank": 16,
+    "ref": "LEC-D6FDF5654800",
+    "path": "/aeronautique/aviation-civile/decarbonation/les-concepts-d-avion-a-hydrogene-d-airbus",
+    "title": "Les concepts d'avion à hydrogène d'Airbus",
+    "visualRef": "schema:zeroe",
+    "views": 3
+  },
+  {
+    "rank": 17,
+    "ref": "LEC-E331BB1DE4B1",
+    "path": "/aeronautique/aviation-civile/securite/comment-deux-avions-evitent-ils-de-se-rentrer-dedans-en-plein-ciel",
+    "title": "Comment deux avions évitent-ils de se rentrer dedans en plein ciel ?",
+    "visualRef": "schema:tcas",
+    "views": 3
+  },
+  {
+    "rank": 18,
+    "ref": "LEC-6EACF2EBE5FA",
+    "path": "/aeronautique/aviation-civile/securite/enquetes-de-securite-apres-accident",
+    "title": "Les enquêtes après un accident d'avion",
+    "visualRef": "schema:investigation",
+    "views": 3
+  },
+  {
+    "rank": 19,
+    "ref": "LEC-BEFBADFB91B2",
+    "path": "/aeronautique/aviation-civile/securite/la-boite-noire-deux-enregistreurs-pour-comprendre-un-accident",
+    "title": "La boîte noire, deux enregistreurs pour comprendre un accident",
+    "visualRef": "schema:recorders",
+    "views": 3
+  },
+  {
+    "rank": 20,
+    "ref": "LEC-4F97DF21D027",
+    "path": "/aeronautique/aviation-civile/securite/les-turbulences-pourquoi-l-avion-est-secoue",
+    "title": "Les turbulences, pourquoi l'avion est secoué",
+    "visualRef": "schema:turbulence",
+    "views": 3
+  },
+  {
+    "rank": 21,
+    "ref": "LEC-C53056DE3675",
+    "path": "/aeronautique/aviation-civile/securite/statistiques-mondiales-securite-aerienne",
+    "title": "Pourquoi l'avion est le transport le plus sûr",
+    "visualRef": "schema:airrates",
+    "views": 3
+  },
+  {
+    "rank": 22,
+    "ref": "LEC-FC1AC0BB9D80",
+    "path": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/comment-peut-on-suivre-sur-internet-les-avions-en-plein-vol",
+    "title": "Comment peut-on suivre sur Internet les avions en plein vol ?",
+    "visualRef": "schema:adsb",
+    "views": 3
+  },
+  {
+    "rank": 23,
+    "ref": "LEC-D450110F2AAD",
+    "path": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/controle-du-trafic-aerien-principes",
+    "title": "Comment on range les avions dans le ciel",
+    "visualRef": "schema:aircontrol",
+    "views": 3
+  },
+  {
+    "rank": 24,
+    "ref": "LEC-5372F8D0D18F",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
+    "title": "Comment le pilote automatique tient-il un avion sur sa route ?",
+    "visualRef": "atelier:le-pilote-qui-corrige",
+    "views": 3
+  },
+  {
+    "rank": 25,
+    "ref": "LEC-FF44179B2EE7",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-peut-il-trouver-sa-route-sans-gps",
+    "title": "Comment un pilote peut-il trouver sa route sans GPS ?",
+    "visualRef": "schema:reckoning",
+    "views": 3
+  },
+  {
+    "rank": 26,
+    "ref": "LEC-071F615CFF62",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-sait-il-ou-est-le-haut-dans-les-nuages",
+    "title": "Comment un pilote sait-il où est le haut dans les nuages ?",
+    "visualRef": "schema:attitude",
+    "views": 3
+  },
+  {
+    "rank": 27,
+    "ref": "LEC-A0EC27B72B73",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/instruments-de-vol-primaires",
+    "title": "Les six instruments qui permettent de voler dans les nuages",
+    "visualRef": "schema:sixpack",
+    "views": 3
+  },
+  {
+    "rank": 28,
+    "ref": "LEC-6CDEF103804B",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/systemes-de-navigation-inertielle-et-satellitaire",
+    "title": "Deux façons de savoir où l'on est en vol",
+    "visualRef": "schema:inertial",
+    "views": 3
+  },
+  {
+    "rank": 29,
+    "ref": "LEC-E383C8539EAE",
+    "path": "/aeronautique/propulsion/moteurs-a-piston/fonctionnement-moteurs-a-piston-aeronautiques",
+    "title": "Les moteurs à piston des petits avions",
+    "visualRef": "schema:aeroengine",
+    "views": 3
+  },
+  {
+    "rank": 30,
+    "ref": "LEC-CBFD3502EC2B",
+    "path": "/aeronautique/propulsion/moteurs-a-piston/pourquoi-le-moteur-d-un-petit-avion-a-t-il-deux-allumages",
+    "title": "Pourquoi le moteur d'un petit avion a-t-il deux allumages ?",
+    "visualRef": "schema:magnetos",
+    "views": 3
+  },
+  {
+    "rank": 31,
+    "ref": "LEC-78436191FC21",
+    "path": "/aeronautique/propulsion/propulsion-electrique-aeronautique/propulsion-electrique-hybride-aeronautique",
+    "title": "L'avion électrique et le poids des batteries",
+    "visualRef": "schema:electricair",
+    "views": 3
+  },
+  {
+    "rank": 32,
+    "ref": "LEC-FF11EEF9DD4B",
+    "path": "/aeronautique/propulsion/propulsion-electrique-aeronautique/que-rejette-un-avion-a-hydrogene-et-ou-loge-t-on-le-carburant",
+    "title": "Que rejette un avion à hydrogène, et où loge-t-on le carburant ?",
+    "visualRef": "schema:hydrogenair",
+    "views": 3
+  },
+  {
+    "rank": 33,
+    "ref": "LEC-1439572BBA79",
+    "path": "/aeronautique/propulsion/turbopropulseurs/comment-un-avion-bombardier-d-eau-remplit-il-ses-reservoirs-sans-s-arreter",
+    "title": "Comment un avion bombardier d'eau remplit-il ses réservoirs sans s'arrêter ?",
+    "visualRef": "schema:scooper",
+    "views": 3
+  },
+  {
+    "rank": 34,
+    "ref": "LEC-F8323901E4C4",
+    "path": "/aeronautique/propulsion/turbopropulseurs/turbopropulseur-principe-domaine-emploi",
+    "title": "Le turbopropulseur, la turbine qui fait tourner une hélice",
+    "visualRef": "schema:turboprop",
+    "views": 3
+  },
+  {
+    "rank": 35,
+    "ref": "LEC-B047C834CC5C",
+    "path": "/aeronautique/propulsion/turboreacteurs/comment-un-avion-de-ligne-freine-t-il-apres-l-atterrissage",
+    "title": "Comment un avion de ligne freine-t-il après l'atterrissage ?",
+    "visualRef": "schema:landingbrakes",
+    "views": 3
+  },
+  {
+    "rank": 36,
+    "ref": "LEC-DA4C83943215",
+    "path": "/aeronautique/propulsion/turboreacteurs/fonctionnement-turboreacteur",
+    "title": "Comment fonctionne un réacteur d'avion",
+    "visualRef": "schema:jet",
+    "views": 3
+  },
+  {
+    "rank": 37,
+    "ref": "LEC-8FF03FAC3A59",
+    "path": "/aeronautique/propulsion/turboreacteurs/taux-de-dilution-turboreacteurs",
+    "title": "Pourquoi les réacteurs sont devenus énormes",
+    "visualRef": "schema:jet",
+    "views": 3
+  },
+  {
+    "rank": 38,
+    "ref": "LEC-0ECA8AA741E1",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/agriculture-biologique",
+    "title": "L'agriculture biologique",
+    "visualRef": "schema:detailOrganicParcel",
+    "views": 3
+  },
+  {
+    "rank": 39,
+    "ref": "LEC-1680A3953B20",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
+    "title": "Les circuits courts",
+    "visualRef": "schema:localChains",
+    "views": 3
+  },
+  {
+    "rank": 40,
+    "ref": "LEC-A2094A09AB8D",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/eau-virtuelle",
+    "title": "L'eau virtuelle",
+    "visualRef": "schema:hiddenWater",
+    "views": 3
+  },
+  {
+    "rank": 41,
+    "ref": "LEC-D778870D704F",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/empreinte-carbone-de-lalimentation",
+    "title": "Ce que notre assiette coûte au climat",
+    "visualRef": "schema:plateEmissions",
+    "views": 3
+  },
+  {
+    "rank": 42,
+    "ref": "LEC-6BD16D790019",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/saisonnalite-fruits-legumes",
+    "title": "La saisonnalité",
+    "visualRef": "schema:growingSeason",
+    "views": 3
+  },
+  {
+    "rank": 43,
+    "ref": "LEC-AE132C20CB05",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/agriculture-regeneratrice",
+    "title": "L'agriculture régénératrice",
+    "visualRef": "schema:detailLivingCover",
+    "views": 3
+  },
+  {
+    "rank": 44,
+    "ref": "LEC-67BF25157F95",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/bien-etre-animal",
+    "title": "Le bien-être animal et l'alimentation",
+    "visualRef": "schema:detailAnimalHousing",
+    "views": 3
+  },
+  {
+    "rank": 45,
+    "ref": "LEC-0443A2D8F592",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/gaspillage-alimentaire-mondial",
+    "title": "Un tiers de la nourriture est jetée",
+    "visualRef": "schema:foodWaste",
+    "views": 3
+  },
+  {
+    "rank": 46,
+    "ref": "LEC-FDA3CB42BB4C",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-des-aliments-par-sechage-solaire",
+    "title": "La conservation des aliments par séchage solaire",
+    "visualRef": "schema:solardryer",
+    "views": 3
+  },
+  {
+    "rank": 47,
+    "ref": "LEC-F6FCD19EA8D7",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-optimale-des-aliments-au-refrigerateur",
+    "title": "La conservation optimale des aliments au réfrigérateur",
+    "visualRef": "schema:fridgezones",
+    "views": 3
+  },
+  {
+    "rank": 48,
+    "ref": "LEC-2C214FBEDF90",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/peche-durable",
+    "title": "La pêche durable",
+    "visualRef": "schema:fishSelectivity",
+    "views": 3
+  },
+  {
+    "rank": 49,
+    "ref": "LEC-414BC9A9F70F",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/pourquoi-certains-aliments-ont-ils-une-date-limite-et-d-autres-une-date-conseillee",
+    "title": "Pourquoi certains aliments ont-ils une date limite et d'autres une date conseillée ?",
+    "visualRef": "schema:fooddates",
+    "views": 3
+  },
+  {
+    "rank": 50,
+    "ref": "LEC-824AE69992FC",
+    "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/besoins-en-eau-et-hydratation",
+    "title": "Combien faut-il boire par jour",
+    "visualRef": "schema:detailWaterBalance",
+    "views": 2
+  }
+]

@@ -13,7 +13,7 @@ import {
   rotor,
   stream,
   surface,
-  technicalPlate,
+  naturalistPlate,
 } from "./plate";
 
 const sectionOutline =
@@ -37,39 +37,56 @@ function airfoil(id: string, angle: number, marker = false) {
           oval(x, 129 + (i % 3) * 1.25, 2.1, 1.08, "#b3aa8e", "#7c8475"),
         ),
       )}
-      {stroke("M101 127q35-25 76-19l59 17", "#fcf1d2", 1.15)}
+      {stroke("M101 127q35-25 76-19l59 17", "#fff5db", 1.35)}
+      {stroke("M121 135q76 9 134-1M155 114q6 12 0 23m15-25v24m12-21v21m6-19v18", "#566c77", 0.86)}
+      {stroke("M166 119h18m-18 7h17", "#ac845d", 1.4)}
+      {layers(
+        [111, 130, 151, 196, 218, 241].map((x, i) =>
+          oval(x, 132 + Math.min(i, 2), 1.15, 0.8, "#e5eced", "#627886"),
+        ),
+      )}
     </g>,
   ];
 }
 
-const lift = technicalPlate(
-  ["Écoulement attaché", "Incidence accrue", "Décrochage"],
-  ["Air dévié vers le bas", "L’effort aérodynamique change", "L’air se sépare du profil"],
-  (s, id) => [
-    ...[
-      `M23 63h71q96 ${-38 - s * 2} 236 30`,
-      s === 2
-        ? "M22 100h54q46-1 81-43t97 27l75 16"
-        : `M22 101h55q39 -1 64 ${-16 - s * 10}t78 ${21 + s * 10}q43 31 109 40`,
-      `M23 157h61q106 37 248 ${9 + s * 1.6}`,
-    ].map((d, i) => stroke(d, cold, i === 1 ? 2.45 : 1.55)),
-    ...airfoil(id, s * 7, true),
-    s === 2 && [
-      stroke(
-        "M207 74c11-10 39 7 28 17-11 11-27-4-16-9m24 13c18-12 36 7 24 16-11 7-21-5-13-9m17 18c13-8 33 0 25 6",
-        cold,
-        1.55,
-      ),
-      link(280, 54, "Décollement", "M283 61l-51 26", cold),
+export const liftScene = (focus: "portance" | "decrochage" = "portance") =>
+  naturalistPlate(
+    ["Écoulement attaché", "Incidence accrue", "Décrochage"],
+    ["Air dévié vers le bas", "L’effort aérodynamique change", "L’air se sépare du profil"],
+    (s, id) => [
+      ...[
+        `M23 63h71q96 ${-38 - s * 2} 236 30`,
+        s === 2
+          ? "M22 100h54q46-1 81-43t97 27l75 16"
+          : `M22 101h55q39 -1 64 ${-16 - s * 10}t78 ${21 + s * 10}q43 31 109 40`,
+        `M23 157h61q106 37 248 ${9 + s * 1.6}`,
+      ].map((d, i) => stroke(d, cold, i === 1 ? 2.45 : 1.55)),
+      ...airfoil(id, s * 7, true),
+      s === 2 && [
+        stroke(
+          "M207 74c11-10 39 7 28 17-11 11-27-4-16-9m24 13c18-12 36 7 24 16-11 7-21-5-13-9m17 18c13-8 33 0 25 6",
+          cold,
+          1.55,
+        ),
+        link(280, 54, "Décollement", "M283 61l-51 26", cold),
+      ],
+      arrow(24, 101, 64, 101, cold),
+      arrow(181, 101, 181, [62, 52, 84][s]!, forest),
+      s !== 2 && label(183, 54, "Portance", forest),
+      focus === "decrochage" && s === 0 && link(256, 169, "Air attaché", "M248 157l-36-17", cold),
+      focus === "decrochage" &&
+        s === 1 &&
+        link(257, 164, "Plus d’incidence", "M246 152l-37-15", heat),
+      focus === "decrochage" &&
+        s === 2 &&
+        stroke("M220 88q17 8 25 0m-24 13q17 9 31-4m-18 17q18 5 31-5", "#b9815d", 1.65),
+      arrow(303, 166, 337, 174, cold),
     ],
-    arrow(24, 101, 64, 101, cold),
-    arrow(181, 101, 181, [62, 52, 84][s]!, forest),
-    s !== 2 && label(183, 54, "Portance", forest),
-    arrow(303, 166, 337, 174, cold),
-  ],
-);
+  );
 
-const windtunnel = technicalPlate(
+const lift = liftScene();
+
+const windtunnel = naturalistPlate(
   ["Faire circuler l’air", "Mesurer des efforts", "Observer l’écoulement"],
   ["Le montage reste fixe", "Le support transmet les efforts", "Les traceurs suivent l’air"],
   (s, id) => [
@@ -80,6 +97,9 @@ const windtunnel = technicalPlate(
     surface(id, "M31 80h47l36 19h137l37-19h26v51h-25l-39-15H113l-36 15H31Z", "glass", 1),
     ...[42, 50, 59, 68].map((x) => stroke(`M${x} 82v48`, "#608378", 1.12)),
     ...[42, 50, 59, 68].map((x) => stroke(`M${x + 1} 82v48`, "#ccdace", 0.71)),
+    stroke("M27 68h51m12 6 29 16m6-1h117m51-14h28m-288 61h49m209-2h27", "#f0f7f9", 1.25),
+    stroke("M110 82v53m8-47v45m121-46v43m8-46v44", "#678592", 1.25),
+    stroke("M161 159h25m-24 7h22m-15-51v34m13-34v34", "#91a4af", 1.04),
     rotor(id, 291, 106, 22, "steel", s * 12),
     surface(id, "M146 105q24-17 63-4l-17 7q-25 8-46-3Z", "steel"),
     surface(id, "M172 110h6v43h-6Z", "iron"),
@@ -121,7 +141,7 @@ function skinSection(id: string, d: string) {
   ];
 }
 
-const flaps = technicalPlate(
+const flaps = naturalistPlate(
   ["Profil rentré", "Volet arrière sorti", "Bec et volet déployés"],
   [
     "Les deux pièces suivent le profil",
@@ -143,7 +163,12 @@ const flaps = technicalPlate(
       s === 0 ? "M209 122q32-4 62 8l33 12q-48-2-82-9Z" : "M234 130q22 0 49 18l31 17q-50-8-74-22Z",
       "copper",
     ),
-    stroke(s === 0 ? "M217 130l33 6m-157-17 11-6" : "M209 128l38 14m-25-10 44 14", "#63756e", 2.3),
+    stroke(s === 0 ? "M217 130l33 6m-157-17 11-6" : "M209 128l38 14m-25-10 44 14", "#526776", 2.3),
+    stroke("M148 110l-3 15m24-14 3 14m13-11 5 10", "#a68157", 1.15),
+    ...[212, s === 0 ? 240 : 247].map((x, i) =>
+      oval(x, 130 + (s === 0 ? i * 4 : i * 12), 3.2, 2.8, "#e0e8ec", "#43586a"),
+    ),
+    s === 2 && stroke("M50 132l10-15 17-5", "#ffe4b6", 1.3),
     s === 0 && [
       link(91, 74, "Bec", "M94 81l5 22", gold),
       link(263, 81, "Volet", "M260 87l-7 39", gold),
@@ -169,14 +194,18 @@ function finiteWing(id: string, flared: boolean) {
     ...[0, 1, 2, 3, 4, 5].map((i) =>
       stroke(`M${67 + i * 31} ${150 - i * 12}l9 16`, "#798e80", 0.82),
     ),
-    stroke("M58 157q69-16 127-47l107-50m-83 58q49-28 79-49", "#e8e5cc", 1.16),
+    stroke("M58 157q69-16 127-47l107-50m-83 58q49-28 79-49", "#f2f7f9", 1.3),
+    stroke("M55 150q70-17 136-46l83-49m-181 99q64-19 112-48l70-38", "#576f7f", 0.93),
+    ...[0, 1, 2, 3, 4, 5].map((i) =>
+      oval(70 + 32 * i, 150 - i * 11.6, 1.1, 0.9, "#f5f8f9", "#637a8a"),
+    ),
     flared && [
       surface(id, "M275 52l12-17 11 2 17 20-9 24Z", "steel"),
       stroke("M287 37l12 16 6 18", "#d7dabf", 1.05),
     ],
   ];
 }
-const winglet = technicalPlate(
+const winglet = naturalistPlate(
   ["Une aile finie", "L’extrémité se relève", "Comparer les sillages"],
   ["L’air s’enroule au saumon", "Le winglet déplace le sillage", "Le tourbillon reste présent"],
   (s, id) => [
@@ -203,7 +232,7 @@ const winglet = technicalPlate(
   ],
 );
 
-const icing = technicalPlate(
+const icing = naturalistPlate(
   ["Gouttes surfondues", "Glace accumulée", "Écoulement perturbé"],
   [
     "Les gouttes touchent le métal",
@@ -215,7 +244,15 @@ const icing = technicalPlate(
     ...airfoil(id, 0),
     s > 0 && [
       surface(id, "M99 130q-15 5-25-6l6-6-3-7 9-2 2-9 16 4 9-4 9 8-14 9-5 12Z", "glass"),
-      stroke("M80 119l11 6m-6-15 10-5m3 17 9-9m-17 4 10-1", "#dce9d2", 1.46),
+      stroke("M80 119l11 6m-6-15 10-5m3 17 9-9m-17 4 10-1", "#f0fbff", 1.65),
+      stroke("M77 122l9-10 4 1 4-9 5 3 6-1 5 3m-32 16 8-3 6 6 9-7m0-14 3 6-6 7", "#74a1b7", 1.12),
+      ...[
+        [85, 121],
+        [93, 113],
+        [103, 116],
+        [90, 127],
+        [108, 109],
+      ].map(([x, y]) => oval(x!, y!, 1.3, 1, "#e7fbff", "#608ea5")),
       ...[83, 92, 98, 102, 109].map((x, i) =>
         oval(x, 111 + (i % 3) * 5, 1.76, 1.44, "#c0d1b9", "#7e9d8e"),
       ),
@@ -242,7 +279,7 @@ const icing = technicalPlate(
   ],
 );
 
-const drag = technicalPlate(
+const drag = naturalistPlate(
   ["Frottement sur la paroi", "Forme et sillage", "Portance et traînée"],
   [
     "L’air agit le long du revêtement",
@@ -264,7 +301,11 @@ const drag = technicalPlate(
       : s === 1
         ? [
             surface(id, "M63 139q9-62 55-62 28 0 38 29v34q-51 33-93-1Z", "iron"),
-            stroke("M73 135q10-47 48-49m-38 58q40 2 67-14", "#a5aa95", 1.55),
+            stroke("M73 135q10-47 48-49m-38 58q40 2 67-14", "#dbe6eb", 1.55),
+            stroke("M75 132q19 5 69-5m-57-14q34-4 58-19m-52 50q41-6 55-17", "#8298a7", 1.05),
+            ...[99, 112, 126, 139].map((x) =>
+              oval(x, 137 - (x - 99) * 0.07, 1.35, 1.25, "#b7c8d4", "#485f70"),
+            ),
             stroke("M20 92q85-39 141-17t167 14M20 154q87 33 145 15t155-17", cold, 2.05),
             ...[172, 212, 254].map((x, i) =>
               stroke(`M${x} 107c21-15 32 9 18 20s-22-9-10-12`, cold, i === 1 ? 1.8 : 1.22),
@@ -299,7 +340,7 @@ function blade(id: string, x: number, y: number, scale: number, rotate: number) 
     scale,
   );
 }
-const helicopter = technicalPlate(
+const helicopter = naturalistPlate(
   ["Pales en mouvement", "Le pas collectif", "Un disque incliné"],
   [
     "Les profils tournent autour du mât",
@@ -314,6 +355,20 @@ const helicopter = technicalPlate(
       "steel",
     ),
     surface(id, "M81 122q15-24 43-29l30 7-15 25Z", "glass"),
+    stroke(
+      "M91 120q12-19 32-22m-7 24 11-22m7 21 9-17M83 135q21 13 54 8h29l30-8m3-18 29 7 28-2",
+      "#476c83",
+      1.3,
+    ),
+    stroke("M82 130q19 13 54 10h34m28-20 28 8 24-2", "#edf3f6", 1.45),
+    ...[
+      [95, 141],
+      [116, 145],
+      [138, 145],
+      [168, 143],
+      [184, 136],
+      [245, 126],
+    ].flatMap(([x, y]) => fastener(x!, y!, 1.6)),
     stroke("M111 100l-4 24m33-22-15 23m22 13h36l27-14m-7 11 58-8", "#788b7e", 1.15),
     surface(id, "M152 95l12-16h16v16Z", "iron"),
     surface(id, "M163 62h11v24h-11Z", "steel"),

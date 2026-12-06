@@ -11,7 +11,7 @@ import {
   paint,
   stream,
   surface,
-  technicalPlate,
+  naturalistPlate,
 } from "./plate";
 
 function fieldAircraft(id: string, x: number, y: number, angle: number, scale = 1) {
@@ -29,7 +29,9 @@ function fieldAircraft(id: string, x: number, y: number, angle: number, scale = 
         {surface(id, "M-36 0l32 0m14 2 24-1-12 4H12Z", "glass", 0.82)}
         {oval(12, -5, 9, 3, paint(id, "iron"), dark)}
         {oval(12, 9, 9, 3, paint(id, "iron"), dark)}
-        {stroke("M-31 4h35", "#9f946d", 0.75)}
+        {stroke("M-31 4h35M-20-19l19 15m-4 13-16 13m26-17 26-2", "#8ba0ab", 0.9)}
+        {stroke("M-29 1h37m7-2 19 1", "#eef4f7", 1.08)}
+        {oval(27, 0.5, 3.5, 1.85, "#4c6878", "#8197a3")}
       </g>,
     ],
     scale,
@@ -47,12 +49,17 @@ function airfield(id: string) {
       1.65,
     ),
     surface(id, "M54 144 202 103l60 13-145 43Z", "soot", 0.85),
-    stroke("M73 144l145-38m-27 4 41 9m-139 31 135-39", "#d7ddba", 1.2, "5 5"),
+    stroke("M73 144l145-38m-27 4 41 9m-139 31 135-39", "#f3eee1", 1.2, "5 5"),
+    stroke("M58 144l146-40 54 12m-145 39 144-39m-192 42 21 5 63-17 29 6", "#9aa9ad", 1.02),
+    stroke("M211 115l-2 9-32 9m-36 14v8l21 6m54-41 38 6", "#d8bc71", 1.2),
+    ...[0, 1, 2, 3, 4, 5].map((i) =>
+      oval(122 + i * 19, 157 - i * 5.35, 1.1, 0.95, "#f7d26a", "#73684f"),
+    ),
     ...[0, 1, 2, 3].map((i) => stroke(`M${70 + i * 5} ${142 + i}l17-4`, "#efe6cb", 0.87)),
   ];
 }
 
-const aircontrol = technicalPlate(
+const aircontrol = naturalistPlate(
   ["Autour de l’aérodrome", "Trafic en approche", "Suivi en croisière"],
   [
     "La tour suit les mouvements sur la piste",
@@ -105,7 +112,16 @@ function paper(id: string, x: number, y: number, scale: number) {
     y,
     [
       surface(id, "M-46-50h76l16 16v83h-92Z", "cream", 1.15),
-      fillPath("M30-50v16h16Z", "#f6e8c2", gold, 0.85),
+      fillPath("M30-50v16h16Z", "#fff2d6", gold, 0.85),
+      stroke("M-42-45v89m4-86h64m-63 87h78", "#f9f4e5", 1.25),
+      ...[-20, -9, 2, 13, 24].map((y, i) =>
+        stroke(
+          `M30 ${y - 2}h5v5h-5Z${i < 3 ? `m0 1 2 2 5-6` : ""}`,
+          i < 3 ? "#637e74" : "#ada082",
+          0.9,
+        ),
+      ),
+      stroke("M-33 40h22m13 1h16", "#a27c55", 1.03),
       ...[-20, -9, 2, 13, 24, 35].map((y, i) =>
         stroke(`M-36 ${y}h${64 - (i % 3) * 13}`, i === 0 ? dark : "#979376", i === 0 ? 2.1 : 1.35),
       ),
@@ -114,7 +130,7 @@ function paper(id: string, x: number, y: number, scale: number) {
   );
 }
 
-const certification = technicalPlate(
+const certification = naturalistPlate(
   ["Définir les exigences", "Démontrer la conformité", "Examiner la démonstration"],
   [
     "Le programme prévoit les essais",
@@ -165,7 +181,7 @@ const certification = technicalPlate(
           ],
 );
 
-const investigation = technicalPlate(
+const investigation = naturalistPlate(
   ["Recueillir les indices", "Reconstituer la séquence", "Proposer des mesures"],
   [
     "Plusieurs sources éclairent l’événement",
@@ -177,11 +193,13 @@ const investigation = technicalPlate(
       ? [
           surface(id, "M28 103l13-16h76l10 14v41l-15 8H40l-12-10Z", "ember", 1.35),
           surface(id, "M38 104h77v28H38Z", "copper", 0.9),
-          stroke("M44 116h10l4-6 7 11 8-7 6 3h26", "#f7dfb0", 1.55),
+          stroke("M44 116h10l4-6 7 11 8-7 6 3h26", "#fff1de", 1.55),
+          stroke("M30 103l15-12h70m-77 11h77m-75 34h74m-79-2v8m83-36v30", "#9a5d46", 1.08),
           ...fastener(37, 95),
           ...fastener(116, 142),
           surface(id, "M149 143l16-51 26-18 20 20-9 50Z", "steel", 1.4),
-          stroke("M153 132l48-15m-38 19 16-54m18 44 8-29", "#e0d4b8", 1.6),
+          stroke("M153 132l48-15m-38 19 16-54m18 44 8-29", "#e4ecf1", 1.6),
+          stroke("M160 107l36-20m-38 26 44-16m-47 29 47-15m-16-26-12 44", "#67879a", 0.95),
           ...[157, 166, 175, 184, 193].flatMap((x, i) => fastener(x, 138 - i * 1.1, 1.9)),
           paper(id, 277, 111, 0.76),
           stroke("M257 108q9 12 15 0t12-3 13-3", "#a58752", 1.6),

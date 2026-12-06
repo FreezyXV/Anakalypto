@@ -110,9 +110,15 @@ export const filled = (id: string, d: string, tone: Tone, texture?: "engraving" 
     {texture && <path d={d} fill={`url(#${id}-${texture})`} />}
   </g>
 );
-export const oval = (cx: number, cy: number, rx: number, ry: number, fill: string, color = ink) => (
-  <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={fill} stroke={color} strokeWidth="1.15" />
-);
+export const oval = (
+  cx: number,
+  cy: number,
+  rx: number,
+  ry: number,
+  fill: string,
+  color = ink,
+  width = 1.15,
+) => <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={fill} stroke={color} strokeWidth={width} />;
 export const round = (id: string, x: number, y: number, r: number, tone: Tone) =>
   oval(x, y, r, r, `url(#${id}-${tone})`);
 export const block = (

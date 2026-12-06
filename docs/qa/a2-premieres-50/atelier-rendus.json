@@ -1,0 +1,19 @@
+{
+  "le-pilote-qui-corrige": [
+    {
+      "scene": "essayer",
+      "value": 0,
+      "hash": "cf3c24185e9b1fca9fbeed8a475bcee14baffe9ed78f38db8cbba1f2c47977d2"
+    },
+    {
+      "scene": "essayer",
+      "value": 100,
+      "hash": "eb75c7e5ad44e30b68a45c654fcac87c2fcb752b076cd5a009f4486a22857786"
+    },
+    {
+      "scene": "defi-2",
+      "value": 100,
+      "hash": "33e4d4893e0394a166883b46f1152a34aed91e736e5d2422c2677a2b01c9de91"
+    }
+  ]
+}

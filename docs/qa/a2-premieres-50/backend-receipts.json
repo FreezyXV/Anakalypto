@@ -1,0 +1,352 @@
+[
+  {
+    "key": "boundary",
+    "ref": "LEC-7725E1B057C6",
+    "path": "/aeronautique/aerodynamique/ecoulements/couche-limite-transition-laminaire-turbulent",
+    "status": "READY",
+    "visualRefs": ["schema:boundary"]
+  },
+  {
+    "key": "transonic",
+    "ref": "LEC-7BEE0D298DE0",
+    "path": "/aeronautique/aerodynamique/ecoulements/vol-transsonique-onde-de-choc",
+    "status": "READY",
+    "visualRefs": ["schema:transonic"]
+  },
+  {
+    "key": "helicopter",
+    "ref": "LEC-75F4C1F8A08B",
+    "path": "/aeronautique/aerodynamique/portance/comment-les-pales-d-un-helicoptere-creent-la-portance",
+    "status": "READY",
+    "visualRefs": ["schema:helicopter"]
+  },
+  {
+    "key": "sonicboom",
+    "ref": "LEC-400E76EF53DA",
+    "path": "/aeronautique/aerodynamique/ecoulements/le-mur-du-son-et-le-bang-supersonique",
+    "status": "READY",
+    "visualRefs": ["schema:sonicboom"]
+  },
+  {
+    "key": "glide",
+    "ref": "LEC-2E0DBB790BD6",
+    "path": "/aeronautique/aerodynamique/ecoulements/le-planeur-voler-sans-moteur",
+    "status": "READY",
+    "visualRefs": ["schema:glide"]
+  },
+  {
+    "key": "windtunnel",
+    "ref": "LEC-0047C98BA43C",
+    "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
+    "status": "READY",
+    "visualRefs": ["schema:windtunnel"]
+  },
+  {
+    "key": "lift",
+    "ref": "LEC-D30C4A205DD4",
+    "path": "/aeronautique/aerodynamique/portance/decrochage-aerodynamique",
+    "status": "READY",
+    "visualRefs": ["schema:lift"]
+  },
+  {
+    "key": "lift",
+    "ref": "LEC-BF0D20E9B8E7",
+    "path": "/aeronautique/aerodynamique/portance/pourquoi-un-avion-vole-portance-et-ecoulement-de-l-air",
+    "status": "READY",
+    "visualRefs": ["schema:lift"]
+  },
+  {
+    "key": "glide",
+    "ref": "LEC-38AABE6F2161",
+    "path": "/aeronautique/aerodynamique/portance/comment-un-avion-de-ligne-peut-il-planer-quand-ses-moteurs-s-arretent",
+    "status": "READY",
+    "visualRefs": ["schema:glide"]
+  },
+  {
+    "key": "flaps",
+    "ref": "LEC-CFF66E0B44CE",
+    "path": "/aeronautique/aerodynamique/portance/pourquoi-les-ailes-d-un-avion-changent-elles-de-forme-au-decollage-et-a-l-atterrissage",
+    "status": "READY",
+    "visualRefs": ["schema:flaps"]
+  },
+  {
+    "key": "icing",
+    "ref": "LEC-68F4AE34C548",
+    "path": "/aeronautique/aerodynamique/trainee/pourquoi-le-givre-est-il-dangereux-pour-les-ailes-d-un-avion",
+    "status": "READY",
+    "visualRefs": ["schema:icing"]
+  },
+  {
+    "key": "winglet",
+    "ref": "LEC-614911E00F36",
+    "path": "/aeronautique/aerodynamique/trainee/les-winglets-petits-ailerons-contre-la-trainee",
+    "status": "READY",
+    "visualRefs": ["schema:winglet"]
+  },
+  {
+    "key": "zeroe",
+    "ref": "LEC-D6FDF5654800",
+    "path": "/aeronautique/aviation-civile/decarbonation/les-concepts-d-avion-a-hydrogene-d-airbus",
+    "status": "READY",
+    "visualRefs": ["schema:zeroe"]
+  },
+  {
+    "key": "tcas",
+    "ref": "LEC-E331BB1DE4B1",
+    "path": "/aeronautique/aviation-civile/securite/comment-deux-avions-evitent-ils-de-se-rentrer-dedans-en-plein-ciel",
+    "status": "READY",
+    "visualRefs": ["schema:tcas"]
+  },
+  {
+    "key": "investigation",
+    "ref": "LEC-6EACF2EBE5FA",
+    "path": "/aeronautique/aviation-civile/securite/enquetes-de-securite-apres-accident",
+    "status": "READY",
+    "visualRefs": ["schema:investigation"]
+  },
+  {
+    "key": "drag",
+    "ref": "LEC-486BC98F43EC",
+    "path": "/aeronautique/aerodynamique/trainee/trainee-aerodynamique-reduction",
+    "status": "READY",
+    "visualRefs": ["schema:drag"]
+  },
+  {
+    "key": "certification",
+    "ref": "LEC-E1CB5DFE6FBA",
+    "path": "/aeronautique/aviation-civile/certification-aeronautique/certification-avion-de-transport",
+    "status": "READY",
+    "visualRefs": ["schema:certification"]
+  },
+  {
+    "key": "saf",
+    "ref": "LEC-7008E1840428",
+    "path": "/aeronautique/aviation-civile/decarbonation/carburants-aviation-durables-saf",
+    "status": "READY",
+    "visualRefs": ["schema:saf"]
+  },
+  {
+    "key": "recorders",
+    "ref": "LEC-BEFBADFB91B2",
+    "path": "/aeronautique/aviation-civile/securite/la-boite-noire-deux-enregistreurs-pour-comprendre-un-accident",
+    "status": "READY",
+    "visualRefs": ["schema:recorders"]
+  },
+  {
+    "key": "turbulence",
+    "ref": "LEC-4F97DF21D027",
+    "path": "/aeronautique/aviation-civile/securite/les-turbulences-pourquoi-l-avion-est-secoue",
+    "status": "READY",
+    "visualRefs": ["schema:turbulence"]
+  },
+  {
+    "key": "adsb",
+    "ref": "LEC-FC1AC0BB9D80",
+    "path": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/comment-peut-on-suivre-sur-internet-les-avions-en-plein-vol",
+    "status": "READY",
+    "visualRefs": ["schema:adsb"]
+  },
+  {
+    "key": "airrates",
+    "ref": "LEC-C53056DE3675",
+    "path": "/aeronautique/aviation-civile/securite/statistiques-mondiales-securite-aerienne",
+    "status": "READY",
+    "visualRefs": ["schema:airrates"]
+  },
+  {
+    "key": "aircontrol",
+    "ref": "LEC-D450110F2AAD",
+    "path": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/controle-du-trafic-aerien-principes",
+    "status": "READY",
+    "visualRefs": ["schema:aircontrol"]
+  },
+  {
+    "key": "le-pilote-qui-corrige",
+    "ref": "LEC-5372F8D0D18F",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
+    "status": "READY",
+    "visualRefs": ["atelier:le-pilote-qui-corrige"]
+  },
+  {
+    "key": "attitude",
+    "ref": "LEC-071F615CFF62",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-sait-il-ou-est-le-haut-dans-les-nuages",
+    "status": "READY",
+    "visualRefs": ["schema:attitude"]
+  },
+  {
+    "key": "reckoning",
+    "ref": "LEC-FF44179B2EE7",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-peut-il-trouver-sa-route-sans-gps",
+    "status": "READY",
+    "visualRefs": ["schema:reckoning"]
+  },
+  {
+    "key": "sixpack",
+    "ref": "LEC-A0EC27B72B73",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/instruments-de-vol-primaires",
+    "status": "READY",
+    "visualRefs": ["schema:sixpack"]
+  },
+  {
+    "key": "inertial",
+    "ref": "LEC-6CDEF103804B",
+    "path": "/aeronautique/navigation-aerienne/instruments-de-vol/systemes-de-navigation-inertielle-et-satellitaire",
+    "status": "READY",
+    "visualRefs": ["schema:inertial"]
+  },
+  {
+    "key": "magnetos",
+    "ref": "LEC-CBFD3502EC2B",
+    "path": "/aeronautique/propulsion/moteurs-a-piston/pourquoi-le-moteur-d-un-petit-avion-a-t-il-deux-allumages",
+    "status": "READY",
+    "visualRefs": ["schema:magnetos"]
+  },
+  {
+    "key": "aeroengine",
+    "ref": "LEC-E383C8539EAE",
+    "path": "/aeronautique/propulsion/moteurs-a-piston/fonctionnement-moteurs-a-piston-aeronautiques",
+    "status": "READY",
+    "visualRefs": ["schema:aeroengine"]
+  },
+  {
+    "key": "hydrogenair",
+    "ref": "LEC-FF11EEF9DD4B",
+    "path": "/aeronautique/propulsion/propulsion-electrique-aeronautique/que-rejette-un-avion-a-hydrogene-et-ou-loge-t-on-le-carburant",
+    "status": "READY",
+    "visualRefs": ["schema:hydrogenair"]
+  },
+  {
+    "key": "electricair",
+    "ref": "LEC-78436191FC21",
+    "path": "/aeronautique/propulsion/propulsion-electrique-aeronautique/propulsion-electrique-hybride-aeronautique",
+    "status": "READY",
+    "visualRefs": ["schema:electricair"]
+  },
+  {
+    "key": "scooper",
+    "ref": "LEC-1439572BBA79",
+    "path": "/aeronautique/propulsion/turbopropulseurs/comment-un-avion-bombardier-d-eau-remplit-il-ses-reservoirs-sans-s-arreter",
+    "status": "READY",
+    "visualRefs": ["schema:scooper"]
+  },
+  {
+    "key": "turboprop",
+    "ref": "LEC-F8323901E4C4",
+    "path": "/aeronautique/propulsion/turbopropulseurs/turbopropulseur-principe-domaine-emploi",
+    "status": "READY",
+    "visualRefs": ["schema:turboprop"]
+  },
+  {
+    "key": "jet",
+    "ref": "LEC-DA4C83943215",
+    "path": "/aeronautique/propulsion/turboreacteurs/fonctionnement-turboreacteur",
+    "status": "READY",
+    "visualRefs": ["schema:jet"]
+  },
+  {
+    "key": "landingbrakes",
+    "ref": "LEC-B047C834CC5C",
+    "path": "/aeronautique/propulsion/turboreacteurs/comment-un-avion-de-ligne-freine-t-il-apres-l-atterrissage",
+    "status": "READY",
+    "visualRefs": ["schema:landingbrakes"]
+  },
+  {
+    "key": "detailOrganicParcel",
+    "ref": "LEC-0ECA8AA741E1",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/agriculture-biologique",
+    "status": "READY",
+    "visualRefs": ["schema:detailOrganicParcel"]
+  },
+  {
+    "key": "jet",
+    "ref": "LEC-8FF03FAC3A59",
+    "path": "/aeronautique/propulsion/turboreacteurs/taux-de-dilution-turboreacteurs",
+    "status": "READY",
+    "visualRefs": ["schema:jet"]
+  },
+  {
+    "key": "hiddenWater",
+    "ref": "LEC-A2094A09AB8D",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/eau-virtuelle",
+    "status": "READY",
+    "visualRefs": ["schema:hiddenWater"]
+  },
+  {
+    "key": "localChains",
+    "ref": "LEC-1680A3953B20",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
+    "status": "READY",
+    "visualRefs": ["schema:localChains"]
+  },
+  {
+    "key": "plateEmissions",
+    "ref": "LEC-D778870D704F",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/empreinte-carbone-de-lalimentation",
+    "status": "READY",
+    "visualRefs": ["schema:plateEmissions"]
+  },
+  {
+    "key": "growingSeason",
+    "ref": "LEC-6BD16D790019",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/saisonnalite-fruits-legumes",
+    "status": "READY",
+    "visualRefs": ["schema:growingSeason"]
+  },
+  {
+    "key": "detailLivingCover",
+    "ref": "LEC-AE132C20CB05",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/agriculture-regeneratrice",
+    "status": "READY",
+    "visualRefs": ["schema:detailLivingCover"]
+  },
+  {
+    "key": "detailAnimalHousing",
+    "ref": "LEC-67BF25157F95",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/bien-etre-animal",
+    "status": "READY",
+    "visualRefs": ["schema:detailAnimalHousing"]
+  },
+  {
+    "key": "foodWaste",
+    "ref": "LEC-0443A2D8F592",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/gaspillage-alimentaire-mondial",
+    "status": "READY",
+    "visualRefs": ["schema:foodWaste"]
+  },
+  {
+    "key": "solardryer",
+    "ref": "LEC-FDA3CB42BB4C",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-des-aliments-par-sechage-solaire",
+    "status": "READY",
+    "visualRefs": ["schema:solardryer"]
+  },
+  {
+    "key": "fishSelectivity",
+    "ref": "LEC-2C214FBEDF90",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/peche-durable",
+    "status": "READY",
+    "visualRefs": ["schema:fishSelectivity"]
+  },
+  {
+    "key": "fridgezones",
+    "ref": "LEC-F6FCD19EA8D7",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-optimale-des-aliments-au-refrigerateur",
+    "status": "READY",
+    "visualRefs": ["schema:fridgezones"]
+  },
+  {
+    "key": "fooddates",
+    "ref": "LEC-414BC9A9F70F",
+    "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/pourquoi-certains-aliments-ont-ils-une-date-limite-et-d-autres-une-date-conseillee",
+    "status": "READY",
+    "visualRefs": ["schema:fooddates"]
+  },
+  {
+    "key": "detailWaterBalance",
+    "ref": "LEC-824AE69992FC",
+    "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/besoins-en-eau-et-hydratation",
+    "status": "READY",
+    "visualRefs": ["schema:detailWaterBalance"]
+  }
+]

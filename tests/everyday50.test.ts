@@ -1,3 +1,4 @@
+import a2Variants from "../docs/qa/a2-premieres-50/variantes.json";
 import { hasReviewedDiagram, reviewedDiagramHashes } from "./fixtures/reviewedVisuals";
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
@@ -62,7 +63,7 @@ it("preserves the historical layouts of 345 drawings with documented revisions",
 });
 
 it("matches the audited revision of every state in each reviewed diagram", () => {
-  expect(Object.keys(reviewedDiagramHashes)).toHaveLength(638);
+  expect(Object.keys(reviewedDiagramHashes)).toHaveLength(650);
   for (const [id, hashes] of Object.entries(reviewedDiagramHashes)) {
     const spec = LESSON_DIAGRAMS.find((diagram) => diagram.id === id);
     expect(spec, id).toBeDefined();
@@ -70,5 +71,25 @@ it("matches the audited revision of every state in each reviewed diagram", () =>
       frames(spec!).map((frame) => createHash("sha256").update(canonicalSvg(frame)).digest("hex")),
       id,
     ).toEqual(hashes);
+  }
+});
+
+it("uses the distinct A2 framing for the three lessons sharing a mechanism", () => {
+  for (const [lessonPath, hashes] of Object.entries(a2Variants)) {
+    const spec = getLessonDiagram(lessonPath);
+    expect(spec, lessonPath).toBeDefined();
+    const signature = spec!.steps.map((_, step) =>
+      createHash("sha256")
+        .update(
+          canonicalSvg(
+            renderToStaticMarkup(
+              createElement(LessonDiagramCanvas, { spec: spec!, step, lessonPath }),
+            ),
+          ),
+        )
+        .digest("hex"),
+    );
+    expect(signature, lessonPath).toEqual(hashes);
+    expect(signature, lessonPath).not.toEqual(reviewedDiagramHashes[spec!.id]);
   }
 });

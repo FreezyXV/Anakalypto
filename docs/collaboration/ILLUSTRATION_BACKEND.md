@@ -1,5 +1,7 @@
 # File backend des illustrations
 
+Les illustrations reprennent le [standard A2 · Coupe naturaliste détaillée](ILLUSTRATION_STYLE_A2.md).
+
 ## Périmètre
 
 Objectif de lancement d’environ **1 000 leçons publiées**. Au 24 novembre 2026, la file suit **948 leçons publiées**, avec **965 schémas éditoriaux** et **848 leçons avec un dessin spécifique validé**.

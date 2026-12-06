@@ -54,7 +54,12 @@ export function ArticleCard({ article }: { article: ArticleCardData }) {
       ) : diagram ? (
         <div className="flex aspect-[16/10] items-center overflow-hidden border-b-[2.5px] border-line bg-[#eef3f8] p-3">
           <div className="w-full">
-            <LessonDiagramCanvas spec={diagram} step={lessonPosterFrame(diagram)} decorative />
+            <LessonDiagramCanvas
+              spec={diagram}
+              lessonPath={trimmed}
+              step={lessonPosterFrame(diagram)}
+              decorative
+            />
           </div>
         </div>
       ) : (

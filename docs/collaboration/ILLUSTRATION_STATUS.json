@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:37:38.833Z",
+  "generatedAt": "2026-12-06T17:40:06.251Z",
   "scope": "PUBLISHED_ONLY",
   "counts": {
     "published": 948,
@@ -28,8 +28,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:30.324Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:54.978Z"
     },
     {
       "ref": "LEC-7725E1B057C6",
@@ -44,8 +44,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:49.557Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:54.788Z"
     },
     {
       "ref": "LEC-400E76EF53DA",
@@ -60,8 +60,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:49.643Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:54.786Z"
     },
     {
       "ref": "LEC-2E0DBB790BD6",
@@ -76,8 +76,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:49.722Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:54.972Z"
     },
     {
       "ref": "LEC-7BEE0D298DE0",
@@ -92,8 +92,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:49.793Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:54.786Z"
     },
     {
       "ref": "LEC-75F4C1F8A08B",
@@ -108,8 +108,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:30.320Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:54.788Z"
     },
     {
       "ref": "LEC-38AABE6F2161",
@@ -124,8 +124,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:49.973Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:55.866Z"
     },
     {
       "ref": "LEC-D30C4A205DD4",
@@ -140,8 +140,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:30.318Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:55.828Z"
     },
     {
       "ref": "LEC-CFF66E0B44CE",
@@ -156,8 +156,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:30.323Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:55.865Z"
     },
     {
       "ref": "LEC-BF0D20E9B8E7",
@@ -172,8 +172,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.136Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:55.829Z"
     },
     {
       "ref": "LEC-614911E00F36",
@@ -188,8 +188,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.141Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:55.915Z"
     },
     {
       "ref": "LEC-68F4AE34C548",
@@ -204,8 +204,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.135Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:55.906Z"
     },
     {
       "ref": "LEC-486BC98F43EC",
@@ -220,8 +220,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.132Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:56.847Z"
     },
     {
       "ref": "LEC-E1CB5DFE6FBA",
@@ -236,8 +236,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-aviation/README.md",
-      "reviewedAt": "2026-11-24T06:49:11.664Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:56.852Z"
     },
     {
       "ref": "LEC-7008E1840428",
@@ -252,8 +252,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-aviation/README.md",
-      "reviewedAt": "2026-11-24T06:49:11.658Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:56.864Z"
     },
     {
       "ref": "LEC-D6FDF5654800",
@@ -268,8 +268,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-aviation/README.md",
-      "reviewedAt": "2026-11-24T06:49:11.667Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:56.677Z"
     },
     {
       "ref": "LEC-E331BB1DE4B1",
@@ -284,8 +284,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:50.831Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:56.692Z"
     },
     {
       "ref": "LEC-6EACF2EBE5FA",
@@ -300,8 +300,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-aviation/README.md",
-      "reviewedAt": "2026-11-24T06:49:11.659Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:56.707Z"
     },
     {
       "ref": "LEC-BEFBADFB91B2",
@@ -316,8 +316,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.865Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:57.532Z"
     },
     {
       "ref": "LEC-4F97DF21D027",
@@ -332,8 +332,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:51.086Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:57.642Z"
     },
     {
       "ref": "LEC-C53056DE3675",
@@ -348,8 +348,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:51.164Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:57.658Z"
     },
     {
       "ref": "LEC-FC1AC0BB9D80",
@@ -364,8 +364,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.882Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:57.646Z"
     },
     {
       "ref": "LEC-D450110F2AAD",
@@ -380,8 +380,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-aviation/README.md",
-      "reviewedAt": "2026-11-24T06:49:12.290Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:57.665Z"
     },
     {
       "ref": "LEC-5372F8D0D18F",
@@ -396,8 +396,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:54.499Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:57.665Z"
     },
     {
       "ref": "LEC-FF44179B2EE7",
@@ -412,8 +412,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:51.497Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:58.721Z"
     },
     {
       "ref": "LEC-071F615CFF62",
@@ -428,8 +428,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:51.615Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:58.728Z"
     },
     {
       "ref": "LEC-A0EC27B72B73",
@@ -444,8 +444,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:51.696Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:58.749Z"
     },
     {
       "ref": "LEC-6CDEF103804B",
@@ -460,8 +460,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:51.806Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:58.794Z"
     },
     {
       "ref": "LEC-E383C8539EAE",
@@ -476,8 +476,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.865Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:58.804Z"
     },
     {
       "ref": "LEC-CBFD3502EC2B",
@@ -492,8 +492,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:31.862Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:58.801Z"
     },
     {
       "ref": "LEC-78436191FC21",
@@ -508,8 +508,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-aviation/README.md",
-      "reviewedAt": "2026-11-24T06:49:12.300Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:59.608Z"
     },
     {
       "ref": "LEC-FF11EEF9DD4B",
@@ -524,8 +524,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-aviation/README.md",
-      "reviewedAt": "2026-11-24T06:49:12.289Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:59.601Z"
     },
     {
       "ref": "LEC-1439572BBA79",
@@ -540,8 +540,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:32.625Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:59.645Z"
     },
     {
       "ref": "LEC-F8323901E4C4",
@@ -556,8 +556,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:32.624Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:59.788Z"
     },
     {
       "ref": "LEC-B047C834CC5C",
@@ -572,8 +572,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:32.621Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:59.788Z"
     },
     {
       "ref": "LEC-DA4C83943215",
@@ -588,8 +588,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:32.636Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:39:59.788Z"
     },
     {
       "ref": "LEC-8FF03FAC3A59",
@@ -604,8 +604,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-catalogue-suite/README.md",
-      "reviewedAt": "2026-11-24T06:36:33.282Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:00.363Z"
     },
     {
       "ref": "LEC-0ECA8AA741E1",
@@ -620,8 +620,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:54.499Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:00.321Z"
     },
     {
       "ref": "LEC-1680A3953B20",
@@ -636,8 +636,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:41.441Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:00.585Z"
     },
     {
       "ref": "LEC-A2094A09AB8D",
@@ -652,8 +652,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:54.856Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:00.576Z"
     },
     {
       "ref": "LEC-D778870D704F",
@@ -668,8 +668,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:05.821Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:00.593Z"
     },
     {
       "ref": "LEC-6BD16D790019",
@@ -684,8 +684,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:54.499Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:00.599Z"
     },
     {
       "ref": "LEC-AE132C20CB05",
@@ -700,8 +700,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:54.743Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:00.994Z"
     },
     {
       "ref": "LEC-67BF25157F95",
@@ -716,8 +716,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.630Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:01.030Z"
     },
     {
       "ref": "LEC-0443A2D8F592",
@@ -732,8 +732,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.523Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:01.300Z"
     },
     {
       "ref": "LEC-FDA3CB42BB4C",
@@ -748,8 +748,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.305Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:01.338Z"
     },
     {
       "ref": "LEC-F6FCD19EA8D7",
@@ -764,8 +764,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.305Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:01.371Z"
     },
     {
       "ref": "LEC-2C214FBEDF90",
@@ -780,8 +780,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.560Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:01.364Z"
     },
     {
       "ref": "LEC-414BC9A9F70F",
@@ -796,8 +796,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.642Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:01.793Z"
     },
     {
       "ref": "LEC-824AE69992FC",
@@ -812,8 +812,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.961Z"
+      "evidence": "docs/qa/a2-premieres-50/README.md",
+      "reviewedAt": "2026-12-06T17:40:01.827Z"
     },
     {
       "ref": "LEC-7C189A4CB065",

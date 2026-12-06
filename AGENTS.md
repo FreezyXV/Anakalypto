@@ -1,6 +1,6 @@
 # Illustrations des leçons
 
-Pour toute tâche d’illustration, lire [le guide de la file backend](docs/collaboration/ILLUSTRATION_BACKEND.md).
+Pour toute tâche d’illustration, lire [le guide de la file backend](docs/collaboration/ILLUSTRATION_BACKEND.md). Appliquer le [standard A2 · Coupe naturaliste détaillée](docs/collaboration/ILLUSTRATION_STYLE_A2.md).
 
 - Périmètre : leçons **publiées uniquement**, objectif de lancement d’environ 1 000. Ignorer les brouillons ; ne pas les publier ou les supprimer pour illustrer le catalogue.
 - Répartition convenue : Claude crée les leçons ; Codex crée, associe et vérifie les illustrations. Une autre instruction explicite de l’utilisateur prévaut.

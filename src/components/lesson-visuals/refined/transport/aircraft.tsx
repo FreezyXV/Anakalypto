@@ -12,7 +12,7 @@ import {
   rotor,
   stream,
   surface,
-  technicalPlate,
+  naturalistPlate,
 } from "./plate";
 
 function propeller(id: string, x: number, y: number, angle = 0) {
@@ -24,7 +24,8 @@ function propeller(id: string, x: number, y: number, angle = 0) {
         "steel",
         1,
       )}
-      {stroke("M-3-6q1-29 1-52m5 62Q3 39 1 60", "#e1e3cc", 0.94)}
+      {stroke("M-3-6q1-29 1-52m5 62Q3 39 1 60", "#eef4f7", 1.15)}
+      {stroke("M0-57l6 2m-7 5 7 2M0 55l5 2m-6 2 6 2", "#a57640", 1.7)}
     </g>,
     oval(0, 0, 9, 7.8, paint(id, "copper"), dark),
     ...fastener(0, 0, 2.1),
@@ -47,7 +48,12 @@ function rings(
     const h = (middle - y) * 2;
     return [
       surface(id, `M${xx} ${y}l9 3-3 ${h - 6}-6 3Z`, tone, 0.85),
-      stroke(`M${xx + 2.3} ${y + 3}v${h - 6}`, "#d1c6a9", 0.8),
+      stroke(`M${xx + 2.3} ${y + 3}v${h - 6}`, "#e7edf1", 0.96),
+      stroke(
+        `M${xx + 1.2} ${y + 3}l5 3m-6 ${h - 12} 5-2`,
+        tone === "steel" ? "#648091" : "#80593d",
+        0.9,
+      ),
     ];
   });
 }
@@ -55,7 +61,8 @@ function combustionCase(id: string, x: number, y: number, lit: boolean) {
   return moved(x, y, [
     surface(id, "M-36 0l11-19q23-7 52 0L42 0l-15 19q-27 5-52 0Z", "cream"),
     surface(id, "M-24-11l44-2 8 13-9 10h-43l-7-10Z", lit ? "ember" : "iron", 0.82),
-    stroke("M-25-10h48m-48 21h49", "#e9d8ae", 0.85, "4 3"),
+    stroke("M-25-10h48m-48 21h49", "#ffedc8", 1.05, "4 3"),
+    stroke("M-21-19v9m12-11v8m26-8v8m8-5v7m-46 22v8m12-5v6m28-8v7", "#a77a57", 1.05),
     lit && [
       fillPath("M-19 0q12-13 25-8l-3 5q16-10 21 3-14 8-30 6l-12-3Z", "#e8b26a", "#a86b41", 0.8),
       stroke("M-17 1q8-2 18 2l9-2", "#fae1a4", 0.9),
@@ -76,10 +83,13 @@ function jetSection(id: string, s: number) {
     surface(id, "M76 78l7 3v69l-10 3Z", "steel"),
     stroke("M63 81q-4 35 1 69m18-61q21 19 14 37m-13-7-6 28", "#dee2c7", 1.33),
     ...[55, 95, 147, 197, 245, 291].flatMap((x, i) => fastener(x, 72 + i * 0.5, 1.64)),
-    stroke("M311 93v38M303 101v23", "#ede8cc", 1.24),
+    stroke("M311 93v38M303 101v23", "#eff6f8", 1.24),
+    stroke("M101 67v17m79-20v17m80-12v17m-160 65v12m80-26v19m80-23v18", "#678496", 1.05),
+    stroke("M57 92q-6 24 0 49m8-48v47m-3 11 32 10m19-8 177-12", "#647d8e", 1.15),
+    ...[126, 153, 184, 215, 248, 277].flatMap((x, i) => fastener(x, 155 - i * 1.35, 1.35)),
   ];
 }
-const jet = technicalPlate(
+const jet = naturalistPlate(
   ["Entrée et dérivation", "Compresseur, chambre, turbine", "Accélération des deux flux"],
   [
     "Une partie contourne le cœur",
@@ -107,6 +117,36 @@ const jet = technicalPlate(
   ],
 );
 
+export const dilutionJet = naturalistPlate(
+  ["Air admis par la soufflante", "Deux chemins pour l’air", "Deux flux à la sortie"],
+  [],
+  (s, id) => [
+    ...jetSection(id, s),
+    stroke(
+      "M99 81q61-2 112 4t91 6m-205 50q43 8 97 0t106-7",
+      "#497f9a",
+      1.3,
+      s === 1 ? "4 3" : undefined,
+    ),
+    stream(99, 81, s === 0 ? 153 : 171, s === 0 ? 81 : 83, cold),
+    s === 0 && [
+      stream(22, 107, 61, 107, cold),
+      link(121, 188, "Entrée d’air", "M110 176l-41-36", cold),
+    ],
+    s > 0 && [
+      stream(102, 142, 163, 145, cold),
+      stream(152, 115, 171, 115, heat),
+      link(268, 56, "Flux froid", "M259 62l-16 21", cold),
+    ],
+    s === 1 && link(193, 189, "Cœur", "M198 178l17-45", heat),
+    s === 2 && [
+      stream(305, 92, 336, 92, cold),
+      stream(304, 116, 337, 116, heat),
+      link(267, 188, "Flux chaud", "M278 176l33-56", heat),
+    ],
+  ],
+);
+
 function cylinderBlock(id: string, x: number, y: number, scale: number, mirror = false) {
   return moved(
     x,
@@ -121,7 +161,9 @@ function cylinderBlock(id: string, x: number, y: number, scale: number, mirror =
           ]),
         )}
         {surface(id, "M49-24h15l8 7v36l-9 5H49Z", "steel")}
-        {stroke("M7 17h42m8-25 7 4v13l-6 6", "#879c8f", 1.4)}
+        {stroke("M7 17h42m8-25 7 4v13l-6 6", "#9eb2be", 1.4)}
+        {stroke("M5-21h40m-41 4h42m4-8 10-1m-6 47h8", "#708493", 0.95)}
+        {oval(61, 1, 3.8, 5.3, paint(id, "soot"), dark)}
         {layers(fastener(61, -13, 2))}
         {layers(fastener(61, 14, 2))}
       </g>,
@@ -130,7 +172,7 @@ function cylinderBlock(id: string, x: number, y: number, scale: number, mirror =
   );
 }
 
-const aeroengine = technicalPlate(
+const aeroengine = naturalistPlate(
   ["Cylindres opposés", "Du piston au vilebrequin", "L’hélice entraînée"],
   ["Les cylindres bordent le carter", "La bielle transmet l’effort", "L’hélice accélère l’air"],
   (s, id) => [
@@ -161,7 +203,9 @@ const aeroengine = technicalPlate(
             ),
             surface(id, "M133 77h93v45h-93Z", "ember", 0.85),
             surface(id, "M132 118h96v16h-96Z", "steel"),
-            stroke("M135 122h90m-89 4h89", "#51685e", 1.35),
+            stroke("M135 122h90m-89 4h89", "#435b70", 1.35),
+            stroke("M135 116V84h86v32m-84-27h80m-48 31h27m-20 11-8 18", "#a98869", 1.05),
+            ...[145, 153, 208, 216].map((x) => oval(x, 129, 1.65, 1.35, "#c0d0da", "#5f7688")),
             stroke("M180 129l-17 30", dark, 11),
             stroke("M180 129l-17 30", paint(id, "steel"), 7.3),
             oval(174, 157, 24, 18, paint(id, "steel"), dark),
@@ -184,7 +228,7 @@ const aeroengine = technicalPlate(
   ],
 );
 
-const turboprop = technicalPlate(
+const turboprop = naturalistPlate(
   ["Du compresseur aux gaz chauds", "Arbre et réducteur", "L’air accéléré par l’hélice"],
   [
     "La combustion fournit de l’énergie",
@@ -196,6 +240,14 @@ const turboprop = technicalPlate(
     surface(id, "M63 89l49-22h147l56 24v45l-40 24H114l-49-20Z", "steel"),
     surface(id, "M74 98l42-19h142l44 16v34l-31 18H113l-39-15Z", "cream"),
     surface(id, "M87 106h186v15H87Z", "steel"),
+    stroke(
+      "M117 75v21m29-20v17m27-17v13m79-14v13m35-4v18m18-6v37m-189 11v9m48-10v12m78-14v12m32-14v13",
+      "#6b8394",
+      1.1,
+    ),
+    ...[98, 121, 161, 205, 245, 279, 302].flatMap((x, i) =>
+      fastener(x, [85, 75, 74, 74, 75, 83, 91][i]!, 1.4),
+    ),
     propeller(id, 70, 114, s === 2 ? -15 : 0),
     surface(id, "M102 91l33 4v35l-32 6-8-22Z", "copper"),
     ...rings(id, 141, 113, 5, 10, "steel", 25),
@@ -226,11 +278,13 @@ function magneto(id: string, x: number, y: number) {
     surface(id, "M-41-22l13-10h44l15 13v37L18 31h-41L-42 16Z", "iron"),
     surface(id, "M-35-20l9-6h34v42l-12 9h-22l-9-5Z", "steel"),
     rotor(id, -1, -1, 19, "copper"),
+    stroke("M-38-16v27m5-28v29m49-33 10 5v27m-1 5-9 3", "#9cb1bf", 1.2),
+    stroke("M-13 22h25m-13-41v-5m13 38 6 6", "#587085", 1.0),
     ...fastener(-28, -20, 2),
     ...fastener(20, 19, 2),
   ]);
 }
-const magnetos = technicalPlate(
+const magnetos = naturalistPlate(
   ["Deux allumages actifs", "La voie A est indisponible", "La voie B est indisponible"],
   [
     "Deux sources alimentent deux bougies",
@@ -260,7 +314,8 @@ const magnetos = technicalPlate(
     ),
     ...[159, 200].map((x) => [
       surface(id, `M${x - 4} 77h8v20h-8Z`, "cream", 0.82),
-      stroke(`M${x - 4} 87h8m-8 3h8`, "#a99368", 0.68),
+      stroke(`M${x - 4} 84h8m-8 3h8m-8 3h8m-8 3h8`, "#8f7353", 0.84),
+      stroke(`M${x - 4} 96h8m-2 0v5`, "#486271", 1.3),
     ]),
     s !== 1 && stroke("M159 98l5 4-8 2 4 5", cold, 2.15),
     s !== 2 && stroke("M200 98l5 4-8 2 4 5", heat, 2.15),
@@ -271,7 +326,7 @@ const magnetos = technicalPlate(
   ],
 );
 
-const landingbrakes = technicalPlate(
+const landingbrakes = naturalistPlate(
   ["Freiner les roues", "Déployer les aérofreins", "Détourner le flux"],
   [
     "Les disques dissipent de l’énergie",
@@ -286,6 +341,16 @@ const landingbrakes = technicalPlate(
           oval(172, 113, 43, 39, paint(id, "steel"), dark),
           oval(172, 113, 31, 29, paint(id, "copper"), dark),
           oval(172, 113, 18, 15, paint(id, "iron"), dark),
+          ...[52, 48, 38, 27].map((r) =>
+            oval(172, 113, r, r * 0.9, "none", r > 45 ? "#637586" : "#b58e65", 0.9),
+          ),
+          ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) =>
+            stroke(
+              `M${172 + Math.cos((i * Math.PI) / 6) * 53} ${113 + Math.sin((i * Math.PI) / 6) * 48}l${7 * Math.cos((i * Math.PI) / 6)} ${6.3 * Math.sin((i * Math.PI) / 6)}`,
+              "#8193a1",
+              1.2,
+            ),
+          ),
           ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].flatMap((i) =>
             fastener(172 + Math.cos(i * 0.628) * 35, 113 + Math.sin(i * 0.628) * 31, 1.9),
           ),
@@ -300,6 +365,13 @@ const landingbrakes = technicalPlate(
             surface(id, "M129 115l38-39 109-35-23 45Z", "copper"),
             stroke("M133 116l108-32m-74-8 86 10m-103 40 127-38", "#e1d2ae", 1.4),
             stroke("M158 117l18-31m31 15 18-29", dark, 2),
+            stroke("M161 112l16-25m20 13 20-30m14 4 22-29", "#87a2b1", 1.05),
+            ...[
+              [158, 117],
+              [176, 86],
+              [207, 101],
+              [225, 72],
+            ].flatMap(([x, y]) => fastener(x!, y!, 2)),
             link(134, 58, "Panneau", "M144 62l35 10", heat),
             stream(43, 82, 99, 82),
             stream(74, 66, 119, 66),
@@ -310,6 +382,8 @@ const landingbrakes = technicalPlate(
             surface(id, "M136 105h130l32 8v12l-31 13H136Z", "iron"),
             ...rings(id, 142, 121, 5, 16, "steel", 17),
             surface(id, "M207 88l30 25 12 22-18-1-38-31Z", "copper"),
+            stroke("M205 94l31 30m-25-30 30 30m-17-20 20 24m-26-21 20 19", "#9b6b46", 1.05),
+            stroke("M103 82v66m49-69v29m139-24v12m8 34v18", "#78919f", 1.1),
             stream(279, 92, 214, 65, heat),
             stream(298, 147, 251, 166, heat),
             link(91, 59, "Inverseur", "M113 63l94 31", heat),

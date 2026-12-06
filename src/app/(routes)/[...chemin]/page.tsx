@@ -340,7 +340,7 @@ async function ArticleView({ article }: { article: ArticlePage }) {
                 </a>
               </div>
             ) : lessonDiagram ? (
-              <LessonDiagramPoster spec={lessonDiagram} />
+              <LessonDiagramPoster spec={lessonDiagram} lessonPath={article.path} />
             ) : (
               <div className="sticker overflow-hidden">
                 <Cover title={article.title} path={article.path} />
@@ -359,7 +359,7 @@ async function ArticleView({ article }: { article: ArticlePage }) {
           />
         )}
 
-        {lessonDiagram && <LessonVisual spec={lessonDiagram} />}
+        {lessonDiagram && <LessonVisual spec={lessonDiagram} lessonPath={article.path} />}
 
         <div className="mt-14">
           <LessonSummary sections={sections} />

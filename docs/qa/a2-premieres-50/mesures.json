@@ -1,0 +1,2494 @@
+[
+  {
+    "rank": 1,
+    "key": "windtunnel",
+    "ref": "LEC-0047C98BA43C",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
+    "title": "Comment une soufflerie permet-elle de tester un avion sans le faire voler ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:windtunnel",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le ventilateur fait circuler l’air dans la veine d’essai.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une balance mesure les efforts transmis par le support.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des traceurs aident à observer le parcours de l’écoulement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 1,
+    "key": "windtunnel",
+    "ref": "LEC-0047C98BA43C",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
+    "title": "Comment une soufflerie permet-elle de tester un avion sans le faire voler ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:windtunnel",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le ventilateur fait circuler l’air dans la veine d’essai.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une balance mesure les efforts transmis par le support.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des traceurs aident à observer le parcours de l’écoulement.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "key": "boundary",
+    "ref": "LEC-7725E1B057C6",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/couche-limite-transition-laminaire-turbulent",
+    "title": "La couche limite, la peau d'air invisible",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:boundary",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Au contact de la paroi, l’air est immobile dans ce repère.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des couches ordonnées ont des vitesses différentes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des fluctuations mélangent l’air à l’intérieur de la couche.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "key": "boundary",
+    "ref": "LEC-7725E1B057C6",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/couche-limite-transition-laminaire-turbulent",
+    "title": "La couche limite, la peau d'air invisible",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:boundary",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Au contact de la paroi, l’air est immobile dans ce repère.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des couches ordonnées ont des vitesses différentes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des fluctuations mélangent l’air à l’intérieur de la couche.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "key": "sonicboom",
+    "ref": "LEC-400E76EF53DA",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/le-mur-du-son-et-le-bang-supersonique",
+    "title": "Le mur du son et le bang supersonique",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:sonicboom",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les petites perturbations sonores devancent la source.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les fronts idéalisés se rejoignent devant la source.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "À vitesse supersonique, une enveloppe conique reste en arrière.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "key": "sonicboom",
+    "ref": "LEC-400E76EF53DA",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/le-mur-du-son-et-le-bang-supersonique",
+    "title": "Le mur du son et le bang supersonique",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:sonicboom",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les petites perturbations sonores devancent la source.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les fronts idéalisés se rejoignent devant la source.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "À vitesse supersonique, une enveloppe conique reste en arrière.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "key": "glide",
+    "ref": "LEC-2E0DBB790BD6",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/le-planeur-voler-sans-moteur",
+    "title": "Le planeur, voler sans moteur",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:glide",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Sans poussée, un vol plané stabilisé descend dans l’air.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le poids est vertical ; portance et traînée sont liées à la trajectoire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "En air immobile, la finesse relie distance horizontale et hauteur perdue.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "key": "glide",
+    "ref": "LEC-2E0DBB790BD6",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/le-planeur-voler-sans-moteur",
+    "title": "Le planeur, voler sans moteur",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:glide",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Sans poussée, un vol plané stabilisé descend dans l’air.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le poids est vertical ; portance et traînée sont liées à la trajectoire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "En air immobile, la finesse relie distance horizontale et hauteur perdue.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "key": "transonic",
+    "ref": "LEC-7BEE0D298DE0",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/vol-transsonique-onde-de-choc",
+    "title": "Le mur du son et l'onde de choc",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:transonic",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Dans cette première situation, l’écoulement reste subsonique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Au-dessus de l’aile, une poche devient localement supersonique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un choc ralentit brusquement l’air ; une séparation peut suivre.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "key": "transonic",
+    "ref": "LEC-7BEE0D298DE0",
+    "lessonPath": "/aeronautique/aerodynamique/ecoulements/vol-transsonique-onde-de-choc",
+    "title": "Le mur du son et l'onde de choc",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:transonic",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Dans cette première situation, l’écoulement reste subsonique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Au-dessus de l’aile, une poche devient localement supersonique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un choc ralentit brusquement l’air ; une séparation peut suivre.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "key": "helicopter",
+    "ref": "LEC-75F4C1F8A08B",
+    "lessonPath": "/aeronautique/aerodynamique/portance/comment-les-pales-d-un-helicoptere-creent-la-portance",
+    "title": "Comment les pales d'un hélicoptère créent la portance",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:helicopter",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les pales rencontrent l’air parce qu’elles tournent.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le collectif change ensemble le pas des pales.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une force de rotor inclinée possède une composante horizontale.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "key": "helicopter",
+    "ref": "LEC-75F4C1F8A08B",
+    "lessonPath": "/aeronautique/aerodynamique/portance/comment-les-pales-d-un-helicoptere-creent-la-portance",
+    "title": "Comment les pales d'un hélicoptère créent la portance",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:helicopter",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les pales rencontrent l’air parce qu’elles tournent.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le collectif change ensemble le pas des pales.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une force de rotor inclinée possède une composante horizontale.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "key": "glide",
+    "ref": "LEC-38AABE6F2161",
+    "lessonPath": "/aeronautique/aerodynamique/portance/comment-un-avion-de-ligne-peut-il-planer-quand-ses-moteurs-s-arretent",
+    "title": "Comment un avion de ligne peut-il planer quand ses moteurs s'arrêtent ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:glide",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Sans poussée, un vol plané stabilisé descend dans l’air.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le poids est vertical ; portance et traînée sont liées à la trajectoire.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "En air immobile, la finesse relie distance horizontale et hauteur perdue.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "key": "glide",
+    "ref": "LEC-38AABE6F2161",
+    "lessonPath": "/aeronautique/aerodynamique/portance/comment-un-avion-de-ligne-peut-il-planer-quand-ses-moteurs-s-arretent",
+    "title": "Comment un avion de ligne peut-il planer quand ses moteurs s'arrêtent ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:glide",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Sans poussée, un vol plané stabilisé descend dans l’air.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le poids est vertical ; portance et traînée sont liées à la trajectoire.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "En air immobile, la finesse relie distance horizontale et hauteur perdue.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "key": "lift",
+    "ref": "LEC-D30C4A205DD4",
+    "lessonPath": "/aeronautique/aerodynamique/portance/decrochage-aerodynamique",
+    "title": "Le décrochage aérodynamique",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:lift",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’air suit le profil de l’aile et est dévié vers le bas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’aile s’incline davantage par rapport à l’air incident.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’écoulement se sépare et la portance diminue fortement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "key": "lift",
+    "ref": "LEC-D30C4A205DD4",
+    "lessonPath": "/aeronautique/aerodynamique/portance/decrochage-aerodynamique",
+    "title": "Le décrochage aérodynamique",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:lift",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’air suit le profil de l’aile et est dévié vers le bas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’aile s’incline davantage par rapport à l’air incident.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’écoulement se sépare et la portance diminue fortement.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "key": "flaps",
+    "ref": "LEC-CFF66E0B44CE",
+    "lessonPath": "/aeronautique/aerodynamique/portance/pourquoi-les-ailes-d-un-avion-changent-elles-de-forme-au-decollage-et-a-l-atterrissage",
+    "title": "Pourquoi les ailes d'un avion changent-elles de forme au décollage et à l'atterrissage ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:flaps",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le bec avant et le volet arrière s’intègrent au profil.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le volet recule et s’abaisse : la cambrure augmente.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le bec s’avance ; une fente laisse passer de l’air vers le dessus.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "key": "flaps",
+    "ref": "LEC-CFF66E0B44CE",
+    "lessonPath": "/aeronautique/aerodynamique/portance/pourquoi-les-ailes-d-un-avion-changent-elles-de-forme-au-decollage-et-a-l-atterrissage",
+    "title": "Pourquoi les ailes d'un avion changent-elles de forme au décollage et à l'atterrissage ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:flaps",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le bec avant et le volet arrière s’intègrent au profil.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le volet recule et s’abaisse : la cambrure augmente.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le bec s’avance ; une fente laisse passer de l’air vers le dessus.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "key": "lift",
+    "ref": "LEC-BF0D20E9B8E7",
+    "lessonPath": "/aeronautique/aerodynamique/portance/pourquoi-un-avion-vole-portance-et-ecoulement-de-l-air",
+    "title": "Pourquoi un avion vole, portance et écoulement de l'air",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:lift",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’air suit le profil de l’aile et est dévié vers le bas.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’aile s’incline davantage par rapport à l’air incident.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’écoulement se sépare et la portance diminue fortement.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "key": "lift",
+    "ref": "LEC-BF0D20E9B8E7",
+    "lessonPath": "/aeronautique/aerodynamique/portance/pourquoi-un-avion-vole-portance-et-ecoulement-de-l-air",
+    "title": "Pourquoi un avion vole, portance et écoulement de l'air",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:lift",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’air suit le profil de l’aile et est dévié vers le bas.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’aile s’incline davantage par rapport à l’air incident.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’écoulement se sépare et la portance diminue fortement.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "key": "winglet",
+    "ref": "LEC-614911E00F36",
+    "lessonPath": "/aeronautique/aerodynamique/trainee/les-winglets-petits-ailerons-contre-la-trainee",
+    "title": "Les winglets, petits ailerons contre la traînée",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:winglet",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Aux extrémités, l’écoulement s’enroule en tourbillons.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’extrémité relevée modifie la répartition de l’écoulement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le sillage subsiste avec le winglet ; sa distribution change.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "key": "winglet",
+    "ref": "LEC-614911E00F36",
+    "lessonPath": "/aeronautique/aerodynamique/trainee/les-winglets-petits-ailerons-contre-la-trainee",
+    "title": "Les winglets, petits ailerons contre la traînée",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:winglet",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Aux extrémités, l’écoulement s’enroule en tourbillons.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’extrémité relevée modifie la répartition de l’écoulement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le sillage subsiste avec le winglet ; sa distribution change.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "key": "icing",
+    "ref": "LEC-68F4AE34C548",
+    "lessonPath": "/aeronautique/aerodynamique/trainee/pourquoi-le-givre-est-il-dangereux-pour-les-ailes-d-un-avion",
+    "title": "Pourquoi le givre est-il dangereux pour les ailes d'un avion ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:icing",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des gouttes encore liquides rencontrent une surface froide.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La glace modifie le bord d’attaque et sa rugosité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La séparation peut survenir plus tôt et réduire la portance maximale.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "key": "icing",
+    "ref": "LEC-68F4AE34C548",
+    "lessonPath": "/aeronautique/aerodynamique/trainee/pourquoi-le-givre-est-il-dangereux-pour-les-ailes-d-un-avion",
+    "title": "Pourquoi le givre est-il dangereux pour les ailes d'un avion ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:icing",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des gouttes encore liquides rencontrent une surface froide.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La glace modifie le bord d’attaque et sa rugosité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La séparation peut survenir plus tôt et réduire la portance maximale.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 13,
+    "key": "drag",
+    "ref": "LEC-486BC98F43EC",
+    "lessonPath": "/aeronautique/aerodynamique/trainee/trainee-aerodynamique-reduction",
+    "title": "Tout ce qui freine un avion",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:drag",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’air près de la surface exerce une contrainte de frottement.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une séparation importante laisse un large sillage derrière l’objet.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une aile finie qui porte laisse aussi un sillage tourbillonnaire.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 13,
+    "key": "drag",
+    "ref": "LEC-486BC98F43EC",
+    "lessonPath": "/aeronautique/aerodynamique/trainee/trainee-aerodynamique-reduction",
+    "title": "Tout ce qui freine un avion",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:drag",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’air près de la surface exerce une contrainte de frottement.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une séparation importante laisse un large sillage derrière l’objet.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une aile finie qui porte laisse aussi un sillage tourbillonnaire.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 14,
+    "key": "certification",
+    "ref": "LEC-E1CB5DFE6FBA",
+    "lessonPath": "/aeronautique/aviation-civile/certification-aeronautique/certification-avion-de-transport",
+    "title": "Comment un avion est autorisé à voler",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:certification",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une base et un programme de certification précisent les exigences.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Calculs, essais au sol et essais en vol alimentent la démonstration.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’autorité examine la démonstration avant une éventuelle approbation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 14,
+    "key": "certification",
+    "ref": "LEC-E1CB5DFE6FBA",
+    "lessonPath": "/aeronautique/aviation-civile/certification-aeronautique/certification-avion-de-transport",
+    "title": "Comment un avion est autorisé à voler",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:certification",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une base et un programme de certification précisent les exigences.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Calculs, essais au sol et essais en vol alimentent la démonstration.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’autorité examine la démonstration avant une éventuelle approbation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 15,
+    "key": "saf",
+    "ref": "LEC-7008E1840428",
+    "lessonPath": "/aeronautique/aviation-civile/decarbonation/carburants-aviation-durables-saf",
+    "title": "Les carburants d'aviation durables",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:saf",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des huiles et graisses résiduelles peuvent être transformées en composants de carburant.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des résidus agricoles ou forestiers peuvent alimenter d’autres filières.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Du CO₂ capté et de l’hydrogène peuvent servir à synthétiser des hydrocarbures.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 15,
+    "key": "saf",
+    "ref": "LEC-7008E1840428",
+    "lessonPath": "/aeronautique/aviation-civile/decarbonation/carburants-aviation-durables-saf",
+    "title": "Les carburants d'aviation durables",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:saf",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des huiles et graisses résiduelles peuvent être transformées en composants de carburant.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des résidus agricoles ou forestiers peuvent alimenter d’autres filières.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Du CO₂ capté et de l’hydrogène peuvent servir à synthétiser des hydrocarbures.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 16,
+    "key": "zeroe",
+    "ref": "LEC-D6FDF5654800",
+    "lessonPath": "/aeronautique/aviation-civile/decarbonation/les-concepts-d-avion-a-hydrogene-d-airbus",
+    "title": "Les concepts d'avion à hydrogène d'Airbus",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:zeroe",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le concept à turbosoufflantes de 2020 gardait une silhouette classique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le deuxième concept de 2020 utilisait des hélices et des turbines.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le troisième concept de 2020 fusionnait davantage corps et ailes.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 16,
+    "key": "zeroe",
+    "ref": "LEC-D6FDF5654800",
+    "lessonPath": "/aeronautique/aviation-civile/decarbonation/les-concepts-d-avion-a-hydrogene-d-airbus",
+    "title": "Les concepts d'avion à hydrogène d'Airbus",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:zeroe",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le concept à turbosoufflantes de 2020 gardait une silhouette classique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le deuxième concept de 2020 utilisait des hélices et des turbines.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le troisième concept de 2020 fusionnait davantage corps et ailes.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 17,
+    "key": "tcas",
+    "ref": "LEC-E331BB1DE4B1",
+    "lessonPath": "/aeronautique/aviation-civile/securite/comment-deux-avions-evitent-ils-de-se-rentrer-dedans-en-plein-ciel",
+    "title": "Comment deux avions évitent-ils de se rentrer dedans en plein ciel ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:tcas",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le TCAS interroge les transpondeurs des avions proches.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une alerte de trafic attire l’attention sur un conflit possible.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Deux systèmes compatibles peuvent coordonner des avis complémentaires.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 17,
+    "key": "tcas",
+    "ref": "LEC-E331BB1DE4B1",
+    "lessonPath": "/aeronautique/aviation-civile/securite/comment-deux-avions-evitent-ils-de-se-rentrer-dedans-en-plein-ciel",
+    "title": "Comment deux avions évitent-ils de se rentrer dedans en plein ciel ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:tcas",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le TCAS interroge les transpondeurs des avions proches.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une alerte de trafic attire l’attention sur un conflit possible.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Deux systèmes compatibles peuvent coordonner des avis complémentaires.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 18,
+    "key": "investigation",
+    "ref": "LEC-6EACF2EBE5FA",
+    "lessonPath": "/aeronautique/aviation-civile/securite/enquetes-de-securite-apres-accident",
+    "title": "Les enquêtes après un accident d'avion",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:investigation",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Données de vol, pièces et témoignages apportent des indices différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les informations sont rapprochées sur une chronologie.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des recommandations peuvent proposer des mesures de prévention.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 18,
+    "key": "investigation",
+    "ref": "LEC-6EACF2EBE5FA",
+    "lessonPath": "/aeronautique/aviation-civile/securite/enquetes-de-securite-apres-accident",
+    "title": "Les enquêtes après un accident d'avion",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:investigation",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Données de vol, pièces et témoignages apportent des indices différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les informations sont rapprochées sur une chronologie.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des recommandations peuvent proposer des mesures de prévention.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 19,
+    "key": "recorders",
+    "ref": "LEC-BEFBADFB91B2",
+    "lessonPath": "/aeronautique/aviation-civile/securite/la-boite-noire-deux-enregistreurs-pour-comprendre-un-accident",
+    "title": "La boîte noire, deux enregistreurs pour comprendre un accident",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:recorders",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le CVR enregistre l’environnement sonore du poste de pilotage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le FDR enregistre des paramètres de fonctionnement et de vol.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les enquêteurs récupèrent puis rapprochent les données disponibles.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 19,
+    "key": "recorders",
+    "ref": "LEC-BEFBADFB91B2",
+    "lessonPath": "/aeronautique/aviation-civile/securite/la-boite-noire-deux-enregistreurs-pour-comprendre-un-accident",
+    "title": "La boîte noire, deux enregistreurs pour comprendre un accident",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:recorders",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le CVR enregistre l’environnement sonore du poste de pilotage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le FDR enregistre des paramètres de fonctionnement et de vol.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les enquêteurs récupèrent puis rapprochent les données disponibles.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 20,
+    "key": "turbulence",
+    "ref": "LEC-4F97DF21D027",
+    "lessonPath": "/aeronautique/aviation-civile/securite/les-turbulences-pourquoi-l-avion-est-secoue",
+    "title": "Les turbulences, pourquoi l'avion est secoué",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:turbulence",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un chauffage inégal favorise des mouvements convectifs.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le relief peut créer ondes et zones turbulentes sous le vent.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des variations de vent peuvent favoriser la turbulence.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 20,
+    "key": "turbulence",
+    "ref": "LEC-4F97DF21D027",
+    "lessonPath": "/aeronautique/aviation-civile/securite/les-turbulences-pourquoi-l-avion-est-secoue",
+    "title": "Les turbulences, pourquoi l'avion est secoué",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:turbulence",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un chauffage inégal favorise des mouvements convectifs.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le relief peut créer ondes et zones turbulentes sous le vent.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des variations de vent peuvent favoriser la turbulence.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 21,
+    "key": "airrates",
+    "ref": "LEC-C53056DE3675",
+    "lessonPath": "/aeronautique/aviation-civile/securite/statistiques-mondiales-securite-aerienne",
+    "title": "Pourquoi l'avion est le transport le plus sûr",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:airrates",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Dans le périmètre OACI retenu, 95 accidents sont recensés en 2024.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le même rapport retient 37,09 millions de départs en 2024.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le rapport publie 2,56 accidents par million de départs pour 2024.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 21,
+    "key": "airrates",
+    "ref": "LEC-C53056DE3675",
+    "lessonPath": "/aeronautique/aviation-civile/securite/statistiques-mondiales-securite-aerienne",
+    "title": "Pourquoi l'avion est le transport le plus sûr",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:airrates",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Dans le périmètre OACI retenu, 95 accidents sont recensés en 2024.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le même rapport retient 37,09 millions de départs en 2024.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le rapport publie 2,56 accidents par million de départs pour 2024.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 22,
+    "key": "adsb",
+    "ref": "LEC-FC1AC0BB9D80",
+    "lessonPath": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/comment-peut-on-suivre-sur-internet-les-avions-en-plein-vol",
+    "title": "Comment peut-on suivre sur Internet les avions en plein vol ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:adsb",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des signaux de navigation sont reçus à bord.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’avion diffuse sa position et d’autres informations par radio.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les messages reçus peuvent alimenter un affichage du trafic.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 22,
+    "key": "adsb",
+    "ref": "LEC-FC1AC0BB9D80",
+    "lessonPath": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/comment-peut-on-suivre-sur-internet-les-avions-en-plein-vol",
+    "title": "Comment peut-on suivre sur Internet les avions en plein vol ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:adsb",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des signaux de navigation sont reçus à bord.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’avion diffuse sa position et d’autres informations par radio.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les messages reçus peuvent alimenter un affichage du trafic.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 23,
+    "key": "aircontrol",
+    "ref": "LEC-D450110F2AAD",
+    "lessonPath": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/controle-du-trafic-aerien-principes",
+    "title": "Comment on range les avions dans le ciel",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:aircontrol",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La tour suit les mouvements sur la piste et à ses abords.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un service d’approche organise les arrivées et les départs.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Des secteurs se partagent le suivi du trafic en croisière.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 23,
+    "key": "aircontrol",
+    "ref": "LEC-D450110F2AAD",
+    "lessonPath": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/controle-du-trafic-aerien-principes",
+    "title": "Comment on range les avions dans le ciel",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:aircontrol",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La tour suit les mouvements sur la piste et à ses abords.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un service d’approche organise les arrivées et les départs.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Des secteurs se partagent le suivi du trafic en croisière.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 24,
+    "key": "le-pilote-qui-corrige",
+    "ref": "LEC-5372F8D0D18F",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
+    "title": "Comment le pilote automatique tient-il un avion sur sa route ?",
+    "group": "aeronautique",
+    "views": 2,
+    "visualRef": "atelier:le-pilote-qui-corrige",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La consigne des pilotes reste choisie. Les capteurs mesurent l’état réel ; le calculateur compare et les servomoteurs commandent les gouvernes. La mesure revient dans la boucle.",
+        "minTextPx": 12.27
+      },
+      {
+        "caption": "Consigne et capteurs restent disponibles. La commande automatique des gouvernes est interrompue ; les pilotes tiennent les commandes.",
+        "minTextPx": 12.27
+      },
+      {
+        "caption": "Une rafale écarte l’avion de la consigne. Les capteurs mesurent cet écart ; le calculateur commande une correction par les servomoteurs et les gouvernes. La nouvelle mesure revient dans la boucle.",
+        "minTextPx": 12.27
+      }
+    ]
+  },
+  {
+    "rank": 24,
+    "key": "le-pilote-qui-corrige",
+    "ref": "LEC-5372F8D0D18F",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
+    "title": "Comment le pilote automatique tient-il un avion sur sa route ?",
+    "group": "aeronautique",
+    "views": 2,
+    "visualRef": "atelier:le-pilote-qui-corrige",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La consigne des pilotes reste choisie. Les capteurs mesurent l’état réel ; le calculateur compare et les servomoteurs commandent les gouvernes. La mesure revient dans la boucle.",
+        "minTextPx": 38.22
+      },
+      {
+        "caption": "Consigne et capteurs restent disponibles. La commande automatique des gouvernes est interrompue ; les pilotes tiennent les commandes.",
+        "minTextPx": 38.22
+      },
+      {
+        "caption": "Une rafale écarte l’avion de la consigne. Les capteurs mesurent cet écart ; le calculateur commande une correction par les servomoteurs et les gouvernes. La nouvelle mesure revient dans la boucle.",
+        "minTextPx": 18.67
+      }
+    ]
+  },
+  {
+    "rank": 25,
+    "key": "reckoning",
+    "ref": "LEC-FF44179B2EE7",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-peut-il-trouver-sa-route-sans-gps",
+    "title": "Comment un pilote peut-il trouver sa route sans GPS ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:reckoning",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le déplacement dans l’air correspond ici au déplacement au sol.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Le vent s’ajoute au mouvement dans l’air et décale la route.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le nez peut être orienté de côté tout en suivant la route souhaitée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 25,
+    "key": "reckoning",
+    "ref": "LEC-FF44179B2EE7",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-peut-il-trouver-sa-route-sans-gps",
+    "title": "Comment un pilote peut-il trouver sa route sans GPS ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:reckoning",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le déplacement dans l’air correspond ici au déplacement au sol.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Le vent s’ajoute au mouvement dans l’air et décale la route.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le nez peut être orienté de côté tout en suivant la route souhaitée.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 26,
+    "key": "attitude",
+    "ref": "LEC-071F615CFF62",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-sait-il-ou-est-le-haut-dans-les-nuages",
+    "title": "Comment un pilote sait-il où est le haut dans les nuages ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:attitude",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le symbole fixe de l’avion est aligné avec l’horizon de référence.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’horizon s’incline face au symbole fixe de l’avion.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’horizon descend sous le symbole fixe lorsque le nez se relève.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 26,
+    "key": "attitude",
+    "ref": "LEC-071F615CFF62",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-sait-il-ou-est-le-haut-dans-les-nuages",
+    "title": "Comment un pilote sait-il où est le haut dans les nuages ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:attitude",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le symbole fixe de l’avion est aligné avec l’horizon de référence.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’horizon s’incline face au symbole fixe de l’avion.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’horizon descend sous le symbole fixe lorsque le nez se relève.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 27,
+    "key": "sixpack",
+    "ref": "LEC-A0EC27B72B73",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/instruments-de-vol-primaires",
+    "title": "Les six instruments qui permettent de voler dans les nuages",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:sixpack",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Vitesse, altitude et variation d’altitude utilisent les pressions.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Assiette, virage et cap complètent le tableau classique.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Aucun cadran, seul, ne décrit tout le mouvement de l’avion.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 27,
+    "key": "sixpack",
+    "ref": "LEC-A0EC27B72B73",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/instruments-de-vol-primaires",
+    "title": "Les six instruments qui permettent de voler dans les nuages",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:sixpack",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Vitesse, altitude et variation d’altitude utilisent les pressions.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Assiette, virage et cap complètent le tableau classique.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Aucun cadran, seul, ne décrit tout le mouvement de l’avion.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 28,
+    "key": "inertial",
+    "ref": "LEC-6CDEF103804B",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/systemes-de-navigation-inertielle-et-satellitaire",
+    "title": "Deux façons de savoir où l'on est en vol",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:inertial",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des capteurs mesurent accélérations et rotations.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une petite erreur de mesure peut faire dériver la position estimée.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une information extérieure valide aide à recaler l’estimation.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 28,
+    "key": "inertial",
+    "ref": "LEC-6CDEF103804B",
+    "lessonPath": "/aeronautique/navigation-aerienne/instruments-de-vol/systemes-de-navigation-inertielle-et-satellitaire",
+    "title": "Deux façons de savoir où l'on est en vol",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:inertial",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des capteurs mesurent accélérations et rotations.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une petite erreur de mesure peut faire dériver la position estimée.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une information extérieure valide aide à recaler l’estimation.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 29,
+    "key": "aeroengine",
+    "ref": "LEC-E383C8539EAE",
+    "lessonPath": "/aeronautique/propulsion/moteurs-a-piston/fonctionnement-moteurs-a-piston-aeronautiques",
+    "title": "Les moteurs à piston des petits avions",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:aeroengine",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Un moteur à plat répartit ses cylindres de chaque côté du carter.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La pression des gaz pousse un piston relié au vilebrequin.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La rotation du moteur entraîne une hélice qui agit sur l’air.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 29,
+    "key": "aeroengine",
+    "ref": "LEC-E383C8539EAE",
+    "lessonPath": "/aeronautique/propulsion/moteurs-a-piston/fonctionnement-moteurs-a-piston-aeronautiques",
+    "title": "Les moteurs à piston des petits avions",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:aeroengine",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Un moteur à plat répartit ses cylindres de chaque côté du carter.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La pression des gaz pousse un piston relié au vilebrequin.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La rotation du moteur entraîne une hélice qui agit sur l’air.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 30,
+    "key": "magnetos",
+    "ref": "LEC-CBFD3502EC2B",
+    "lessonPath": "/aeronautique/propulsion/moteurs-a-piston/pourquoi-le-moteur-d-un-petit-avion-a-t-il-deux-allumages",
+    "title": "Pourquoi le moteur d'un petit avion a-t-il deux allumages ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:magnetos",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Deux magnétos alimentent deux bougies dans chaque cylindre.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans cet exemple, la voie B continue de fournir l’étincelle.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Dans la situation inverse, la voie A reste active.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 30,
+    "key": "magnetos",
+    "ref": "LEC-CBFD3502EC2B",
+    "lessonPath": "/aeronautique/propulsion/moteurs-a-piston/pourquoi-le-moteur-d-un-petit-avion-a-t-il-deux-allumages",
+    "title": "Pourquoi le moteur d'un petit avion a-t-il deux allumages ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:magnetos",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Deux magnétos alimentent deux bougies dans chaque cylindre.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans cet exemple, la voie B continue de fournir l’étincelle.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Dans la situation inverse, la voie A reste active.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 31,
+    "key": "electricair",
+    "ref": "LEC-78436191FC21",
+    "lessonPath": "/aeronautique/propulsion/propulsion-electrique-aeronautique/propulsion-electrique-hybride-aeronautique",
+    "title": "L'avion électrique et le poids des batteries",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:electricair",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La batterie fournit de l’énergie à un moteur qui entraîne l’hélice.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une batterie déchargée garde pratiquement toute sa masse.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un générateur et une batterie peuvent alimenter une chaîne électrique.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 31,
+    "key": "electricair",
+    "ref": "LEC-78436191FC21",
+    "lessonPath": "/aeronautique/propulsion/propulsion-electrique-aeronautique/propulsion-electrique-hybride-aeronautique",
+    "title": "L'avion électrique et le poids des batteries",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:electricair",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La batterie fournit de l’énergie à un moteur qui entraîne l’hélice.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une batterie déchargée garde pratiquement toute sa masse.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un générateur et une batterie peuvent alimenter une chaîne électrique.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 32,
+    "key": "hydrogenair",
+    "ref": "LEC-FF11EEF9DD4B",
+    "lessonPath": "/aeronautique/propulsion/propulsion-electrique-aeronautique/que-rejette-un-avion-a-hydrogene-et-ou-loge-t-on-le-carburant",
+    "title": "Que rejette un avion à hydrogène, et où loge-t-on le carburant ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:hydrogenair",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’hydrogène liquide nécessite un réservoir cryogénique isolé.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une turbine peut brûler l’hydrogène avec l’air.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une pile transforme hydrogène et oxygène en électricité pour un moteur.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 32,
+    "key": "hydrogenair",
+    "ref": "LEC-FF11EEF9DD4B",
+    "lessonPath": "/aeronautique/propulsion/propulsion-electrique-aeronautique/que-rejette-un-avion-a-hydrogene-et-ou-loge-t-on-le-carburant",
+    "title": "Que rejette un avion à hydrogène, et où loge-t-on le carburant ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:hydrogenair",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’hydrogène liquide nécessite un réservoir cryogénique isolé.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une turbine peut brûler l’hydrogène avec l’air.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une pile transforme hydrogène et oxygène en électricité pour un moteur.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 33,
+    "key": "scooper",
+    "ref": "LEC-1439572BBA79",
+    "lessonPath": "/aeronautique/propulsion/turbopropulseurs/comment-un-avion-bombardier-d-eau-remplit-il-ses-reservoirs-sans-s-arreter",
+    "title": "Comment un avion bombardier d'eau remplit-il ses réservoirs sans s'arrêter ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:scooper",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’amphibie glisse sur l’eau pour effectuer un écopage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’avancement de la coque permet de faire entrer l’eau dans les écopes.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Après l’écopage, l’eau recueillie reste dans les soutes pour le transport.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 33,
+    "key": "scooper",
+    "ref": "LEC-1439572BBA79",
+    "lessonPath": "/aeronautique/propulsion/turbopropulseurs/comment-un-avion-bombardier-d-eau-remplit-il-ses-reservoirs-sans-s-arreter",
+    "title": "Comment un avion bombardier d'eau remplit-il ses réservoirs sans s'arrêter ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:scooper",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’amphibie glisse sur l’eau pour effectuer un écopage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’avancement de la coque permet de faire entrer l’eau dans les écopes.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Après l’écopage, l’eau recueillie reste dans les soutes pour le transport.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 34,
+    "key": "turboprop",
+    "ref": "LEC-F8323901E4C4",
+    "lessonPath": "/aeronautique/propulsion/turbopropulseurs/turbopropulseur-principe-domaine-emploi",
+    "title": "Le turbopropulseur, la turbine qui fait tourner une hélice",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:turboprop",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’air est comprimé, puis chauffé par la combustion.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La turbine entraîne l’hélice par un arbre et un réducteur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’hélice accélère une grande masse d’air vers l’arrière.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 34,
+    "key": "turboprop",
+    "ref": "LEC-F8323901E4C4",
+    "lessonPath": "/aeronautique/propulsion/turbopropulseurs/turbopropulseur-principe-domaine-emploi",
+    "title": "Le turbopropulseur, la turbine qui fait tourner une hélice",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:turboprop",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’air est comprimé, puis chauffé par la combustion.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La turbine entraîne l’hélice par un arbre et un réducteur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’hélice accélère une grande masse d’air vers l’arrière.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 35,
+    "key": "landingbrakes",
+    "ref": "LEC-B047C834CC5C",
+    "lessonPath": "/aeronautique/propulsion/turboreacteurs/comment-un-avion-de-ligne-freine-t-il-apres-l-atterrissage",
+    "title": "Comment un avion de ligne freine-t-il après l'atterrissage ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:landingbrakes",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Les freins dissipent de l’énergie et les pneus transmettent l’effort au sol.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les spoilers augmentent la traînée et réduisent la portance.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un inverseur peut détourner une partie du flux vers l’avant et les côtés.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 35,
+    "key": "landingbrakes",
+    "ref": "LEC-B047C834CC5C",
+    "lessonPath": "/aeronautique/propulsion/turboreacteurs/comment-un-avion-de-ligne-freine-t-il-apres-l-atterrissage",
+    "title": "Comment un avion de ligne freine-t-il après l'atterrissage ?",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:landingbrakes",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Les freins dissipent de l’énergie et les pneus transmettent l’effort au sol.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les spoilers augmentent la traînée et réduisent la portance.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un inverseur peut détourner une partie du flux vers l’avant et les côtés.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 36,
+    "key": "jet",
+    "ref": "LEC-DA4C83943215",
+    "lessonPath": "/aeronautique/propulsion/turboreacteurs/fonctionnement-turboreacteur",
+    "title": "Comment fonctionne un réacteur d'avion",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:jet",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La soufflante envoie une partie de l’air autour du cœur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le compresseur précède la combustion, puis la turbine.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "De l’air est accéléré vers l’arrière ; le moteur est poussé vers l’avant.",
+        "minTextPx": 13.3
+      }
+    ]
+  },
+  {
+    "rank": 36,
+    "key": "jet",
+    "ref": "LEC-DA4C83943215",
+    "lessonPath": "/aeronautique/propulsion/turboreacteurs/fonctionnement-turboreacteur",
+    "title": "Comment fonctionne un réacteur d'avion",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:jet",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La soufflante envoie une partie de l’air autour du cœur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le compresseur précède la combustion, puis la turbine.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "De l’air est accéléré vers l’arrière ; le moteur est poussé vers l’avant.",
+        "minTextPx": 32.46
+      }
+    ]
+  },
+  {
+    "rank": 37,
+    "key": "jet",
+    "ref": "LEC-8FF03FAC3A59",
+    "lessonPath": "/aeronautique/propulsion/turboreacteurs/taux-de-dilution-turboreacteurs",
+    "title": "Pourquoi les réacteurs sont devenus énormes",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:jet",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La soufflante envoie une partie de l’air autour du cœur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le compresseur précède la combustion, puis la turbine.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "De l’air est accéléré vers l’arrière ; le moteur est poussé vers l’avant.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 37,
+    "key": "jet",
+    "ref": "LEC-8FF03FAC3A59",
+    "lessonPath": "/aeronautique/propulsion/turboreacteurs/taux-de-dilution-turboreacteurs",
+    "title": "Pourquoi les réacteurs sont devenus énormes",
+    "group": "aeronautique",
+    "views": 3,
+    "visualRef": "schema:jet",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La soufflante envoie une partie de l’air autour du cœur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le compresseur précède la combustion, puis la turbine.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "De l’air est accéléré vers l’arrière ; le moteur est poussé vers l’avant.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 38,
+    "key": "detailOrganicParcel",
+    "ref": "LEC-0ECA8AA741E1",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/agriculture-biologique",
+    "title": "L'agriculture biologique",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailOrganicParcel",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le champ associe plusieurs surfaces cultivées.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La succession des cultures change au fil des saisons.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une haie ajoute un habitat au bord de la parcelle.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 38,
+    "key": "detailOrganicParcel",
+    "ref": "LEC-0ECA8AA741E1",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/agriculture-biologique",
+    "title": "L'agriculture biologique",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailOrganicParcel",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le champ associe plusieurs surfaces cultivées.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La succession des cultures change au fil des saisons.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une haie ajoute un habitat au bord de la parcelle.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 39,
+    "key": "localChains",
+    "ref": "LEC-1680A3953B20",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
+    "title": "Les circuits courts",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:localChains",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Une vente directe relie la ferme au consommateur sans intermédiaire commercial.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un seul intermédiaire reste compatible avec un circuit court.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un produit qui a parcouru peu de kilomètres peut passer par plusieurs acteurs.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 39,
+    "key": "localChains",
+    "ref": "LEC-1680A3953B20",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
+    "title": "Les circuits courts",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:localChains",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Une vente directe relie la ferme au consommateur sans intermédiaire commercial.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un seul intermédiaire reste compatible avec un circuit court.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un produit qui a parcouru peu de kilomètres peut passer par plusieurs acteurs.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 40,
+    "key": "hiddenWater",
+    "ref": "LEC-A2094A09AB8D",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/eau-virtuelle",
+    "title": "L'eau virtuelle",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:hiddenWater",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’eau verte désigne ici l’eau de pluie stockée dans le sol et utilisée par la culture.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’eau bleue correspond à la part consommée provenant d’une rivière, d’un lac ou d’une nappe.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’eau grise est un volume théorique associé à la dilution d’un polluant.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 40,
+    "key": "hiddenWater",
+    "ref": "LEC-A2094A09AB8D",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/eau-virtuelle",
+    "title": "L'eau virtuelle",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:hiddenWater",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’eau verte désigne ici l’eau de pluie stockée dans le sol et utilisée par la culture.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’eau bleue correspond à la part consommée provenant d’une rivière, d’un lac ou d’une nappe.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’eau grise est un volume théorique associé à la dilution d’un polluant.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 41,
+    "key": "plateEmissions",
+    "ref": "LEC-D778870D704F",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/empreinte-carbone-de-lalimentation",
+    "title": "Ce que notre assiette coûte au climat",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:plateEmissions",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La production agricole peut représenter une forte part de l’empreinte d’un aliment.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "La transformation, le stockage et le conditionnement mobilisent aussi des ressources.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le transport a un effet qui dépend du mode, du chargement et de la distance.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 41,
+    "key": "plateEmissions",
+    "ref": "LEC-D778870D704F",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/empreinte-carbone-de-lalimentation",
+    "title": "Ce que notre assiette coûte au climat",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:plateEmissions",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La production agricole peut représenter une forte part de l’empreinte d’un aliment.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "La transformation, le stockage et le conditionnement mobilisent aussi des ressources.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le transport a un effet qui dépend du mode, du chargement et de la distance.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 42,
+    "key": "growingSeason",
+    "ref": "LEC-6BD16D790019",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/saisonnalite-fruits-legumes",
+    "title": "La saisonnalité",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:growingSeason",
+    "width": 320,
+    "states": [
+      {
+        "caption": "En saison locale, la plante peut pousser sous des conditions naturellement favorables.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une serre chauffée peut produire quand il fait trop froid dehors.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une tomate peut aussi venir d’une région où les conditions conviennent à ce moment.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 42,
+    "key": "growingSeason",
+    "ref": "LEC-6BD16D790019",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/saisonnalite-fruits-legumes",
+    "title": "La saisonnalité",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:growingSeason",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "En saison locale, la plante peut pousser sous des conditions naturellement favorables.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une serre chauffée peut produire quand il fait trop froid dehors.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une tomate peut aussi venir d’une région où les conditions conviennent à ce moment.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 43,
+    "key": "detailLivingCover",
+    "ref": "LEC-AE132C20CB05",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/agriculture-regeneratrice",
+    "title": "L'agriculture régénératrice",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailLivingCover",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Des plantes protègent la surface entre deux cultures.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les racines occupent des profondeurs et des volumes différents.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une partie de l’eau peut pénétrer dans le sol.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 43,
+    "key": "detailLivingCover",
+    "ref": "LEC-AE132C20CB05",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/agriculture-regeneratrice",
+    "title": "L'agriculture régénératrice",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailLivingCover",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Des plantes protègent la surface entre deux cultures.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les racines occupent des profondeurs et des volumes différents.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une partie de l’eau peut pénétrer dans le sol.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 44,
+    "key": "detailAnimalHousing",
+    "ref": "LEC-67BF25157F95",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/bien-etre-animal",
+    "title": "Le bien-être animal et l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailAnimalHousing",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’abreuvement est un besoin de base des animaux.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Le dessin situe une surface où l’animal peut se coucher.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Les mouvements et les interactions s’observent dans leur contexte.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 44,
+    "key": "detailAnimalHousing",
+    "ref": "LEC-67BF25157F95",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/bien-etre-animal",
+    "title": "Le bien-être animal et l'alimentation",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:detailAnimalHousing",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’abreuvement est un besoin de base des animaux.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Le dessin situe une surface où l’animal peut se coucher.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Les mouvements et les interactions s’observent dans leur contexte.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 45,
+    "key": "foodWaste",
+    "ref": "LEC-0443A2D8F592",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/gaspillage-alimentaire-mondial",
+    "title": "Un tiers de la nourriture est jetée",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foodWaste",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’eau, les matières et l’énergie sont mobilisées avant la vente.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une partie de la production peut quitter la chaîne avant d’arriver au consommateur.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un aliment encore consommable peut être jeté en magasin ou après achat.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 45,
+    "key": "foodWaste",
+    "ref": "LEC-0443A2D8F592",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/gaspillage-alimentaire-mondial",
+    "title": "Un tiers de la nourriture est jetée",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:foodWaste",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’eau, les matières et l’énergie sont mobilisées avant la vente.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une partie de la production peut quitter la chaîne avant d’arriver au consommateur.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un aliment encore consommable peut être jeté en magasin ou après achat.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 46,
+    "key": "solardryer",
+    "ref": "LEC-FDA3CB42BB4C",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-des-aliments-par-sechage-solaire",
+    "title": "La conservation des aliments par séchage solaire",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:solardryer",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le Soleil chauffe un capteur sombre placé avant l’armoire de séchage.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’air réchauffé traverse les claies et entraîne de la vapeur d’eau.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "L’air humide sort tandis que les tranches perdent de l’eau.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 46,
+    "key": "solardryer",
+    "ref": "LEC-FDA3CB42BB4C",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-des-aliments-par-sechage-solaire",
+    "title": "La conservation des aliments par séchage solaire",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:solardryer",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le Soleil chauffe un capteur sombre placé avant l’armoire de séchage.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’air réchauffé traverse les claies et entraîne de la vapeur d’eau.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "L’air humide sort tandis que les tranches perdent de l’eau.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 47,
+    "key": "fridgezones",
+    "ref": "LEC-F6FCD19EA8D7",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-optimale-des-aliments-au-refrigerateur",
+    "title": "La conservation optimale des aliments au réfrigérateur",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fridgezones",
+    "width": 320,
+    "states": [
+      {
+        "caption": "La température se vérifie dans la zone la plus froide, indiquée par la notice.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Un récipient fermé retient les jus des aliments crus.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Au froid, la multiplication microbienne peut ralentir sans disparaître.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 47,
+    "key": "fridgezones",
+    "ref": "LEC-F6FCD19EA8D7",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-optimale-des-aliments-au-refrigerateur",
+    "title": "La conservation optimale des aliments au réfrigérateur",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fridgezones",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "La température se vérifie dans la zone la plus froide, indiquée par la notice.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Un récipient fermé retient les jus des aliments crus.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Au froid, la multiplication microbienne peut ralentir sans disparaître.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 48,
+    "key": "fishSelectivity",
+    "ref": "LEC-2C214FBEDF90",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/peche-durable",
+    "title": "La pêche durable",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fishSelectivity",
+    "width": 320,
+    "states": [
+      {
+        "caption": "Le même milieu peut abriter plusieurs espèces et plusieurs classes de taille.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Un engin peut retenir des animaux différents de l’espèce ou de la taille recherchée.",
+        "minTextPx": 13.3
+      },
+      {
+        "caption": "Un dispositif sélectif peut laisser sortir une partie des petits poissons.",
+        "minTextPx": 13.3
+      }
+    ]
+  },
+  {
+    "rank": 48,
+    "key": "fishSelectivity",
+    "ref": "LEC-2C214FBEDF90",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/peche-durable",
+    "title": "La pêche durable",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fishSelectivity",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "Le même milieu peut abriter plusieurs espèces et plusieurs classes de taille.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Un engin peut retenir des animaux différents de l’espèce ou de la taille recherchée.",
+        "minTextPx": 32.46
+      },
+      {
+        "caption": "Un dispositif sélectif peut laisser sortir une partie des petits poissons.",
+        "minTextPx": 32.46
+      }
+    ]
+  },
+  {
+    "rank": 49,
+    "key": "fooddates",
+    "ref": "LEC-414BC9A9F70F",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/pourquoi-certains-aliments-ont-ils-une-date-limite-et-d-autres-une-date-conseillee",
+    "title": "Pourquoi certains aliments ont-ils une date limite et d'autres une date conseillée ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fooddates",
+    "width": 320,
+    "states": [
+      {
+        "caption": "« À consommer jusqu’au » indique une limite à respecter pour la sécurité.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "« De préférence avant » concerne les qualités attendues du produit.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Une fois ouvert, un produit suit les consignes après ouverture.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 49,
+    "key": "fooddates",
+    "ref": "LEC-414BC9A9F70F",
+    "lessonPath": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/pourquoi-certains-aliments-ont-ils-une-date-limite-et-d-autres-une-date-conseillee",
+    "title": "Pourquoi certains aliments ont-ils une date limite et d'autres une date conseillée ?",
+    "group": "alimentation-et-nutrition",
+    "views": 3,
+    "visualRef": "schema:fooddates",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "« À consommer jusqu’au » indique une limite à respecter pour la sécurité.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "« De préférence avant » concerne les qualités attendues du produit.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Une fois ouvert, un produit suit les consignes après ouverture.",
+        "minTextPx": 30.76
+      }
+    ]
+  },
+  {
+    "rank": 50,
+    "key": "detailWaterBalance",
+    "ref": "LEC-824AE69992FC",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/besoins-en-eau-et-hydratation",
+    "title": "Combien faut-il boire par jour",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:detailWaterBalance",
+    "width": 320,
+    "states": [
+      {
+        "caption": "L’eau ingérée provient des boissons et de certains aliments.",
+        "minTextPx": 12.6
+      },
+      {
+        "caption": "Plusieurs voies éliminent de l’eau au cours de la journée.",
+        "minTextPx": 12.6
+      }
+    ]
+  },
+  {
+    "rank": 50,
+    "key": "detailWaterBalance",
+    "ref": "LEC-824AE69992FC",
+    "lessonPath": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/besoins-en-eau-et-hydratation",
+    "title": "Combien faut-il boire par jour",
+    "group": "alimentation-et-nutrition",
+    "views": 2,
+    "visualRef": "schema:detailWaterBalance",
+    "width": 1280,
+    "states": [
+      {
+        "caption": "L’eau ingérée provient des boissons et de certains aliments.",
+        "minTextPx": 30.76
+      },
+      {
+        "caption": "Plusieurs voies éliminent de l’eau au cours de la journée.",
+        "minTextPx": 30.76
+      }
+    ]
+  }
+]
