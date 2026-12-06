@@ -26,7 +26,15 @@ export function layers(nodes: ReactNode): ReactNode {
   return nodes.map((node: ReactNode, index) => <Fragment key={index}>{layers(node)}</Fragment>);
 }
 
-export function PlateSurface({ id, label }: { id: string; label: string }) {
+export function PlateSurface({
+  id,
+  label,
+  naturalistHeight,
+}: {
+  id: string;
+  label: string;
+  naturalistHeight?: number;
+}) {
   return (
     <>
       <defs>
@@ -37,10 +45,12 @@ export function PlateSurface({ id, label }: { id: string; label: string }) {
             <stop offset="1" stopColor={dark} />
           </linearGradient>
         ))}
-        <linearGradient id={`${id}-paper`} x2="0.08" y2="1">
-          <stop stopColor="#fbf8ee" />
-          <stop offset="1" stopColor="#eeeadd" />
-        </linearGradient>
+        {!naturalistHeight && (
+          <linearGradient id={`${id}-paper`} x2="0.08" y2="1">
+            <stop stopColor="#fbf8ee" />
+            <stop offset="1" stopColor="#eeeadd" />
+          </linearGradient>
+        )}
         <radialGradient id={`${id}-shadow`}>
           <stop stopColor="#4a4941" stopOpacity="0.26" />
           <stop offset="1" stopColor="#4a4941" stopOpacity="0" />
@@ -64,23 +74,29 @@ export function PlateSurface({ id, label }: { id: string; label: string }) {
           />
         </pattern>
       </defs>
-      <rect
-        x="1"
-        y="1"
-        width="358"
-        height="268"
-        rx="13"
-        fill={`url(#${id}-paper)`}
-        stroke="#ada99a"
-        strokeWidth="0.85"
-      />
-      <path d="M19 48H341" stroke="#999787" strokeWidth="0.7" />
+      {naturalistHeight ? (
+        <rect width="360" height={naturalistHeight} fill="#fff" />
+      ) : (
+        <>
+          <rect
+            x="1"
+            y="1"
+            width="358"
+            height="268"
+            rx="13"
+            fill={`url(#${id}-paper)`}
+            stroke="#ada99a"
+            strokeWidth="0.85"
+          />
+          <path d="M19 48H341" stroke="#999787" strokeWidth="0.7" />
+        </>
+      )}
       <text
         x="180"
         y="34"
         textAnchor="middle"
-        fill={ink}
-        fontFamily="Georgia, serif"
+        fill={naturalistHeight ? "#17212a" : ink}
+        fontFamily={naturalistHeight ? "inherit" : "Georgia, serif"}
         fontWeight="700"
         fontSize="20"
       >

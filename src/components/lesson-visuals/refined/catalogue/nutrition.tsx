@@ -21,11 +21,19 @@ import {
   type TransportTone,
 } from "../editorial/art";
 import { produce } from "../editorial/foodOrigins";
-import { microbe, plateFood } from "../editorial/nutritionStudies";
+import { microbe } from "../editorial/nutritionStudies";
 import { headProfile } from "../editorial/mindAndNerves";
 import { printedPage } from "../editorial/mediaWorkshop";
+import { naturalistMeal, grainSection, appleSection } from "../naturalist/foodArt";
 
-function beaker(id: string, x: number, y: number, tone: TransportTone, grit = 0) {
+function beaker(
+  id: string,
+  x: number,
+  y: number,
+  tone: TransportTone,
+  grit = 0,
+  naturalist = false,
+) {
   return moved(x, y, [
     grounding(id, 0, 45, 37),
     fillPath("M-29-36h58l-6 71q-23 12-46 0Z", "#b1c9c4", "#6a8481", 1.1),
@@ -33,6 +41,13 @@ function beaker(id: string, x: number, y: number, tone: TransportTone, grit = 0)
     oval(0, -37, 29, 5, "#d6e2d9", "#6e8982"),
     oval(0, -1, 24, 4, "#a5bab0", "#839b89"),
     stroke("M-20-29l3 57m31-50h7m-8 9h7m-8 9h6", "#f1ead3", 1.5),
+    naturalist && [
+      oval(0, -37, 26.8, 3.8, "none", "#f3f5ef", 1.08),
+      stroke("M-27-33l4 60q2 5 7 8m38-64-4 60m-37-28q17 4 38 0m-36 33q18 5 36 0", "#c1d9db", 1.29),
+      ...[-21, -12, -3, 6, 15, 24].map((v, i) =>
+        stroke(`M${i % 2 ? 14 : 11} ${v}h${i % 2 ? 6 : 9}`, "#678593", i % 2 ? 0.9 : 1.16),
+      ),
+    ],
     ...Array.from({ length: grit }, (_, i) =>
       oval((i % 5) * 7 - 14, 28 + (i % 3) * 2, 2, 1.3, i % 2 ? "#ae845b" : "#68523e", "#80714d"),
     ),
@@ -46,7 +61,24 @@ function casserole(id: string, x: number, y: number) {
     surface(id, "M-39-15h78l-9 37q-30 12-61 0Z", "steel"),
     oval(0, -15, 39, 11, paint(id, "iron"), dark),
     oval(0, -16, 33, 8, "#779d9b", "#556f6e"),
-    stroke("M34-10h24q13 7 2 13H32m-69-15h-14q-12 10 4 15h10", "#68695c", 4.5),
+    stroke("M34-10h24q13 7 2 13H32m-69-15h-14q-12 10 4 15h10", "#586671", 4.5),
+    stroke(
+      "M33-9h24q10 6 3 10m-95-11h-15q-7 6 3 10m17 16q29 8 56 0m-53-33q25-9 50 0",
+      "#aabcc6",
+      1.3,
+    ),
+    ...[
+      [-27, -5],
+      [-24, 14],
+      [24, 14],
+      [28, -5],
+    ].map(([u, v]) => oval(u!, v!, 1.9, 1.7, "#d4dfe3", "#697d88", 0.92)),
+    ...[
+      [-19, -19],
+      [-6, -11],
+      [12, -20],
+      [21, -16],
+    ].map(([u, v], i) => oval(u!, v!, 2.7 + (i % 2), 1.9, "#dceae9", "#73918f", 0.7)),
     ...[-17, 0, 17].map((a, i) => [
       oval(a, -17 + (i % 2) * 4, 4, 2.5, "#d8e2ce", "#e8ecda"),
       stroke(`M${a - 3} -28q13-8 5-16t-1-13`, "#93a696", 1.6),
@@ -55,7 +87,14 @@ function casserole(id: string, x: number, y: number) {
   ]);
 }
 
-function bottle(id: string, x: number, y: number, tone: TransportTone, wide = false) {
+function bottle(
+  id: string,
+  x: number,
+  y: number,
+  tone: TransportTone,
+  wide = false,
+  naturalist = false,
+) {
   return moved(x, y, [
     grounding(id, 0, 46, 29),
     surface(
@@ -69,10 +108,28 @@ function bottle(id: string, x: number, y: number, tone: TransportTone, wide = fa
     stroke("M-18-20v42m5-38v26M-9-44v4m5-4v4m5-4v4m5-4v4", "#dfd9bd", 1.15),
     surface(id, "M-21 0q21-4 42 0v22q-21 4-42 0Z", "cream"),
     stroke("M-12 10h22m-22 5H4", "#8c805b", 1.25),
+    naturalist && [
+      stroke(
+        "M-20-24l8-6m25 0 7 6m-36-17h28m-32 73q23 7 42 0m-40-21q17-4 35 0m-34 18q16 4 31 0",
+        "#c4b894",
+        1.25,
+      ),
+      ...[-10, -6, -2, 2, 6, 10, 14].map((u, i) =>
+        stroke(`M${u} 16v4`, "#56686a", i % 2 ? 0.78 : 1.11),
+      ),
+    ],
   ]);
 }
 
-function jar(id: string, x: number, y: number, tone: TransportTone, pieces: number, dots = false) {
+function jar(
+  id: string,
+  x: number,
+  y: number,
+  tone: TransportTone,
+  pieces: number,
+  dots = false,
+  naturalist = false,
+) {
   return moved(x, y, [
     grounding(id, 0, 46, 39),
     surface(id, "M-34-34h68v68q-35 16-68 0Z", "glass"),
@@ -89,15 +146,46 @@ function jar(id: string, x: number, y: number, tone: TransportTone, pieces: numb
     ),
     surface(id, "M-36-39q36-7 72 0v13q-36 9-72 0Z", "copper"),
     stroke("M-30-35v7m7-8v8m7-9v9m7-9v9m7-9v9m7-9v9m7-9v9m7-9v9m7-8v8m-52 14v44", "#e2d2a5", 1.2),
+    naturalist && [
+      stroke(
+        "M-31-24v54q28 12 61 0m-59-52q27 3 56 0m-57 17q31 5 57-1m-56 35q29 10 56-2",
+        "#def0ed",
+        1.33,
+      ),
+      stroke("M-33-36q32-7 66 0m-65 9q28 5 64 0m-38 17h27m-20 1v3", "#a77d57", 1.05),
+      ...Array.from({ length: pieces }, (_, i) =>
+        oval(
+          -20 + (i % 5) * 8,
+          10 + Math.floor(i / 5) * 7,
+          1.25,
+          0.87,
+          i % 2 ? "#ffd08d" : "#a8b681",
+          "#a4865f",
+          0.54,
+        ),
+      ),
+    ],
   ]);
 }
 
-function microscope(id: string, x: number, y: number, tone: TransportTone, active = false) {
+function microscope(
+  id: string,
+  x: number,
+  y: number,
+  tone: TransportTone,
+  active = false,
+  naturalist = false,
+) {
   return moved(x, y, [
     oval(0, 0, 39, 38, paint(id, tone), "#5a7068"),
     oval(0, 0, 31, 31, "none", "#d5c69f"),
     stroke("M26 26l19 19", "#556965", 10),
     stroke("M27 25l16 16", "#acc1b1", 3),
+    naturalist && [
+      oval(0, 0, 36.5, 35.9, "none", "#dce7dc", 1.25),
+      oval(0, 0, 28.5, 27.7, "none", "#86a3a2", 1.05),
+      stroke("M-28-14q8-11 20-14m5 56q16-2 28-14m5 19 14 13", "#f7faec", 1.22),
+    ],
     ...[-17, 0, 14].map((a, i) =>
       microbe(id, a, [-9, 12, -4][i]!, 0.54, active ? "ember" : "steel", i * 45),
     ),
@@ -134,6 +222,12 @@ function cardChart(
       1,
       "3 4",
     ),
+    stroke(
+      `M15 10v61h${w - 24}m-${w - 24} 0v5m${(w - 24) / 2} -5v5m${(w - 24) / 2} -5v5`,
+      "#607984",
+      1.14,
+    ),
+    ...[19, 35, 51, 67].map((b) => stroke(`M11 ${b}h6`, "#607984", 0.95)),
     ...lines[mode].map((d, i) => stroke(d, i ? heat : cold, 2.5, i ? "5 3" : undefined)),
     mode === "study" &&
       [16, w - 15].flatMap((a) =>
@@ -146,7 +240,15 @@ function dayClock(id: string, x: number, y: number, compressed: boolean, amounts
   const angles = compressed ? [20, 70, 120] : [5, 102, 216];
   return moved(x, y, [
     grounding(id, 0, 52, 54),
+    oval(0, 0, 51, 51, paint(id, "steel"), "#536a75", 1.25),
     oval(0, 0, 48, 48, paint(id, "cream"), "#857454"),
+    oval(0, 0, 45, 45, "none", "#efe4c9", 1.1),
+    ...[
+      [-38, -32],
+      [39, -31],
+      [-38, 32],
+      [39, 31],
+    ].map(([u, v]) => oval(u!, v!, 1.25, 1.25, "#b2c3c6", "#6f858e", 0.75)),
     oval(0, 0, 42, 42, "none", "#c1b188"),
     ...Array.from({ length: 12 }, (_, i) => {
       const a = (i * Math.PI) / 6;
@@ -172,6 +274,8 @@ function spoon(id: string, x: number, y: number, grain: number) {
     surface(id, "M-5-2h10l-2 43-6 2Z", "steel"),
     oval(0, -12, 17, 23, paint(id, "steel"), dark),
     oval(0, -14, 13, 18, paint(id, "cream"), "#a49163"),
+    stroke("M-11-27q-9 13-1 24m17-35q9 1 11 14m-18 25v38m-3 3h7", "#e8e8d1", 1.24),
+    stroke("M-9-24q-6 10 0 19m6-21q9-2 11 6m-9 10 6-4", "#bc9656", 0.95),
     ...Array.from({ length: grain }, (_, i) =>
       oval(
         (i % 3) * 5 - 5,
@@ -190,6 +294,11 @@ function fiber(id: string, x: number, y: number, active: boolean) {
     grounding(id, 0, 32, 59),
     surface(id, "M-58 8q27-43 65-25l47 2v32L8 20q-41 22-66-12Z", "ember"),
     oval(54, 1, 16, 17, paint(id, "ember"), "#9d654b"),
+    oval(54, 1, 13, 14, "none", "#e4b295", 1.15),
+    ...[-38, -23, -10, 5, 21, 36].map((u, i) =>
+      stroke(`M${u} ${i % 2 ? 5 : 3}l3-10m1 12 4-9`, "#ba735d", 0.86),
+    ),
+    stroke("M-52 8q28-24 47-22m-36 28q30 10 54 1m-1 0h26", "#f2cdb0", 1.17),
     ...[-8, -2, 3, 8].map((a, i) => [
       stroke(`M-47 ${7 + a}Q-18 ${a - 16} 35 ${a}`, i % 2 ? "#f0c9a8" : "#a45c45", 1.35),
       oval(48 + (i % 2) * 11, a, 3, 2, active ? "#f6cc8d" : "#b26d53", "#9a5b45"),
@@ -206,7 +315,14 @@ function cropLeaf(id: string, x: number, y: number, fan: boolean, scale = 1) {
     y,
     [
       grounding(id, 0, 35, 44),
-      ...blades.map((d, i) => surface(id, d, i === 0 ? "glass" : "glass")),
+      ...blades.map((d, i) => fillPath(d, i ? "#789c69" : "#5f855a", "#516b50", 1.15)),
+      stroke(
+        fan
+          ? "M-24-45q-2 28 22 68m1 2q20-37 25-74m-42 38-9-6m16 21 3-10m10 11 11-2m-5-8 10-1m-4-10 9-5"
+          : "M-40-40q13 27 35 62m15-23 27-26m-26 17-8 3m19-29 1 11m-49 14 13 3m-11 5 15 1",
+        "#a9bd8b",
+        1.12,
+      ),
       stroke(
         fan ? "M0 29q-20-40-22-69m22 69q22-36 25-75" : "M0 31q-18-33-35-65m35 65q22-41 38-62",
         "#e2dfab",
@@ -270,8 +386,62 @@ export function insect(id: string, x: number, y: number, cricket: boolean, scale
   );
 }
 
+function pregnancyProfile(id: string, x: number, stage: number) {
+  const size = 8 + stage * 5.45;
+  return moved(x, 109, [
+    grounding(id, 0, 45, 33),
+    fillPath(
+      "M-10-25q-13-13-13-30 4-16 17-17 14-1 21 9l2 9 5 5-5 3q0 12-11 10l-1 10Z",
+      "#d4a386",
+      "#8f6657",
+      1.1,
+    ),
+    fillPath(
+      "M-18-28q-8-5-7-19-3-18 10-26 20-9 31 9l-7 4q-3 12-10 5-7 3-7 16Z",
+      "#77574a",
+      "#624a41",
+      0.95,
+    ),
+    stroke("M8-59q-8 5-8 14m11-8 6 0m-9 8q5 4 9 2", "#9d6a53", 0.93),
+    fillPath(
+      `M-12-29q-14 15-18 39l1 28h55q5-13 ${-5 + size} -23t${-size} -24Q10-24 5-27Z`,
+      paint(id, stage === 1 ? "steel" : "glass"),
+      "#617e89",
+      1.2,
+    ),
+    stroke(
+      `M-15-19q13 6 15 18m-18 18q16 4 ${11 + size} 0m-31 13q20-2 ${29 + size} -5`,
+      "#b8cacf",
+      1.15,
+    ),
+    fillPath(
+      `M-13-22q5-4 9 2l4 14 ${8 + size} 12q2 6-5 8l-${10 + size} -7q-6-4-9-13Z`,
+      "#e0b192",
+      "#976f5c",
+      1.08,
+    ),
+  ]);
+}
+function seatedExercise(id: string, x: number, y: number) {
+  return moved(x, y, [
+    surface(id, "M-30-13h66v10h-66Zm-6-37h9v39h-9Zm7 39h6V40h-6Zm51 0h6V40h-6Z", "iron", 1),
+    stroke("M-32-3h61m-58 26h56", "#91a8b1", 1.1),
+    fillPath(
+      "M2-32q6-19 22-17 12 2 12 15l4 5-5 5-1 8-13 2-5 10 5 8 20 10 4 16h-9L20 21-1 11-5-5Z",
+      "#c99e81",
+      "#866853",
+      1.2,
+    ),
+    fillPath("M-1-3q2-12 12-14l12 4q5 10-3 21l-10 6-17-5Z", paint(id, "glass"), "#688085", 1.05),
+    fillPath("M-7 9l18 1 17 12 7 19H23l-9-16-16-4Z", paint(id, "steel"), "#557081", 1.15),
+    stroke("M-4-8l9 15 18 2m4 10 4 13m-9-78q5-4 11 4", "#e3d8c3", 1.15),
+    fillPath("M22 37l10 0 13 8-2 3H22Zm13-5 11 0 10 8v4H40Z", "#4c6070", "#435968", 1),
+  ]);
+}
+
 export const nutritionPlates = {
   potableEmergency: {
+    naturalist: true,
     foot: [
       "Une eau limpide peut contenir des germes",
       "Chaleur contre les germes",
@@ -280,8 +450,8 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            beaker(id, 102, 108, "ember", 13),
-            beaker(id, 252, 108, "glass", 13),
+            beaker(id, 102, 108, "ember", 13, true),
+            beaker(id, 252, 108, "glass", 13, true),
             stream(145, 115, 209, 115, cold),
             link(255, 165, "Dépôt", "M249 150l1-9", dark),
           ]
@@ -289,10 +459,10 @@ export const nutritionPlates = {
           ? [
               casserole(id, 171, 104),
               link(251, 80, "Vapeur", "M208 86l19-3", cold),
-              label(178, 166, "Ébullition", heat),
+              label(178, 183, "Ébullition", heat),
             ]
           : [
-              bottle(id, 103, 111, "copper", true),
+              bottle(id, 103, 111, "copper", true, true),
               casserole(id, 252, 104),
               stroke("M164 101l22 23m0-23-22 23", heat, 2.65),
               label(97, 166, "Polluant", heat),
@@ -300,6 +470,7 @@ export const nutritionPlates = {
             ],
   },
   antioxidantEvidence: {
+    naturalist: true,
     foot: [
       "Le tube teste une réaction",
       "Un fruit rassemble plusieurs composés",
@@ -308,8 +479,8 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            beaker(id, 110, 113, "ember"),
-            beaker(id, 253, 113, "cream"),
+            beaker(id, 110, 113, "ember", 0, true),
+            beaker(id, 253, 113, "cream", 0, true),
             stream(154, 114, 210, 114),
             label(107, 57, "Avant", heat),
             label(254, 57, "Après réaction", cold),
@@ -317,11 +488,7 @@ export const nutritionPlates = {
         : s === 1
           ? [
               produce(id, 108, 104, 1.14, "apple"),
-              oval(225, 109, 46, 33, paint(id, "copper"), "#855d3d"),
-              oval(224, 109, 41, 28, paint(id, "cream"), "#a99768"),
-              ...[-6, 3, 10].map((a, i) =>
-                fillPath(`M${224 + a} ${101 + i * 4}q9 0 5 7-7 0-5-7Z`, "#82553c", "#63412b"),
-              ),
+              appleSection(id, 225, 109),
               link(267, 62, "Peau", "M255 68l-11 14", forest),
               label(218, 162, "Chair et pépins", dark),
             ]
@@ -333,6 +500,7 @@ export const nutritionPlates = {
             ],
   },
   nutritionDefense: {
+    naturalist: true,
     foot: [
       "Plusieurs apports dans un repas",
       "Les cellules utilisent des nutriments",
@@ -341,7 +509,7 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            plateFood(id, 139, 113, 1.12, 3),
+            naturalistMeal(id, 139, 113, 1.12, "vegetarian"),
             produce(id, 248, 105, 0.87, "apple"),
             label(140, 59, "Aliments variés", forest),
             label(248, 154, "Micronutriments", heat),
@@ -365,6 +533,7 @@ export const nutritionPlates = {
             ],
   },
   dietInflammation: {
+    naturalist: true,
     foot: [
       "Une assiette est un instantané",
       "Les repas forment des habitudes",
@@ -373,26 +542,35 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            plateFood(id, 183, 115, 1.24, 0),
+            naturalistMeal(id, 183, 115, 1.24, "varied"),
             stroke("M109 83V65h31m110 18V65h-31m-110 81v16h31m110-16v16h-31", gold, 1.8),
             label(185, 60, "Un repas", dark),
           ]
         : s === 1
           ? [
-              ...Array.from({ length: 3 }, (_, i) => plateFood(id, 76 + i * 104, 111, 0.8, i + 1)),
+              ...Array.from({ length: 3 }, (_, i) =>
+                naturalistMeal(
+                  id,
+                  76 + i * 104,
+                  111,
+                  0.8,
+                  (["grain", "plant", "vegetarian"] as const)[i]!,
+                ),
+              ),
               stroke("M48 150h264", gold, 1.6),
               label(80, 167, "Jour 1", dark),
               label(182, 167, "Jour 2", dark),
               label(286, 167, "Jour 3", dark),
             ]
           : [
-              beaker(id, 77, 112, "ember"),
+              beaker(id, 77, 112, "ember", 0, true),
               cardChart(id, 129, 72, 181, "treatment"),
               label(76, 165, "Prélèvement", heat),
               label(225, 162, "Suivi du groupe", cold),
             ],
   },
   childhoodTable: {
+    naturalist: true,
     foot: [
       "La texture évolue progressivement",
       "La table peut être partagée",
@@ -410,21 +588,22 @@ export const nutritionPlates = {
           ]
         : s === 1
           ? [
-              plateFood(id, 110, 109, 1.13, 1),
-              plateFood(id, 256, 118, 0.74, 1),
+              naturalistMeal(id, 110, 109, 1.13, "grain"),
+              naturalistMeal(id, 256, 118, 0.74, "grain"),
               label(109, 58, "Adulte", cold),
               label(255, 77, "Enfant", forest),
               stroke("M156 153h52m-26-7v14", gold, 1.4),
             ]
           : [
-              plateFood(id, 108, 109, 0.85, 2),
-              plateFood(id, 247, 109, 0.85, 2),
+              naturalistMeal(id, 108, 109, 0.85, "plant"),
+              naturalistMeal(id, 247, 109, 0.85, "plant"),
               oval(248, 109, 30, 19, paint(id, "cream"), "#b6a785"),
               label(109, 158, "Continue", forest),
               label(246, 158, "Rassasié", cold),
             ],
   },
   athleteFuel: {
+    naturalist: true,
     foot: [
       "Les réserves participent à l’effort",
       "L’eau entre et sort du corps",
@@ -433,14 +612,14 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            plateFood(id, 97, 112, 0.85, 1),
+            naturalistMeal(id, 97, 112, 0.85, "grain"),
             stream(146, 111, 185, 111),
             fiber(id, 250, 111, true),
             label(250, 66, "Glycogène", heat),
           ]
         : s === 1
           ? [
-              bottle(id, 89, 110, "glass"),
+              bottle(id, 89, 110, "glass", false, true),
               headProfile(id, 246, 116, 0.88, 0),
               stream(132, 103, 184, 103),
               stream(265, 123, 309, 145, heat),
@@ -457,6 +636,7 @@ export const nutritionPlates = {
             ],
   },
   dietMentalHealth: {
+    naturalist: true,
     foot: [
       "Deux éléments peuvent évoluer ensemble",
       "Comparer l’évolution de deux groupes",
@@ -485,6 +665,7 @@ export const nutritionPlates = {
             ],
   },
   pregnancyNutrition: {
+    naturalist: true,
     foot: [
       "Les besoins évoluent au fil des mois",
       "Le suivi tient compte des besoins",
@@ -493,39 +674,29 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            ...[0, 1, 2].map((i) =>
-              moved(80 + i * 100, 115, [
-                grounding(id, 0, 43, 26),
-                headProfile(id, -2, -30, 0.58, 0),
-                surface(
-                  id,
-                  `M-10-17q-15 22-11 51h40q${8 + i * 9}-25 ${-2 + i * 11}-41l${-12 - i * 11}-9Z`,
-                  "copper",
-                ),
-                oval(13 + i * 6, 14, 10 + i * 5, 12 + i * 3, "#c79872", "#986347"),
-              ]),
-            ),
+            ...[0, 1, 2].map((i) => pregnancyProfile(id, 77 + i * 100, i)),
             label(77, 168, "Début", cold),
             label(177, 168, "Milieu", forest),
             label(279, 168, "Fin", heat),
           ]
         : s === 1
           ? [
-              plateFood(id, 106, 112, 0.95, 3),
+              naturalistMeal(id, 106, 112, 0.95, "vegetarian"),
               printedPage(id, 248, 114, 0.95, "form", 4),
               label(112, 57, "Folate et fer", forest),
               label(251, 164, "Suivi", dark),
             ]
           : [
               casserole(id, 102, 103),
-              bottle(id, 252, 107, "glass"),
+              bottle(id, 252, 107, "glass", false, true),
               stroke("M287 75v49", cold, 3.15),
               oval(287, 127, 6, 6, paint(id, "ember"), heat),
-              label(103, 159, "Cuisson", heat),
+              label(103, 179, "Cuisson", heat),
               label(264, 161, "Conservation", cold),
             ],
   },
   fastingWindow: {
+    naturalist: true,
     foot: [
       "Une fenêtre indique des heures",
       "Les mêmes repas à d’autres heures",
@@ -547,6 +718,7 @@ export const nutritionPlates = {
           ],
   },
   sleepAndMeals: {
+    naturalist: true,
     foot: [
       "Le rythme répond à différents signaux",
       "La caféine peut agir plus longtemps",
@@ -556,13 +728,13 @@ export const nutritionPlates = {
       s === 0
         ? [
             dayClock(id, 114, 111, true, false),
-            plateFood(id, 251, 110, 0.8, 3),
+            naturalistMeal(id, 251, 110, 0.8, "vegetarian"),
             label(109, 162, "Soir", cold),
             label(252, 163, "Repas", forest),
           ]
         : s === 1
           ? [
-              beaker(id, 71, 104, "copper"),
+              beaker(id, 71, 104, "copper", 0, true),
               cardChart(id, 118, 72, 189, "coupled"),
               label(72, 157, "Caféine", heat),
               label(221, 166, "Vigilance", cold),
@@ -570,7 +742,7 @@ export const nutritionPlates = {
           : [
               oval(83, 108, 34, 34, paint(id, "cream"), gold),
               fillPath("M99 78q-17 42 14 52-33 25-54-8-13-32 40-44Z", "#697f7d", "#567171"),
-              plateFood(id, 261, 107, 0.85, 3),
+              naturalistMeal(id, 261, 107, 0.85, "vegetarian"),
               stream(128, 100, 206, 100, cold),
               stream(206, 124, 129, 124, forest),
               label(84, 157, "Sommeil", cold),
@@ -578,6 +750,7 @@ export const nutritionPlates = {
             ],
   },
   ageingNutrition: {
+    naturalist: true,
     foot: [
       "Une assiette peut varier ses sources",
       "L’appétit peut changer dans la journée",
@@ -586,14 +759,20 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            plateFood(id, 176, 115, 1.25, 0),
+            naturalistMeal(id, 176, 115, 1.25, "varied"),
             link(77, 69, "Légumineuses", "M117 73l33 30", forest),
             link(283, 79, "Autre source", "M254 83l-50 16", heat),
           ]
         : s === 1
           ? [
               ...Array.from({ length: 3 }, (_, i) =>
-                plateFood(id, 77 + 103 * i, 107, 0.66 + (i % 2) * 0.08, i),
+                naturalistMeal(
+                  id,
+                  77 + 103 * i,
+                  107,
+                  0.66 + (i % 2) * 0.08,
+                  (["morning", "plant", "varied"] as const)[i]!,
+                ),
               ),
               label(78, 156, "Matin", cold),
               label(180, 156, "Midi", forest),
@@ -601,14 +780,13 @@ export const nutritionPlates = {
             ]
           : [
               fiber(id, 103, 112, true),
-              stroke("M214 112h51v-37m-51 37v35m51-35v35m-63-17h71", dark, 2.3),
-              oval(283, 76, 13, 13, paint(id, "copper"), dark),
-              stroke("M280 91l-14 19 19 11 8 22m-15-51 17 11 13-4m-41 11-8 22 11 11", forest, 4.9),
+              seatedExercise(id, 258, 109),
               label(98, 163, "Muscle", heat),
               label(261, 163, "Mouvement", cold),
             ],
   },
   fodmapReintroduction: {
+    naturalist: true,
     foot: [
       "Des glucides peuvent fermenter",
       "Changer un élément à la fois",
@@ -636,14 +814,15 @@ export const nutritionPlates = {
               label(181, 165, "Familles comparées", forest),
             ]
           : [
-              plateFood(id, 106, 110, 0.9, 1),
-              plateFood(id, 250, 110, 0.96, 3),
+              naturalistMeal(id, 106, 110, 0.9, "grain"),
+              naturalistMeal(id, 250, 110, 0.96, "vegetarian"),
               stream(163, 112, 188, 112),
               label(105, 161, "Ajustement", cold),
               label(254, 161, "Variété retrouvée", forest),
             ],
   },
   weeklyFoodGuide: {
+    naturalist: true,
     foot: [
       "La variété se voit dans l’ensemble",
       "Un repère peut porter sur la semaine",
@@ -653,7 +832,7 @@ export const nutritionPlates = {
       s === 0
         ? [
             produce(id, 84, 113, 0.86, "greens"),
-            produce(id, 175, 113, 1.08, "grain"),
+            grainSection(id, 175, 109, 0.65),
             produce(id, 268, 113, 0.88, "apple"),
             label(84, 157, "Légumes", forest),
             label(175, 157, "Céréales", heat),
@@ -680,14 +859,15 @@ export const nutritionPlates = {
               label(180, 163, "Deux repas illustrés", forest),
             ]
           : [
-              plateFood(id, 106, 109, 0.88, 1),
-              plateFood(id, 251, 109, 0.88, 3),
+              naturalistMeal(id, 106, 109, 0.88, "grain"),
+              naturalistMeal(id, 251, 109, 0.88, "vegetarian"),
               stream(157, 110, 198, 110),
               label(105, 163, "Repas A", cold),
               label(251, 163, "Repas B", forest),
             ],
   },
   foodborneExposure: {
+    naturalist: true,
     foot: [
       "Une contamination peut rester invisible",
       "Plusieurs personnes partagent un repas",
@@ -696,13 +876,13 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            plateFood(id, 102, 112, 0.88, 0),
-            microscope(id, 234, 109, "glass", true),
+            naturalistMeal(id, 102, 112, 0.88, "varied"),
+            microscope(id, 234, 109, "glass", true, true),
             link(268, 60, "Grossissement", "M253 65l-8 12", cold),
           ]
         : s === 1
           ? [
-              plateFood(id, 75, 114, 0.74, 0),
+              naturalistMeal(id, 75, 114, 0.74, "varied"),
               ...[76, 119, 151].flatMap((y, i) => [
                 stream(119, 114, 203, y, cold),
                 headProfile(id, 249, y, 0.54, 0, false, i % 2 === 0),
@@ -717,6 +897,7 @@ export const nutritionPlates = {
             ],
   },
   canningSafety: {
+    naturalist: true,
     foot: [
       "Un bocal est un milieu fermé",
       "Le procédé dépend du produit",
@@ -725,26 +906,27 @@ export const nutritionPlates = {
     draw: (s, id) =>
       s === 0
         ? [
-            jar(id, 168, 108, "copper", 11),
+            jar(id, 168, 108, "copper", 11, false, true),
             link(258, 78, "Fermeture", "M211 82l-9-7", heat),
             link(258, 120, "Aliment", "M219 122l-16 4", forest),
           ]
         : s === 1
           ? [
-              jar(id, 99, 111, "ember", 10),
-              jar(id, 256, 111, "glass", 9),
+              jar(id, 99, 111, "ember", 10, false, true),
+              jar(id, 256, 111, "glass", 9, false, true),
               label(98, 163, "Plus acide", heat),
               label(255, 163, "Peu acide", forest),
               stroke("M154 91l20 26 18-22", "#ac966c", 1.8),
             ]
           : [
-              jar(id, 101, 111, "copper", 9),
-              microscope(id, 240, 109, "cream", true),
+              jar(id, 101, 111, "copper", 9, false, true),
+              microscope(id, 240, 109, "cream", true, true),
               label(105, 163, "Aspect ordinaire", dark),
               label(241, 61, "Risque invisible", heat),
             ],
   },
   foragedLookalikes: {
+    naturalist: true,
     foot: [
       "La silhouette seule ne suffit pas",
       "Une feuille toxique peut se glisser",
@@ -775,6 +957,7 @@ export const nutritionPlates = {
             ],
   },
   grainMycotoxins: {
+    naturalist: true,
     foot: [
       "Des filaments colonisent des grains",
       "Toxine et moisissure sont distinctes",
@@ -795,19 +978,20 @@ export const nutritionPlates = {
           ]
         : s === 1
           ? [
-              produce(id, 94, 110, 0.93, "grain"),
-              microscope(id, 239, 110, "glass", true),
+              grainSection(id, 94, 110, 0.8),
+              microscope(id, 239, 110, "glass", true, true),
               label(244, 59, "Substance", heat),
               label(94, 157, "Grains", dark),
             ]
           : [
-              beaker(id, 99, 112, "cream", 7),
+              beaker(id, 99, 112, "cream", 7, true),
               cardChart(id, 156, 71, 144, "rise"),
               label(97, 164, "Échantillon", forest),
               label(228, 166, "Analyse", cold),
             ],
   },
   foodContact: {
+    naturalist: true,
     foot: [
       "Le matériau touche directement l’aliment",
       "Une interférence peut se produire",
@@ -833,9 +1017,9 @@ export const nutritionPlates = {
               link(205, 161, "Autre substance", "M183 144l-6-25", heat),
             ]
           : [
-              bottle(id, 77, 106, "glass"),
+              bottle(id, 77, 106, "glass", false, true),
               produce(id, 175, 100, 0.71, "apple"),
-              jar(id, 274, 105, "copper", 7),
+              jar(id, 274, 105, "copper", 7, false, true),
               stroke("M78 154v7h199v-7m-102 6v8", forest, 1.5),
               label(177, 60, "Sources multiples", forest),
             ],

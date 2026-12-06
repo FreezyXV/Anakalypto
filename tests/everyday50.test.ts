@@ -63,7 +63,7 @@ it("preserves the historical layouts of 345 drawings with documented revisions",
 });
 
 it("matches the audited revision of every state in each reviewed diagram", () => {
-  expect(Object.keys(reviewedDiagramHashes)).toHaveLength(650);
+  expect(Object.keys(reviewedDiagramHashes)).toHaveLength(663);
   for (const [id, hashes] of Object.entries(reviewedDiagramHashes)) {
     const spec = LESSON_DIAGRAMS.find((diagram) => diagram.id === id);
     expect(spec, id).toBeDefined();

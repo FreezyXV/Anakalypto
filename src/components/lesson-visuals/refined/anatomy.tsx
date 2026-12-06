@@ -214,6 +214,12 @@ const hairFollicle = plate(
     fillPath(hair, `url(#${id}-scalp-hair)`, "#47362b", 1.12),
     stroke("M160 214q16-26 35-53t41-79", "#d1a477", 1.1),
     stroke("M156 218q16-27 36-54t47-85m-56 105q21-24 36-60", "#402f29", 0.64),
+    stroke(
+      "M157 220q17-28 37-53t41-79m-86 132q12-20 24-31m43-83 12-15 10-10m-47 73q20-37 35-49",
+      "#c08b64",
+      0.95,
+    ),
+    stroke("M136 205q-6 28 17 17m-11 0-19 8m22-27q-11-3-24 7m37 16q17 7 35-9", "#ad5f58", 1.22),
     fillPath("M152 221c-1-10 4-14 10-15 9-1 13 6 14 14-7 6-14 7-24 1Z", "#e7ab90", "#965c51", 0.95),
     stroke("M159 224q-3-7 3-12m4 10 2-9", "#946b63", 0.9),
     ...[
@@ -238,6 +244,7 @@ const hairFollicle = plate(
       arrow(178, 192, 209, 140, flow, true),
     ],
   ],
+  false,
 );
 
 function villusPath(x: number, apex: number) {
@@ -245,73 +252,80 @@ function villusPath(x: number, apex: number) {
     C${x + 35} ${apex - 1} ${x + 28} 179 ${x + 42} 206Z`;
 }
 
-const glutenVillous = plate(["Villosités élancées", "Relief fortement réduit"], (s, id) => [
-  <defs key="intestinal-materials">
-    {gradient(
-      id + "-villus-wall",
-      [
-        [0, "#f0ba9e"],
-        [0.49, "#e0a184"],
-        [0.75, "#bd7f69"],
-        [1, "#90544e"],
-      ],
-      true,
-    )}
-    {gradient(id + "-villus-core", [
-      [0, "#bc7466"],
-      [0.43, "#f5c2a4"],
-      [0.65, "#f7d8b8"],
-      [1, "#c8816e"],
-    ])}
-  </defs>,
-  shadow(id, 177, 223, 155, 10),
-  fillPath("M29 193l26-10 278 1-18 20v17H29Z", `url(#${id}-villus-wall)`, "#814b47", 1.05),
-  fillPath("M315 195l18-11v30l-18 7Z", "#a26659", "#854d48"),
-  ...[0, 1, 2, 3, 4, 5, 6].map((i) => {
-    const x = 31 + i * 39,
-      apex = s === 0 ? 109 + (i % 3) * 6 : 166 + (i % 3) * 3;
-    const outline = s === 0 ? villusPath(x, apex) : `M${x} 206q10-6 11-22t12-10q10 3 12 19l9 13Z`;
-    return [
-      fillPath(outline, `url(#${id}-villus-core)`, "#9d5a50", 1.15),
-      clip(
-        id + "-epithelium-" + i,
-        outline,
-        layers([
-          ...Array.from({ length: 31 }, (_, j) => {
-            const a = x + position(j + i * 31, 3) * 42,
-              b = apex - 7 + position(j + i * 31, 1) * (212 - apex);
-            return oval(a, b, 1.1, 0.8, "#af7365", "#cc8f7b");
-          }),
-          stroke(
-            `M${x + 15} 205q-1-${s === 0 ? 36 : 13} 7-${s === 0 ? 67 : 29}q7 1 5 ${s === 0 ? 35 : 13}l3 ${s === 0 ? 35 : 20}`,
-            "#b85c52",
-            1.18,
-          ),
-          stroke(`M${x + 20} 204q3-13 2-${s === 0 ? 64 : 24}`, "#7b8c91", 0.9),
-          stroke(
-            `M${x + 7} 198q6-${s === 0 ? 29 : 9} 8-${s === 0 ? 66 : 23}`,
-            "#f4d0b1",
-            1.25,
-            "1.7 2",
-          ),
-        ]),
-      ),
-    ];
-  }),
-  stroke("M32 209q57-6 136-2t143 2", "#ac645a", 1.9),
-  stroke("M34 216q54 5 132 0t146 0", "#ebad8f", 1.1),
-  s === 0 && [
-    label(78, 83, "Lumière", flow),
-    call(230, 79, "Villosité", "M226 86l-12 30", harm),
-    pin(214, 116, harm),
+const glutenVillous = plate(
+  ["Villosités élancées", "Relief fortement réduit"],
+  (s, id) => [
+    <defs key="intestinal-materials">
+      {gradient(
+        id + "-villus-wall",
+        [
+          [0, "#f0ba9e"],
+          [0.49, "#e0a184"],
+          [0.75, "#bd7f69"],
+          [1, "#90544e"],
+        ],
+        true,
+      )}
+      {gradient(id + "-villus-core", [
+        [0, "#bc7466"],
+        [0.43, "#f5c2a4"],
+        [0.65, "#f7d8b8"],
+        [1, "#c8816e"],
+      ])}
+    </defs>,
+    shadow(id, 177, 223, 155, 10),
+    fillPath("M29 193l26-10 278 1-18 20v17H29Z", `url(#${id}-villus-wall)`, "#814b47", 1.05),
+    fillPath("M315 195l18-11v30l-18 7Z", "#a26659", "#854d48"),
+    ...[0, 1, 2, 3, 4, 5, 6].map((i) => {
+      const x = 31 + i * 39,
+        apex = s === 0 ? 109 + (i % 3) * 6 : 166 + (i % 3) * 3;
+      const outline = s === 0 ? villusPath(x, apex) : `M${x} 206q10-6 11-22t12-10q10 3 12 19l9 13Z`;
+      return [
+        fillPath(outline, `url(#${id}-villus-core)`, "#9d5a50", 1.15),
+        clip(
+          id + "-epithelium-" + i,
+          outline,
+          layers([
+            ...Array.from({ length: 31 }, (_, j) => {
+              const a = x + position(j + i * 31, 3) * 42,
+                b = apex - 7 + position(j + i * 31, 1) * (212 - apex);
+              return oval(a, b, 1.1, 0.8, "#af7365", "#cc8f7b");
+            }),
+            stroke(
+              `M${x + 15} 205q-1-${s === 0 ? 36 : 13} 7-${s === 0 ? 67 : 29}q7 1 5 ${s === 0 ? 35 : 13}l3 ${s === 0 ? 35 : 20}`,
+              "#b85c52",
+              1.18,
+            ),
+            stroke(`M${x + 20} 204q3-13 2-${s === 0 ? 64 : 24}`, "#7b8c91", 0.9),
+            stroke(
+              `M${x + 7} 198q6-${s === 0 ? 29 : 9} 8-${s === 0 ? 66 : 23}`,
+              "#f4d0b1",
+              1.25,
+              "1.7 2",
+            ),
+          ]),
+        ),
+      ];
+    }),
+    stroke("M32 209q57-6 136-2t143 2", "#ac645a", 1.9),
+    stroke("M34 216q54 5 132 0t146 0", "#ebad8f", 1.1),
+    ...[49, 74, 101, 130, 158, 184, 212, 239, 264, 291].map((x, i) =>
+      stroke(`M${x} 208q4-6 9-4m-5 16v-7`, i % 2 ? "#a9665a" : "#f2c4a4", 0.94),
+    ),
+    s === 0 && [
+      label(78, 83, "Lumière", flow),
+      call(230, 79, "Villosité", "M226 86l-12 30", harm),
+      pin(214, 116, harm),
+    ],
+    s === 1 && [
+      call(174, 89, "Villosités aplaties", "M179 97l43 77", harm),
+      pin(222, 174, harm),
+      stroke("M41 112h270", harm, 1.45, "4 4"),
+      label(112, 139, "Ancien profil", harm),
+    ],
   ],
-  s === 1 && [
-    call(174, 89, "Villosités aplaties", "M179 97l43 77", harm),
-    pin(222, 174, harm),
-    stroke("M41 112h270", harm, 1.45, "4 4"),
-    label(112, 139, "Ancien profil", harm),
-  ],
-]);
+  false,
+);
 
 const skinOutline = "M30 101q53-15 94-7t80 0 110 6v112H30Z";
 const skinBarrier = plate(
@@ -365,6 +379,7 @@ const skinBarrier = plate(
             return [
               oval(x, y + (i % 3) * 2, 11, 6.9, `url(#${id}-clay)`, "#a47363"),
               oval(x + 1, y + 1, 2.8, 1.9, "#a36b61", "#986a60"),
+              stroke(`M${x - 4} ${y - 1}q3-3 7-2m-11 2 1 4`, i % 2 ? "#efb49a" : "#eac0a2", 0.73),
             ];
           }),
         ),
@@ -396,6 +411,7 @@ const skinBarrier = plate(
       arrow(238, 103, 237, 76, flow),
     ],
   ],
+  false,
 );
 
 const finger = "M53 163q13-18 42-18l154 2q19 0 28 11t0 19q-8 11-30 12l-104 8-89 13Z";

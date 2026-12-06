@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:40:06.251Z",
+  "generatedAt": "2026-12-06T22:17:38.612Z",
   "scope": "PUBLISHED_ONLY",
   "counts": {
     "published": 948,
@@ -828,8 +828,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:55.984Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:23.460Z"
     },
     {
       "ref": "LEC-980E5C525198",
@@ -844,8 +844,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:41.453Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:23.455Z"
     },
     {
       "ref": "LEC-F0AF40B5F4E1",
@@ -860,8 +860,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:56.205Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:23.454Z"
     },
     {
       "ref": "LEC-048270A75542",
@@ -876,8 +876,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:17.563Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:23.492Z"
     },
     {
       "ref": "LEC-F175768216B2",
@@ -892,8 +892,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:22.112Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:23.452Z"
     },
     {
       "ref": "LEC-D3DF63E50315",
@@ -908,8 +908,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:18.869Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:23.511Z"
     },
     {
       "ref": "LEC-0AFC50DA3C49",
@@ -924,8 +924,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:13.158Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:24.376Z"
     },
     {
       "ref": "LEC-09CBDC481C70",
@@ -940,8 +940,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:17.559Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:24.404Z"
     },
     {
       "ref": "LEC-892417BE920B",
@@ -956,8 +956,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:56.395Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:24.405Z"
     },
     {
       "ref": "LEC-6F044460879A",
@@ -972,8 +972,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:56.310Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:24.404Z"
     },
     {
       "ref": "LEC-1DDB2F229E8D",
@@ -988,8 +988,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:41.412Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:24.411Z"
     },
     {
       "ref": "LEC-1A604325ED55",
@@ -1004,8 +1004,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:22.110Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:24.440Z"
     },
     {
       "ref": "LEC-98F1343111FA",
@@ -1020,8 +1020,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:56.334Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:25.179Z"
     },
     {
       "ref": "LEC-D67D487590BA",
@@ -1036,8 +1036,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:56.877Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:25.284Z"
     },
     {
       "ref": "LEC-3FCFD9FEC7E7",
@@ -1052,8 +1052,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:22.104Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:25.287Z"
     },
     {
       "ref": "LEC-87FBDE021629",
@@ -1068,8 +1068,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:56.759Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:25.183Z"
     },
     {
       "ref": "LEC-55789E1D058E",
@@ -1084,8 +1084,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:41.402Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:25.299Z"
     },
     {
       "ref": "LEC-5897B71C56E3",
@@ -1100,8 +1100,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:56.936Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:25.362Z"
     },
     {
       "ref": "LEC-F34407601DBB",
@@ -1116,8 +1116,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:22.109Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:26.564Z"
     },
     {
       "ref": "LEC-27F220496A4D",
@@ -1132,8 +1132,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.116Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:26.564Z"
     },
     {
       "ref": "LEC-DDC4A4D5CCDA",
@@ -1148,8 +1148,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:41.446Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:26.814Z"
     },
     {
       "ref": "LEC-C39727B80E83",
@@ -1164,8 +1164,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:41.435Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:26.508Z"
     },
     {
       "ref": "LEC-DB227EF4E31A",
@@ -1180,8 +1180,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:42.291Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:26.565Z"
     },
     {
       "ref": "LEC-A2831CA8A799",
@@ -1196,8 +1196,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:42.232Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:26.591Z"
     },
     {
       "ref": "LEC-D8C3046FF596",
@@ -1212,8 +1212,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:42.265Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:27.465Z"
     },
     {
       "ref": "LEC-1FBFC46B7C72",
@@ -1228,8 +1228,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:22.996Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:27.589Z"
     },
     {
       "ref": "LEC-B4709FED2182",
@@ -1244,8 +1244,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:23.009Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:27.589Z"
     },
     {
       "ref": "LEC-F6FE0C1C9C97",
@@ -1260,8 +1260,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:42.270Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:27.589Z"
     },
     {
       "ref": "LEC-E5C719AB5918",
@@ -1276,8 +1276,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.302Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:27.589Z"
     },
     {
       "ref": "LEC-C991C8EC9B9D",
@@ -1292,8 +1292,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:42.270Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:27.702Z"
     },
     {
       "ref": "LEC-FA354970CE26",
@@ -1308,8 +1308,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:42.292Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:28.509Z"
     },
     {
       "ref": "LEC-D66DB2E73540",
@@ -1324,8 +1324,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.030Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:28.604Z"
     },
     {
       "ref": "LEC-CC99DA5B45E7",
@@ -1340,8 +1340,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.178Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:28.605Z"
     },
     {
       "ref": "LEC-C1A6640E6E76",
@@ -1356,8 +1356,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.428Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:28.609Z"
     },
     {
       "ref": "LEC-C0405D50853C",
@@ -1372,8 +1372,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.608Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:28.609Z"
     },
     {
       "ref": "LEC-352914E9DF78",
@@ -1388,8 +1388,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:13.215Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:28.721Z"
     },
     {
       "ref": "LEC-BDFC00540978",
@@ -1404,8 +1404,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.688Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:29.547Z"
     },
     {
       "ref": "LEC-CD0B8ED04EF4",
@@ -1420,8 +1420,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.046Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:29.698Z"
     },
     {
       "ref": "LEC-577D65EF695A",
@@ -1436,8 +1436,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.018Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:29.615Z"
     },
     {
       "ref": "LEC-E226209F712F",
@@ -1452,8 +1452,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.809Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:29.698Z"
     },
     {
       "ref": "LEC-C63853B07C47",
@@ -1468,8 +1468,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.912Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:29.698Z"
     },
     {
       "ref": "LEC-A61661744B4A",
@@ -1484,8 +1484,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.032Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:29.698Z"
     },
     {
       "ref": "LEC-82AF200C3CA4",
@@ -1500,8 +1500,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.046Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:30.695Z"
     },
     {
       "ref": "LEC-41688B8BAF61",
@@ -1516,8 +1516,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.131Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:30.659Z"
     },
     {
       "ref": "LEC-E5117A86F0EC",
@@ -1532,8 +1532,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:23.004Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:30.668Z"
     },
     {
       "ref": "LEC-52EF192AAE42",
@@ -1548,8 +1548,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.132Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:30.686Z"
     },
     {
       "ref": "LEC-5786B07AF8D7",
@@ -1564,8 +1564,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.791Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:30.686Z"
     },
     {
       "ref": "LEC-57351428123E",
@@ -1580,8 +1580,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:57.932Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:30.670Z"
     },
     {
       "ref": "LEC-176021342F8F",
@@ -1596,8 +1596,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:58.085Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:31.606Z"
     },
     {
       "ref": "LEC-96E7E95BAF9C",
@@ -1612,8 +1612,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:58.256Z"
+      "evidence": "docs/qa/a2-lecons-51-100/README.md",
+      "reviewedAt": "2026-12-06T22:17:31.727Z"
     },
     {
       "ref": "LEC-B65EF0F054C4",

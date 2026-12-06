@@ -25,8 +25,9 @@ import {
 export function plate(
   foot: readonly [string, string, string?, string?],
   scene: (s: number, id: string) => ReactNode,
+  inlineFooter = true,
 ): Plate {
-  return (s, id) => layers([scene(s, id), foot[s] && label(180, 249, foot[s])]);
+  return (s, id) => layers([scene(s, id), inlineFooter && foot[s] && label(180, 249, foot[s])]);
 }
 
 export function grain(id: string, x: number, y: number, scale = 1, tone: Tone = "brass") {

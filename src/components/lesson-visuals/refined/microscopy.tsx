@@ -156,6 +156,9 @@ const lipidRoutes = plate(
   ["LDL vers les tissus", "HDL vers le foie", "Des lipides dans la paroi"],
   (s, id) => [
     ...artery(id, s === 2),
+    erythrocyte(id, 107, 184, 0.65, -7),
+    erythrocyte(id, 203, 176, 0.65, 13),
+    erythrocyte(id, 292, 179, 0.6, -8),
     ...[
       [80, 161],
       [126, 174],
@@ -172,6 +175,7 @@ const lipidRoutes = plate(
     s === 1 && [arrow(240, 103, 116, 103, flow), call(230, 81, "HDL", "M231 88l30 57", flow)],
     s === 2 && [call(239, 82, "Plaque", "M234 89l-11 69", harm), pin(223, 160, harm)],
   ],
+  false,
 );
 
 const vesselRisks = plate(
@@ -225,6 +229,7 @@ const ironCarrier = plate(
         harm,
         1.05,
       ),
+      stroke("M219 89q30-16 45-5m-38 21q16-19 41-15m-15 6 20 0m-37 12 9 10", "#cf9279", 1.25),
       ...[228, 250, 278].map((x, i) => pin(x, 87 + (i % 2) * 10, "#b88343")),
       call(105, 79, "Réserves du foie", "M109 86l103 8", active),
     ],
@@ -247,6 +252,7 @@ const ironCarrier = plate(
       ),
     ],
   ],
+  false,
 );
 
 function proteins(id: string, x: number, y: number, highlighted: boolean) {
@@ -367,6 +373,9 @@ const foodReactions = plate(
   (s, id) => [
     microscopeColors(id),
     ...intestinalEdge(id),
+    ...[49, 72, 95, 118, 141, 164, 187, 210, 233, 256, 279, 302].map((x, i) =>
+      stroke(`M${x} ${176 + 2 * Math.cos(i)}l1-5m3 5v-6m3 5 1-4`, "#be7764", 0.92),
+    ),
     s === 0 && [
       mastCell(id, 230, 124, false),
       fillPath("M64 109q14-14 21 0t20 8q-8 17-24 13T64 109Z", `url(#${id}-vesicle)`, "#9e714c"),
@@ -395,6 +404,7 @@ const foodReactions = plate(
       label(259, 76, "Digestion", active),
     ],
   ],
+  false,
 );
 
 const allergyResponse = plate(
