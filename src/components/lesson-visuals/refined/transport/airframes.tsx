@@ -11,7 +11,7 @@ import {
   paint,
   stream,
   surface,
-  technicalPlate,
+  naturalistPlate,
 } from "./plate";
 
 function airliner(id: string, x: number, y: number, scale: number) {
@@ -25,7 +25,15 @@ function airliner(id: string, x: number, y: number, scale: number) {
       surface(id, "M113 28l37 1v15l-6 7h-29l-7-8Z", "steel"),
       oval(148, 39, 5.7, 10, paint(id, "soot"), dark),
       surface(id, "M28 17l-15 17 12-1 39-16Z", "iron"),
-      stroke("M37 18q72 4 133 1", "#eee8cf", 1.3),
+      stroke("M37 18q72 4 133 1", "#eff6fa", 1.45),
+      stroke("M10-7h11m22 13h143M46 7v15m112-15v15m22-12v10m-29 17h-38m-4 8h33", "#607d91", 0.9),
+      stroke("M94 17l-15 30h10m16-9h9", "#dbe8ef", 1.25),
+      ...[
+        [45, 19],
+        [70, 21],
+        [157, 20],
+        [176, 20],
+      ].map(([u, v]) => oval(u!, v!, 0.9, 0.8, "#f7f9fa", "#5b7586")),
       ...[51, 62, 73, 84, 95, 107, 119, 131, 143, 155, 166].map((a) =>
         oval(a, 11, 2.4, 1.8, "#466662", "#7e9285"),
       ),
@@ -50,7 +58,7 @@ function antenna(id: string, x: number, y: number, scale: number) {
   );
 }
 
-const adsb = technicalPlate(
+const adsb = naturalistPlate(
   ["Calculer à bord", "Diffuser un message", "Afficher une trace"],
   [
     "Des signaux de navigation arrivent",
@@ -111,7 +119,14 @@ function recorder(id: string, x: number, y: number, code: string, opened: boolea
     surface(id, "M-61-32l14-14h102l16 16v50L54 33H-55l-16-13v-43Z", "ember", 1.25),
     surface(id, "M-61-32h120v62H-61Z", "ember", 1.15),
     surface(id, "M59-32l12 2v50l-12 10Z", "iron"),
-    stroke("M-57-29h111m-112 52h113", "#f0cf9c", 1.3),
+    stroke("M-57-29h111m-112 52h113", "#ffcfab", 1.65),
+    stroke(
+      "M-60-30l10-11h103l9 9m-121 13v36m116-36v36m-118 8h117m8-45v34m4-30v26",
+      "#824735",
+      1.02,
+    ),
+    stroke("M-42-34h79m-56 58H32", "#ffeddd", 0.9),
+    ...[-38, -27, -16, -5, 6, 17, 28, 39].map((x) => stroke(`M${x} -25v3m0 22v3`, "#864735", 0.9)),
     ...[
       [-52, -23],
       [-52, 21],
@@ -129,7 +144,7 @@ function recorder(id: string, x: number, y: number, code: string, opened: boolea
       : [block(-36, -12, 70, 26, "#edcb90", "#896e54", 2), label(-1, 7, code, heat)]),
   ]);
 }
-const recorders = technicalPlate(
+const recorders = naturalistPlate(
   ["Sons du poste de pilotage", "Paramètres de vol", "Relire les mémoires"],
   ["Le CVR conserve des sons", "Le FDR conserve des mesures", "Rapprocher des sources distinctes"],
   (s, id) => [
@@ -173,11 +188,16 @@ function amphibian(id: string, y: number) {
     surface(id, "M65-11q9-8 24-9h27l-10 10Z", "glass"),
     surface(id, "M128-8h104v21H128Z", "glass", 0.9),
     stroke("M124 12h109m-86-18v19m24-18v18m32-18v19", "#5e7b6f", 0.96),
-    stroke("M40 11q98 8 203 4", "#f6e1bf", 1.35),
+    stroke("M40 11q98 8 203 4", "#f8f1db", 1.35),
+    stroke("M45 17l207 3m-176 3 151 3m-152-46 10-1 10 1m-6 1-4 8m25 11-12 8", "#587486", 1.05),
+    stroke("M112-1l33-30 47-3m50 44 34-7 16-30", "#e4eef2", 1.35),
+    ...[61, 79, 97, 128, 161, 193, 222, 247].map((x, i) =>
+      oval(x, 18 + (i > 2 ? 2 : 0), 1.2, 0.95, "#dbe9f0", "#4f7183"),
+    ),
     ...[122, 140, 159, 178, 197, 216, 231].map((x) => oval(x, -2, 2.75, 1.8, "#517266", "#638578")),
   ]);
 }
-const scooper = technicalPlate(
+const scooper = naturalistPlate(
   ["L’amphibie touche l’eau", "Une écope s’ouvre sous la coque", "La charge reste en soute"],
   [
     "La coque glisse sur l’eau",

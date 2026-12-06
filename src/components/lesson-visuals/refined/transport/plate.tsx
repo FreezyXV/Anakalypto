@@ -83,6 +83,52 @@ const modernMaterials = {
   ],
 } as const satisfies Record<keyof typeof materials, ReadonlyArray<readonly [number, string]>>;
 
+const naturalistMaterials = {
+  steel: [
+    [0, "#f5f8fa"],
+    [0.2, "#c8d6df"],
+    [0.48, "#f1f5f8"],
+    [0.71, "#8fa4b3"],
+    [1, "#415969"],
+  ],
+  iron: [
+    [0, "#98aebd"],
+    [0.37, "#5d7282"],
+    [0.63, "#435768"],
+    [1, "#283a47"],
+  ],
+  copper: [
+    [0, "#fff1bd"],
+    [0.32, "#e4bd7d"],
+    [0.65, "#b67747"],
+    [1, "#70442d"],
+  ],
+  glass: [
+    [0, "#f3fcff"],
+    [0.35, "#d5ecf1"],
+    [0.68, "#9abfcf"],
+    [1, "#577f94"],
+  ],
+  cream: [
+    [0, "#fff9ec"],
+    [0.38, "#f6e8cd"],
+    [0.7, "#d7c09c"],
+    [1, "#aa8f6f"],
+  ],
+  soot: [
+    [0, "#637787"],
+    [0.38, "#45596a"],
+    [0.66, "#293f50"],
+    [1, "#172732"],
+  ],
+  ember: [
+    [0, "#fbdaba"],
+    [0.42, "#dc996a"],
+    [0.72, "#b6614b"],
+    [1, "#803a2c"],
+  ],
+} as const satisfies Record<keyof typeof materials, ReadonlyArray<readonly [number, string]>>;
+
 export type TransportTone = keyof typeof materials;
 export const paint = (id: string, tone: TransportTone) => `url(#${id}-aft-${tone})`;
 export const surface = (id: string, d: string, tone: TransportTone, width = 1.1) =>
@@ -99,7 +145,10 @@ export function technicalPlate(
   height = 210,
   whiteBackground = false,
   modern = false,
+  naturalist = false,
 ) {
+  const white = whiteBackground || modern || naturalist;
+  const palette = naturalist ? naturalistMaterials : modern ? modernMaterials : materials;
   return function drawPlate(step: number, id: string) {
     const title = titles[step] ?? titles[0];
     const footer = footers[step] ?? footers[0] ?? "";
@@ -107,11 +156,12 @@ export function technicalPlate(
       <>
         <defs>
           {layers(
-            Object.entries(modern ? modernMaterials : materials).map(([name, stops]) =>
+            Object.entries(palette).map(([name, stops]) =>
               gradient(id + "-aft-" + name, stops, true),
             ),
           )}
           {!modern &&
+            !naturalist &&
             gradient(
               id + "-aft-paper",
               [
@@ -122,11 +172,14 @@ export function technicalPlate(
               true,
             )}
           <radialGradient id={id + "-aft-ground"}>
-            <stop stopColor={modern ? "#324a56" : "#505749"} stopOpacity={modern ? ".13" : ".24"} />
+            <stop
+              stopColor={naturalist ? "#536674" : modern ? "#324a56" : "#505749"}
+              stopOpacity={naturalist ? ".16" : modern ? ".13" : ".24"}
+            />
             <stop offset="1" stopColor="#505749" stopOpacity="0" />
           </radialGradient>
         </defs>
-        {whiteBackground || modern ? (
+        {white ? (
           <rect width="360" height={height} fill="#fff" />
         ) : (
           <>
@@ -147,21 +200,26 @@ export function technicalPlate(
           x="180"
           y="25"
           textAnchor="middle"
-          fill={whiteBackground || modern ? "#17212a" : ink}
-          fontFamily={whiteBackground || modern ? "inherit" : "Georgia, serif"}
+          fill={white ? "#17212a" : ink}
+          fontFamily={white ? "inherit" : "Georgia, serif"}
           fontSize="19"
           fontWeight="700"
         >
           {title}
         </text>
-        {modern ? (
-          <g className={styles.modernScene} data-modern-scene="">
+        {modern || naturalist ? (
+          <g
+            className={styles.modernScene}
+            data-modern-scene={modern ? "" : undefined}
+            data-a2-scene={naturalist ? "" : undefined}
+          >
             {layers(scene(step, id))}
           </g>
         ) : (
           layers(scene(step, id))
         )}
         {!modern &&
+          !naturalist &&
           (whiteBackground
             ? whiteLabel(180, height - 12, footer)
             : label(180, height - 12, footer))}
@@ -169,6 +227,15 @@ export function technicalPlate(
     );
   };
 }
+export function naturalistPlate(
+  titles: readonly string[],
+  footers: readonly string[],
+  scene: (step: number, id: string) => ReactNode,
+  height = 210,
+) {
+  return technicalPlate(titles, footers, scene, height, false, false, true);
+}
+
 export const grounding = (id: string, x: number, y: number, r: number) => (
   <ellipse cx={x} cy={y} rx={r} ry="7.5" fill={`url(#${id}-aft-ground)`} />
 );

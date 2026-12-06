@@ -3,7 +3,6 @@ import {
   type TransportTone,
   cold,
   dark,
-  duct,
   fillPath,
   forest,
   grounding,
@@ -219,25 +218,52 @@ function capsulePack(
 }
 export const nutritionStudies = {
   detailWaterBalance: {
+    naturalist: true,
     foot: ["Boissons et aliments apportent de l’eau", "Respiration, sueur et urine en éliminent"],
     draw: (s, id) => [
-      tank(id, 79, 84, 58, 73, "glass", s === 0 ? 0.64 : 0.4),
-      plateFood(id, 179, 119, 0.71, 0),
-      s === 0
+      ...(s === 0
         ? [
-            stream(207, 112, 243, 112, forest),
-            tank(id, 249, 96, 51, 57, "steel", 0.75),
-            label(179, 68, "Apports", cold),
+            surface(id, "M61 79h61l-7 78H69Z", "glass", 1.4),
+            oval(91.5, 79, 31, 5, paint(id, "glass"), "#506f83", 1.2),
+            fillPath("M67 103q24 6 50 0l-5 50H73Z", "#9bc9dd", "#628fa4", 1.03),
+            stroke("M74 94l4 55m23-42q9 0 15-2m-42 45h37", "#e8f4fa", 1.75),
+            ...[112, 120, 128, 136].map((y, i) =>
+              stroke(`M${i % 2 ? 109 : 103} ${y}h9`, "#58839b", 0.95),
+            ),
+            plateFood(id, 228, 122, 1.14, 0),
+            stroke("M168 149q31 21 87 18 42-3 54-22", "#b0a185", 1.25),
+            link(79, 170, "Boissons", "M83 154l6-36", cold),
+            link(247, 181, "Aliments", "M248 167l-13-31", forest),
           ]
         : [
-            duct("M223 109h48v-25m-1 24v19m-1-19h46", cold),
-            ...[
-              [275, 79],
-              [278, 137],
-              [309, 108],
-            ].map(([x, y]) => oval(x!, y!, 4, 6, paint(id, "glass"), cold)),
-            label(270, 162, "Pertes", cold),
-          ],
+            surface(
+              id,
+              "M155 142l14-37-4-23q-6-20 11-27 21-7 28 15l-4 24 11 15 17 20 18 15-11 13-27-13-5 25h-47l-3-31-18 17-11-6Z",
+              "cream",
+              1.15,
+            ),
+            stroke("M175 88l17-4m-15 19q13 6 23-5m-6 12 3 49m-37-20 16 21", "#9f8a73", 1.1),
+            fillPath(
+              "M179 106q-15 0-19 21-1 12 15 6l4-16Zm6 1q14-5 20 12 5 15-10 15l-7-11Z",
+              "#bb756e",
+              "#985755",
+              1.05,
+            ),
+            stroke("M182 98v20m0-2-9 5m9-5 12 4", "#e5ae9e", 1.5),
+            fillPath(
+              "M171 141q-9-5-10 7-1 8 7 8 6-2 2-7l2-4Zm18 0q7-5 12 3 2 10-7 11-6-3-3-8l-3-3Z",
+              "#9f6455",
+              "#814c44",
+              1.05,
+            ),
+            stroke("M169 153q4 9 10 8l5 8m11-15q-4 6-12 8", "#b07154", 1.05),
+            stream(207, 87, 251, 73, cold),
+            stream(222, 128, 270, 120, cold),
+            stream(179, 162, 136, 172, cold),
+            label(276, 65, "Respiration", cold),
+            label(286, 118, "Sueur", cold),
+            label(103, 173, "Urine", cold),
+          ]),
     ],
   },
   detailThirstSignal: {

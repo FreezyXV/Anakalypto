@@ -12,7 +12,7 @@ import {
   rotor,
   stream,
   surface,
-  technicalPlate,
+  naturalistPlate,
 } from "./plate";
 
 function vessel(id: string, x: number, y: number, cutaway: boolean) {
@@ -21,7 +21,11 @@ function vessel(id: string, x: number, y: number, cutaway: boolean) {
     oval(32, 2, 20, 23, paint(id, "iron"), dark),
     oval(32, 2, 15, 18, paint(id, "steel"), dark),
     oval(32, 2, 10, 12, paint(id, "glass"), dark),
-    stroke("M-51-13h72m-69 29h65", "#e7dec1", 1.3),
+    stroke("M-51-13h72m-69 29h65", "#e7f2f6", 1.3),
+    stroke("M-49-16q-13 14-1 31m64-34v38m-35-36v34", "#7294aa", 1.15),
+    oval(32, 2, 18, 21, "none", "#c5d9e3", 0.95),
+    oval(32, 2, 12.5, 15, "none", "#668da2", 1.0),
+    ...[-45, -25, -10, 11].flatMap((x) => fastener(x, 21, 1.35)),
     surface(id, "M-35-23h6v47h-6Zm40 0h6v47H5Z", "iron", 0.7),
     surface(id, "M-47 21h7v10h-7Zm62 0h7v10h-7Z", "copper", 0.85),
     cutaway && [
@@ -44,12 +48,14 @@ function electricDrive(id: string, x: number, y: number) {
     surface(id, "M32-3h39v6H32Z", "copper"),
     surface(id, "M66-4Q57-41 64-47q11 13 10 43l-1 7q9 31 1 43-12-10-11-43Z", "steel"),
     oval(69, 0, 6, 5, paint(id, "copper"), dark),
+    stroke("M-41-22h71m-66 44h54m15-37q9 15 0 32m-19-34v34", "#9eafbc", 1.1),
+    stroke("M-34-10h42m-42 20h42m28-8h24", "#c9a674", 1.6),
     ...fastener(-36, -13),
     ...fastener(-36, 13),
   ]);
 }
 
-const hydrogenair = technicalPlate(
+const hydrogenair = naturalistPlate(
   ["Isoler le réservoir", "Brûler l’hydrogène", "Alimenter une pile"],
   [
     "Le réservoir conserve un liquide très froid",
@@ -117,17 +123,23 @@ function battery(id: string, x: number, y: number, charge: number, scale = 1) {
       block(-49, -18, 98, 37, paint(id, "soot"), dark, 2),
       ...[-43, -27, -11, 5, 21, 37].map((x, i) => [
         surface(id, `M${x} -12h11v24h-11Z`, i < charge ? "glass" : "iron", 0.75),
-        stroke(`M${x + 2} -11v21m3-22v-3`, "#dddcc3", 0.85),
+        stroke(`M${x + 2} -11v21m3-22v-3`, "#e7f2f4", 1),
+        stroke(
+          `M${x + 4} -7h4m-4 3h4m-4 4h4m-4 4h4m-4 4h4`,
+          i < charge ? "#568382" : "#566c7b",
+          0.85,
+        ),
       ]),
       ...fastener(-51, -20, 1.8),
       ...fastener(51, 22, 1.8),
       surface(id, "M55-8h11v13H55Z", "copper", 1),
+      stroke("M-48-20h94m-95 43h93m14-27h5m-5 5h5", "#b8cbd7", 1.25),
     ],
     scale,
   );
 }
 
-const electricair = technicalPlate(
+const electricair = naturalistPlate(
   ["De la batterie à l’hélice", "Décharger la batterie", "Une architecture hybride"],
   [
     "Le moteur électrique fait tourner l’hélice",
@@ -177,7 +189,12 @@ function historicalAircraft(id: string, propellers: boolean) {
     ...Array.from({ length: 14 }, (_, i) =>
       oval(101 + i * 11, 132, 2.4, 2.4, "#5c7975", "#9c9b82"),
     ),
-    fillPath("M273 125h16l10 6-24-1Z", "#526d68", dark, 0.7),
+    fillPath("M273 125h16l10 6-24-1Z", "#526f84", dark, 0.7),
+    stroke(
+      "M95 117v31m75-30v29m91-25v25m12-25 10 8m-5-7 7 7M43 83l8 24 23 10m-3 30 196-2 38-7",
+      "#8ba5b5",
+      1.1,
+    ),
     surface(id, propellers ? "M166 109l91-12-44 27-69 4Z" : "M169 137l81-6-44 41-28 1Z", "steel"),
     propellers
       ? [
@@ -198,7 +215,7 @@ function historicalAircraft(id: string, propellers: boolean) {
   ];
 }
 
-const zeroe = technicalPlate(
+const zeroe = naturalistPlate(
   ["Concept à turbosoufflantes", "Concept à turbopropulseurs", "Concept à aile intégrée"],
   [
     "Le stockage est prévu derrière la cabine",
@@ -228,6 +245,19 @@ const zeroe = technicalPlate(
           surface(id, "M117 103h23l-11 38H98Zm102 0h23l19 38h-33Z", "iron", 0.9),
           stroke("M54 150l83-43m85 0 84 43m-152-27q25-14 51 0m-61 16q41-19 73 0", "#e8e4c9", 1.2),
           stroke("M155 103q23-19 51 0l10 31-37 26-35-24Z", cold, 1.5, "5 3"),
+          stroke(
+            "M102 129l34-12m-27 21 24-10m109-11 38 19m-40-10 34 15m-92-64v13m-13-7h27",
+            "#6e8fa6",
+            1.08,
+          ),
+          ...[
+            [111, 136],
+            [122, 132],
+            [233, 125],
+            [246, 132],
+            [169, 86],
+            [193, 86],
+          ].map(([x, y]) => oval(x!, y!, 1.15, 0.92, "#e7eff5", "#608294")),
           link(69, 69, "Corps large", "M90 73l55 50", cold),
         ],
 );
@@ -242,11 +272,14 @@ function refinery(id: string) {
       "#e2d4b8",
       1.1,
     ),
+    stroke("M130 118h86m-86 31h86m-78-63h13m19 11h12m19-21h10", "#a5b8c4", 1.15),
+    ...[137, 150, 170, 182, 201, 213].flatMap((x, i) => fastener(x, 126 + (i % 2) * 2, 1.25)),
+    stroke("M128 130v20m8-12H209m10-21h24v-10m-97 42v8m58-8v8", "#6c8190", 1.1),
     label(173, 174, "Conversion", dark),
   ];
 }
 
-const saf = technicalPlate(
+const saf = naturalistPlate(
   ["Des huiles usagées", "Des résidus végétaux", "Des molécules de synthèse"],
   [
     "La matière première est transformée",

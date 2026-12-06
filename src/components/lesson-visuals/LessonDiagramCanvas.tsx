@@ -1,3 +1,4 @@
+import { naturalistVariant } from "./refined/naturalist/variants";
 import { editorialStudies } from "./refined/editorial";
 import { renderStudy } from "./refined/editorial/art";
 import { EditionLessonDrawing, hasEditionLessonDrawing } from "./EditionLessonDrawing";
@@ -76,10 +77,12 @@ export function LessonDiagramCanvas({
   spec,
   step = 0,
   decorative = false,
+  lessonPath,
 }: {
   spec: LessonDiagramSpec;
   step?: number;
   decorative?: boolean;
+  lessonPath?: string;
 }) {
   const id = `lesson-art-${useId().replace(/:/g, "")}`;
   const frame = Math.max(0, Math.min(spec.steps.length - 1, Math.round(step)));
@@ -100,12 +103,13 @@ export function LessonDiagramCanvas({
   const caption = !decorative && (
     <figcaption>{(spec.steps[frame] ?? spec.steps[0]).caption}</figcaption>
   );
-  if (study) {
+  const variant = naturalistVariant(lessonPath);
+  if (study || variant) {
     return (
       <figure {...figureProps}>
         <svg {...svgProps}>
           <DiagramSurface id={id} tint="#eef3f8" />
-          {renderStudy(study, spec, frame, id)}
+          {variant ? variant(frame, id) : study && renderStudy(study, spec, frame, id)}
         </svg>
         {caption}
       </figure>

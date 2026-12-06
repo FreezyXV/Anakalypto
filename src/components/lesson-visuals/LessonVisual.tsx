@@ -3,12 +3,18 @@ import { LessonDiagramCanvas } from "./LessonDiagramCanvas";
 import { LessonDiagramExplorer } from "./LessonDiagramExplorer";
 import styles from "./LessonDiagram.module.css";
 
-export function LessonDiagramPoster({ spec }: { spec: LessonDiagramSpec }) {
+export function LessonDiagramPoster({
+  spec,
+  lessonPath,
+}: {
+  spec: LessonDiagramSpec;
+  lessonPath?: string;
+}) {
   return (
     <div className={`sticker p-4 ${styles.poster}`}>
       <p className="label">Une idée en image</p>
       <p className={styles.posterTitle}>{spec.title}</p>
-      <LessonDiagramCanvas spec={spec} step={lessonPosterFrame(spec)} />
+      <LessonDiagramCanvas spec={spec} lessonPath={lessonPath} step={lessonPosterFrame(spec)} />
       <a href="#schema-lecon" className="btn btn--ghost mt-3">
         Voir en images →
       </a>
@@ -16,7 +22,13 @@ export function LessonDiagramPoster({ spec }: { spec: LessonDiagramSpec }) {
   );
 }
 
-export function LessonVisual({ spec }: { spec: LessonDiagramSpec }) {
+export function LessonVisual({
+  spec,
+  lessonPath,
+}: {
+  spec: LessonDiagramSpec;
+  lessonPath?: string;
+}) {
   return (
     <section
       id="schema-lecon"
@@ -33,7 +45,7 @@ export function LessonVisual({ spec }: { spec: LessonDiagramSpec }) {
       <LessonDiagramExplorer
         steps={spec.steps}
         frames={spec.steps.map((_, step) => (
-          <LessonDiagramCanvas key={step} spec={spec} step={step} />
+          <LessonDiagramCanvas key={step} spec={spec} lessonPath={lessonPath} step={step} />
         ))}
       />
       <details className={styles.notes}>

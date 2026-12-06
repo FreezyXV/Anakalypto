@@ -1,127 +1,109 @@
-import { Arrow, C, Label, Stop, Title, type DiagramProps } from "./primitives";
+import { useId } from "react";
+import { Arrow, Stop, type DiagramProps } from "./primitives";
+import { block, fillPath, label, oval, stroke } from "../../lesson-visuals/detail100/plate";
+import {
+  cold,
+  dark,
+  fastener,
+  forest,
+  heat,
+  link,
+  naturalistPlate,
+  paint,
+  surface,
+} from "../../lesson-visuals/refined/transport/plate";
+import { aircraftTop } from "../../lesson-visuals/refined/naturalist/aircraft";
+
 function Control({
+  id,
   x,
-  width,
-  label,
-  detail,
+  kind,
 }: {
+  id: string;
   x: number;
-  width: number;
-  label: string;
-  detail: string;
+  kind: "sensor" | "computer" | "servo";
 }) {
+  const title = { sensor: "Capteurs", computer: "Calculateur", servo: "Servomoteurs" }[kind];
   return (
-    <g>
-      <rect
-        x={x}
-        y="125"
-        width={width}
-        height="42"
-        rx="3"
-        fill="var(--art-metal)"
-        stroke={C.ink}
-        strokeWidth="2"
+    <g transform={`translate(${x} 125)`}>
+      <path
+        d="M0 5l8-5h83l8 6v36l-7 5H0Z"
+        fill={paint(id, "steel")}
+        stroke="#485e6d"
+        strokeWidth="1.25"
       />
       <path
-        d={`M${x + 3} 126l9-5h${width - 15}l5 4v3H${x + 3}Z`}
-        fill="var(--art-stone)"
-        stroke="#6f8075"
-        strokeWidth=".85"
+        d="M5 8h88v23H5Z"
+        fill={kind === "computer" ? "#4d6f5c" : "#203b4f"}
+        stroke="#435c6a"
+        strokeWidth="1"
       />
-      <path d={`M${x + 8} 148v10m${width - 16} -10v10`} stroke="#73887a" strokeWidth="1.05" />
-      <path
-        d={`M${x + 7} 129 H${x + width - 7}`}
-        stroke={label === "Capteurs" ? C.blue : label === "Calculateur" ? C.orange : C.green}
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
-      <Label x={x + width / 2} y={142} size={13}>
-        {label}
-      </Label>
-      <Label x={x + width / 2} y={162} size={11}>
-        {detail}
-      </Label>
+      {kind === "sensor" ? (
+        <path
+          d="M13 21h7l4-7 6 13 6-10 5 4h10l6-6 6 11 5-6h15"
+          stroke="#abd3e7"
+          fill="none"
+          strokeWidth="1.6"
+        />
+      ) : kind === "computer" ? (
+        <>
+          <path
+            d="M14 14h65m-64 4h65m-66 6h64m-63 3h60m-54-16v19m22-19v19m18-19v19m16-19v19"
+            stroke="#9ebfa1"
+            strokeWidth="1"
+          />
+          <path
+            d="M22 13h12v13H22Zm28 0h12v13H50Zm26 0h10v13H76Z"
+            fill="#243d43"
+            stroke="#c4b887"
+            strokeWidth="1"
+          />
+        </>
+      ) : (
+        <>
+          <path d="M12 15h34l9 5-9 5H12Z" fill={paint(id, "steel")} stroke="#8ba9b9" />
+          <path d="M51 18h23l12 4-12 4H51Z" fill={paint(id, "copper")} stroke="#ac8e68" />
+          <path d="M20 17v6m6-6v6m6-6v6m6-6v6" stroke="#5d7d91" strokeWidth=".9" />
+        </>
+      )}
+      <circle cx="7" cy="39" r="1.5" fill="#5a7282" />
+      <circle cx="91" cy="39" r="1.5" fill="#5a7282" />
+      {label(49, 44, title, dark)}
     </g>
   );
 }
+
 export function AutopilotDiagram({ state }: DiagramProps) {
+  const id = `autopilot-${useId().replace(/:/g, "")}`;
   const gust = state.scene === "gust";
-  return (
-    <>
-      <Title>
-        {gust ? "Une rafale : mesurer et corriger" : "Les pilotes choisissent la consigne"}
-      </Title>
-      <rect x="13" y="33" width="148" height="27" rx="6" fill="#fff1ba" stroke={C.ink} />
-      <Label x={87} y={51} size={13}>
-        Consigne choisie
-      </Label>
-      <path
-        d="M87 61 V106 H171 V118"
-        fill="none"
-        stroke={C.orange}
-        strokeWidth="2"
-        strokeDasharray="4 3"
-      />
-      <Arrow x={171} y={118} dx={0} dy={5} color={C.orange} />
-      <Label x={275} y={53} size={13}>
-        Gouvernes
-      </Label>
-      <g transform={`translate(275 82) rotate(${gust ? -12 : 0}) scale(0.7)`}>
-        <path
-          d="M0 -24 L7 -4 L56 9 V16 L7 7 L5 23 L17 29 V34 L0 28 L-17 34 V29 L-5 23 L-7 7 L-56 16 V9 L-7 -4 Z"
-          fill="var(--art-metal)"
-          stroke={C.ink}
-          strokeWidth="2"
-        />
-        <path
-          d="M-6-1l-48 13m60-13 48 13M-10 24l5 5m15-5-5 5"
-          stroke="#d6dec2"
-          strokeWidth="1.55"
-          fill="none"
-        />
-        <path d="M0 -13 V22" stroke="#6e93b3" strokeWidth="2" />
-        <path d="M-4 -10 H4" stroke="#5b7184" strokeWidth="2.5" />
-        <path
-          d="M-52 12 L-25 7 M25 7 L52 12"
-          stroke={state.active ? C.green : C.muted}
-          strokeWidth="4"
-        />
-      </g>
-      {state.active && (
-        <>
-          <Arrow x={325} y={90} dx={0} dy={-15} color={C.green} />
-          <Arrow x={225} y={75} dx={0} dy={15} color={C.green} />
-        </>
-      )}
-      {gust && (
-        <path
-          d="M165 68 Q186 57 211 67 m-10 -5 l10 5 l-10 5"
-          stroke={C.blue}
-          strokeWidth="3"
-          fill="none"
-        />
-      )}
-      <Control x={12} width={92} label="Capteurs" detail="Mesurer" />
-      <Control x={118} width={106} label="Calculateur" detail="Comparer" />
-      <Control x={236} width={112} label="Servomoteurs" detail="Commander" />
-      <Arrow x={107} y={146} dx={8} dy={0} />
-      <Arrow x={227} y={146} dx={6} dy={0} dim={!state.active} />
-      <path
-        d="M296 125 H342 V94 H318"
-        fill="none"
-        stroke={state.active ? C.blue : C.muted}
-        strokeWidth="2.5"
-        strokeDasharray={state.active ? undefined : "4 4"}
-      />
-      {!state.active && <Stop x={342} y={111} />}
-      <path d="M236 94 H64 V121" fill="none" stroke={C.blue} strokeWidth="2.5" />
-      <Arrow x={64} y={121} dx={0} dy={3} />
-      <Arrow x={323} y={94} dx={-7} dy={0} dim={!state.active} />
-      <Label x={180} y={189} size={13}>
-        {state.active
-          ? "Gouvernes → état de l’avion → capteurs"
-          : "Capteurs actifs · commande manuelle"}
-      </Label>
-    </>
-  );
+  return naturalistPlate([gust ? "Une rafale écarte l’avion" : "Tenir une consigne"], [], () => [
+    surface(id, "M24 49l7-7h110l10 7v40H24Z", "iron", 1.2),
+    block(31, 50, 112, 29, "#dbe6e7", "#587987", 3),
+    ...fastener(30, 84, 1.45),
+    ...fastener(144, 84, 1.45),
+    stroke("M40 66h89", cold, 1.45, "4 4"),
+    oval(63, 66, 2.4, 2.4, cold, "#eef1ef"),
+    label(84, 74, "Consigne", dark),
+    stroke("M88 89v17h92v13", heat, 1.5, "4 4"),
+    aircraftTop(id, 281, 71, 0.87, gust ? -12 : 0, state.active),
+    link(304, 40, "Gouvernes", "M307 45l-4 23", forest),
+    gust && <Arrow key="gust" x={196} y={65} dx={40} dy={-8} color={cold} />,
+    state.active && <Arrow key="command" x={295} y={81} dx={14} dy={-8} color={forest} />,
+    <Control key="sensor" id={id} x={12} kind="sensor" />,
+    <Control key="computer" id={id} x={130} kind="computer" />,
+    <Control key="servo" id={id} x={248} kind="servo" />,
+    <Arrow key="sensing" x={113} y={142} dx={14} dy={0} color={cold} />,
+    <Arrow key="control" x={230} y={142} dx={14} dy={0} color={forest} dim={!state.active} />,
+    stroke(
+      "M298 125h43V95h-32",
+      state.active ? forest : "#96a6a7",
+      2.05,
+      state.active ? undefined : "4 4",
+    ),
+    !state.active && <Stop key="stop" x={341} y={110} />,
+    stroke("M256 97H62v25", cold, 2.1),
+    <Arrow key="feedback" x={62} y={116} dx={0} dy={6} color={cold} />,
+    fillPath("M51 177h258v19H51Z", "#f1f5f4", "none"),
+    label(180, 191, state.active ? "Mesure → calcul → correction" : "Commande manuelle", dark),
+  ])(0, id);
 }
