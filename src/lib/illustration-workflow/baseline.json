@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "99723fa30b931899a7f4e89665f84cba27e5f4f4ca728a1ec8e30621d8562669",
+  "sourceDigest": "5d4fe8bfd5dffe333cb6427f1ccc624c33bb15d2e23f0096e148fba0fcc47a7d",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -1175,20 +1175,20 @@
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/comment-une-flute-transforme-t-elle-un-souffle-en-musique",
       "visualRefs": ["schema:fluteair"],
-      "fingerprint": "53f3574109a16e98cbd3f1682ea3aec58be0a61790e9fe20db578f2750c9dad5",
+      "fingerprint": "24bd80bd1e5b23fba4752454637c7f1e1fd2bcbfc7327a13e5a46c91d4bf3741",
       "contentHash": "4ff9803540a5cf48a8861bca925d7d21c982b081d33e1b6b51b1910bc7fae035",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:26.092Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.629Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/diapason-a440-norme-internationale",
       "visualRefs": ["schema:pitchfork"],
-      "fingerprint": "05ac984cb63470b82fe55019b2ef0d0d5857038e7adc6bee3d9d5889aa0e24c3",
+      "fingerprint": "2aa5fa773dcdfba6aea3e648873bbc0150c3d1789abf6f1a4154d864be68fb26",
       "contentHash": "b085ffa09589cb48cc7a9244b1e44d148aae14566fb9e0b22dd3c0ddf252cdf6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:26.167Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.551Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/gammes-et-temperament-egal",
@@ -1220,47 +1220,47 @@
     {
       "path": "/arts-et-culture/arts-du-spectacle/opera-et-arts-lyriques/naissance-de-lopera-en-italie",
       "visualRefs": ["schema:operaStage"],
-      "fingerprint": "694632817a30f46ff78a55755e0908925b33a94d2e774b609abad0a77e3786d3",
+      "fingerprint": "3fb106891ef2e5be006f0f8fbb66fa27a4158f5b19ee6d44553897598156078d",
       "contentHash": "2bfa89549ed76ac96bf541fff3d833b60aa5ab5102edbe9cd6a4bcd276762ac0",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:26.120Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.532Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/d-ou-viennent-les-marionnettes-et-le-theatre-d-ombres",
       "visualRefs": ["schema:shadowstage"],
-      "fingerprint": "128206a1c7d3d0dc5805d6cb53d3e9965c812d001472a5ebf0d963355f66f994",
+      "fingerprint": "7edcc0a9bfd49341ac545bdafd6b3e27e7b6bf7b35bdeab73d2fc3f4f525e893",
       "contentHash": "633a93986035edf38e720fad98baed2fd39cfc02b13fb3b3552cb656e4c41126",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:26.136Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.531Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/naissance-du-ballet-classique",
       "visualRefs": ["schema:balletPose"],
-      "fingerprint": "121ee2375d8bfaffc50031e70c34f5f789af28fc886f5e8b244bdd7d9341a489",
+      "fingerprint": "68e63c8dc9849f1a99d50a889e01b12dbd5ecdbd863d2ad5b2cad5aa60bd7360",
       "contentHash": "b1a065fbbd49fad11eff47bc8cb1cf51c1dc7715ed68312d8d2546918a95831d",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:26.888Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.535Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/origines-theatre-grec-antique",
       "visualRefs": ["schema:stageChorus"],
-      "fingerprint": "924f3772f4f10d55cd262016d2440866e77bca2ab12bc15bc7b34e7fc1912f6a",
+      "fingerprint": "e600b72ce16759fb4c1e9f1a524cde99e567675a198abd2dc18537f309d19702",
       "contentHash": "c08cbf93f41d32b661742d4bc76420534b3913f855f57f6eb4946f483766744c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:26.992Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.686Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-la-typographie-est-elle-passee-du-plomb-a-l-ecran",
       "visualRefs": ["schema:leadtype"],
-      "fingerprint": "1ce8c4fa4f1316ed061e4a8934cd75c8e8be26ae6cecf9d6d729b9beb39f31c2",
+      "fingerprint": "bf8d2728b8847f77834ddf2e6f4f3cee1caba3085c84d5fb5e2a1c59937328bc",
       "contentHash": "302b9cc4aa77c38294f2b4c1b8853c21772af0d568506500b25f4140fd8badc0",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:26.886Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.629Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-un-pictogramme-se-comprend-il-sans-un-seul-mot",
@@ -1274,29 +1274,29 @@
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-une-gravure-permet-elle-d-imprimer-la-meme-image-des-dizaines-de-fois",
       "visualRefs": ["schema:engraving"],
-      "fingerprint": "6c18ed2a460068baeeef21c0410868522b3d3f0aef0ddac4818a22d8eb4b886c",
+      "fingerprint": "859fbf4fe4a362cdfe4179effc033d7f4d70518c568b8e626a53c81ab657c3d9",
       "contentHash": "32a1889de967facd8af46e7b22b9acd7492e7cb8cc6790f81e6d8cc91c852cf9",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:27.061Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.534Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/histoire-de-la-typographie",
       "visualRefs": ["schema:letterForms"],
-      "fingerprint": "f28ca820143f8bdc7ed329d643d96610119ab36af7a656ab52e63ad8d5d1f9f4",
+      "fingerprint": "1f6feda5632cd2d08141c44d8b187df7c54a998b30dc32e6f2067859584fd458",
       "contentHash": "5892f5893bd5392bd8c072c4b10ba39b7a483b001d28cf68f0fe149c955ea7ce",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:27.068Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.532Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-l-argile-devient-elle-dure-comme-de-la-pierre-dans-un-four",
       "visualRefs": ["schema:claykiln"],
-      "fingerprint": "5a7c42d36603a0c381f766e98e4ba172194f9e17d22cac45aa99c1d37231a1ec",
+      "fingerprint": "f228bfe0559c35a072e14491ec6d3877c4fc01ab86cb353473d15862256a01b7",
       "contentHash": "65e908ca52f271c73b992848199c83e52866bd2206400131ab0b0f7436ad3b18",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:53.170Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:46.687Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-une-fresque-reste-t-elle-accrochee-au-mur-pendant-des-siecles",
@@ -1319,38 +1319,38 @@
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pigments-fabrication-couleurs",
       "visualRefs": ["schema:pigmentbinder"],
-      "fingerprint": "793c29eb5967de182baac408991a95f51bf7c5549e3e2265f9524374bb10e729",
+      "fingerprint": "f2dfb686b9b2abddb51570d010b4b8cd1423168f36425d73175292507beab24f",
       "contentHash": "06b6f9e2521f8abd8b9994442c74e6745381744c0b91616ff7118c066054269e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:27.220Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:50.955Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pourquoi-certains-pigments-des-maitres-anciens-etaient-ils-dangereux",
       "visualRefs": ["schema:pigmentLayers"],
-      "fingerprint": "42a4d24f6a5d46652a2c3cddd3e49b4dbe7c27e809eb0a5be61b0a38cc76e16d",
+      "fingerprint": "8ac4f48492d6c02287b325730b6354cd7cc440d9c1ed73950a017693b8e87956",
       "contentHash": "408d16a472ea77dd0b65a77e37d23983559638aa6db1c72d621ac9c800ff703f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:38.764Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:50.849Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/salvator-mundi-record-denchere",
       "visualRefs": ["schema:paintingAuction"],
-      "fingerprint": "6602c64e1052820f971cd3d80458f8ad0df4a75e2d46116d5564857051a4e232",
+      "fingerprint": "6d3cae418d09e222accf81b1392b3f1a0f9349db0b440d34e083058e6da7b02a",
       "contentHash": "66ef68b16ca854da882c801b7afb11860c54e00f3c18d30e83c1e1d584c3f605",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:27.770Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:51.008Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-le-cinema-a-t-il-appris-a-parler",
       "visualRefs": ["schema:syncsound"],
-      "fingerprint": "2991fcaa9efee0485ed177b1e1b57106945dcf8acd85cb38765123dd24d9984d",
+      "fingerprint": "f9af38f1d78fa609b708f29712681a9df9c7c0c7c9cc5c4fca65ad3037f28fd7",
       "contentHash": "a14f4aaeb5d096169dfb363dfcbfd6656986bd56714a578bdd4899f48578a48b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:27.769Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:50.919Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-une-boite-percee-d-un-petit-trou-fabrique-t-elle-une-image",
@@ -1373,20 +1373,20 @@
     {
       "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/premiere-projection-cinematographe-lumiere",
       "visualRefs": ["schema:earlyCinema"],
-      "fingerprint": "be05e9440dcbda9c63c69ca33034624d35f3d457a46d8db66b60ab9308954cce",
+      "fingerprint": "998d2164d3c4ba7c766b5691573b75cfb01e60d14087be42ca89c56ae0f36073",
       "contentHash": "448b638b2b240dc0552d3089c9634278ecf41fcb5d1d4fe45ac9bce820a0b020",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:27.779Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:51.285Z"
     },
     {
       "path": "/arts-et-culture/litterature-et-ecriture/genres-litteraires/naissance-du-roman-moderne",
       "visualRefs": ["schema:novelReaders"],
-      "fingerprint": "2d4957cea7631ee7ace3d8def07afdd01487e88463cc69253b04d3d941cd754d",
+      "fingerprint": "ea656942c4d0cd57bd9c960c6007b0a2469a098e865cbd2dfea54288cf00fffd",
       "contentHash": "6216dccd7529f329992816b09d360d1035b720c4a47ea9e12228f20bc5e99e14",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.069Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:50.868Z"
     },
     {
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-fabriquait-on-un-livre-enlumine-au-moyen-age",
@@ -1400,92 +1400,92 @@
     {
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-les-egyptiens-fabriquaient-ils-des-feuilles-avec-une-plante",
       "visualRefs": ["schema:papyrussheet"],
-      "fingerprint": "4f79031b78cc032c4d91d9e0c4ef35901f2b09986ef235da3361784f09746d52",
+      "fingerprint": "e80017387a0b02653795b1eb20718c306ea14f1b5ba10441b71bc708de38c6e9",
       "contentHash": "81294e587b47ebda55ab7709675f62b96b326aa66de81c45c8f5da084bea1ad7",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.271Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:51.226Z"
     },
     {
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/encre-outils-ecriture",
       "visualRefs": ["schema:inkTools"],
-      "fingerprint": "9b7f10a626d197b432e033d13c38fce364e34ae7ea07ac9fb530baa7b09c6f70",
+      "fingerprint": "7a9a34d119122e0a1ebd4f64d3eb9b7985f76472eab7f12a2a8a4d71c02c24c0",
       "contentHash": "1af63e1c93be7d9f5e47fcd467121d817b3aaf4fad5cfaa2a8ff1dc02619405f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.269Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:51.324Z"
     },
     {
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/fabriquer-papier",
       "visualRefs": ["schema:paperfibres"],
-      "fingerprint": "7f7738f91f65184289ee037ac028a7a622c5a59926bc7eafadbdaa310b87fa9b",
+      "fingerprint": "d828394a77b59489c9395d004ee8d7479197a7b52e11a7018881618653337ad2",
       "contentHash": "3d994ceffd21fecc1fff1f4c0528d7ea98ba5cc3b7f5d4ae3aa968759a573586",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.724Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:51.322Z"
     },
     {
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/invention-de-limprimerie-a-caracteres-mobiles",
       "visualRefs": ["schema:printing"],
-      "fingerprint": "8b5e213befa91d53f2ce43fe76a1a437167819456ee1812ddc6456ed41c0b99c",
+      "fingerprint": "fc203fe4c9e09884d64ac38d3fe9b84e0102c30c1e05bb9c22febc503c840c9a",
       "contentHash": "5d28cfb0400173fc7845d13b81e40b28961ca09f1c7f021dea75cf29e7eea359",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.726Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:51.230Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/architecture/architecture-vernaculaire",
       "visualRefs": ["schema:vernacularHouse"],
-      "fingerprint": "ad7864df9f9aa05a86d4de94140a884fd564c998ebb2ebc68b31bc1b5d004926",
+      "fingerprint": "db583e2a0e40888750733a0207ef3b917cb18cd233e228ee36cdb3d70544d458",
       "contentHash": "285609c65b958b609b472e35b6e77a0f6110082a867b67a267c6b82e5f740e95",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.710Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.202Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/architecture/art-gothique-et-croisee-dogives",
       "visualRefs": ["schema:gothicvault"],
-      "fingerprint": "913209a265e6cb198ca53b71f755fce8dd91ed900e0eb3d9adf7f1062ef64068",
+      "fingerprint": "c51dd736f9276ce0d3c9a260473211947f750f7ca9e520214fe433ba84cbd054",
       "contentHash": "0555074abbaa3996391b7c1929085116530009b6d8492a4d92f3a900a96f666a",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.816Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.258Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/architecture/burj-khalifa-exemple-architectural",
       "visualRefs": ["schema:towerWind"],
-      "fingerprint": "cc340322f8d9591fcd2019bf7c38c17f4262f00b195bf37568f3d7c8a74f8d06",
+      "fingerprint": "8417d450aafea8f8488454642dcb3ad14dbed1a90f88de382cde8147f23572ef",
       "contentHash": "2c3449640d5551337e733a73a5b8a1c569ade056505c88f95f88d94d29e368d4",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.961Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.259Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/architecture/ordres-architecturaux-grecs",
       "visualRefs": ["schema:capitals"],
-      "fingerprint": "c27ac54c515ad2251cab5fec4e8b18e90326e7b1b61c236825cea490a4049af3",
+      "fingerprint": "42b139fcb08ecdc06d14783e803020b4f4b5b3a91488f956227979a1b280e75d",
       "contentHash": "b0ba55f09724003674e44bc50a10614fedad6093aab1ad0f2be70b18f6b1011e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:28.965Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:56.988Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/archives-bibliotheques-preservation",
       "visualRefs": ["schema:archivesClimate"],
-      "fingerprint": "3215e281cfc9ff0b426b735ce2b705617165a4798c752ee4984beef8a2a3609c",
+      "fingerprint": "e916c789dd6e5f90088bb2edc9620aa1abcf1739b8e5f7e81ce987ed2b142eb1",
       "contentHash": "597fab08395abb1e3a0b6e7d81f71c8b2ec8f8eaab3217e1f409f711175aca3d",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:29.378Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.225Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/comment-decide-t-on-de-restaurer-une-uvre-sans-la-trahir",
       "visualRefs": ["schema:artRestoration"],
-      "fingerprint": "1b2bb020cce6379fc2e65abdd52e630139611b25772dc47c1e0951e58bf7337d",
+      "fingerprint": "b977216095b2fc6580dace664f8a3e79d0302089d1d8a129f50af4d427062c49",
       "contentHash": "837acfc43bc71ec9ec788a585971f65c9e692df3d5578026cb0b201ee7907e7f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:29.472Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.260Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/conservation-preventive-et-restauration",
@@ -1499,38 +1499,38 @@
     {
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/liste-du-patrimoine-mondial-unesco",
       "visualRefs": ["schema:heritageListing"],
-      "fingerprint": "f5c7f6cc5060247cc522f64140a03341a3c5c66e290385edede2b43a17defd51",
+      "fingerprint": "b3096f73ba7b7b0e51fddfc9c809982b39a88d2734746e17a8b5eeeac67dd8d7",
       "contentHash": "4e0cee287d97f04579cd84612f87d9f2ee5f5e7ce6f393fdd9faef7685c3c665",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:38.915Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.212Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-fouille-t-on-avant-de-construire-une-route",
       "visualRefs": ["schema:diglayers"],
-      "fingerprint": "10224cffef1cde7e05c00908b0378ff3dec0a9de13d23f8143b6c013ef521b44",
+      "fingerprint": "dca3c11a0ab6db44b9a3b7c0086207dd21ad4e066e125e2ed4e09a0f634a0f8e",
       "contentHash": "66124370fc9713edf6b651f36a9bc7fd5755e0c9e1fd164bf2aa111a67a81e8e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:29.468Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.277Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-les-princes-collectionnaient-ils-des-objets-etranges",
       "visualRefs": ["schema:curiosityCabinet"],
-      "fingerprint": "be27d165accaa4a92caa734c6a56d22c414c463254e1eedcd2ee805bb3208d25",
+      "fingerprint": "771614824c62d0dfb2c6bfc34216d1d036929fc4fc2a2d3ba24a742dce35ff1c",
       "contentHash": "c8183ccfa4848b1a9adac88d9f42605ccd7f270a358596278a4c99345f23a26c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:38.953Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.259Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/patrimoine-culturel-immateriel",
       "visualRefs": ["schema:livingHeritage"],
-      "fingerprint": "8c4d859b13cc51efeee33028d0544257d7dbcb6f4bcba643fe13f8c3d7286d78",
+      "fingerprint": "144a462380142cfe0677289c2ff402aa2aa164dd40287685ad4cb244110be594",
       "contentHash": "cd6ce5c49621ac9986bf2a76db30fb20673099406af7f6e6b889f2d132b71ed2",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:39.012Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:36:57.227Z"
     },
     {
       "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/pourquoi-un-ministre-du-roi-a-t-il-transforme-une-teinturerie-en-manufacture-de-tapisseries",
@@ -1553,20 +1553,20 @@
     {
       "path": "/automobile/industrie-automobile/histoire-innovations-automobiles",
       "visualRefs": ["schema:autoInnovations"],
-      "fingerprint": "a3e49843570714e6c37462071e1edc7996b0951ac807a487d944f50b07e26f38",
+      "fingerprint": "6c7edf56f92e6a0da470fe7e6eb8ed95458b06ddcc9215a1665e4d69253fa5b4",
       "contentHash": "ed73b0e77112d6c02b7319207978ab00c84bde0aaa8362bbb6a06dea037a6b8b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:21.292Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:01.845Z"
     },
     {
       "path": "/automobile/industrie-automobile/marche/cout-total-possession-voiture",
       "visualRefs": ["schema:detailOwnershipCosts"],
-      "fingerprint": "c1cfcea86e70eb471f402e318c3805979fe0da1878ac4c8c3b3ea0e00904cab2",
+      "fingerprint": "4ee11007e81c9730792f5a1010434d8d99259588c204ebf88b41f320eaf0c0ff",
       "contentHash": "128b7630e371cf6bc2f3cd7f4161d8ff0e0ad58880ab54d91929284519ac2b34",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:22.130Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.061Z"
     },
     {
       "path": "/automobile/industrie-automobile/marche/essor-suv-marche-automobile",
@@ -1580,20 +1580,20 @@
     {
       "path": "/automobile/industrie-automobile/marche/location-longue-duree-propriete-automobile",
       "visualRefs": ["schema:detailLeaseReturn"],
-      "fingerprint": "79db13373eb21f7d359f693ec622effb79d3f02ba15d26390a5c7f49c699c994",
+      "fingerprint": "343ebd93916573ce6e3225cd7e23992165e4b2e0a0e62f5c2fe213733e4cee95",
       "contentHash": "b7008c547c7fee9be66345f05d8ea7fe106366c9b9b77a50028481e78fdbe3e7",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:21.289Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.368Z"
     },
     {
       "path": "/automobile/industrie-automobile/marche/marche-automobile-mondial-regions",
       "visualRefs": ["schema:detailCarMarket"],
-      "fingerprint": "4ceff70ee1badaa95545dbbe5510d25f8864567eb010db3b7d2532d8bf2ef583",
+      "fingerprint": "51035167c50334405b7a29f309c61fd96b9c666d92262d6a609679d3cc0787bc",
       "contentHash": "d379bb4687224f961d1d926ed1f71db0270cce7b5d9424ba4e6bf6961223ec96",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:21.093Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.269Z"
     },
     {
       "path": "/automobile/industrie-automobile/marche/marche-de-loccasion-et-valeur-residuelle",
@@ -1616,47 +1616,47 @@
     {
       "path": "/automobile/industrie-automobile/production/comment-la-chaine-de-montage-de-ford-a-t-elle-change-la-fabrication-des-voitures",
       "visualRefs": ["schema:movingAssembly"],
-      "fingerprint": "0339c2c0d9a375a68fc111a37e73ad9218f7b5cd9764c2563ef78a22bc1ac656",
+      "fingerprint": "18221a0c701c8abf62044218ed1fb67c900b3b0aa27c2096e3bae3341176df63",
       "contentHash": "1d6872b28e47ecf2c0eec1a7d87d352f78f7ec55490dd4301917df00dad272f5",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:38.521Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.388Z"
     },
     {
       "path": "/automobile/industrie-automobile/production/materiaux-automobile-acier-aluminium-composites",
       "visualRefs": ["schema:carMaterials"],
-      "fingerprint": "4a71f93dd570e46f43f6d204731b81d9b57be00a574b579506a7a8febedd681a",
+      "fingerprint": "ab9b434807e92f0efc38a8010279e64c07b579bd331d693eae4e5c7c83f52752",
       "contentHash": "2b6eb5ca4af297411df6e839d4edde0532cfbdd60aef4a78035a53660779aec6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:38.540Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.355Z"
     },
     {
       "path": "/automobile/industrie-automobile/production/matieres-premieres-automobile-lithium-cobalt-nickel",
       "visualRefs": ["schema:carMaterialChain"],
-      "fingerprint": "a45151596df6f4557cdf4f6ec55c30d7bd577907efeb8ea1a5a84a72c8255ec7",
+      "fingerprint": "b6ecc143278d801e867ec37a17d1ebc8e562cfbd6b815c543b7f6cbed4a3a112",
       "contentHash": "2fb0b5469f1f6c369c1493e60ecb233126e7a23f62eccc8bca2150b18d8a531a",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:21.193Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.387Z"
     },
     {
       "path": "/automobile/industrie-automobile/production/plateformes-modulaires-et-standardisation",
       "visualRefs": ["schema:sharedPlatform"],
-      "fingerprint": "f3bf97a3ae2afad2e22cb8d9d03ce82188968ae5c7f70bce9dac0d53f61d63e3",
+      "fingerprint": "e8f17f14dd958345609f46ea54e90061f3abf060b7a78b952b5bfcd60eb3aa8c",
       "contentHash": "4d07810b67ef2bda27326daf0e30ad5c7f17adbdb57ef7cfa2709c0ee89782a2",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:38.525Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.382Z"
     },
     {
       "path": "/automobile/industrie-automobile/production/production-automobile-mondiale",
       "visualRefs": ["schema:carFactoryNetwork"],
-      "fingerprint": "215f8a328c280239982b867cfb21bc20e3b7eb527dbe9c6264393e495adfcf25",
+      "fingerprint": "edf2b8a24a59541d783bbc3ced5290cac88ad367647a0b6e487c49f8f55d3b9d",
       "contentHash": "cc90b50a4751651851c3b9423e20d34696231abc8988864af138dbc49c142835",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:21.118Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.386Z"
     },
     {
       "path": "/automobile/industrie-automobile/production/qu-est-ce-qu-une-voiture-definie-par-logiciel-et-en-quoi-change-t-elle-tout",
@@ -1670,47 +1670,47 @@
     {
       "path": "/automobile/industrie-automobile/production/semi-conducteurs-automobile",
       "visualRefs": ["schema:autoChipSupply"],
-      "fingerprint": "43de6c8ea42f8f81b5dab5819cdcb690d3398c4e91bc6fefc8db1caa3f4a727a",
+      "fingerprint": "623bd63cfbad915a2f6a9b3f1c37030d5c69b0430b2faee58f270bdbc30f7d37",
       "contentHash": "d230e1bf78e1593d2544bec19822f880420ecbd20ba5ffa7b251a96c847e4bb0",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:22.677Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:03.283Z"
     },
     {
       "path": "/automobile/industrie-automobile/reglementation-automobile/controle-technique-securite-pollution",
       "visualRefs": ["schema:detailInspectionBench"],
-      "fingerprint": "7c5bdddc93d1768d42292c620c41b712d148aa40a44775c568fd8913054cf55a",
+      "fingerprint": "00ca9ee2ed61cba5606228983b44b8df7426405a03cf32c594387a4cc0e63165",
       "contentHash": "9f5f709e8f9a2bdb1a6e809dec783de36fb1b7bd8e760a4facee7e73b38f394b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:38.551Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:06.689Z"
     },
     {
       "path": "/automobile/industrie-automobile/reglementation-automobile/normes-demissions-euro",
       "visualRefs": ["schema:editionEmissionsTest"],
-      "fingerprint": "5ba35791b92d9e65804455ad32fea1088e225036a44096975e2fd3c4aab2c30d",
+      "fingerprint": "f0077abdd91531fddbcc569782de5665b21d98500df17ee5a9c91bf2f506a47b",
       "contentHash": "6fc1b9980405edd103013415af600ee5a9ad54349493bcf272c1a88abfb202f8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:22.792Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:07.988Z"
     },
     {
       "path": "/automobile/industrie-automobile/reglementation-automobile/pourquoi-la-norme-euro-7-s-interesse-t-elle-aussi-aux-freins-et-aux-pneus",
       "visualRefs": ["schema:detailAbrasionSources"],
-      "fingerprint": "3a90bbdd87366da640965d57ad4985085c54cc32fe4a3747a6d8ea83a0a5f9e4",
+      "fingerprint": "7c50cb27e0c5ca574bf15d7b4b4e8c7450abed1c1233233a1b0b618839d7b07e",
       "contentHash": "7c9436124142919c2225abbd8a31836c01d8072c9bceb42cbb5e62324463fcab",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:38.562Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.760Z"
     },
     {
       "path": "/automobile/industrie-automobile/reglementation-automobile/rappels-automobiles-securite",
       "visualRefs": ["schema:recallTrace"],
-      "fingerprint": "aeb8adef33d2fc144b6a3bcb83416394187aaa3816aa85e11a834b3680d55db0",
+      "fingerprint": "30c9352e8b684767b201c95e9c9ddbf8cde50d4cb08b41e0a08d7171b1753e66",
       "contentHash": "189486c86bb3c307720889178486d259ef49ec190fac09ec3f08c152cfca1fed",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:22.847Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.780Z"
     },
     {
       "path": "/automobile/industrie-automobile/reglementation-automobile/zones-faibles-emissions-automobile",
@@ -1724,20 +1724,20 @@
     {
       "path": "/automobile/motorisations/carburants-alternatifs/biocarburants-et-carburants-de-synthese",
       "visualRefs": ["schema:editionFuelOrigins"],
-      "fingerprint": "5d12148fa134b5f73c6ec4b3844b4bbc411da6c6337c9d339ca73e0aeb382046",
+      "fingerprint": "fefb7a7496bb6a5ff293a9a611e11cd195a8131237fbc6a9158e20b20f211eb3",
       "contentHash": "6a6fd2d42842dafd0d7288f49542f016851fb86721ac8b4930a2aabe0272a918",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:22.814Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.769Z"
     },
     {
       "path": "/automobile/motorisations/carburants-alternatifs/comment-transforme-t-on-de-l-huile-de-friture-usagee-en-carburant",
       "visualRefs": ["schema:editionOilToFuel"],
-      "fingerprint": "8d7cc7dcdfcb3a1e731de21552a2498137382c18b1fead2c5a7a525b99b8bdd4",
+      "fingerprint": "8cd5fafa2db51498284ff2e283d8c0d80651d23248d70fff01dd1797fe5cfdeb",
       "contentHash": "b532cf3a6cd1224d79562b64d32612206aa5df103356f4e32cd5db133ddb709f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:38.565Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.306Z"
     },
     {
       "path": "/automobile/motorisations/carburants-alternatifs/voiture-hydrogene-pile-combustible",
@@ -1751,11 +1751,11 @@
     {
       "path": "/automobile/motorisations/electrique/autonomie-reelle-et-cycle-dhomologation",
       "visualRefs": ["schema:energyRange"],
-      "fingerprint": "d7815377a87ae0ae3661c91be63a295ac825435ce45c7111e73b1973736ccc2c",
+      "fingerprint": "1269e3c7c60e6ead46302fb5381605aa310d3aa4fc9b0969ec676c5db9d20fb7",
       "contentHash": "02a6a14c5aec5f4ae3ae707aa91d886a1de0481faf0f1065faba9225dfe92997",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:22.814Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.776Z"
     },
     {
       "path": "/automobile/motorisations/electrique/chimies-batteries-lithium-ion-automobile",
@@ -1769,11 +1769,11 @@
     {
       "path": "/automobile/motorisations/electrique/emballement-thermique-batterie-electrique",
       "visualRefs": ["schema:detailHotCellPack"],
-      "fingerprint": "68a0fcd54734d934cbb04787c8256368635cf755b30452d692532d47589b9cb8",
+      "fingerprint": "80a520fe276eeaf3c45c4508167b1614f4b454efd667859f149f3d035c342f0e",
       "contentHash": "2c9f6e518c84baff5a9dc04173b8c1b2b37d3d231bfdda276ab10412edf90678",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:39.456Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.538Z"
     },
     {
       "path": "/automobile/motorisations/electrique/pourquoi-les-batteries-a-electrolyte-solide-font-elles-tant-rever-les-constructeurs",
@@ -1787,29 +1787,29 @@
     {
       "path": "/automobile/motorisations/electrique/pourquoi-les-moteurs-de-voitures-electriques-ont-ils-besoin-de-terres-rares",
       "visualRefs": ["schema:motorMagnets"],
-      "fingerprint": "4309ad757994d957f465840b538ab6b239a238f1189281f9cf75383dc03f2c6e",
+      "fingerprint": "dfa122cf38f887fb3a2ce5d8dea38a2b13634e37b27f8f016b43cd59a05945e0",
       "contentHash": "6bb4acf8c3a33ede8bba7f4ddb2364cff91013c3173c901f895605ec62bdef5c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:39.458Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.707Z"
     },
     {
       "path": "/automobile/motorisations/electrique/pourquoi-une-borne-de-recharge-rapide-charge-t-elle-une-voiture-electrique-bien-plus-vite",
       "visualRefs": ["schema:dcfastcharge"],
-      "fingerprint": "1354dd45a868fd6eaebc65c8b499eb2498d7ef2eb815817b327beaa4cffec5f4",
+      "fingerprint": "e28bcaa51028f3ae362521babb33fb1f44e904f8f4825b82448e70104d0c372f",
       "contentHash": "e18bc59e55d3f765202e1382879279974aa5b560fd9c82d5b514af6f85a02a7b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:39.485Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:08.542Z"
     },
     {
       "path": "/automobile/motorisations/electrique/recharge-bidirectionnelle-vehicule-reseau",
       "visualRefs": ["schema:vehicleGrid"],
-      "fingerprint": "767f0425b73072ce7be0a31b8dce1341cce0c65d3aaffca4d593c12565ee93ca",
+      "fingerprint": "a566b49ca991645d3c8363b8253206d5a8ebb6e80158949b0522145e8e82a0ae",
       "contentHash": "feed456b00bd023bd14556120fbc58c49137dededaa67caf4b10a89cc5f3ca1b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:39.392Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:11.522Z"
     },
     {
       "path": "/automobile/motorisations/electrique/recharge-et-infrastructure-des-bornes",
@@ -1823,38 +1823,38 @@
     {
       "path": "/automobile/motorisations/electrique/voiture-electrique",
       "visualRefs": ["schema:evPower"],
-      "fingerprint": "c4a0918c0c70ca657f7ca29c4148a68b1db1020d381a684f926ba7bc07d298db",
+      "fingerprint": "95b1a3632c1235417efda2d601276b5d2f52fe557933d96f77a67d25280a04cf",
       "contentHash": "1bf95d5f7a969c24437f35390b8fb139134852c02494586b9af989db92376e28",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:39.460Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:12.893Z"
     },
     {
       "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-electrique-recupere-t-elle-de-l-energie-en-freinant",
       "visualRefs": ["schema:regenbrake"],
-      "fingerprint": "f40a7d4b448dbdb4ab3e412acea38ea5a415f8e9b6547d2140135fe8e8b05a12",
+      "fingerprint": "cc6d76d861dac7b7f4db1a89c8a8a382a8382c79d175b87b4287c62e5e16173a",
       "contentHash": "a889b85b984c8e9ebad756768fcbb24541479e9d424fd2ba23203f967ec9eb0d",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:39.483Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:12.893Z"
     },
     {
       "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-hybride-legere-aide-t-elle-son-moteur-a-essence",
       "visualRefs": ["schema:mildhybrid"],
-      "fingerprint": "b4bed71b096cd2612a4ff2ee2c5333a475dbef13ee2c1f8c81cbd67801a20034",
+      "fingerprint": "9dfbd523646fd84c93827d85f17d02726b2a4da80a04ab389c90e6a55afd95e1",
       "contentHash": "beedc41b63bedafd04f4682489733bf97917827f25165e7e4984339daec1ef05",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:40.544Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:12.970Z"
     },
     {
       "path": "/automobile/motorisations/motorisations-hybrides/motorisations-hybrides-architectures",
       "visualRefs": ["schema:hybridPower"],
-      "fingerprint": "3e49c91e6d53f02855ee3bf3461c69e6235cec4004d5a67e5c40e486e3d07602",
+      "fingerprint": "ecba1c76abe8cd641c91f50ab4bea95cccb45494cd8f4f1b774679b46adf2315",
       "contentHash": "25e0ffb4fb0b867dd0009935d68d03c78fcfc32686d6a96eb2c87afb081a41c0",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:40.363Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:12.961Z"
     },
     {
       "path": "/automobile/motorisations/thermique/alimentation-carburant-injection",
@@ -4289,47 +4289,47 @@
     {
       "path": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-mangroves-protegent-elles-les-cotes-des-vagues",
       "visualRefs": ["schema:mangroveroots"],
-      "fingerprint": "c0bf4d49d51da000d62228d86878bef86b20a86718615bfd8056e95ae51dac19",
+      "fingerprint": "d955e55ec3a986ab21e59dad4f83c7651fd0488226914dea3790e5bd379b7fb3",
       "contentHash": "e7dc229562e86e560880d709b9dd503176f091c98d06710711545b27600ce661",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:53.149Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:14.796Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-vers-de-terre-rendent-ils-le-sol-fertile",
       "visualRefs": ["schema:wormsoil"],
-      "fingerprint": "2e2c04527e4cc903e29c0232b17c849315682728bc79da58ae19e54138828b3b",
+      "fingerprint": "5937a71124d24303a259691a6de6abad58729ce53dd989d23328052fd5ef4893",
       "contentHash": "e1854767822dd7ec34a1f793bf1892b1b2d20d1dc09f001c609ecf86174fec93",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:53.196Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:12.973Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/ecosystemes/haies-bocage",
       "visualRefs": ["schema:hedgerows"],
-      "fingerprint": "3b967e97e067d3a8c53271730bf920d2294f5dc64f32630caff4c6bccb91257b",
+      "fingerprint": "527def8aa734c7b7de9a62a107428a89e959b77a6fbae5216304c858573203c1",
       "contentHash": "3276b3e452f4afaa9b66b7ee8f5cc19ab735d2af9fae29dde0cd743802a3d1bd",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:53.200Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:14.864Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/ecosystemes/pourquoi-les-abeilles-sauvages-et-autres-pollinisateurs-sont-ils-precieux-pour-nos-cultures",
       "visualRefs": ["schema:flowerpollination"],
-      "fingerprint": "c6a3551d434229274956673839c22da0499e7d57e32fddc9fd053396401b4e4b",
+      "fingerprint": "6960caa34bd7aacf9394599ab819bbf1d903e9a5f9cee771abbe7cbec965b752",
       "contentHash": "175c5d9499a195ad30c37d547d5f71581b7806667bea97885127abf0106fe42f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:53.198Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:14.710Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/ecosystemes/services-ecosystemiques-biodiversite",
       "visualRefs": ["schema:natureServices"],
-      "fingerprint": "acc1766c37b8fb519a592d31302e37f0299322d9f27448a12b6154fe98240b9c",
+      "fingerprint": "6ede70700fce1705d89c53e2e055129efb9d6d7aae8717e7eb0b7435b2140f68",
       "contentHash": "e12c465661db99a3a55ca504f67951b915fc7e00c6871ef2341316a19ee6cc49",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.842Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:14.862Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/especes-menacees/liste-rouge-uicn-2025-biodiversite",
@@ -4343,11 +4343,11 @@
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/comment-lutte-t-on-contre-un-feu-de-foret",
       "visualRefs": ["schema:editionWildfireLandscape"],
-      "fingerprint": "35e5d1b39c47367e51a56d2aef3ff2b96b88c90004055af84823e7ea15cbaf7c",
+      "fingerprint": "93aafca02d93625094dfa02fdc7cdce73975bb073d2056683af21245ec282a68",
       "contentHash": "7320bf1ea0a9d83693146cca9b710a4a18a3d3b1055fc8b716e3f08f56922323",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.822Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:15.845Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/comment-survivent-les-animaux-dans-les-profondeurs-sombres-de-l-ocean",
@@ -4361,56 +4361,56 @@
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/forets-du-monde-et-deforestation",
       "visualRefs": ["schema:detailForestMosaic"],
-      "fingerprint": "f16287377c390bd21a58e0122f2060688f24599127d8c4f1d4d5348783586795",
+      "fingerprint": "7adc6d612b37cd7b7ddaffe11e2893af878aa542e0af06ff3d1133ea19260c8e",
       "contentHash": "6350fed4a48b6cbb3103a9d51852da3e30f5e3f96e96f35f7b526a12e302c32f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.278Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:17.096Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/gerer-durablement-foret",
       "visualRefs": ["schema:forestRenewal"],
-      "fingerprint": "20fac3709db75462380e9f80b0f5c5e3fb7f56dc2c6e45e9c240370962843118",
+      "fingerprint": "93c8262106c21873f15c0a4d3e0931b0244ad282caf0dc830efe57ea6903e5ed",
       "contentHash": "dd058a59cd4d648b8c7050226fd76d74887892f77144f582761d15cf7332c99c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.916Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:17.788Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/l-agroforesterie-combiner-arbres-et-cultures",
       "visualRefs": ["schema:agroforestrows"],
-      "fingerprint": "4d4cce908e72ceeffe2f084410ef9031e067ade67e49f2655587e44a41c45cbd",
+      "fingerprint": "38ea95a345f4c25e8511dd4175ab33b65c6b2a3187ac38d21dbb307763302d8b",
       "contentHash": "7d9ab76e3b06baecab8cb5d044cbf5f8e1d9166ba93e13098204d554c675017f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:54.229Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:17.791Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/le-blanchissement-des-coraux",
       "visualRefs": ["schema:coralbleach"],
-      "fingerprint": "e80c4ada70b8bb25e6f4cab92325ac094ad02e5d560d3bfeb52cf4f1a4b31e7e",
+      "fingerprint": "3b25b4091126758fad383c6f56854c6ca39d0f9cb8761a8a59df7879014c78c9",
       "contentHash": "df7651d86e83bb113b6b70dede7dc50206f0e7cde58dba449b1c36ad6803eb38",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:54.292Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:17.690Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/oceans-et-absorption-du-carbone",
       "visualRefs": ["schema:seacarbon"],
-      "fingerprint": "c2614adb24dc70b2d9ba2d17286481063b3e24fe68822182bddaf1b0f3e6bcd7",
+      "fingerprint": "c56510766d9c487b19e648ae5b6690ed870da6a33d75cba1cbfc94f71a88736a",
       "contentHash": "a193d37d35dd7dc4570d7a34677109317e49569dbc2b448907d0104c26caeb9f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.996Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:17.791Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/forets-et-oceans/pourquoi-l-acidification-des-oceans-menace-t-elle-les-recifs-coralliens",
       "visualRefs": ["schema:oceanacid"],
-      "fingerprint": "4abae81ca928227d3a113893de30072bf4b2362ae5712fb6f1da047a810d6c34",
+      "fingerprint": "256eb16b6a69da8c9a9b3d283767ab29499a28cabe637540e9388d4d8546c8fa",
       "contentHash": "c1af03d90bae05ac6845856a1c3dd07f0d6a054f6ab8bfb6a1f31aeeb7e191d5",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:34.182Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:19.019Z"
     },
     {
       "path": "/environnement-et-climat/changement-climatique/gaz-a-effet-de-serre/concentration-record-de-co2-dans-latmosphere",
@@ -4442,20 +4442,20 @@
     {
       "path": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/adaptation-au-changement-climatique",
       "visualRefs": ["schema:floodAdaptation"],
-      "fingerprint": "b55cc197b93c085c83f359f5d33633665e1eff95bbafb9cbe95821a4c060ffce",
+      "fingerprint": "a52f8e2787e8a7945b3862aacec16ac03cdca62ddb622b0baa181e90c5567824",
       "contentHash": "3b76bb9652a2ded06401cd1069788ffe453cf583904a2ad37f40948851b95266",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:34.618Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:19.001Z"
     },
     {
       "path": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/comment-les-arbres-rafraichissent-ils-une-ville-en-ete",
       "visualRefs": ["schema:citycanopy"],
-      "fingerprint": "07b71952ebfd4bed406535779543d24224ffc3e75b12a79431032219a297b394",
+      "fingerprint": "269ea65b1af939bbc23a07f20a69edc8fa713ef327a9d8938c799b769fbf9995",
       "contentHash": "569eadf1e43f15d1180f77a84ecd5bc5863f87244bba8079cdb2d37477dcf89c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:54.412Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:19.016Z"
     },
     {
       "path": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/pourquoi-le-niveau-de-la-mer-monte-t-il-et-que-devient-le-littoral",
@@ -5018,56 +5018,56 @@
     {
       "path": "/geographie-et-territoires/geographie-humaine/migrations/migrations-realites-et-idees-recues",
       "visualRefs": ["schema:migrationStock"],
-      "fingerprint": "c3a764d343940cb534f9fafc3afcfaaf1ac80cde33ceef13826f513bd3e18cf6",
+      "fingerprint": "51e495ac4efb3cc82a34855ec611183a123f6437847ab63f77466b334d9fc967",
       "contentHash": "152f543790abf30a273057fb03076c436eedc4fc119464b5c29798a24154a83e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:29.981Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:19.019Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-humaine/pourquoi-tant-de-monde-vit-il-sur-un-si-petit-bout-de-cote-en-france",
       "visualRefs": ["schema:crowdedCoast"],
-      "fingerprint": "e405533b541dd67b8b926d70af820ed55e255a8d2cce002f84b2f3f710044cdc",
+      "fingerprint": "ba67a3eb85e04db704266548b24d4f6b39042d0cc93728247b143fba44d3c332",
       "contentHash": "e41bbad6f2042aeac087620b820317962cfa238d9a5cbe2a7607659867f7b713",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:29.861Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:20.264Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-humaine/urbanisation/comment-une-grande-ville-se-debarrasse-t-elle-de-ses-dechets",
       "visualRefs": ["schema:cityWaste"],
-      "fingerprint": "7323d5518573c0dc1e700f26fb9ff3ad44e17ea5e8892f10db0f9ac99a8e83c9",
+      "fingerprint": "7f573569b0c03ca39b49819a8f50fb9cfe28661d4874adbcef8a6afeaba514da",
       "contentHash": "0d779d251936cb25f735a00e8492c1011ae765d0dbdd7f2b5afce2f1804ac1a3",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.301Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:21.617Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-humaine/urbanisation/organiser-village-autonome",
       "visualRefs": ["schema:detailVillageServices"],
-      "fingerprint": "b2632a0b445c6e196d71d7da952d89650ccba56d0ae3f49497833e05be2a61c6",
+      "fingerprint": "4c83c884ffabc1a19a73a85ec5fed1ebda6232bf8726bef49c09b283c9bd3fb8",
       "contentHash": "e7a0c2e5c36ca8b8d49b19568d5efc3c6768253395a70dcb5806361ff0af65ef",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.211Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:22.530Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-humaine/urbanisation/urbanisation-mondiale-onu",
       "visualRefs": ["schema:cityGrowth"],
-      "fingerprint": "fff895ae84b9669d66140c986fd9d92cbbd123df19686796ad8c2469df1fb085",
+      "fingerprint": "414827770e653025f40d81269bfb500904f715184250812aec9045bbd5df386b",
       "contentHash": "ada31c8d4db686a324c4620a1ffd9ba9d548d15e9de0704095235d28200df00c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.211Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:22.477Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/calendrier-saisons-cultures",
       "visualRefs": ["schema:detailSeasonalBeds"],
-      "fingerprint": "6b62e2779101f211cb3fcbda9ebeb54c0850d071afa821c71777fe7c520ac5a8",
+      "fingerprint": "403dcc1f7c6c924e34e108fbe10de68725b730fc2c88dd54f3c6a3f357cd9313",
       "contentHash": "826addb6fcfa37a96a31d3cab0f365e71894b0f2b8e596a98b893702bfe4251b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.241Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:22.496Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/classification-climats-mondiaux-koppen",
@@ -5081,11 +5081,11 @@
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/comment-nait-un-eclair-pendant-un-orage",
       "visualRefs": ["schema:stormcharges"],
-      "fingerprint": "8a67ada9fef9cf3b518ab1ad1c02e16883c51cb476356e360ea490ba225f1135",
+      "fingerprint": "4540a041b0dd6dd910df261edee5579a640cfe2672591087e4cf6172632db48f",
       "contentHash": "403be34b63240b81af6b7559d3f5e28446967b1a631f7ee086ff1d0c77da3be2",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:13.708Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:22.446Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/comment-un-cyclone-tropical-nait-il-au-dessus-d-une-mer-chaude",
@@ -5099,56 +5099,56 @@
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/les-nuages-et-ce-qu-ils-annoncent",
       "visualRefs": ["schema:cloudtypes"],
-      "fingerprint": "b7dd13f9dd71e50523b27c1dafe67e6a299b644c36a472ab06cea8a20f3d5314",
+      "fingerprint": "b064e362ef28b1ae07ba15bcaaebdb23b563ff5b422d40693fd061c077e4d263",
       "contentHash": "791cbeeaf0bb81bf444ae472bce27d688f290e611abd79233a29d1937249a9fe",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.508Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:23.565Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-mousson-apporte-t-elle-des-pluies-torrentielles-en-inde-chaque-ete",
       "visualRefs": ["schema:monsoonwind"],
-      "fingerprint": "387649bb9557307a674e1f7bfc1a2d89aae9eefe14df799b96b7b71ad7dc673a",
+      "fingerprint": "f9ba229a45fe8858c43bb66ddedc47379a3ce4f9c2bd32f442708c190fd4f3d2",
       "contentHash": "62b2f36e4e9fd5545bcfe56652c694e6bc7e185d48bf2c438b15732b2de56c08",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.767Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:23.502Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-pression-de-l-air-annonce-t-elle-la-pluie-ou-le-beau-temps",
       "visualRefs": ["schema:pressureair"],
-      "fingerprint": "30c79d6f4b4c27f78faf76838d962bda6e5c3b93cd038efee614b17811330acc",
+      "fingerprint": "a1fb65d1d170673fa9a066e4e8be25b03b786f9d0e39a546392e597acf4d18a6",
       "contentHash": "c0a6c8da48b5ce06d8e6a4cbf792e48fef8d754fd7a91110aa6c91eb880d8609",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.952Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:23.392Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-terre-est-elle-decoupee-en-24-fuseaux-horaires",
       "visualRefs": ["schema:timezone"],
-      "fingerprint": "0c1af2eb32b23a4d9ab0d069954e84a5df8b40e80d9692f4463f4e2605616e44",
+      "fingerprint": "34548af5be38aba0d540f51cf83f8e88bed15105a1b5cca3b14c98fc15530ab1",
       "contentHash": "1f863e91e1ea8dece9458ad00b9ac18a9125ad8e81b568a97efe9342adedf772",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.970Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:23.431Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/climatologie/prevoir-temps-sans-instruments",
       "visualRefs": ["schema:detailFutureClouds"],
-      "fingerprint": "1fc4d51407df94939f31e4dec15cfa9e4329991b5d733f66f92634414a712231",
+      "fingerprint": "2fc357e19252938134a681eb1f75e241fc731dcf9662ff0d530fa90ae5ad58d2",
       "contentHash": "8a391dfd125b5e8a4357fee1da58684d5f2c79ac4bf96cf1204a085d5c9af9d9",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:30.981Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:24.970Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/hydrographie/comment-la-meme-eau-voyage-t-elle-sans-fin-entre-la-mer-le-ciel-et-la-terre",
       "visualRefs": ["schema:waterjourney"],
-      "fingerprint": "688fb45706424b2ca87de8f0c861ec8cc27b159d6ff1383e702e4b00f15424cd",
+      "fingerprint": "50d66753d9e6140f5f87ecc749264ac26fdab0142a1fd928cccf589c97d86aa2",
       "contentHash": "fa03ee91816fd32103be43820b648efdf704ef6f7f8736a0700f00608661ba44",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent/README.md",
-      "reviewedAt": "2026-11-27T20:14:31.235Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:26.064Z"
     },
     {
       "path": "/geographie-et-territoires/geographie-physique/hydrographie/comment-un-fleuve-fabrique-t-il-de-nouvelles-terres-a-son-embouchure",
@@ -5342,11 +5342,11 @@
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-des-engrais-avec-l-azote-de-l-air",
       "visualRefs": ["schema:ammoniasynthesis"],
-      "fingerprint": "99a55e961c4a185d7b84b996c487c9fb55e353d1d71539db102b59448b8e5afe",
+      "fingerprint": "c9e7e51fe2317f88c552d640646ffdb5ddf3e9aac0c429ffffe519b78e75f544",
       "contentHash": "143e0ee6c55c4489c37cd97eed8dff59693854ed989b8a66e8bac8ffd623527b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:14.535Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:27.078Z"
     },
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-un-panneau-solaire-en-silicium",
@@ -5369,11 +5369,11 @@
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/la-fabrication-du-verre-procede-de-base",
       "visualRefs": ["schema:floatglass"],
-      "fingerprint": "45fb6eaaabc4df30e9c57c58b8da0b9d51c33234163b52c30781018f1b46d54e",
+      "fingerprint": "cc5993be6495051d1b031b3c151499686df266d5f94f6c0e15257f1ad0d24f35",
       "contentHash": "42e60311644a76b3de577712b211610204bb6e1c0452efe704c25becd24beb5c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:47.241Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:27.202Z"
     },
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/les-catalyseurs-accelerer-une-reaction-chimique",
@@ -5387,92 +5387,92 @@
     {
       "path": "/industries/industrie-lourde/chimie-industrielle/soude-potasse",
       "visualRefs": ["schema:editionAlkaliCompare"],
-      "fingerprint": "b86ce033a0ac3f34d5e8e5f06220ca31ff7f097ed1625aa40cf886b33895a5e9",
+      "fingerprint": "ff261e506356e41ee5b916d0dcf15cea82f2abcd0250e75a1d674eadd6179844",
       "contentHash": "c758298be97588dbfffba6c554a7754ae11842cd3b0f318e755f8ce6fbcfd499",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:14.571Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:27.209Z"
     },
     {
       "path": "/industries/industrie-lourde/siderurgie/comment-fabrique-t-on-de-l-acier-avec-un-haut-fourneau-ou-un-four-electrique",
       "visualRefs": ["schema:steelroutes"],
-      "fingerprint": "dcb4dc46fdcd32cac4f77f4da883288f68e33727a40482cb7ac18392ef7565ce",
+      "fingerprint": "2eeedc9237d781c5c84529be5ebd3e567d2d084f850120f200173c480aec7592",
       "contentHash": "b2f65178ca77116b29cef04fbc2b3ca8d90e56265dd63c538c558a0fc9ca6750",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:47.328Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:27.211Z"
     },
     {
       "path": "/industries/industrie-lourde/siderurgie/forge-travail-fer",
       "visualRefs": ["schema:anvilforge"],
-      "fingerprint": "6b4dec05ad7eeee98e325431cb11b5377d0e4ed6a4831f2ef69514772559d680",
+      "fingerprint": "d58fcdfca1bf96b3ae4bc4566607a3a418719a29795a9d2b85ac47e38ecc5dba",
       "contentHash": "b8357a6129d58b80b1b5345e46cf5d4fafa0fc539f168dd86045fe8882397608",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:47.366Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:28.245Z"
     },
     {
       "path": "/industries/industrie-lourde/siderurgie/lacier-bas-carbone-reduction-directe-hydrogene",
       "visualRefs": ["schema:ironReduction"],
-      "fingerprint": "f14c77dc8f2d83b555161984a7f7306cb4552c8dd3aa657a663bc86cf5d0cd46",
+      "fingerprint": "81fe592bd8ee8ec44fdf2aa8ef6360daf4711e4a54704ca3e16e97b58f3296c4",
       "contentHash": "16e3f4a751860b00d326ead8bc5479747b5b0d6ed735ba25a81bd831f54e4cc5",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:47.369Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:28.320Z"
     },
     {
       "path": "/industries/industrie-lourde/siderurgie/minerai-fer-bas-fourneau",
       "visualRefs": ["schema:bloomFurnace"],
-      "fingerprint": "b93e6809fb269b0b3931cd93a89174ad6e977d4525d001f5e869bcff6d851c82",
+      "fingerprint": "88692f886a02ca58d1f2e56118da8695dcba424269eafbcc86cf5a4e283b2b2b",
       "contentHash": "2d4c8c6a11cc5e0bc2f1fa9fadab12f8a62b00e858e556094e13b606c3fcf4d4",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.065Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:28.257Z"
     },
     {
       "path": "/industries/industrie-lourde/siderurgie/pourquoi-la-fonte-le-fer-et-l-acier-ne-se-comportent-ils-pas-de-la-meme-facon",
       "visualRefs": ["schema:ironCarbon"],
-      "fingerprint": "a7299cf846630004e9a4c5ecd2465107bbe9c3d214ac2bf60337701c93450c02",
+      "fingerprint": "3b0a4e59410192587331503efb4ff73cdef65113942174fa9e2e94f6b8c315e5",
       "contentHash": "7ce318bfa6a10c165d4ac2b5fab718cc63884b19c9316567113caa21ca259030",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.100Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:28.205Z"
     },
     {
       "path": "/industries/industrie-lourde/siderurgie/trempe-revenu",
       "visualRefs": ["schema:steeltemper"],
-      "fingerprint": "6d70a126218dbdc08655d1a6a1c73a61fb24ad6496790a1726378503780259e3",
+      "fingerprint": "7040ff61aa3cf3503d91f62d275ab092e337299369e1a6f692cfd2f0f0cff174",
       "contentHash": "9c446a78a2d855bb2990624cf50de09c8389bca1ef357c6f4ecb1b7f83062f07",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.075Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:29.343Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/automatisation/automatisation-industrielle-robotique-production",
       "visualRefs": ["schema:factoryArm"],
-      "fingerprint": "973442dbef82446e26d60005a54e1f5a64cc3a63c0caf96cbf2b73f1bf24cb53",
+      "fingerprint": "d9161211b5875bfec3974354303679c1edd49f05c26cabdb51b2bb4d7c0006e5",
       "contentHash": "6a457859b891bb4f36c7f76163e83c66ea830fff1ff83f10bc3a473ccc4da499",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.102Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:30.262Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/automatisation/comment-des-chariots-sans-conducteur-trouvent-ils-leur-chemin-dans-une-usine",
       "visualRefs": ["schema:factoryNavigation"],
-      "fingerprint": "c56361ebb7701b5d85ef7316a9ec425b4abc57140fcd7513980333af7a3e0582",
+      "fingerprint": "a5b513e73d7a65a7c1244e0824048bcb2cb2472f59a7a1c8e36ceb12be36375f",
       "contentHash": "73eec404650a3b9632010bc2809040bf49f170155a47a91bc69a758587c48c21",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.151Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:31.497Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/automatisation/comment-une-camera-repere-t-elle-une-piece-defectueuse-sur-une-chaine-de-production",
       "visualRefs": ["schema:visionreject"],
-      "fingerprint": "f78f6f613aa48c7e7688aa4a4d0633cbe5ee1e96b2030631fd889df8dd5832a9",
+      "fingerprint": "0b42dcae8d5053fa18042cd29dad20998a29b04765c07c839043955c1c497af6",
       "contentHash": "828611101c6a6121753015e5632d6add0c7736d5449a4fd750143c1a84bc51e6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.149Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:31.507Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/automatisation/pourquoi-la-france-cherche-t-elle-a-reindustrialiser-et-quel-role-jouent-les-robots",
@@ -5495,29 +5495,29 @@
     {
       "path": "/industries/industrie-manufacturiere/chaine-logistique/comment-la-chaine-du-froid-garde-t-elle-les-aliments-frais-pendant-leur-voyage",
       "visualRefs": ["schema:coldlogistics"],
-      "fingerprint": "f8d0e694a8e06dd8f88c9147f4079a771eef2416de669cf1f90bccd2af05a844",
+      "fingerprint": "5a6da7f084c099b76efb64bb66d151c4c948b5e8c3b4178b303116d4c0c79406",
       "contentHash": "685e860c9820297f2ba835af232ecac71093764cf7a04d48fd95fb08c0f4fbfc",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.901Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:31.502Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-caisse-lit-elle-un-code-barres",
       "visualRefs": ["schema:barcode"],
-      "fingerprint": "bb9a399d922898ae7923f17263913395f271f9d51358c2d5aac97785eff51c80",
+      "fingerprint": "3711efc546bb8ec64ecb62dcb063da6641946407bbc37f2c55cd290355c2e772",
       "contentHash": "bd0ef24511d9919b50828018ba79dab85d5949b2dc4f36e2f3c6066f9bfdfa29",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.915Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:31.474Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-simple-boite-en-acier-a-t-elle-change-la-facon-dont-voyagent-les-objets",
       "visualRefs": ["schema:intermodal"],
-      "fingerprint": "cc4424a4eedf7f989efd4c7766a1207f1471a68051f266a913689f3df77decfe",
+      "fingerprint": "2437c943b42a36f86013de08027265ba47beb1661e9bdb37b7361bb82eadc266",
       "contentHash": "88cda2e5bb2338ccb8afc067c81d3ed00e85c4c8c39b8e6ea10aa2e64420529d",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.877Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:32.662Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/chaine-logistique/pourquoi-l-europe-construit-elle-des-usines-geantes-de-batteries-et-reussissent-elles",
@@ -5531,20 +5531,20 @@
     {
       "path": "/industries/industrie-manufacturiere/chaine-logistique/qu-est-ce-qu-un-fab-lab-et-que-peut-on-y-fabriquer",
       "visualRefs": ["schema:fabPrototype"],
-      "fingerprint": "8b59d6404497770516a9d4f4109ea35afd065d93e04cda09cbdefb1868a46ff8",
+      "fingerprint": "08fb594b1828ce19b0b6343c6511e81f974ef5cb600efbcd8e435b9d036728e4",
       "contentHash": "35da8a6c79b2486bb9132072229311c6a7771b25b7b5c0c68a2a98df008b8624",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.925Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:32.293Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/chaine-logistique/stocker-conserver-marchandises",
       "visualRefs": ["schema:warehouseFlow"],
-      "fingerprint": "cc737bbe49a4ede7dfcd242cbb5857717d545a925edaf2704333ee3c0718caca",
+      "fingerprint": "4ab6b145636566303ac485c7a3c31a7aef1d05e4a03a255da8654831083f4995",
       "contentHash": "a0b4f237d1f3f9695f3adb97f9f514671be0a7f307c43df6684c153d33c2aa32",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.971Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:32.232Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/qualite-et-normalisation/mesurer-avec-precision",
@@ -5558,11 +5558,11 @@
     {
       "path": "/industries/industrie-manufacturiere/qualite-et-normalisation/normalisation-et-controle-qualite",
       "visualRefs": ["schema:threadFit"],
-      "fingerprint": "f4ed4e4e8e137278685650edddf8e23e30a192c38a4ee4cae0bd7e0d88dc756b",
+      "fingerprint": "424d854c3e928aab31ff6c7f0499d5886b5b17a7c307c32d1cc9473832c57420",
       "contentHash": "59ff7a08f50afea1ff1c05866b1e6e485125a4e966d5fd5e28353487a1952ab3",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:48.926Z"
+      "evidence": "docs/qa/planches-modernes-200/README.md",
+      "reviewedAt": "2026-12-06T16:37:32.293Z"
     },
     {
       "path": "/industries/industrie-manufacturiere/qualite-et-normalisation/pourquoi-la-france-a-t-elle-invente-le-metre",

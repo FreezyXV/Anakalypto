@@ -164,14 +164,21 @@ export const industryLogistics = {
       ...[66, 151, 241].map((x, i) =>
         box(id, x, i === 1 && s === 2 ? 150 : 119, 56, 15, i === 1 ? "copper" : "steel"),
       ),
-      panel(id, 152, 55, 59, 39, "iron"),
-      ...joint(id, 183, 91, 9, "glass"),
-      fillPath(s === 0 ? "M181 98l-23 27h52Z" : "M181 98l-15 26h36Z", "#ccbd85", "#a9976c", 0.62),
+      surface(id, "M154 63l12-11h42l9 10v27l-10 7h-53Z", "iron"),
+      surface(id, "M158 66h47v21h-47Z", "steel", 0.8),
+      stroke("M163 71h20m-20 6h13", "#637d8a", 1.2),
+      oval(197, 76, 3.2, 3.2, "#7caea0", "#456b63"),
+      ...joint(id, 182, 91, 9, "glass"),
+      fillPath("M178 98l-17 26h43l-18-26Z", "#8db4bb", "none", 0.62),
+      stroke("M181 99v24", "#eff9f7", 1.2, "3 2"),
       s === 1
-        ? [stroke("M155 124h55m-54-4v8m53-8v8", heat, 1.6), label(254, 69, "Tolérance", heat)]
+        ? [
+            stroke("M155 124h55m-54-4v8m53-8v8", heat, 1.6),
+            link(263, 79, "Tolérance", "M244 83l-38 36", heat),
+          ]
         : s === 2
-          ? [stream(180, 129, 180, 158, heat), label(258, 68, "Éjection", heat)]
-          : label(76, 67, "Éclairage", cold),
+          ? [stream(180, 129, 180, 158, heat), link(266, 187, "Éjection", "M245 174l-39-15", heat)]
+          : link(85, 67, "Caméra", "M113 70l37 4", cold),
     ],
   },
   coldlogistics: {

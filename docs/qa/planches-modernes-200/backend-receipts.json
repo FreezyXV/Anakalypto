@@ -1,0 +1,702 @@
+[
+  {
+    "key": "shadowstage",
+    "ref": "LEC-C138E40A8951",
+    "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/d-ou-viennent-les-marionnettes-et-le-theatre-d-ombres",
+    "status": "READY",
+    "visualRefs": ["schema:shadowstage"]
+  },
+  {
+    "key": "letterForms",
+    "ref": "LEC-2CBDAA42FE74",
+    "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/histoire-de-la-typographie",
+    "status": "READY",
+    "visualRefs": ["schema:letterForms"]
+  },
+  {
+    "key": "engraving",
+    "ref": "LEC-E8B58BA328EB",
+    "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-une-gravure-permet-elle-d-imprimer-la-meme-image-des-dizaines-de-fois",
+    "status": "READY",
+    "visualRefs": ["schema:engraving"]
+  },
+  {
+    "key": "balletPose",
+    "ref": "LEC-F6478DCE1E67",
+    "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/naissance-du-ballet-classique",
+    "status": "READY",
+    "visualRefs": ["schema:balletPose"]
+  },
+  {
+    "key": "operaStage",
+    "ref": "LEC-67B0D253E10F",
+    "path": "/arts-et-culture/arts-du-spectacle/opera-et-arts-lyriques/naissance-de-lopera-en-italie",
+    "status": "READY",
+    "visualRefs": ["schema:operaStage"]
+  },
+  {
+    "key": "pitchfork",
+    "ref": "LEC-EE0399309268",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/diapason-a440-norme-internationale",
+    "status": "READY",
+    "visualRefs": ["schema:pitchfork"]
+  },
+  {
+    "key": "fluteair",
+    "ref": "LEC-2912B100D0AF",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/comment-une-flute-transforme-t-elle-un-souffle-en-musique",
+    "status": "READY",
+    "visualRefs": ["schema:fluteair"]
+  },
+  {
+    "key": "leadtype",
+    "ref": "LEC-0A9070E203DF",
+    "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-la-typographie-est-elle-passee-du-plomb-a-l-ecran",
+    "status": "READY",
+    "visualRefs": ["schema:leadtype"]
+  },
+  {
+    "key": "stageChorus",
+    "ref": "LEC-BD4259C7CA75",
+    "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/origines-theatre-grec-antique",
+    "status": "READY",
+    "visualRefs": ["schema:stageChorus"]
+  },
+  {
+    "key": "claykiln",
+    "ref": "LEC-113051597F4D",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-l-argile-devient-elle-dure-comme-de-la-pierre-dans-un-four",
+    "status": "READY",
+    "visualRefs": ["schema:claykiln"]
+  },
+  {
+    "key": "novelReaders",
+    "ref": "LEC-89AB300B1BFA",
+    "path": "/arts-et-culture/litterature-et-ecriture/genres-litteraires/naissance-du-roman-moderne",
+    "status": "READY",
+    "visualRefs": ["schema:novelReaders"]
+  },
+  {
+    "key": "pigmentLayers",
+    "ref": "LEC-000BCD8AE603",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pourquoi-certains-pigments-des-maitres-anciens-etaient-ils-dangereux",
+    "status": "READY",
+    "visualRefs": ["schema:pigmentLayers"]
+  },
+  {
+    "key": "syncsound",
+    "ref": "LEC-85C0925E7820",
+    "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-le-cinema-a-t-il-appris-a-parler",
+    "status": "READY",
+    "visualRefs": ["schema:syncsound"]
+  },
+  {
+    "key": "pigmentbinder",
+    "ref": "LEC-35F7ABD77EBF",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pigments-fabrication-couleurs",
+    "status": "READY",
+    "visualRefs": ["schema:pigmentbinder"]
+  },
+  {
+    "key": "paintingAuction",
+    "ref": "LEC-DD6C127313B7",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/salvator-mundi-record-denchere",
+    "status": "READY",
+    "visualRefs": ["schema:paintingAuction"]
+  },
+  {
+    "key": "papyrussheet",
+    "ref": "LEC-BF0D9C1CC3DD",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-les-egyptiens-fabriquaient-ils-des-feuilles-avec-une-plante",
+    "status": "READY",
+    "visualRefs": ["schema:papyrussheet"]
+  },
+  {
+    "key": "printing",
+    "ref": "LEC-41D6FCE26309",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/invention-de-limprimerie-a-caracteres-mobiles",
+    "status": "READY",
+    "visualRefs": ["schema:printing"]
+  },
+  {
+    "key": "earlyCinema",
+    "ref": "LEC-97D96F55D39D",
+    "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/premiere-projection-cinematographe-lumiere",
+    "status": "READY",
+    "visualRefs": ["schema:earlyCinema"]
+  },
+  {
+    "key": "paperfibres",
+    "ref": "LEC-C94A4ED4EA09",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/fabriquer-papier",
+    "status": "READY",
+    "visualRefs": ["schema:paperfibres"]
+  },
+  {
+    "key": "inkTools",
+    "ref": "LEC-C6384D81D6B1",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/encre-outils-ecriture",
+    "status": "READY",
+    "visualRefs": ["schema:inkTools"]
+  },
+  {
+    "key": "capitals",
+    "ref": "LEC-49870EA70E08",
+    "path": "/arts-et-culture/patrimoine/architecture/ordres-architecturaux-grecs",
+    "status": "READY",
+    "visualRefs": ["schema:capitals"]
+  },
+  {
+    "key": "heritageListing",
+    "ref": "LEC-4DBFDA420D41",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/liste-du-patrimoine-mondial-unesco",
+    "status": "READY",
+    "visualRefs": ["schema:heritageListing"]
+  },
+  {
+    "key": "archivesClimate",
+    "ref": "LEC-674EF3E46931",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/archives-bibliotheques-preservation",
+    "status": "READY",
+    "visualRefs": ["schema:archivesClimate"]
+  },
+  {
+    "key": "vernacularHouse",
+    "ref": "LEC-87A24594C2C7",
+    "path": "/arts-et-culture/patrimoine/architecture/architecture-vernaculaire",
+    "status": "READY",
+    "visualRefs": ["schema:vernacularHouse"]
+  },
+  {
+    "key": "livingHeritage",
+    "ref": "LEC-F2C6B12D6B0A",
+    "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/patrimoine-culturel-immateriel",
+    "status": "READY",
+    "visualRefs": ["schema:livingHeritage"]
+  },
+  {
+    "key": "gothicvault",
+    "ref": "LEC-58AF670F6257",
+    "path": "/arts-et-culture/patrimoine/architecture/art-gothique-et-croisee-dogives",
+    "status": "READY",
+    "visualRefs": ["schema:gothicvault"]
+  },
+  {
+    "key": "artRestoration",
+    "ref": "LEC-671435110C25",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/comment-decide-t-on-de-restaurer-une-uvre-sans-la-trahir",
+    "status": "READY",
+    "visualRefs": ["schema:artRestoration"]
+  },
+  {
+    "key": "towerWind",
+    "ref": "LEC-3DBC941D2DC2",
+    "path": "/arts-et-culture/patrimoine/architecture/burj-khalifa-exemple-architectural",
+    "status": "READY",
+    "visualRefs": ["schema:towerWind"]
+  },
+  {
+    "key": "curiosityCabinet",
+    "ref": "LEC-A760EDF1B221",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-les-princes-collectionnaient-ils-des-objets-etranges",
+    "status": "READY",
+    "visualRefs": ["schema:curiosityCabinet"]
+  },
+  {
+    "key": "diglayers",
+    "ref": "LEC-CFAE218AC7F1",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-fouille-t-on-avant-de-construire-une-route",
+    "status": "READY",
+    "visualRefs": ["schema:diglayers"]
+  },
+  {
+    "key": "autoInnovations",
+    "ref": "LEC-DFC1986DCB95",
+    "path": "/automobile/industrie-automobile/histoire-innovations-automobiles",
+    "status": "READY",
+    "visualRefs": ["schema:autoInnovations"]
+  },
+  {
+    "key": "detailOwnershipCosts",
+    "ref": "LEC-9CDAD179B541",
+    "path": "/automobile/industrie-automobile/marche/cout-total-possession-voiture",
+    "status": "READY",
+    "visualRefs": ["schema:detailOwnershipCosts"]
+  },
+  {
+    "key": "autoChipSupply",
+    "ref": "LEC-848F45B0FF56",
+    "path": "/automobile/industrie-automobile/production/semi-conducteurs-automobile",
+    "status": "READY",
+    "visualRefs": ["schema:autoChipSupply"]
+  },
+  {
+    "key": "detailCarMarket",
+    "ref": "LEC-F9318CB235BD",
+    "path": "/automobile/industrie-automobile/marche/marche-automobile-mondial-regions",
+    "status": "READY",
+    "visualRefs": ["schema:detailCarMarket"]
+  },
+  {
+    "key": "carMaterials",
+    "ref": "LEC-692AED93C6B7",
+    "path": "/automobile/industrie-automobile/production/materiaux-automobile-acier-aluminium-composites",
+    "status": "READY",
+    "visualRefs": ["schema:carMaterials"]
+  },
+  {
+    "key": "detailLeaseReturn",
+    "ref": "LEC-13F3A436ECB4",
+    "path": "/automobile/industrie-automobile/marche/location-longue-duree-propriete-automobile",
+    "status": "READY",
+    "visualRefs": ["schema:detailLeaseReturn"]
+  },
+  {
+    "key": "sharedPlatform",
+    "ref": "LEC-CCCD632F4288",
+    "path": "/automobile/industrie-automobile/production/plateformes-modulaires-et-standardisation",
+    "status": "READY",
+    "visualRefs": ["schema:sharedPlatform"]
+  },
+  {
+    "key": "movingAssembly",
+    "ref": "LEC-BBC4E8A00244",
+    "path": "/automobile/industrie-automobile/production/comment-la-chaine-de-montage-de-ford-a-t-elle-change-la-fabrication-des-voitures",
+    "status": "READY",
+    "visualRefs": ["schema:movingAssembly"]
+  },
+  {
+    "key": "carFactoryNetwork",
+    "ref": "LEC-4578EE5D9BE3",
+    "path": "/automobile/industrie-automobile/production/production-automobile-mondiale",
+    "status": "READY",
+    "visualRefs": ["schema:carFactoryNetwork"]
+  },
+  {
+    "key": "carMaterialChain",
+    "ref": "LEC-568E40F7249A",
+    "path": "/automobile/industrie-automobile/production/matieres-premieres-automobile-lithium-cobalt-nickel",
+    "status": "READY",
+    "visualRefs": ["schema:carMaterialChain"]
+  },
+  {
+    "key": "detailInspectionBench",
+    "ref": "LEC-59644BB0E4E8",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/controle-technique-securite-pollution",
+    "status": "READY",
+    "visualRefs": ["schema:detailInspectionBench"]
+  },
+  {
+    "key": "editionEmissionsTest",
+    "ref": "LEC-3C95F002E8F4",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/normes-demissions-euro",
+    "status": "READY",
+    "visualRefs": ["schema:editionEmissionsTest"]
+  },
+  {
+    "key": "editionOilToFuel",
+    "ref": "LEC-9ACB599879BB",
+    "path": "/automobile/motorisations/carburants-alternatifs/comment-transforme-t-on-de-l-huile-de-friture-usagee-en-carburant",
+    "status": "READY",
+    "visualRefs": ["schema:editionOilToFuel"]
+  },
+  {
+    "key": "dcfastcharge",
+    "ref": "LEC-1E87DF67DADE",
+    "path": "/automobile/motorisations/electrique/pourquoi-une-borne-de-recharge-rapide-charge-t-elle-une-voiture-electrique-bien-plus-vite",
+    "status": "READY",
+    "visualRefs": ["schema:dcfastcharge"]
+  },
+  {
+    "key": "detailHotCellPack",
+    "ref": "LEC-9839A47BA625",
+    "path": "/automobile/motorisations/electrique/emballement-thermique-batterie-electrique",
+    "status": "READY",
+    "visualRefs": ["schema:detailHotCellPack"]
+  },
+  {
+    "key": "motorMagnets",
+    "ref": "LEC-439B2DAC5A15",
+    "path": "/automobile/motorisations/electrique/pourquoi-les-moteurs-de-voitures-electriques-ont-ils-besoin-de-terres-rares",
+    "status": "READY",
+    "visualRefs": ["schema:motorMagnets"]
+  },
+  {
+    "key": "detailAbrasionSources",
+    "ref": "LEC-3D99A40316C9",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/pourquoi-la-norme-euro-7-s-interesse-t-elle-aussi-aux-freins-et-aux-pneus",
+    "status": "READY",
+    "visualRefs": ["schema:detailAbrasionSources"]
+  },
+  {
+    "key": "recallTrace",
+    "ref": "LEC-1855A6CA729A",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/rappels-automobiles-securite",
+    "status": "READY",
+    "visualRefs": ["schema:recallTrace"]
+  },
+  {
+    "key": "editionFuelOrigins",
+    "ref": "LEC-4F206208EFF3",
+    "path": "/automobile/motorisations/carburants-alternatifs/biocarburants-et-carburants-de-synthese",
+    "status": "READY",
+    "visualRefs": ["schema:editionFuelOrigins"]
+  },
+  {
+    "key": "energyRange",
+    "ref": "LEC-DBC53D5DC3BC",
+    "path": "/automobile/motorisations/electrique/autonomie-reelle-et-cycle-dhomologation",
+    "status": "READY",
+    "visualRefs": ["schema:energyRange"]
+  },
+  {
+    "key": "vehicleGrid",
+    "ref": "LEC-9DE2FC0E4A4F",
+    "path": "/automobile/motorisations/electrique/recharge-bidirectionnelle-vehicule-reseau",
+    "status": "READY",
+    "visualRefs": ["schema:vehicleGrid"]
+  },
+  {
+    "key": "evPower",
+    "ref": "LEC-686FF4DBA7CB",
+    "path": "/automobile/motorisations/electrique/voiture-electrique",
+    "status": "READY",
+    "visualRefs": ["schema:evPower"]
+  },
+  {
+    "key": "regenbrake",
+    "ref": "LEC-A69CBB0BF74B",
+    "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-electrique-recupere-t-elle-de-l-energie-en-freinant",
+    "status": "READY",
+    "visualRefs": ["schema:regenbrake"]
+  },
+  {
+    "key": "mildhybrid",
+    "ref": "LEC-D839C3151DD0",
+    "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-hybride-legere-aide-t-elle-son-moteur-a-essence",
+    "status": "READY",
+    "visualRefs": ["schema:mildhybrid"]
+  },
+  {
+    "key": "hybridPower",
+    "ref": "LEC-339F23BFAA8C",
+    "path": "/automobile/motorisations/motorisations-hybrides/motorisations-hybrides-architectures",
+    "status": "READY",
+    "visualRefs": ["schema:hybridPower"]
+  },
+  {
+    "key": "wormsoil",
+    "ref": "LEC-51038463BCDB",
+    "path": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-vers-de-terre-rendent-ils-le-sol-fertile",
+    "status": "READY",
+    "visualRefs": ["schema:wormsoil"]
+  },
+  {
+    "key": "flowerpollination",
+    "ref": "LEC-2CE7EB458037",
+    "path": "/environnement-et-climat/biodiversite/ecosystemes/pourquoi-les-abeilles-sauvages-et-autres-pollinisateurs-sont-ils-precieux-pour-nos-cultures",
+    "status": "READY",
+    "visualRefs": ["schema:flowerpollination"]
+  },
+  {
+    "key": "mangroveroots",
+    "ref": "LEC-027FE0393F3A",
+    "path": "/environnement-et-climat/biodiversite/ecosystemes/comment-les-mangroves-protegent-elles-les-cotes-des-vagues",
+    "status": "READY",
+    "visualRefs": ["schema:mangroveroots"]
+  },
+  {
+    "key": "hedgerows",
+    "ref": "LEC-1365D448F288",
+    "path": "/environnement-et-climat/biodiversite/ecosystemes/haies-bocage",
+    "status": "READY",
+    "visualRefs": ["schema:hedgerows"]
+  },
+  {
+    "key": "natureServices",
+    "ref": "LEC-04CA586E1DB6",
+    "path": "/environnement-et-climat/biodiversite/ecosystemes/services-ecosystemiques-biodiversite",
+    "status": "READY",
+    "visualRefs": ["schema:natureServices"]
+  },
+  {
+    "key": "editionWildfireLandscape",
+    "ref": "LEC-D95D399BB328",
+    "path": "/environnement-et-climat/biodiversite/forets-et-oceans/comment-lutte-t-on-contre-un-feu-de-foret",
+    "status": "READY",
+    "visualRefs": ["schema:editionWildfireLandscape"]
+  },
+  {
+    "key": "detailForestMosaic",
+    "ref": "LEC-B4BB75EA3261",
+    "path": "/environnement-et-climat/biodiversite/forets-et-oceans/forets-du-monde-et-deforestation",
+    "status": "READY",
+    "visualRefs": ["schema:detailForestMosaic"]
+  },
+  {
+    "key": "coralbleach",
+    "ref": "LEC-579CE2C8CCBC",
+    "path": "/environnement-et-climat/biodiversite/forets-et-oceans/le-blanchissement-des-coraux",
+    "status": "READY",
+    "visualRefs": ["schema:coralbleach"]
+  },
+  {
+    "key": "forestRenewal",
+    "ref": "LEC-953CCEA6C721",
+    "path": "/environnement-et-climat/biodiversite/forets-et-oceans/gerer-durablement-foret",
+    "status": "READY",
+    "visualRefs": ["schema:forestRenewal"]
+  },
+  {
+    "key": "agroforestrows",
+    "ref": "LEC-C080879D0E3B",
+    "path": "/environnement-et-climat/biodiversite/forets-et-oceans/l-agroforesterie-combiner-arbres-et-cultures",
+    "status": "READY",
+    "visualRefs": ["schema:agroforestrows"]
+  },
+  {
+    "key": "seacarbon",
+    "ref": "LEC-EE7263911EC5",
+    "path": "/environnement-et-climat/biodiversite/forets-et-oceans/oceans-et-absorption-du-carbone",
+    "status": "READY",
+    "visualRefs": ["schema:seacarbon"]
+  },
+  {
+    "key": "floodAdaptation",
+    "ref": "LEC-64BC916366EE",
+    "path": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/adaptation-au-changement-climatique",
+    "status": "READY",
+    "visualRefs": ["schema:floodAdaptation"]
+  },
+  {
+    "key": "migrationStock",
+    "ref": "LEC-134EBA83577F",
+    "path": "/geographie-et-territoires/geographie-humaine/migrations/migrations-realites-et-idees-recues",
+    "status": "READY",
+    "visualRefs": ["schema:migrationStock"]
+  },
+  {
+    "key": "oceanacid",
+    "ref": "LEC-AF86C8B75BC1",
+    "path": "/environnement-et-climat/biodiversite/forets-et-oceans/pourquoi-l-acidification-des-oceans-menace-t-elle-les-recifs-coralliens",
+    "status": "READY",
+    "visualRefs": ["schema:oceanacid"]
+  },
+  {
+    "key": "citycanopy",
+    "ref": "LEC-26EAB4A19BE4",
+    "path": "/environnement-et-climat/changement-climatique/impacts-et-adaptation/comment-les-arbres-rafraichissent-ils-une-ville-en-ete",
+    "status": "READY",
+    "visualRefs": ["schema:citycanopy"]
+  },
+  {
+    "key": "crowdedCoast",
+    "ref": "LEC-7541C10D2DBA",
+    "path": "/geographie-et-territoires/geographie-humaine/pourquoi-tant-de-monde-vit-il-sur-un-si-petit-bout-de-cote-en-france",
+    "status": "READY",
+    "visualRefs": ["schema:crowdedCoast"]
+  },
+  {
+    "key": "cityWaste",
+    "ref": "LEC-9A64E7A09F65",
+    "path": "/geographie-et-territoires/geographie-humaine/urbanisation/comment-une-grande-ville-se-debarrasse-t-elle-de-ses-dechets",
+    "status": "READY",
+    "visualRefs": ["schema:cityWaste"]
+  },
+  {
+    "key": "stormcharges",
+    "ref": "LEC-BBB986E053CC",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/comment-nait-un-eclair-pendant-un-orage",
+    "status": "READY",
+    "visualRefs": ["schema:stormcharges"]
+  },
+  {
+    "key": "cityGrowth",
+    "ref": "LEC-EB7119BA1527",
+    "path": "/geographie-et-territoires/geographie-humaine/urbanisation/urbanisation-mondiale-onu",
+    "status": "READY",
+    "visualRefs": ["schema:cityGrowth"]
+  },
+  {
+    "key": "detailSeasonalBeds",
+    "ref": "LEC-1E107DC95DE9",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/calendrier-saisons-cultures",
+    "status": "READY",
+    "visualRefs": ["schema:detailSeasonalBeds"]
+  },
+  {
+    "key": "detailVillageServices",
+    "ref": "LEC-EC10B4112D84",
+    "path": "/geographie-et-territoires/geographie-humaine/urbanisation/organiser-village-autonome",
+    "status": "READY",
+    "visualRefs": ["schema:detailVillageServices"]
+  },
+  {
+    "key": "pressureair",
+    "ref": "LEC-22450D29A0D0",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-pression-de-l-air-annonce-t-elle-la-pluie-ou-le-beau-temps",
+    "status": "READY",
+    "visualRefs": ["schema:pressureair"]
+  },
+  {
+    "key": "timezone",
+    "ref": "LEC-D1C2A218EF7C",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-terre-est-elle-decoupee-en-24-fuseaux-horaires",
+    "status": "READY",
+    "visualRefs": ["schema:timezone"]
+  },
+  {
+    "key": "monsoonwind",
+    "ref": "LEC-5A3184CC6A96",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/pourquoi-la-mousson-apporte-t-elle-des-pluies-torrentielles-en-inde-chaque-ete",
+    "status": "READY",
+    "visualRefs": ["schema:monsoonwind"]
+  },
+  {
+    "key": "cloudtypes",
+    "ref": "LEC-8EFA7FDFF634",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/les-nuages-et-ce-qu-ils-annoncent",
+    "status": "READY",
+    "visualRefs": ["schema:cloudtypes"]
+  },
+  {
+    "key": "detailFutureClouds",
+    "ref": "LEC-7544E84CCEDE",
+    "path": "/geographie-et-territoires/geographie-physique/climatologie/prevoir-temps-sans-instruments",
+    "status": "READY",
+    "visualRefs": ["schema:detailFutureClouds"]
+  },
+  {
+    "key": "waterjourney",
+    "ref": "LEC-62F05D5DCBE6",
+    "path": "/geographie-et-territoires/geographie-physique/hydrographie/comment-la-meme-eau-voyage-t-elle-sans-fin-entre-la-mer-le-ciel-et-la-terre",
+    "status": "READY",
+    "visualRefs": ["schema:waterjourney"]
+  },
+  {
+    "key": "ammoniasynthesis",
+    "ref": "LEC-E66366BEA079",
+    "path": "/industries/industrie-lourde/chimie-industrielle/comment-fabrique-t-on-des-engrais-avec-l-azote-de-l-air",
+    "status": "READY",
+    "visualRefs": ["schema:ammoniasynthesis"]
+  },
+  {
+    "key": "editionAlkaliCompare",
+    "ref": "LEC-EC9B216E9513",
+    "path": "/industries/industrie-lourde/chimie-industrielle/soude-potasse",
+    "status": "READY",
+    "visualRefs": ["schema:editionAlkaliCompare"]
+  },
+  {
+    "key": "steelroutes",
+    "ref": "LEC-DE84E84AEC2F",
+    "path": "/industries/industrie-lourde/siderurgie/comment-fabrique-t-on-de-l-acier-avec-un-haut-fourneau-ou-un-four-electrique",
+    "status": "READY",
+    "visualRefs": ["schema:steelroutes"]
+  },
+  {
+    "key": "floatglass",
+    "ref": "LEC-D6A5A0713C29",
+    "path": "/industries/industrie-lourde/chimie-industrielle/la-fabrication-du-verre-procede-de-base",
+    "status": "READY",
+    "visualRefs": ["schema:floatglass"]
+  },
+  {
+    "key": "ironCarbon",
+    "ref": "LEC-E900A0F1D402",
+    "path": "/industries/industrie-lourde/siderurgie/pourquoi-la-fonte-le-fer-et-l-acier-ne-se-comportent-ils-pas-de-la-meme-facon",
+    "status": "READY",
+    "visualRefs": ["schema:ironCarbon"]
+  },
+  {
+    "key": "anvilforge",
+    "ref": "LEC-F27C9CD4A48D",
+    "path": "/industries/industrie-lourde/siderurgie/forge-travail-fer",
+    "status": "READY",
+    "visualRefs": ["schema:anvilforge"]
+  },
+  {
+    "key": "bloomFurnace",
+    "ref": "LEC-962AAB02731C",
+    "path": "/industries/industrie-lourde/siderurgie/minerai-fer-bas-fourneau",
+    "status": "READY",
+    "visualRefs": ["schema:bloomFurnace"]
+  },
+  {
+    "key": "ironReduction",
+    "ref": "LEC-884FA96123B1",
+    "path": "/industries/industrie-lourde/siderurgie/lacier-bas-carbone-reduction-directe-hydrogene",
+    "status": "READY",
+    "visualRefs": ["schema:ironReduction"]
+  },
+  {
+    "key": "steeltemper",
+    "ref": "LEC-1BE8E15DC109",
+    "path": "/industries/industrie-lourde/siderurgie/trempe-revenu",
+    "status": "READY",
+    "visualRefs": ["schema:steeltemper"]
+  },
+  {
+    "key": "factoryArm",
+    "ref": "LEC-F53CE0E78763",
+    "path": "/industries/industrie-manufacturiere/automatisation/automatisation-industrielle-robotique-production",
+    "status": "READY",
+    "visualRefs": ["schema:factoryArm"]
+  },
+  {
+    "key": "barcode",
+    "ref": "LEC-4751CD3A227C",
+    "path": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-caisse-lit-elle-un-code-barres",
+    "status": "READY",
+    "visualRefs": ["schema:barcode"]
+  },
+  {
+    "key": "factoryNavigation",
+    "ref": "LEC-2F4C38CA7D42",
+    "path": "/industries/industrie-manufacturiere/automatisation/comment-des-chariots-sans-conducteur-trouvent-ils-leur-chemin-dans-une-usine",
+    "status": "READY",
+    "visualRefs": ["schema:factoryNavigation"]
+  },
+  {
+    "key": "coldlogistics",
+    "ref": "LEC-5E738B9A0AE8",
+    "path": "/industries/industrie-manufacturiere/chaine-logistique/comment-la-chaine-du-froid-garde-t-elle-les-aliments-frais-pendant-leur-voyage",
+    "status": "READY",
+    "visualRefs": ["schema:coldlogistics"]
+  },
+  {
+    "key": "visionreject",
+    "ref": "LEC-FAE0F24FDECA",
+    "path": "/industries/industrie-manufacturiere/automatisation/comment-une-camera-repere-t-elle-une-piece-defectueuse-sur-une-chaine-de-production",
+    "status": "READY",
+    "visualRefs": ["schema:visionreject"]
+  },
+  {
+    "key": "warehouseFlow",
+    "ref": "LEC-81E745FA9DAE",
+    "path": "/industries/industrie-manufacturiere/chaine-logistique/stocker-conserver-marchandises",
+    "status": "READY",
+    "visualRefs": ["schema:warehouseFlow"]
+  },
+  {
+    "key": "fabPrototype",
+    "ref": "LEC-30CAF01D2F8E",
+    "path": "/industries/industrie-manufacturiere/chaine-logistique/qu-est-ce-qu-un-fab-lab-et-que-peut-on-y-fabriquer",
+    "status": "READY",
+    "visualRefs": ["schema:fabPrototype"]
+  },
+  {
+    "key": "threadFit",
+    "ref": "LEC-F5DDF56ED110",
+    "path": "/industries/industrie-manufacturiere/qualite-et-normalisation/normalisation-et-controle-qualite",
+    "status": "READY",
+    "visualRefs": ["schema:threadFit"]
+  },
+  {
+    "key": "intermodal",
+    "ref": "LEC-E64DC17D5B6E",
+    "path": "/industries/industrie-manufacturiere/chaine-logistique/comment-une-simple-boite-en-acier-a-t-elle-change-la-facon-dont-voyagent-les-objets",
+    "status": "READY",
+    "visualRefs": ["schema:intermodal"]
+  }
+]

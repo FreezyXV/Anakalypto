@@ -1,3 +1,4 @@
+import nextModernPlates from "../../docs/qa/planches-modernes-200/rendus.json";
 import modernPlates from "../../docs/qa/planches-modernes-100/rendus.json";
 import finalDiagrams from "../../docs/qa/refonte-finale/rendus.json";
 import finalWorkshops from "../../docs/qa/refonte-finale/ateliers-rendus.json";
@@ -21,6 +22,7 @@ export const reviewedDiagramHashes: Readonly<Record<string, string[]>> = {
   ...nextHundred,
   ...finalDiagrams,
   ...modernPlates,
+  ...nextModernPlates,
 };
 export const reviewedWorkshopHashes = {
   ...review.workshops,
@@ -42,6 +44,7 @@ export function hasRefinedDiagram(id: string) {
     Object.hasOwn(hundred, id) ||
     Object.hasOwn(nextHundred, id) ||
     Object.hasOwn(finalDiagrams, id) ||
-    Object.hasOwn(modernPlates, id)
+    Object.hasOwn(modernPlates, id) ||
+    Object.hasOwn(nextModernPlates, id)
   );
 }

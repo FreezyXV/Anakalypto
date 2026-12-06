@@ -156,7 +156,7 @@ const drivingUnits = (id: string, s: number, variant: "power" | "hybrid") => [
           : s === 1
             ? stream(137, 139, 116, 139, heat)
             : stream(190, 140, 216, 140, cold),
-        s !== 2 && label(94, 159, "Thermique", heat),
+        s !== 2 && link(91, 187, "Thermique", "M92 174l7-40", heat),
       ],
 ];
 
@@ -280,6 +280,8 @@ export const autoElectric = {
             ],
       label(84, 69, "Batterie", cold),
       label(183, 167, s === 1 ? "Génératrice" : "Moteur", forest),
+      s === 0 && stream(86, 185, 286, 185, cold),
+      s === 1 && stream(286, 185, 86, 185, forest),
     ],
   },
   hybridPower: {
