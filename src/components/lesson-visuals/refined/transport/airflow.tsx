@@ -1,5 +1,5 @@
 import { flow, motion, shift, specimen, point, transfer } from "../atlas/Parts";
-import { arrow, fillPath, label, layers, moved, oval, stroke } from "../../detail100/plate";
+import { arrow, label, layers, oval, stroke } from "../../detail100/plate";
 import { clip } from "../material";
 import {
   cold,
@@ -243,173 +243,127 @@ const winglet = naturalistPlate(
   ],
 );
 
+// Keep the camera and crop fixed so the ice is the only change in the wing.
 const icing = naturalistPlate(
   ["Gouttes surfondues", "Glace accumulée", "Écoulement perturbé"],
-  [
-    "Les gouttes touchent le métal",
-    "Le bord d’attaque se déforme",
-    "La séparation arrive plus tôt",
-  ],
-  (s, id) => [
-    grounding(id, 185, 173, 140),
-    ...airfoil(id, 0),
-    s > 0 && [
-      surface(id, "M99 130q-15 5-25-6l6-6-3-7 9-2 2-9 16 4 9-4 9 8-14 9-5 12Z", "glass"),
-      stroke("M80 119l11 6m-6-15 10-5m3 17 9-9m-17 4 10-1", "#f0fbff", 1.65),
-      stroke("M77 122l9-10 4 1 4-9 5 3 6-1 5 3m-32 16 8-3 6 6 9-7m0-14 3 6-6 7", "#74a1b7", 1.12),
+  [],
+  (step) => [
+    specimen(step === 0 ? "profil-sec" : "profil-givre", 72, 70, 273, 120),
+    step === 0 && [
+      point(218, 59, "Bord d’attaque", 90, 130),
       ...[
-        [85, 121],
-        [93, 113],
-        [103, 116],
-        [90, 127],
-        [108, 109],
-      ].map(([x, y]) => oval(x!, y!, 1.3, 1, "#e7fbff", "#608ea5")),
-      ...[83, 92, 98, 102, 109].map((x, i) =>
-        oval(x, 111 + (i % 3) * 5, 1.76, 1.44, "#c0d1b9", "#7e9d8e"),
-      ),
-    ],
-    s === 0 && [
-      ...[
-        [32, 107],
-        [55, 119],
-        [69, 103],
-        [74, 127],
-        [82, 111],
-      ].map(([x, y]) => [
+        [17, 104],
+        [42, 119],
+        [23, 141],
+        [60, 91],
+        [49, 153],
+      ].map(([x, y]) =>
         shift(
-          fillPath(`M${x} ${y! - 6}q-8 8-2 11 7 2 5-4Z`, paint(id, "glass"), cold, 0.85),
-          -19,
+          <g transform={`translate(${x} ${y})`}>
+            <ellipse rx={4.5} ry={3.7} fill="#89cfe7" stroke="#226b8e" strokeWidth={1} />
+            <ellipse cx="-1" cy="-1" rx="1.8" ry="1.25" fill="white" />
+          </g>,
+          -14,
           0,
         ),
-      ]),
-      stream(29, 88, 68, 88),
-      link(222, 73, "Aile froide", "M214 80l-53 24", cold),
+      ),
+      transfer(14, 72, 65, 72),
     ],
-    s === 1 && link(116, 66, "Glace", "M111 74l-16 37", cold),
-    s === 2 && [
-      flow("M22 92h46q24-42 67-31t91 21l103 16M28 148q63 24 104 12l199-9", cold, 2),
-      stroke("M180 87q13-20 24-5t-5 15m30-10q18-17 26-4t-4 14", cold, 1.55),
-      label(269, 63, "Air séparé", cold),
+    step === 1 && [point(81, 58, "Givre", 105, 118), point(293, 192, "Métal", 249, 119)],
+    step === 2 && [
+      flow("M10 123C59 123 61 95 92 87S139 43 190 54S264 80 345 67"),
+      flow("M12 133C55 133 65 193 105 196S242 174 344 147"),
+      flow("M119 76c34-32 58 2 32 6s-6-21 2-8M185 66c38-12 52 21 24 17q-16-5 0-10"),
+      point(282, 48, "Décollement", 139, 70),
     ],
   ],
 );
 
 const drag = naturalistPlate(
   ["Frottement sur la paroi", "Forme et sillage", "Portance et traînée"],
-  [
-    "L’air agit le long du revêtement",
-    "Le sillage s’élargit derrière le corps",
-    "L’aile laisse aussi un sillage",
-  ],
-  (s, id) => [
-    grounding(id, 179, 171, 127),
-    ...(s === 0
-      ? [
-          surface(id, "M46 144q86-16 235-17l32 17-255 20Z", "steel"),
-          ...[0, 1, 2, 3].map((i) =>
-            stroke(`M36 ${80 + i * 11}q113 0 273 ${30 - i * 2}`, cold, 1.24 + i * 0.22),
-          ),
-          ...[93, 142, 194, 249].map((x) => fastener(x, 149, 1.9)),
-          stream(103, 117, 166, 117, heat),
-          link(192, 75, "Paroi", "M191 82l-2 58", heat),
-        ]
-      : s === 1
-        ? [
-            surface(id, "M63 139q9-62 55-62 28 0 38 29v34q-51 33-93-1Z", "iron"),
-            stroke("M73 135q10-47 48-49m-38 58q40 2 67-14", "#dbe6eb", 1.55),
-            stroke("M75 132q19 5 69-5m-57-14q34-4 58-19m-52 50q41-6 55-17", "#8298a7", 1.05),
-            ...[99, 112, 126, 139].map((x) =>
-              oval(x, 137 - (x - 99) * 0.07, 1.35, 1.25, "#b7c8d4", "#485f70"),
-            ),
-            flow("M20 92q85-39 141-17t167 14M20 154q87 33 145 15t155-17", cold, 2.05),
-            ...[172, 212, 254].map((x, i) =>
-              flow(`M${x} 107c21-15 32 9 18 20s-22-9-10-12`, cold, i === 1 ? 1.8 : 1.22),
-            ),
-            label(252, 63, "Sillage", cold),
-          ]
-        : [
-            ...finiteWing(id, false),
-            flow(
-              "M294 88q-21 8-10 26 15 14 30-3 7-12-3-14m-238 46q-31-12-33 10t29 13q10-8-3-11",
-              cold,
-              1.8,
-            ),
-            arrow(182, 108, 182, 56, forest),
-            label(173, 54, "Portance", forest),
-          ]),
+  [],
+  (step) => [
+    step === 0 && [
+      specimen("cockpit", 63, 58, 248, 137),
+      flow("M11 132C57 132 44 87 126 62Q154 48 199 49"),
+      flow("M11 147Q45 143 70 173T329 192"),
+      transfer(168, 83, 242, 83, heat),
+      point(274, 50, "Frottement", 220, 83),
+    ],
+    step === 1 && [
+      specimen("train", 67, 31, 158, 158),
+      flow("M11 102Q53 102 81 80T131 73M179 74Q250 44 342 58"),
+      flow("M11 135Q72 135 87 167T182 198T341 185"),
+      ...[207, 253, 301].map((x, i) =>
+        flow(`M${x} ${i === 1 ? 138 : 99}c27 -22 48 13 22 22s-24-18-9-13`, cold, 2.1),
+      ),
+      label(269, 89, "Sillage", cold),
+    ],
+    step === 2 && [
+      specimen("voilure", 65, 38, 235, 152),
+      transfer(142, 141, 142, 60, forest),
+      label(137, 53, "Portance", forest),
+      transfer(170, 148, 267, 148, heat),
+      label(282, 170, "Traînée", heat),
+      flow("M291 66c50 0 59 47 24 48s-23-32-5-21q9 7 0 11"),
+    ],
   ],
 );
 
-function blade(id: string, x: number, y: number, scale: number, rotate: number) {
-  return moved(
-    x,
-    y,
-    [
-      <g key="blade-projection" transform={`rotate(${rotate})`}>
-        {surface(id, "M-116-8q42-8 86-4L110 0l11 7-179-1-60 4Z", "steel", 1.33)}
-        {stroke("M-107-3l81-4 132 10m-174 1h82", "#f1e4c4", 1.1)}
-        {layers([-95, -63, -29, 41, 73, 105].map((x) => stroke(`M${x} -4v8`, "#697d75", 0.83)))}
-        {oval(0, 0, 9, 6.6, paint(id, "copper"), dark)}
-      </g>,
-    ],
-    scale,
+// Two independent transforms: first turn the blades in their own plane,
+// then project that plane into the side view and tilt it about the mast.
+function mainRotor(inclined: boolean) {
+  return (
+    <g transform={`translate(155 83) rotate(${inclined ? -12 : 0}) scale(1 .21)`}>
+      <g className={motion.rotor}>{specimen("rotor", -145, -13.05, 290, 26.1)}</g>
+    </g>
   );
 }
+
 const helicopter = naturalistPlate(
   ["Pales en mouvement", "Le pas collectif", "Un disque incliné"],
-  [
-    "Les profils tournent autour du mât",
-    "Les pales changent de pas ensemble",
-    "Une part de l’effort devient horizontale",
-  ],
-  (s, id) => [
-    grounding(id, 181, 169, 107),
-    surface(
-      id,
-      "M68 126q8-30 47-42 25-4 47 6l51 24 53 5 12-17 8-1-2 23 14 9-81-4-44 20H90q-24 0-22-23Z",
-      "steel",
-    ),
-    surface(id, "M81 122q15-24 43-29l30 7-15 25Z", "glass"),
-    stroke(
-      "M91 120q12-19 32-22m-7 24 11-22m7 21 9-17M83 135q21 13 54 8h29l30-8m3-18 29 7 28-2",
-      "#476c83",
-      1.3,
-    ),
-    stroke("M82 130q19 13 54 10h34m28-20 28 8 24-2", "#edf3f6", 1.45),
-    ...[
-      [95, 141],
-      [116, 145],
-      [138, 145],
-      [168, 143],
-      [184, 136],
-      [245, 126],
-    ].flatMap(([x, y]) => fastener(x!, y!, 1.6)),
-    stroke("M111 100l-4 24m33-22-15 23m22 13h36l27-14m-7 11 58-8", "#788b7e", 1.15),
-    surface(id, "M152 95l12-16h16v16Z", "iron"),
-    surface(id, "M163 62h11v24h-11Z", "steel"),
-    ...bladeCount(),
-    <g key="rotor" transform={s === 2 ? "rotate(9 168 63)" : undefined}>
-      <g className={motion.rotorSide}>{blade(id, 168, 63, 1.05, 0)}</g>
-    </g>,
-    <g key="tail" className={motion.rotor}>
-      {rotor(id, 282, 119, 14, "steel", s * 7)}
-    </g>,
-    stroke("M111 150l-10 14h76m-30-13 10 13m-67 3h101", "#5a6b60", 2),
-    s === 0 && [transfer(40, 78, 97, 64), link(254, 50, "Pale", "M253 55l-5 8", cold)],
-    s === 1 && [
-      surface(id, "M229 73q16-10 42-1l38 18q-38-4-80-17Z", "copper"),
-      stroke("M232 84l77-1m-60-15q9-8 18 0", gold, 1.25),
-      link(279, 59, "Pas", "M277 62l-12 8", gold),
-    ],
-    s === 2 && [
-      stream(171, 96, 189, 49, forest),
-      stream(189, 49, 212, 49, heat),
-      link(264, 74, "Effort incliné", "M238 71l-54 1", forest),
-    ],
+  [],
+  (step, id) => [
+    step === 1
+      ? [
+          specimen("plateau-cyclique", 57, 55, 230, 141),
+          point(69, 49, "Pale", 85, 94),
+          point(303, 148, "Biellette", 219, 121),
+          transfer(142, 146, 142, 116, heat),
+          transfer(187, 151, 187, 121, heat),
+        ]
+      : [
+          clip(
+            id + "-cellule",
+            "M21 98H131V87H146V83H162V87H298V71H340V201H21Z",
+            specimen("giravion", 21, 72, 317, 125),
+          ),
+          mainRotor(step === 2),
+          step === 0 && [
+            point(53, 49, "Pale", 78, 83),
+            flow("M50 75C84 43 245 48 273 75"),
+            transfer(224, 57, 259, 66),
+          ],
+          step === 2 && [
+            <g key="inclinaison" transform="rotate(-12 155 83)">
+              <ellipse
+                cx="155"
+                cy="83"
+                rx="136"
+                ry="17"
+                fill="#00759a"
+                fillOpacity=".15"
+                stroke={cold}
+                strokeWidth="1.7"
+                strokeDasharray="5 3"
+              />
+            </g>,
+            transfer(155, 83, 145, 35, forest),
+            transfer(155, 83, 111, 83, heat),
+            label(251, 43, "Effort incliné", forest),
+          ],
+        ],
   ],
 );
-function bladeCount() {
-  return [stroke("M156 74h24m-26 4h29", dark, 1.05), ...fastener(168, 76, 2.5)];
-}
 
 export const airflowPlates = { lift, windtunnel, flaps, winglet, icing, drag, helicopter };

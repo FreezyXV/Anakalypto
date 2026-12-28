@@ -114,9 +114,30 @@ def finish(part,metal,width):
     mod.harden_normals = True
     part.modifiers.new('Face normals','WEIGHTED_NORMAL')
 
-steel = alloy('Steel',(.18,.28,.39),.33)
-brass = alloy('Brass',(.85,.45,.12),.31)
+steel = alloy('Steel',(.39,.46,.54),.2)
+brass = alloy('Brass',(.83,.46,.17),.2)
+graphite = alloy('Graphite',(.026,.033,.044),.27)
+nickel = alloy('Nickel',(.71,.74,.77),.19)
+
+# Turned faces and a six-bolt mounting flange. Preserve the pitch and contact geometry.
+def flange(teeth,metal):
+    radius = 2.19 if teeth == 12 else 3.08
+    disc = cylinder(radius,.32,.94)
+    bore(disc,1.05)
+    finish(disc,metal,.08)
+    for i in range(6):
+        a = i*pi/3
+        x,y = (radius-.31)*cos(a),(radius-.31)*sin(a)
+        washer = cylinder(.246,.07,1.12,x,y)
+        finish(washer,graphite,.024)
+        bpy.ops.mesh.primitive_cylinder_add(vertices=6,radius=.192,depth=.17,location=(x,y,1.22))
+        finish(bpy.context.object,nickel,.034)
+    for r in [1.12,1.23,radius-.6,radius-.55,radius-.05,teeth/2-1.42,teeth/2-1.61]:
+        bpy.ops.mesh.primitive_torus_add(major_radius=r,minor_radius=.025,major_segments=160,minor_segments=12,location=(0,0,1.14 if r<radius else .8))
+        bpy.context.object.data.materials.append(graphite if r<radius else nickel)
+
 for teeth, metal in [(12,brass),(18,steel)]:
+    existing = set(scene.objects)
     outline = list(profile(teeth))
     n = len(outline)
     mesh = bpy.data.meshes.new("Profile")
@@ -131,11 +152,22 @@ for teeth, metal in [(12,brass),(18,steel)]:
     for i in range(6):
         a = (i+.5)*pi/3
         r = 3.27 if teeth==12 else 5.2
-        bore(wheel,.74 if teeth==12 else 1.48,r*cos(a),r*sin(a))
-    finish(wheel,metal,.045)
-    hub = cylinder(1.95 if teeth==12 else 2.45,.65,1.11)
+        bore(wheel,.84 if teeth==12 else 1.64,r*cos(a),r*sin(a))
+    finish(wheel,metal,.09)
+    flange(teeth,metal)
+    hub = cylinder(1.50 if teeth==12 else 2.08,.65,1.11)
     bore(hub,1.05)
-    finish(hub,metal,.12)
+    finish(hub,nickel,.12)
+    # Counterbores on the lightening holes catch the light even at phone scale.
+    for i in range(6):
+        a = (i+.5)*pi/3
+        r = 3.27 if teeth==12 else 5.2
+        for offset,material in ((.04,graphite),(.125,nickel)):
+            bpy.ops.mesh.primitive_torus_add(
+                major_radius=(.84 if teeth==12 else 1.64)+offset,
+                minor_radius=.048,major_segments=96,minor_segments=12,
+                location=(r*cos(a),r*sin(a),.8))
+            bpy.context.object.data.materials.append(material)
     rings=[]
     for radius in (1.29,teeth/2-1.55,teeth/2-1.68):
         bpy.ops.mesh.primitive_torus_add(major_radius=radius,minor_radius=.037,major_segments=160,minor_segments=12,location=(0,0,1.43 if radius<2 else .8))
@@ -145,5 +177,5 @@ for teeth, metal in [(12,brass),(18,steel)]:
     scene.camera.data.ortho_scale = teeth+3
     scene.render.filepath = str(Path(__file__).parent / f'gear-{teeth}.png')
     bpy.ops.render.render(write_still=True)
-    for part in [wheel,hub,*rings]:
+    for part in set(scene.objects)-existing:
         bpy.data.objects.remove(part,do_unlink=True)

@@ -1,5 +1,7 @@
 # Illustrations des leçons
 
+**Toutes les vues, engrenages compris** suivent la [référence aéronautique naturaliste](docs/collaboration/ILLUSTRATION_STYLE_A2.md). Une ancienne validation ne vaut pas revue dans ce style. Examiner chaque état, y compris les variantes et ateliers.
+
 Pour toute tâche d’illustration, lire [le guide de la file backend](docs/collaboration/ILLUSTRATION_BACKEND.md). Appliquer le [standard A2 · Coupe naturaliste détaillée](docs/collaboration/ILLUSTRATION_STYLE_A2.md).
 
 - Périmètre : leçons **publiées uniquement**, objectif de lancement d’environ 1 000. Ignorer les brouillons ; ne pas les publier ou les supprimer pour illustrer le catalogue.

@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "a227dece2f3638429cad3d4e47fff81d8aad56f3771fc850116fca82912812b6",
+  "sourceDigest": "0954cfbde8635925412c1dfdc7fbb555e42ecea96e4301a90902f40020b006e8",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -50,11 +50,11 @@
     {
       "path": "/aeronautique/aerodynamique/portance/comment-les-pales-d-un-helicoptere-creent-la-portance",
       "visualRefs": ["schema:helicopter"],
-      "fingerprint": "43b7ac9e3901deb567dc0391c2049be08ef4c1091175698f54037d996f0d3673",
+      "fingerprint": "f80a97e7dd53f38be346646b0d810d8eeed4e1809adcdc0cb9603065b0557f52",
       "contentHash": "c8efb965ddfce31c44c2fd9f54d2c2137e3aa35c110d4a61e415b5dcf99d9e0e",
       "quality": "validee",
-      "evidence": "docs/qa/atlas-50/README.md",
-      "reviewedAt": "2026-12-28T13:49:16.948Z"
+      "evidence": "docs/qa/atlas-reference/README.md",
+      "reviewedAt": "2026-12-28T14:26:23.496Z"
     },
     {
       "path": "/aeronautique/aerodynamique/portance/comment-un-avion-de-ligne-peut-il-planer-quand-ses-moteurs-s-arretent",
@@ -104,20 +104,20 @@
     {
       "path": "/aeronautique/aerodynamique/trainee/pourquoi-le-givre-est-il-dangereux-pour-les-ailes-d-un-avion",
       "visualRefs": ["schema:icing"],
-      "fingerprint": "007b793b1001d3b2232720476b101b2af958c1110be40b8d2770c8704331b979",
+      "fingerprint": "b156ce3e06f48a1436c19cf5648692b243959a218f38c7f205e8ada61b849237",
       "contentHash": "be68c892d366ee41e21baff9c7da1ac1cfb0e6383f13ef5561ae41061846ccac",
       "quality": "validee",
-      "evidence": "docs/qa/atlas-50/README.md",
-      "reviewedAt": "2026-12-28T13:49:24.895Z"
+      "evidence": "docs/qa/atlas-reference/README.md",
+      "reviewedAt": "2026-12-28T14:19:30.685Z"
     },
     {
       "path": "/aeronautique/aerodynamique/trainee/trainee-aerodynamique-reduction",
       "visualRefs": ["schema:drag"],
-      "fingerprint": "7d030e7a32df14691c6caf31200dfe9250d48eeab837f91b87dcb035f127fc6e",
+      "fingerprint": "9aa4bd1dd20255e102805176abe5ed16144522e93dc2e55ebfd63433180e3e95",
       "contentHash": "9b720b4fd11563b790efff46f8947e372e3f952fe027f288d4acb47c8f7bc51a",
       "quality": "validee",
-      "evidence": "docs/qa/atlas-50/README.md",
-      "reviewedAt": "2026-12-28T13:49:26.238Z"
+      "evidence": "docs/qa/atlas-reference/README.md",
+      "reviewedAt": "2026-12-28T14:19:31.914Z"
     },
     {
       "path": "/aeronautique/aviation-civile/certification-aeronautique/certification-avion-de-transport",
@@ -8474,11 +8474,11 @@
     {
       "path": "/technologies-et-ingenierie/robotique/actionneurs/engrenages-courroies-transmissions",
       "visualRefs": ["atelier:deux-roues-deux-vitesses"],
-      "fingerprint": "b6cc2e7376c51b7908f5ec6ef90169293ce120971cb141b12729007152acf780",
+      "fingerprint": "e9d625dd66ee556c2f6db6fbc8baa70eae86d163daf882c310c39993f136aa26",
       "contentHash": "bdab04a1d9975235548d5bf1172db5c62223fd14458f03596e679581a3c2d330",
       "quality": "validee",
-      "evidence": "docs/qa/atlas/README.md",
-      "reviewedAt": "2026-12-28T07:58:08.278Z"
+      "evidence": "docs/qa/atlas-reference/README.md",
+      "reviewedAt": "2026-12-28T14:19:33.392Z"
     },
     {
       "path": "/technologies-et-ingenierie/robotique/perception/capteurs-perception-robotique",

@@ -1,0 +1,29 @@
+[
+  {
+    "rank": 6,
+    "ref": "LEC-75F4C1F8A08B",
+    "path": "/aeronautique/aerodynamique/portance/comment-les-pales-d-un-helicoptere-creent-la-portance",
+    "title": "Comment les pales d'un hélicoptère créent la portance",
+    "visualRef": "schema:helicopter"
+  },
+  {
+    "rank": 12,
+    "ref": "LEC-68F4AE34C548",
+    "path": "/aeronautique/aerodynamique/trainee/pourquoi-le-givre-est-il-dangereux-pour-les-ailes-d-un-avion",
+    "title": "Pourquoi le givre est-il dangereux pour les ailes d'un avion ?",
+    "visualRef": "schema:icing"
+  },
+  {
+    "rank": 13,
+    "ref": "LEC-486BC98F43EC",
+    "path": "/aeronautique/aerodynamique/trainee/trainee-aerodynamique-reduction",
+    "title": "Tout ce qui freine un avion",
+    "visualRef": "schema:drag"
+  },
+  {
+    "ref": "LEC-37B0011F267F",
+    "path": "/technologies-et-ingenierie/robotique/actionneurs/engrenages-courroies-transmissions",
+    "title": "Engrenages, courroies et transmissions",
+    "visualRef": "atelier:deux-roues-deux-vitesses"
+  }
+]
