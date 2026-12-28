@@ -1,10 +1,10 @@
+import { specimen, motion, shift, transfer, trace, flow } from "../atlas/Parts";
 import { Arrow } from "../../DrawingPrimitives";
 import { block, fillPath, label, moved, oval, stroke } from "../../detail100/plate";
 import { windTriangle, inertialBiasDisplacement } from "@/lib/lesson-visuals/aeronautics-models";
 import {
   cold,
   dark,
-  fastener,
   forest,
   heat,
   link,
@@ -68,13 +68,17 @@ const reckoning = naturalistPlate(
         />,
         link(293, 178, "Vent", step === 2 ? "M290 165l-28-63" : "M286 166l-29-35", heat),
       ],
-      aircraftTop(
-        id,
-        126,
-        o.y + (f.air.y / f.air.x) * 49,
-        0.42,
-        90 + (Math.atan2(f.air.y, f.air.x) * 180) / Math.PI,
-        true,
+      shift(
+        aircraftTop(
+          id,
+          126,
+          o.y + (f.air.y / f.air.x) * 49,
+          0.42,
+          90 + (Math.atan2(f.air.y, f.air.x) * 180) / Math.PI,
+          true,
+        ),
+        -46,
+        -46 * (f.ground.y / f.ground.x),
       ),
       oval(o.x, o.y, 4, 4, cold, "#f7f8f2", 1.3),
       step !== 0 && label(145, 193, "Route au sol", forest),
@@ -82,51 +86,14 @@ const reckoning = naturalistPlate(
   },
 );
 
-function avionics(id: string) {
-  return [
-    surface(id, "M82 88l21-18h155l20 18v69l-20 19H82Z", "iron", 1.5),
-    surface(id, "M87 90h172v71H87Z", "steel", 1.2),
-    fillPath("M101 99h144v51H101Z", "#446c5b", "#234c45", 1.15),
-    stroke("M104 108h133m-130 36h129m-114-41V148m23-44v44m39-46v46m36-46v46", "#b8b68c", 1.03),
-    ...[107, 151, 195].map((x, i) => [
-      surface(id, `M${x} 114h28v23h-28Z`, i === 1 ? "iron" : "soot", 1),
-      stroke(`M${x + 4} 118h19m-19 4h19m-17 6h12`, "#a3b3ad", 0.9),
-      ...[4, 10, 16, 22].map((d) => stroke(`M${x + d} 111v4m0 22v4`, "#d4bd7a", 1.4)),
-    ]),
-    ...[
-      [92, 95],
-      [247, 95],
-      [93, 156],
-      [246, 156],
-      [270, 97],
-      [270, 147],
-    ].flatMap(([x, y]) => fastener(x!, y!, 2.65)),
-    stroke("M262 101v48m3-46v44m-162-71h151m6 83 11-11", "#c6d6df", 1.1),
-  ];
-}
-function satellite(id: string, x: number, y: number) {
-  return moved(
-    x,
-    y,
-    [
-      surface(id, "M-17-12h34v27h-34Z", "steel", 1.2),
-      surface(id, "M-44-11l21 2v22l-21-2ZM44-11l-21 2v22l21-2Z", "iron", 1.1),
-      stroke("M-44-3l20 2m-20 3 20 2m49-5 19-2m-19 7 19-2m-59-2h10m27 0h9", "#add3e1", 1.12),
-      oval(0, 0, 10, 8, paint(id, "copper"), dark, 1.1),
-      oval(1, -1, 5, 4, paint(id, "steel"), "#7894a4", 0.65),
-    ],
-    0.83,
-  );
-}
-
 const inertial = naturalistPlate(
   ["Mesurer à bord", "Accumuler une erreur", "Combiner les sources"],
   [],
   (s, id) => {
     if (s === 0)
       return [
-        avionics(id),
-        stream(167, 118, 167, 61, forest),
+        specimen("centrale", 102, 49, 139, 145),
+        transfer(167, 118, 167, 61, forest),
         stream(167, 118, 246, 118, cold),
         stream(167, 118, 121, 148, heat),
         link(296, 76, "Capteurs", "M278 80l-50 37", cold),
@@ -138,7 +105,7 @@ const inertial = naturalistPlate(
     return [
       chartTerrain(id),
       stroke("M54 136L300 90", cold, 2.4, "5 4"),
-      stroke(estimate, heat, 2.7),
+      trace(estimate, heat, 2.7),
       aircraftTop(id, 300, 90, 0.32, 79, true),
       s === 1 && [
         oval(300, 127.5, 4, 4, heat, "#fff", 1.35),
@@ -146,9 +113,9 @@ const inertial = naturalistPlate(
         link(164, 55, "Référence", "M167 61l16 52", cold),
       ],
       s === 2 && [
-        satellite(id, 93, 69),
+        specimen("satellite", 54, 39, 70, 53),
         stroke("M119 77l160 12", forest, 1.4, "4 4"),
-        stream(300, 128, 300, 102, forest),
+        transfer(300, 128, 300, 102, forest),
         link(251, 187, "Recalage", "M264 172l33-52", forest),
       ],
     ];
@@ -161,14 +128,16 @@ const tcas = naturalistPlate(
   (s, id) => [
     stroke("M31 63h300M31 103h300M31 151h300", "#aabbc5", 1.2, "5 5"),
     ...[64, 104, 151].map((y) => stroke(`M30 ${y - 4}v8m299-8v8`, "#8a9ba8", 1.05)),
-    aircraft(id, 91, 104, 0.58, 0, "airliner"),
+    <g key="entry" className={s === 0 ? motion.depart : undefined}>
+      {aircraft(id, 91, 104, 0.58, 0, "airliner")}
+    </g>,
     moved(271, 104, [
       <g key="countertraffic" transform="scale(-1 1)">
-        {aircraft(id, 0, 0, 0.58)}
+        <g className={s === 0 ? motion.depart : undefined}>{aircraft(id, 0, 0, 0.58)}</g>
       </g>,
     ]),
     s === 0 && [
-      stroke("M136 94h86M222 119h-86", cold, 1.8, "3 3"),
+      flow("M136 94h86M222 119h-86", cold, 1.8),
       stream(179, 94, 219, 94, cold),
       stream(179, 119, 138, 119, heat),
       link(178, 72, "Radio", "M176 76v12", cold),
@@ -180,8 +149,8 @@ const tcas = naturalistPlate(
       label(168, 175, "Trafic signalé", heat),
     ],
     s === 2 && [
-      stroke("M125 95Q176 93 214 55", forest, 2.55),
-      stroke("M234 113q-50 7-88 40", cold, 2.55),
+      trace("M125 95Q176 93 214 55", forest, 2.55),
+      trace("M234 113q-50 7-88 40", cold, 2.55),
       stream(184, 78, 214, 55, forest),
       stream(174, 132, 147, 153, cold),
       label(252, 60, "Monter", forest),
@@ -211,7 +180,7 @@ const airrates = naturalistPlate(
       label(193, 173, "dont 10 mortels", heat),
     ],
     s === 1 && [
-      ...[74, 180, 286].map((x, i) => aircraft(id, x, 92 + (i % 2) * 4, 0.42, 0, "airliner")),
+      shift(specimen("avion", 88, 30, 184, 99), -46, 8),
       stroke("M34 123h291", "#9bb2bf", 1.3),
       <text
         key="count"

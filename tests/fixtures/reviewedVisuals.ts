@@ -1,3 +1,4 @@
+import atlas50 from "../../docs/qa/atlas-50/rendus.json";
 import atlas from "../../docs/qa/atlas/rendus.json";
 import nextA2Diagrams from "../../docs/qa/a2-lecons-51-100/rendus.json";
 import a2Diagrams from "../../docs/qa/a2-premieres-50/rendus.json";
@@ -30,6 +31,7 @@ export const reviewedDiagramHashes: Readonly<Record<string, string[]>> = {
   ...a2Diagrams,
   ...nextA2Diagrams,
   ...atlas.diagrams,
+  ...atlas50.diagrams,
 };
 export const reviewedWorkshopHashes = {
   ...review.workshops,
@@ -38,6 +40,7 @@ export const reviewedWorkshopHashes = {
   ...finalWorkshops,
   ...a2Workshop,
   ...atlas.workshops,
+  ...atlas50.workshops,
 };
 
 export function hasReviewedDiagram(id: string) {

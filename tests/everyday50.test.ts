@@ -1,4 +1,4 @@
-import a2Variants from "../docs/qa/a2-premieres-50/variantes.json";
+import atlas50 from "../docs/qa/atlas-50/rendus.json";
 import { hasReviewedDiagram, reviewedDiagramHashes } from "./fixtures/reviewedVisuals";
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
@@ -74,8 +74,8 @@ it("matches the audited revision of every state in each reviewed diagram", () =>
   }
 });
 
-it("uses the distinct A2 framing for the three lessons sharing a mechanism", () => {
-  for (const [lessonPath, hashes] of Object.entries(a2Variants)) {
+it("uses the distinct Atlas framing for the three lessons sharing a mechanism", () => {
+  for (const [lessonPath, hashes] of Object.entries(atlas50.variants)) {
     const spec = getLessonDiagram(lessonPath);
     expect(spec, lessonPath).toBeDefined();
     const signature = spec!.steps.map((_, step) =>

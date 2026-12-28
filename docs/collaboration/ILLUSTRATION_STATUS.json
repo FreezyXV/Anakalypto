@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:58:26.235Z",
+  "generatedAt": "2026-12-28T13:50:29.395Z",
   "scope": "PUBLISHED_ONLY",
   "counts": {
     "published": 948,
@@ -28,8 +28,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.978Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:10.278Z"
     },
     {
       "ref": "LEC-7725E1B057C6",
@@ -44,8 +44,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:11.821Z"
     },
     {
       "ref": "LEC-400E76EF53DA",
@@ -60,8 +60,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.786Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:13.030Z"
     },
     {
       "ref": "LEC-2E0DBB790BD6",
@@ -76,8 +76,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.972Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:14.289Z"
     },
     {
       "ref": "LEC-7BEE0D298DE0",
@@ -92,8 +92,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.786Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:15.442Z"
     },
     {
       "ref": "LEC-75F4C1F8A08B",
@@ -108,8 +108,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:16.948Z"
     },
     {
       "ref": "LEC-38AABE6F2161",
@@ -124,8 +124,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.866Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:18.235Z"
     },
     {
       "ref": "LEC-D30C4A205DD4",
@@ -140,8 +140,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.828Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:19.359Z"
     },
     {
       "ref": "LEC-CFF66E0B44CE",
@@ -156,8 +156,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.865Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:21.078Z"
     },
     {
       "ref": "LEC-BF0D20E9B8E7",
@@ -172,8 +172,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.829Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:22.246Z"
     },
     {
       "ref": "LEC-614911E00F36",
@@ -188,8 +188,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.915Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:23.689Z"
     },
     {
       "ref": "LEC-68F4AE34C548",
@@ -204,8 +204,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.906Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:24.895Z"
     },
     {
       "ref": "LEC-486BC98F43EC",
@@ -220,8 +220,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.847Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:26.238Z"
     },
     {
       "ref": "LEC-E1CB5DFE6FBA",
@@ -236,8 +236,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.852Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:27.549Z"
     },
     {
       "ref": "LEC-7008E1840428",
@@ -252,8 +252,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.864Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:28.703Z"
     },
     {
       "ref": "LEC-D6FDF5654800",
@@ -268,8 +268,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.677Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:29.911Z"
     },
     {
       "ref": "LEC-E331BB1DE4B1",
@@ -284,8 +284,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.692Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:31.119Z"
     },
     {
       "ref": "LEC-6EACF2EBE5FA",
@@ -300,8 +300,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.707Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:32.674Z"
     },
     {
       "ref": "LEC-BEFBADFB91B2",
@@ -316,8 +316,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.532Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:33.838Z"
     },
     {
       "ref": "LEC-4F97DF21D027",
@@ -332,8 +332,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.642Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:34.960Z"
     },
     {
       "ref": "LEC-C53056DE3675",
@@ -348,8 +348,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.658Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:36.078Z"
     },
     {
       "ref": "LEC-FC1AC0BB9D80",
@@ -364,8 +364,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.646Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:37.217Z"
     },
     {
       "ref": "LEC-D450110F2AAD",
@@ -380,8 +380,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.665Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:38.357Z"
     },
     {
       "ref": "LEC-5372F8D0D18F",
@@ -396,8 +396,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.665Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:39.751Z"
     },
     {
       "ref": "LEC-FF44179B2EE7",
@@ -412,8 +412,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.721Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:40.921Z"
     },
     {
       "ref": "LEC-071F615CFF62",
@@ -428,8 +428,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.728Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:42.178Z"
     },
     {
       "ref": "LEC-A0EC27B72B73",
@@ -444,8 +444,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.749Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:43.372Z"
     },
     {
       "ref": "LEC-6CDEF103804B",
@@ -460,8 +460,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.794Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:44.599Z"
     },
     {
       "ref": "LEC-E383C8539EAE",
@@ -476,8 +476,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.804Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:46.540Z"
     },
     {
       "ref": "LEC-CBFD3502EC2B",
@@ -492,8 +492,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.801Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:47.701Z"
     },
     {
       "ref": "LEC-78436191FC21",
@@ -508,8 +508,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.608Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:48.850Z"
     },
     {
       "ref": "LEC-FF11EEF9DD4B",
@@ -524,8 +524,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.601Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:50.047Z"
     },
     {
       "ref": "LEC-1439572BBA79",
@@ -540,8 +540,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.645Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:51.222Z"
     },
     {
       "ref": "LEC-F8323901E4C4",
@@ -556,8 +556,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:52.438Z"
     },
     {
       "ref": "LEC-B047C834CC5C",
@@ -572,8 +572,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:53.576Z"
     },
     {
       "ref": "LEC-DA4C83943215",
@@ -588,8 +588,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:54.673Z"
     },
     {
       "ref": "LEC-8FF03FAC3A59",
@@ -604,8 +604,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.363Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:55.774Z"
     },
     {
       "ref": "LEC-0ECA8AA741E1",
@@ -620,8 +620,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.321Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:56.990Z"
     },
     {
       "ref": "LEC-1680A3953B20",
@@ -636,8 +636,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.585Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:58.195Z"
     },
     {
       "ref": "LEC-A2094A09AB8D",
@@ -652,8 +652,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.576Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:59.308Z"
     },
     {
       "ref": "LEC-D778870D704F",
@@ -668,8 +668,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.593Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:00.669Z"
     },
     {
       "ref": "LEC-6BD16D790019",
@@ -684,8 +684,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.599Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:02.090Z"
     },
     {
       "ref": "LEC-AE132C20CB05",
@@ -700,8 +700,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.994Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:03.306Z"
     },
     {
       "ref": "LEC-67BF25157F95",
@@ -716,8 +716,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.030Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:04.654Z"
     },
     {
       "ref": "LEC-0443A2D8F592",
@@ -732,8 +732,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.300Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:05.845Z"
     },
     {
       "ref": "LEC-FDA3CB42BB4C",
@@ -748,8 +748,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.338Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:07.150Z"
     },
     {
       "ref": "LEC-F6FCD19EA8D7",
@@ -764,8 +764,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.371Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:08.373Z"
     },
     {
       "ref": "LEC-2C214FBEDF90",
@@ -780,8 +780,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.364Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:09.874Z"
     },
     {
       "ref": "LEC-414BC9A9F70F",
@@ -796,8 +796,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.793Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:11.048Z"
     },
     {
       "ref": "LEC-824AE69992FC",
@@ -812,8 +812,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.827Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:12.220Z"
     },
     {
       "ref": "LEC-7C189A4CB065",

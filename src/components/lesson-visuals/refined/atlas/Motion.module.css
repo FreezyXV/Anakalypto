@@ -1,0 +1,227 @@
+.specimen {
+  mix-blend-mode: multiply;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .trace {
+    animation: write 1.65s ease-out both;
+  }
+  .current {
+    animation: run 1.18s linear 3;
+  }
+  .rotor {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: rotate 3.75s linear;
+  }
+  .arrive {
+    animation: arrive 2.45s ease-out both;
+  }
+  .rise {
+    animation: rise 1.9s ease-out both;
+  }
+  .depart {
+    animation: depart 2.1s ease-in-out both;
+  }
+  .drop {
+    animation: rain 1.4s ease-in 3;
+  }
+  .glow {
+    animation: signal 1.15s ease-out 3;
+  }
+  .pulse {
+    animation: pulse 1.45s ease-in-out 2;
+  }
+  .grow {
+    transform-box: fill-box;
+    transform-origin: center bottom;
+    animation: grow 1.75s ease-out;
+  }
+  .line {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: extend 1.75s ease-out both;
+  }
+  .roll {
+    animation: roll 1.5s cubic-bezier(0.36, 0.05, 0.22, 1);
+  }
+  .climb {
+    animation: climb 1.45s ease-in-out;
+  }
+  .rotorSide {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: sweep 0.42s ease-in-out 8 alternate;
+  }
+  .slide {
+    animation: slide 1.3s ease-out;
+  }
+  .flash {
+    animation: flash 0.65s linear 5;
+  }
+  .lateral {
+    animation: travel 2s ease-out both;
+  }
+  .outlet {
+    animation: exit 2.5s ease-in-out both;
+  }
+  .wave {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: wave 2.5s ease-out both;
+  }
+}
+@keyframes write {
+  from {
+    stroke-dasharray: 0 100;
+  }
+  to {
+    stroke-dasharray: 100 0;
+  }
+}
+@keyframes run {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+@keyframes rotate {
+  to {
+    transform: rotate(720deg);
+  }
+}
+@keyframes arrive {
+  from {
+    transform: translate(-57px, -19px);
+  }
+  to {
+    transform: translate(0, 0);
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(25px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes depart {
+  from {
+    transform: translate(-23px, 0);
+  }
+  to {
+    transform: translate(0, 0);
+  }
+}
+@keyframes rain {
+  0% {
+    opacity: 0;
+    transform: translateY(-13px);
+  }
+  20% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(13px);
+  }
+}
+@keyframes signal {
+  0% {
+    opacity: 0.23;
+    stroke-dashoffset: 36;
+  }
+  65% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+@keyframes grow {
+  from {
+    transform: scaleY(0.66);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes extend {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes roll {
+  from {
+    transform: rotate(24deg);
+  }
+  to {
+    transform: rotate(0);
+  }
+}
+@keyframes climb {
+  from {
+    transform: translateY(calc(-1 * var(--pitch)));
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes sweep {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0.12);
+  }
+}
+@keyframes slide {
+  from {
+    transform: translate(var(--dx), var(--dy));
+  }
+}
+@keyframes flash {
+  0%,
+  30%,
+  100% {
+    opacity: 1;
+  }
+  35%,
+  80% {
+    opacity: 0.16;
+  }
+}
+@keyframes travel {
+  from {
+    transform: translateX(46px);
+  }
+}
+@keyframes exit {
+  from {
+    transform: translate(98px, 68px);
+  }
+}
+@keyframes wave {
+  from {
+    transform: scale(0.3);
+    opacity: 0.2;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

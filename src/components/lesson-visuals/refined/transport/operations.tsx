@@ -1,18 +1,7 @@
+import { specimen, motion, trace, point, line } from "../atlas/Parts";
 import { block, fillPath, label, moved, oval, stroke } from "../../detail100/plate";
 import { pin } from "../material";
-import {
-  cold,
-  dark,
-  fastener,
-  forest,
-  gold,
-  heat,
-  link,
-  paint,
-  stream,
-  surface,
-  naturalistPlate,
-} from "./plate";
+import { cold, dark, forest, gold, heat, link, paint, surface, naturalistPlate } from "./plate";
 
 function fieldAircraft(id: string, x: number, y: number, angle: number, scale = 1) {
   return moved(
@@ -74,7 +63,9 @@ const aircontrol = naturalistPlate(
           surface(id, "M100 88l12-9h13l9 9-5 14h-24Z", "iron", 1),
           stroke("M103 89h27m-21 1 2 9m8-9 1 9m7-8-1 8", "#c7daca", 1),
           link(93, 65, "Tour", "M96 70l15 13", cold),
-          fieldAircraft(id, 180, 123, -15, 0.69),
+          <g key="taxi" className={motion.depart}>
+            {fieldAircraft(id, 180, 123, -15, 0.69)}
+          </g>,
           link(277, 85, "Piste", "M279 91l-65 25", gold),
         ]
       : s === 1
@@ -85,7 +76,7 @@ const aircontrol = naturalistPlate(
               "#6d9184",
               1.1,
             ),
-            stroke("M317 67q-20 19-56 18t-44 24Q199 123 143 139", cold, 2.25, "5 4"),
+            trace("M317 67q-20 19-56 18t-44 24Q199 123 143 139", cold, 2.25),
             stroke("M101 66q35 9 52 16t43 11", cold, 1.8, "5 4"),
             fieldAircraft(id, 273, 83, 168, 0.62),
             fieldAircraft(id, 119, 67, 13, 0.44),
@@ -98,7 +89,7 @@ const aircontrol = naturalistPlate(
             fillPath("M115 95l67 15 61-24v42l-61 26-67-19Z", "#c0c6a9", "#778877", 1),
             surface(id, "M182 110l61-24 66 16-61 23Z", "cream", 1.05),
             fillPath("M182 110l66 15 61-23v42l-61 26-66-16Z", "#d8c49d", "#898a68", 1),
-            stroke("M61 102q75-14 122 22t110 12", cold, 2.15, "4 4"),
+            trace("M61 102q75-14 122 22t110 12", cold, 2.15),
             pin(181, 124, cold),
             fieldAircraft(id, 236, 136, 9, 0.57),
             link(233, 66, "Transfert", "M228 71l-44 48", cold),
@@ -145,27 +136,11 @@ const certification = naturalistPlate(
           surface(id, "M188 68h134v80H188Z", "glass", 1.15),
           stroke("M197 128l45-17 69-22m-112-5h112m-95 54v-23m82-7v30", "#ebebd1", 1, "5 3"),
           fieldAircraft(id, 252, 116, -16, 1.06),
-          link(115, 170, "Exigences", "M114 156l-23-33", gold),
-          label(252, 169, "Plan d’essais", cold),
+          label(110, 183, "Exigences", dark),
+          label(252, 183, "Plan d’essais", cold),
         ]
       : s === 1
-        ? [
-            surface(id, "M88 163h184v14H88Z", "iron", 1.2),
-            surface(id, "M139 119h81v45h-81Z", "steel"),
-            stroke("M145 145h71m-71 10h71", "#c4c9ad", 1.45),
-            surface(
-              id,
-              "M29 103q44 20 125 15h53q75 3 126-17l-15 24q-54 15-121 13h-48q-64 4-107-15Z",
-              "cream",
-              1.55,
-            ),
-            stroke("M52 117q51 13 112 8h33q75 5 113-11", "#9b8763", 1.3),
-            ...[59, 104, 255, 300].flatMap((x, i) =>
-              stream(x, 165 - (i % 2) * 4, x, 134 - (i % 2) * 2, cold),
-            ),
-            link(176, 65, "Aile d’essai", "M178 72l40 45", gold),
-            label(180, 100, "Flexion", cold),
-          ]
+        ? [specimen("banc", 34, 36, 284, 159), point(312, 63, "Charge", 235, 98)]
         : [
             paper(id, 86, 111, 1),
             paper(id, 128, 104, 1),
@@ -191,18 +166,9 @@ const investigation = naturalistPlate(
   (s, id) =>
     s === 0
       ? [
-          surface(id, "M28 103l13-16h76l10 14v41l-15 8H40l-12-10Z", "ember", 1.35),
-          surface(id, "M38 104h77v28H38Z", "copper", 0.9),
-          stroke("M44 116h10l4-6 7 11 8-7 6 3h26", "#fff1de", 1.55),
-          stroke("M30 103l15-12h70m-77 11h77m-75 34h74m-79-2v8m83-36v30", "#9a5d46", 1.08),
-          ...fastener(37, 95),
-          ...fastener(116, 142),
-          surface(id, "M149 143l16-51 26-18 20 20-9 50Z", "steel", 1.4),
-          stroke("M153 132l48-15m-38 19 16-54m18 44 8-29", "#e4ecf1", 1.6),
-          stroke("M160 107l36-20m-38 26 44-16m-47 29 47-15m-16-26-12 44", "#67879a", 0.95),
-          ...[157, 166, 175, 184, 193].flatMap((x, i) => fastener(x, 138 - i * 1.1, 1.9)),
-          paper(id, 277, 111, 0.76),
-          stroke("M257 108q9 12 15 0t12-3 13-3", "#a58752", 1.6),
+          specimen("enregistreur", 17, 54, 112, 102),
+          specimen("rupture", 130, 47, 94, 115),
+          specimen("dossier", 229, 47, 110, 111),
           label(74, 169, "Données", heat),
           label(178, 169, "Pièce", cold),
           label(275, 169, "Témoignage", gold),
@@ -212,7 +178,7 @@ const investigation = naturalistPlate(
             surface(id, "M28 69h305v98H28Z", "glass", 1.05),
             block(34, 75, 293, 85, "#e8e5cb", "#89977e", 2),
             stroke("M44 123h265m-265 14h265", "#9cad94", 0.95, "4 4"),
-            stroke("M42 126h34l14-10 18 2 16-19 12 12 46-4 23 14 29-20 16 6h60", cold, 2.2),
+            trace("M42 126h34l14-10 18 2 16-19 12 12 46-4 23 14 29-20 16 6h60", cold, 2.2),
             ...[
               [92, 116],
               [173, 108],
@@ -221,12 +187,12 @@ const investigation = naturalistPlate(
             label(181, 156, "Temps", dark),
           ]
         : [
-            paper(id, 156, 111, 1.27),
+            specimen("dossier", 74, 55, 145, 116),
             stroke("M115 83h59m-55 15h62m-67 13h84m-80 21h72", cold, 1.5),
             surface(id, "M233 91l47-18 36 18v38q-8 24-37 34-39-9-46-34Z", "glass", 1.45),
             surface(id, "M242 97l38-14 28 14v27q-9 21-29 30-29-12-37-29Z", "cream", 1.05),
-            stroke("M253 117l18 13 27-27", forest, 3.8),
-            link(68, 79, "Mesure", "M77 85l36 26", gold),
+            trace("M253 117l18 13 27-27", forest, 3.8),
+            line(136, 189, "Mesure proposée"),
           ],
 );
 

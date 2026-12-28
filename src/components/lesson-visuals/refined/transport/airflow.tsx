@@ -1,3 +1,4 @@
+import { flow, motion, shift, specimen, point, transfer } from "../atlas/Parts";
 import { arrow, fillPath, label, layers, moved, oval, stroke } from "../../detail100/plate";
 import { clip } from "../material";
 import {
@@ -60,7 +61,7 @@ export const liftScene = (focus: "portance" | "decrochage" = "portance") =>
           ? "M22 100h54q46-1 81-43t97 27l75 16"
           : `M22 101h55q39 -1 64 ${-16 - s * 10}t78 ${21 + s * 10}q43 31 109 40`,
         `M23 157h61q106 37 248 ${9 + s * 1.6}`,
-      ].map((d, i) => stroke(d, cold, i === 1 ? 2.45 : 1.55)),
+      ].map((d, i) => flow(d, cold, i === 1 ? 2.45 : 1.55)),
       ...airfoil(id, s * 7, true),
       s === 2 && [
         stroke(
@@ -100,7 +101,9 @@ const windtunnel = naturalistPlate(
     stroke("M27 68h51m12 6 29 16m6-1h117m51-14h28m-288 61h49m209-2h27", "#f0f7f9", 1.25),
     stroke("M110 82v53m8-47v45m121-46v43m8-46v44", "#678592", 1.25),
     stroke("M161 159h25m-24 7h22m-15-51v34m13-34v34", "#91a4af", 1.04),
-    rotor(id, 291, 106, 22, "steel", s * 12),
+    <g key="fan" className={motion.rotor}>
+      {rotor(id, 291, 106, 22, "steel", s * 12)}
+    </g>,
     surface(id, "M146 105q24-17 63-4l-17 7q-25 8-46-3Z", "steel"),
     surface(id, "M172 110h6v43h-6Z", "iron"),
     surface(id, "M156 150h38v20h-38Z", "steel"),
@@ -117,7 +120,6 @@ const windtunnel = naturalistPlate(
           `M36 ${y}Q86 ${97 + i * 6} 121 ${99 + i * 5}Q171 ${79 + i * 13} 211 ${95 + i * 7}L252 ${103 + i * 4}`,
           cold,
           1.36,
-          i === 1 ? "5 2" : undefined,
         ),
       ),
       link(90, 57, "Traceurs", "M92 62l-16 29", cold),
@@ -153,15 +155,23 @@ const flaps = naturalistPlate(
     ...skinSection(id, "M89 119q24-38 83-24 47 10 70 27-66 18-153-3Z"),
     surface(id, "M112 117q29-21 77-6l31 9q-52 10-108-3Z", "cream", 0.95),
     stroke("M119 118q39-8 84 2m-65-19v24m22-27v27m21-23v24", "#7e8d7f", 0.9),
-    surface(
-      id,
-      s === 2 ? "M47 135q11-24 36-25l-7 11-25 19Z" : "M84 118q7-13 26-21l-7 17-14 10Z",
-      "copper",
+    shift(
+      surface(
+        id,
+        s === 2 ? "M47 135q11-24 36-25l-7 11-25 19Z" : "M84 118q7-13 26-21l-7 17-14 10Z",
+        "copper",
+      ),
+      s ? -23 : 0,
+      s ? -13 : 0,
     ),
-    surface(
-      id,
-      s === 0 ? "M209 122q32-4 62 8l33 12q-48-2-82-9Z" : "M234 130q22 0 49 18l31 17q-50-8-74-22Z",
-      "copper",
+    shift(
+      surface(
+        id,
+        s === 0 ? "M209 122q32-4 62 8l33 12q-48-2-82-9Z" : "M234 130q22 0 49 18l31 17q-50-8-74-22Z",
+        "copper",
+      ),
+      s === 2 ? 37 : 0,
+      s === 2 ? -17 : 0,
     ),
     stroke(s === 0 ? "M217 130l33 6m-157-17 11-6" : "M209 128l38 14m-25-10 44 14", "#526776", 2.3),
     stroke("M148 110l-3 15m24-14 3 14m13-11 5 10", "#a68157", 1.15),
@@ -178,7 +188,7 @@ const flaps = naturalistPlate(
       link(255, 73, "Glissière", "M248 80l-22 52", heat),
     ],
     s === 2 && [
-      stroke("M29 152q35 1 54-22t47-33q37-15 94 12t92 43", cold, 2.3),
+      flow("M29 152q35 1 54-22t47-33q37-15 94 12t92 43", cold, 2.3),
       stream(56, 145, 78, 130),
       link(66, 78, "Fente", "M67 86l19 43", cold),
       link(266, 76, "Volet", "M263 82l14 65", gold),
@@ -210,22 +220,23 @@ const winglet = naturalistPlate(
   ["L’air s’enroule au saumon", "Le winglet déplace le sillage", "Le tourbillon reste présent"],
   (s, id) => [
     grounding(id, 176, 168, 135),
-    ...finiteWing(id, s > 0),
-    stroke(
+    ...(s === 1 ? [specimen("winglet", 31, 41, 261, 148)] : finiteWing(id, s > 0)),
+    flow(
       s === 0
         ? "M299 81q-32 19 2 34 27 3 28-17 0-17-14-14-14 4-6 14 8 7 13-1"
-        : "M304 78q-17 12-1 29c16 9 37-6 29-16-7-8-21-5-20 3",
+        : s === 1
+          ? "M231 74q35 -28 71 -10c39 19 18 58 -12 47s-11 -39 7 -27q9 7 -2 13"
+          : "M304 78q-17 12-1 29c16 9 37-6 29-16-7-8-21-5-20 3",
       cold,
       2.55,
     ),
     s === 0 && link(270, 150, "Tourbillon", "M270 139l31-26", cold),
-    s === 1 && link(222, 60, "Winglet", "M242 58l45-17", gold),
+    s === 1 && point(129, 59, "Winglet", 218, 82),
     s === 2 && [
-      stroke(
+      flow(
         "M67 82q42-23 84-3 15 13 0 23-19 4-23-4m-63 7q40-23 83-4 15 11 2 20-19 4-24-5",
         cold,
         1.55,
-        "5 3",
       ),
       label(112, 60, "Sillage", cold),
     ],
@@ -265,14 +276,18 @@ const icing = naturalistPlate(
         [74, 127],
         [82, 111],
       ].map(([x, y]) => [
-        fillPath(`M${x} ${y! - 6}q-8 8-2 11 7 2 5-4Z`, paint(id, "glass"), cold, 0.85),
+        shift(
+          fillPath(`M${x} ${y! - 6}q-8 8-2 11 7 2 5-4Z`, paint(id, "glass"), cold, 0.85),
+          -19,
+          0,
+        ),
       ]),
       stream(29, 88, 68, 88),
       link(222, 73, "Aile froide", "M214 80l-53 24", cold),
     ],
     s === 1 && link(116, 66, "Glace", "M111 74l-16 37", cold),
     s === 2 && [
-      stroke("M22 92h46q24-42 67-31t91 21l103 16M28 148q63 24 104 12l199-9", cold, 2),
+      flow("M22 92h46q24-42 67-31t91 21l103 16M28 148q63 24 104 12l199-9", cold, 2),
       stroke("M180 87q13-20 24-5t-5 15m30-10q18-17 26-4t-4 14", cold, 1.55),
       label(269, 63, "Air séparé", cold),
     ],
@@ -306,15 +321,15 @@ const drag = naturalistPlate(
             ...[99, 112, 126, 139].map((x) =>
               oval(x, 137 - (x - 99) * 0.07, 1.35, 1.25, "#b7c8d4", "#485f70"),
             ),
-            stroke("M20 92q85-39 141-17t167 14M20 154q87 33 145 15t155-17", cold, 2.05),
+            flow("M20 92q85-39 141-17t167 14M20 154q87 33 145 15t155-17", cold, 2.05),
             ...[172, 212, 254].map((x, i) =>
-              stroke(`M${x} 107c21-15 32 9 18 20s-22-9-10-12`, cold, i === 1 ? 1.8 : 1.22),
+              flow(`M${x} 107c21-15 32 9 18 20s-22-9-10-12`, cold, i === 1 ? 1.8 : 1.22),
             ),
             label(252, 63, "Sillage", cold),
           ]
         : [
             ...finiteWing(id, false),
-            stroke(
+            flow(
               "M294 88q-21 8-10 26 15 14 30-3 7-12-3-14m-238 46q-31-12-33 10t29 13q10-8-3-11",
               cold,
               1.8,
@@ -373,10 +388,14 @@ const helicopter = naturalistPlate(
     surface(id, "M152 95l12-16h16v16Z", "iron"),
     surface(id, "M163 62h11v24h-11Z", "steel"),
     ...bladeCount(),
-    blade(id, 168, 63, 1.05, s === 2 ? 9 : 0),
-    rotor(id, 282, 119, 14, "steel", s * 7),
+    <g key="rotor" transform={s === 2 ? "rotate(9 168 63)" : undefined}>
+      <g className={motion.rotorSide}>{blade(id, 168, 63, 1.05, 0)}</g>
+    </g>,
+    <g key="tail" className={motion.rotor}>
+      {rotor(id, 282, 119, 14, "steel", s * 7)}
+    </g>,
     stroke("M111 150l-10 14h76m-30-13 10 13m-67 3h101", "#5a6b60", 2),
-    s === 0 && [stream(40, 78, 97, 64), link(249, 56, "Pale", "M243 61l-3 1", cold)],
+    s === 0 && [transfer(40, 78, 97, 64), link(254, 50, "Pale", "M253 55l-5 8", cold)],
     s === 1 && [
       surface(id, "M229 73q16-10 42-1l38 18q-38-4-80-17Z", "copper"),
       stroke("M232 84l77-1m-60-15q9-8 18 0", gold, 1.25),

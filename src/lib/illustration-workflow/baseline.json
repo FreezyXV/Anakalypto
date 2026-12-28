@@ -1,456 +1,456 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "cbab2062e79e092f11152cc623fcc7c684ae6929a8e40de9f476e782613829d6",
+  "sourceDigest": "a227dece2f3638429cad3d4e47fff81d8aad56f3771fc850116fca82912812b6",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
       "visualRefs": ["schema:windtunnel"],
-      "fingerprint": "49357275caed5b3e8d4fba5b80f6d29fbbe7f8b83fd24e8d57e17c752f0740b0",
+      "fingerprint": "2d86cef35c95bf8a8985eeb55fa43058cfbbc8107cabc0a6045a7a8555dad8ba",
       "contentHash": "8fc97307976906363ccf68512431a2c25c60e6416cc2e4560698528fe56f55ed",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.978Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:10.278Z"
     },
     {
       "path": "/aeronautique/aerodynamique/ecoulements/couche-limite-transition-laminaire-turbulent",
       "visualRefs": ["schema:boundary"],
-      "fingerprint": "80d933e4d5b3d113896087b3a6255bebad951b1eaeb291e73963402b31abda90",
+      "fingerprint": "60df2d15a36d7f52cf75e9a6a7e81561d805b2ec2f6c090bf74a4b740720f8c1",
       "contentHash": "c4beecf3031246593184734a8d66dd24f0aac3d0f12f7677cf6404f4567154fb",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:11.821Z"
     },
     {
       "path": "/aeronautique/aerodynamique/ecoulements/le-mur-du-son-et-le-bang-supersonique",
       "visualRefs": ["schema:sonicboom"],
-      "fingerprint": "37d42289d73f376560a0836627d418f046bb338f9780a1b62cc94d5a97bb6cce",
+      "fingerprint": "162c9e4b6173350e0611ea1f01cec76a1fc65dbe687a3f688b5610716f351ae7",
       "contentHash": "c5dfc142f555770fdaf6b49cd5338e55d0e145303512171b6e80763af172324d",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.786Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:13.030Z"
     },
     {
       "path": "/aeronautique/aerodynamique/ecoulements/le-planeur-voler-sans-moteur",
       "visualRefs": ["schema:glide"],
-      "fingerprint": "66318bb4b021a5efb7d54544bfc7598ef59b015892c7f492415f9c48fcaa1980",
+      "fingerprint": "39e44cbd1f84fb6597d062d1faf927c1ddb29aca3b30db7d56c8adf26106d988",
       "contentHash": "1e4a6a7df2879bf84a4371567c6da2c1fdf187efd3b40530e89d1f780f7d667a",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.972Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:14.289Z"
     },
     {
       "path": "/aeronautique/aerodynamique/ecoulements/vol-transsonique-onde-de-choc",
       "visualRefs": ["schema:transonic"],
-      "fingerprint": "3cedfee0379c611527dd93aa6bdfcd59770e888a74978d626f6f33387a0ad1dc",
+      "fingerprint": "5bc4e4e787906ccc4034ea37b41baff3468505e32953b1406d9b3e93d3cf4244",
       "contentHash": "bb49faceb93302f91f357cc0dd5e93df84d3e251e60521901c7200f9a0e97d61",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.786Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:15.442Z"
     },
     {
       "path": "/aeronautique/aerodynamique/portance/comment-les-pales-d-un-helicoptere-creent-la-portance",
       "visualRefs": ["schema:helicopter"],
-      "fingerprint": "4661e02e2980bd2f6e01f6a0ad1a1f9180e37dcea1e97de2f08eedb5c0cff1e5",
+      "fingerprint": "43b7ac9e3901deb567dc0391c2049be08ef4c1091175698f54037d996f0d3673",
       "contentHash": "c8efb965ddfce31c44c2fd9f54d2c2137e3aa35c110d4a61e415b5dcf99d9e0e",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:54.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:16.948Z"
     },
     {
       "path": "/aeronautique/aerodynamique/portance/comment-un-avion-de-ligne-peut-il-planer-quand-ses-moteurs-s-arretent",
       "visualRefs": ["schema:glide"],
-      "fingerprint": "66318bb4b021a5efb7d54544bfc7598ef59b015892c7f492415f9c48fcaa1980",
+      "fingerprint": "39e44cbd1f84fb6597d062d1faf927c1ddb29aca3b30db7d56c8adf26106d988",
       "contentHash": "9c292691cd46242533b0f4fcc13e284569e191038a5592001b362dd8a7704774",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.866Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:18.235Z"
     },
     {
       "path": "/aeronautique/aerodynamique/portance/decrochage-aerodynamique",
       "visualRefs": ["schema:lift"],
-      "fingerprint": "9c9b6ace71584a6401a3c3d344b546ea795deb43014f438b1005c34b6d4c02b3",
+      "fingerprint": "656966eb76259c3c89553f31ad02fe3c43f2f9ff893a85ffebe8bb80875b98f0",
       "contentHash": "eed3f596f98b0086e4ac5f6ad96bdbf3b52167e41d89e3f47f091110ebc7a267",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.828Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:19.359Z"
     },
     {
       "path": "/aeronautique/aerodynamique/portance/pourquoi-les-ailes-d-un-avion-changent-elles-de-forme-au-decollage-et-a-l-atterrissage",
       "visualRefs": ["schema:flaps"],
-      "fingerprint": "7cb5dac0f949492b0d953178daf2d8c6186f46af5ec7de185cc0cac73bea402f",
+      "fingerprint": "1206c8aedd3ae35b09140ad5cbddadc05c9b4a624af2b54c0fbb99ca59a9a04d",
       "contentHash": "53dcbf9bdf757c3209add1513de10bdc3355331634b6cf691eac21d9e66f3d76",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.865Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:21.078Z"
     },
     {
       "path": "/aeronautique/aerodynamique/portance/pourquoi-un-avion-vole-portance-et-ecoulement-de-l-air",
       "visualRefs": ["schema:lift"],
-      "fingerprint": "9c9b6ace71584a6401a3c3d344b546ea795deb43014f438b1005c34b6d4c02b3",
+      "fingerprint": "656966eb76259c3c89553f31ad02fe3c43f2f9ff893a85ffebe8bb80875b98f0",
       "contentHash": "a5519f8771327f9a6a1dbc1d87e04d655697c43e4e283837dc90abe85bb8e933",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.829Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:22.246Z"
     },
     {
       "path": "/aeronautique/aerodynamique/trainee/les-winglets-petits-ailerons-contre-la-trainee",
       "visualRefs": ["schema:winglet"],
-      "fingerprint": "1c98101af66592216c0f3277b81b86ed7b44d18a9578303bd838adf2f5a6ad89",
+      "fingerprint": "bf11c3bd24a4bcde67d66f1d2c42c5dbafc1d33c3ef2b28bbf06917df8e37f15",
       "contentHash": "9fca44adebf513b39bfbefac2cb0189a151b236159638d40cc0ddb27b151e04b",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.915Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:23.689Z"
     },
     {
       "path": "/aeronautique/aerodynamique/trainee/pourquoi-le-givre-est-il-dangereux-pour-les-ailes-d-un-avion",
       "visualRefs": ["schema:icing"],
-      "fingerprint": "e90a6e81bb9123b0712ac4129e0c2235a32b3679d3748887b305853695839571",
+      "fingerprint": "007b793b1001d3b2232720476b101b2af958c1110be40b8d2770c8704331b979",
       "contentHash": "be68c892d366ee41e21baff9c7da1ac1cfb0e6383f13ef5561ae41061846ccac",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:55.906Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:24.895Z"
     },
     {
       "path": "/aeronautique/aerodynamique/trainee/trainee-aerodynamique-reduction",
       "visualRefs": ["schema:drag"],
-      "fingerprint": "56ba4325c11daad0136937bb0c34d91c50e5a6dacb3a36f63f4eea1d1e002e0a",
+      "fingerprint": "7d030e7a32df14691c6caf31200dfe9250d48eeab837f91b87dcb035f127fc6e",
       "contentHash": "9b720b4fd11563b790efff46f8947e372e3f952fe027f288d4acb47c8f7bc51a",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.847Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:26.238Z"
     },
     {
       "path": "/aeronautique/aviation-civile/certification-aeronautique/certification-avion-de-transport",
       "visualRefs": ["schema:certification"],
-      "fingerprint": "53a75bad854654229f9f6aa219defa526151fed97881faebacf9e906dd30a7d5",
+      "fingerprint": "0da528b4a80fbd5221cf7714d948ee1a0908a26f0cc0ad9b9a75263bbab88070",
       "contentHash": "66f2fb537c5e30ccb1bc316cbd033b5d064e5458644cbda1eb262175ee19d266",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.852Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:27.549Z"
     },
     {
       "path": "/aeronautique/aviation-civile/decarbonation/carburants-aviation-durables-saf",
       "visualRefs": ["schema:saf"],
-      "fingerprint": "883f722c0c412e64bb5dbc606534843e60c72ada5e69c63b031656659998d4ff",
+      "fingerprint": "d830b294232e0b5116c29a58df258041a89d77c7622da6ef48705208b1f22932",
       "contentHash": "cc5ab81bd03ea8464d05f46c02ce2cb5ec12ab4fb0d68a4c450ebc41732157aa",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.864Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:28.703Z"
     },
     {
       "path": "/aeronautique/aviation-civile/decarbonation/les-concepts-d-avion-a-hydrogene-d-airbus",
       "visualRefs": ["schema:zeroe"],
-      "fingerprint": "6a6933103350cd6be7b7cf8bf8975fd641658db2c64d7966a47fddec06bb168c",
+      "fingerprint": "22b45b19308f98f94cc08006964574dee5d7a22f05586ca5c37f40533daa16a5",
       "contentHash": "4b238f15701eb3299247c346e7125d8e4bcbf6494bf9bf9923edceff823acf3f",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.677Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:29.911Z"
     },
     {
       "path": "/aeronautique/aviation-civile/securite/comment-deux-avions-evitent-ils-de-se-rentrer-dedans-en-plein-ciel",
       "visualRefs": ["schema:tcas"],
-      "fingerprint": "1a253e5b4676c3d1588da6578234f9ea55317433f49a8aebafee241737f38bbd",
+      "fingerprint": "bfd20032e43dc80f5faf1fd68030ab47e9e43842453e6cdc4c434fbde705aad4",
       "contentHash": "2fa089c72199195ed1da66b7ef0e54d49386eb4bfaaeb83da21349866afb1e51",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.692Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:31.119Z"
     },
     {
       "path": "/aeronautique/aviation-civile/securite/enquetes-de-securite-apres-accident",
       "visualRefs": ["schema:investigation"],
-      "fingerprint": "d9edfadf7eabc8074af04b03db2298c8642178f5328562a59d63fd958f86a093",
+      "fingerprint": "b2a55427818cfdf2c07c9c15e9bd6696ba7536a699ab5c08afd598476bdce28c",
       "contentHash": "4acc7783ca344f27ebc2bc5fb5d2b7737f567e369765c72419c0ea13a6570534",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:56.707Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:32.674Z"
     },
     {
       "path": "/aeronautique/aviation-civile/securite/la-boite-noire-deux-enregistreurs-pour-comprendre-un-accident",
       "visualRefs": ["schema:recorders"],
-      "fingerprint": "6a920668e68e40e337b3a5fe020730e90e74f3f8ed81a65ee0c19606e51521c3",
+      "fingerprint": "3cb0ee3a480872dfa25c6f43a612a22db44461c4b4bba56862303a0ebc509c0c",
       "contentHash": "13aa4f2f73073161f245b6ec0550f92f31bc887a42ad397e3cddeeb4f6350f00",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.532Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:33.838Z"
     },
     {
       "path": "/aeronautique/aviation-civile/securite/les-turbulences-pourquoi-l-avion-est-secoue",
       "visualRefs": ["schema:turbulence"],
-      "fingerprint": "3089d34db3eb76df602c25f91e7c2259468d9dc436f2466859e97432a5d765d5",
+      "fingerprint": "5f84182ea146a395fe0645b64ec2065c23873d8e8a6b2a9e3f8ef5b13c0b0afc",
       "contentHash": "1f00ef9fc91ff4ae7a12f092b2a066ed495575619b6d20ad1aac0bee647510bc",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.642Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:34.960Z"
     },
     {
       "path": "/aeronautique/aviation-civile/securite/statistiques-mondiales-securite-aerienne",
       "visualRefs": ["schema:airrates"],
-      "fingerprint": "7181c107f7464c397a6a8bbe5342a9edb20e69c69b9f0884426be47714b11143",
+      "fingerprint": "6cf707148e421f3cf9ed7e95819cafdd5bd0a570ee951994bc0861bd38cb9a35",
       "contentHash": "3a56e8b92d72336df4251add6b593c75c08531887a4beef9b124fd7400a8b087",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.658Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:36.078Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/comment-peut-on-suivre-sur-internet-les-avions-en-plein-vol",
       "visualRefs": ["schema:adsb"],
-      "fingerprint": "8e7c70ab6e0fc227ce7401e04a17d859caebc1b8f020b20db7c6a7df5eb7f56f",
+      "fingerprint": "39c0c53f9db88fd1d1955d150ad2bc9c1be98d01ecada7bdcec562b19a419a9b",
       "contentHash": "4b7e3fa884d62cbfc3f02ee515005c4c4883ba76a9132efa95792440d4b488d1",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.646Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:37.217Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/controle-du-trafic-aerien/controle-du-trafic-aerien-principes",
       "visualRefs": ["schema:aircontrol"],
-      "fingerprint": "20124697473499a3f17e38ab74b7c78d47a26464525ebc288cbeecd1f5ad44c7",
+      "fingerprint": "4b6ee7c93db7020207eb7ee073f40ea7b79d1c196c861fc98f7f6c182da91d44",
       "contentHash": "457f5c6aeeae1d3a250570c59435eea48d0757eccc1606a2483b91194827f927",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.665Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:38.357Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-le-pilote-automatique-tient-il-un-avion-sur-sa-route",
       "visualRefs": ["atelier:le-pilote-qui-corrige"],
-      "fingerprint": "28a33bd45ed2d2f08399a2b64433af262be8b45df3401cc43dd3c9b760724b92",
+      "fingerprint": "bdc555aec1d55bf1f646c8b67074a62058d1380d6cbaec6a43a859743d1ad61c",
       "contentHash": "5ae7b02de84bc4e72bf95f81deb1da050e25e02909b3cc9816c1c029e9af28dd",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:57.665Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:39.751Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-peut-il-trouver-sa-route-sans-gps",
       "visualRefs": ["schema:reckoning"],
-      "fingerprint": "d362baa88972ef5a637e0a706666f99f9433b680755177ce11bfdf4e3118cf40",
+      "fingerprint": "5e67addb12c9c48acde8c7d2bb3d57bc9abd8a420835e6070ec0a847f6e39e0e",
       "contentHash": "b9b4bb59c445c0be4a996bcf211d9d6d5e28cdb6cb66a44c7e38ee2da2a2824d",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.721Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:40.921Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/instruments-de-vol/comment-un-pilote-sait-il-ou-est-le-haut-dans-les-nuages",
       "visualRefs": ["schema:attitude"],
-      "fingerprint": "08d2826c7dfbbda8e2a4fec15d4ef67410f1d0cf79beb2e3b260b5c25a63bc25",
+      "fingerprint": "793a36e4f7a506a3b3cfdb256969f8fbd6f4f0a592e030eda4587c674cea2d62",
       "contentHash": "8793721798cb6d4474d2adc302c25ed409ee88d5092dafc992cce588cc00b0e4",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.728Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:42.178Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/instruments-de-vol/instruments-de-vol-primaires",
       "visualRefs": ["schema:sixpack"],
-      "fingerprint": "c91a711a7a9e5c0afbe494a442123a5b26e301dc322a6d37d9f600b3f3e3fc37",
+      "fingerprint": "268bd6bea62a844ae8cda50951fca8b72fb53252238642ae0b527a75f4e3cec0",
       "contentHash": "240b3909c601270d19b09bbb076b57cf7b3d41aedf925fbcd4498e9d3f0d73c6",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.749Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:43.372Z"
     },
     {
       "path": "/aeronautique/navigation-aerienne/instruments-de-vol/systemes-de-navigation-inertielle-et-satellitaire",
       "visualRefs": ["schema:inertial"],
-      "fingerprint": "f9651744c9481b9ddd3a54cca25d90243ef44372715c750c8f35ed8c7b0c83ef",
+      "fingerprint": "8398ca9b32ceb52a6f3a89e3e182a799179a3198065fca7e1d7c254131b27362",
       "contentHash": "918902b032af1f8a42bf3d6289cc3601acc16afa46efac636ef5013612373230",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.794Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:44.599Z"
     },
     {
       "path": "/aeronautique/propulsion/moteurs-a-piston/fonctionnement-moteurs-a-piston-aeronautiques",
       "visualRefs": ["schema:aeroengine"],
-      "fingerprint": "5c316b97310b3a17f601ab48c7a334122e59c865cadc2f779c311770da68f52c",
+      "fingerprint": "828c3c811ff0be31459510a789f4e2ff4e8ae87492216bf0d305aea520ad1135",
       "contentHash": "124f9324218a3b9071f1cf78c03b2ecaf162130cbd30daa40bec5e76aa14f60c",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.804Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:46.540Z"
     },
     {
       "path": "/aeronautique/propulsion/moteurs-a-piston/pourquoi-le-moteur-d-un-petit-avion-a-t-il-deux-allumages",
       "visualRefs": ["schema:magnetos"],
-      "fingerprint": "99a52327f6d1e87759b25c0e83fa1b529ae876f3f9eb777a7b5c0d8ff2efdd84",
+      "fingerprint": "cd6448c95a702acbc11ec277a942d59b247c530bf472e6213631563d31cbe90f",
       "contentHash": "d672134fae0a77b176ebbd461202457e021edf8a9c8cc37cce52e52ed48fd02f",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:58.801Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:47.701Z"
     },
     {
       "path": "/aeronautique/propulsion/propulsion-electrique-aeronautique/propulsion-electrique-hybride-aeronautique",
       "visualRefs": ["schema:electricair"],
-      "fingerprint": "234380739eb8e615a339dd905997486aade2869553699c59278ab7f11f7e72ca",
+      "fingerprint": "80dde53c98a76a4f643f201414923f207312f7e996362dbbbb3e81c0b0e4a53e",
       "contentHash": "6da1ca7160301056270ad4dfde4a5f7a34eaa03784fec0411243081f4562b174",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.608Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:48.850Z"
     },
     {
       "path": "/aeronautique/propulsion/propulsion-electrique-aeronautique/que-rejette-un-avion-a-hydrogene-et-ou-loge-t-on-le-carburant",
       "visualRefs": ["schema:hydrogenair"],
-      "fingerprint": "da5cdc3a737aabdfadba8c36d548ebf7452f41ef07c90ea1c4f93424cc5ecb8f",
+      "fingerprint": "a01253b70bbffd76669ba6fed8ed56df6835da871d5e289c7c24601a15815cdd",
       "contentHash": "c8d321acb2609644b36569203faf13fa19ebe7e32fe0d2b449d36649d8973cb1",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.601Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:50.047Z"
     },
     {
       "path": "/aeronautique/propulsion/turbopropulseurs/comment-un-avion-bombardier-d-eau-remplit-il-ses-reservoirs-sans-s-arreter",
       "visualRefs": ["schema:scooper"],
-      "fingerprint": "0dcd8e456f520d9609c1f06acc0363943d1c5b3d6ba0814e5a679077f93165a1",
+      "fingerprint": "3626cda7bb67a5717da8da677f6ea61ee886ed08408b068119f39fc2be692d84",
       "contentHash": "4a855abc4f26454075cdba4f9959aece03b19527ceb48276f102abf96525baa0",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.645Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:51.222Z"
     },
     {
       "path": "/aeronautique/propulsion/turbopropulseurs/turbopropulseur-principe-domaine-emploi",
       "visualRefs": ["schema:turboprop"],
-      "fingerprint": "1e1a0dd402df49a77c92523facfb17d4178663b5db8a98e00cf81bdcc95da9a3",
+      "fingerprint": "2c611999403d9183a793ca3c79d0c0617e39d49182deaf778184ea1cd82feb2b",
       "contentHash": "a1d9df3cc3c2271054d1a62e7bda7b41112aa45d533614878145733fa30c1fec",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:52.438Z"
     },
     {
       "path": "/aeronautique/propulsion/turboreacteurs/comment-un-avion-de-ligne-freine-t-il-apres-l-atterrissage",
       "visualRefs": ["schema:landingbrakes"],
-      "fingerprint": "80e88927bd65ca2e44ebf0cac8acf66750159b1c431ab36509e68b7a52c6a7de",
+      "fingerprint": "7cdfe701bf0410c4caaa1952d73740cdb2d1e79889707c006d5dfb2d04501472",
       "contentHash": "a3c7e1c60f53ac659bd69949679abd4656fedb54dc5d2529d5f4dd4129b1e8d7",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:53.576Z"
     },
     {
       "path": "/aeronautique/propulsion/turboreacteurs/fonctionnement-turboreacteur",
       "visualRefs": ["schema:jet"],
-      "fingerprint": "93dcfbc882057f77ac5d48b0239f9343932a441ea459bb7ead182e9dcd69ffd3",
+      "fingerprint": "2dc0c1a03079af6fdddbad5110c8d6d9b609639727d416fac251c5f454dff5e4",
       "contentHash": "8eb19d4e5dfdf23374e6b70b41a1c88b012113ed2579d02cf1eddf26b8c40ec8",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:39:59.788Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:54.673Z"
     },
     {
       "path": "/aeronautique/propulsion/turboreacteurs/taux-de-dilution-turboreacteurs",
       "visualRefs": ["schema:jet"],
-      "fingerprint": "93dcfbc882057f77ac5d48b0239f9343932a441ea459bb7ead182e9dcd69ffd3",
+      "fingerprint": "2dc0c1a03079af6fdddbad5110c8d6d9b609639727d416fac251c5f454dff5e4",
       "contentHash": "e0b35aa67f60dac89698d5d37af467b764a0a20ddf0a08c189db6cd5c841f70a",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.363Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:55.774Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/agriculture-biologique",
       "visualRefs": ["schema:detailOrganicParcel"],
-      "fingerprint": "c7feadc20b94c6c8b5188167c49915e2160cab640e97fcd23058910c5fca8162",
+      "fingerprint": "1a016ed766a4eb388a068be3cedee76be8976214007637d9ad0534a19b149785",
       "contentHash": "973fe1d22934002fe8fdfa37cc0cd6884b6b2f564e436e43ee1d07d7ed4c9aa1",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.321Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:56.990Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/circuits-courts",
       "visualRefs": ["schema:localChains"],
-      "fingerprint": "c54832aa780fa14d12bf0d0e8d94315005502c9119e362ec997df53834893512",
+      "fingerprint": "da01ee094f0574869ec55b8434a941096b900c724a52bc6db3d30833fb3ba6cf",
       "contentHash": "be56ee098fde6236bac75dc4e2dfdebf33bf6104949aae5b4b2ae613346e6bd5",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.585Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:58.195Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/eau-virtuelle",
       "visualRefs": ["schema:hiddenWater"],
-      "fingerprint": "432f857e093565d1a8427a2abd0737e6c61b2461e53c019f4358cbcc0bec5e17",
+      "fingerprint": "9d3d14020c6cd16841bd8e400f15c4cb6a971465534986750bdc00d8683ac363",
       "contentHash": "665d0f0b5528218ec54746e87fe9d08d6565b4275e671dc913bb3b6984b496f3",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.576Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:49:59.308Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/empreinte-carbone-de-lalimentation",
       "visualRefs": ["schema:plateEmissions"],
-      "fingerprint": "7498a1c38b4a87e93dbadfa28610254cace6fbbd56a3c4f03a20e51786a2eca3",
+      "fingerprint": "e6f97923213eef0e58ad0a881c7d435e676316800667d51d03e3630748f0f274",
       "contentHash": "f9ac02052eb3a52e7313dd6a0c3e3d24c59631bb94a773e519a33fec0637ff77",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.593Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:00.669Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/empreinte-alimentaire/saisonnalite-fruits-legumes",
       "visualRefs": ["schema:growingSeason"],
-      "fingerprint": "b1a99c09822fe1da1bce1b5f41cf4759953e5ccae6308e04fa7bf6b5442a3562",
+      "fingerprint": "e88c6d248e2fe1e1c2fcc63cb5cf6b253325979c0e4acaec11398f60a3df6764",
       "contentHash": "017bf88df4efcc1157a7934757375728c9a36299373c429109541454830e690d",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.599Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:02.090Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/agriculture-regeneratrice",
       "visualRefs": ["schema:detailLivingCover"],
-      "fingerprint": "c2eccf8457868e4774704cc1f093bcc7c8e53e6156e9671bd250885cbb8caabd",
+      "fingerprint": "5e0c093bc0ffdf372003be3fcb5f3f398700f182a82b7e23de7eb94e67381bc0",
       "contentHash": "c0cdccff85e9dcb344a4fb6ec7108548ba96619366666ee7ebec441e89f865dc",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:00.994Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:03.306Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/bien-etre-animal",
       "visualRefs": ["schema:detailAnimalHousing"],
-      "fingerprint": "48361dbce270795e8716cb324d32ae9aaa7c8bf3a84f30077c042ac2d9448e1a",
+      "fingerprint": "11cc5c853736d4246b60c9988c64b485efd55ada676112d3b654e54c6e99fc1d",
       "contentHash": "73fdd949563edf27f8959d4c36967ea2875393ec16139567b3dd8abc90339a08",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.030Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:04.654Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/gaspillage-alimentaire-mondial",
       "visualRefs": ["schema:foodWaste"],
-      "fingerprint": "2627fb15cc18602438853d9f3cf989fb5284c251a869bb8fcc18d1918796d4c0",
+      "fingerprint": "def375a996406ddcf63a1d08e835cde2e5d200790d1f8b8e7eb5a8f438527aa3",
       "contentHash": "ea881574fff90905594f7e99942c9589f69f3d3b16baa545c8e2066bc4d4ee4b",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.300Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:05.845Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-des-aliments-par-sechage-solaire",
       "visualRefs": ["schema:solardryer"],
-      "fingerprint": "7a14cd086740d3b9542f66a1fde9e9a7f5d7e1fe4ac54e0cd98a9ba32283d5f3",
+      "fingerprint": "5bfcc19e637ab5113af0dff1e989c18432e5bc4f2ebaae30713fd08407f7139d",
       "contentHash": "d04616d485f47a81ea9017f82c3e47aba30ab67394c49d2f1d67da8dc94b035f",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.338Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:07.150Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/la-conservation-optimale-des-aliments-au-refrigerateur",
       "visualRefs": ["schema:fridgezones"],
-      "fingerprint": "0bc3bacaa8d84330812eea3eb05a2ae407374133d2b7f78e887b310c9ad0633d",
+      "fingerprint": "30da33d8d9ab23dd28fa3ed77255b41923f2683f186474079ae70ca53c7784f5",
       "contentHash": "4c85cb8de64dcc9ca90609490c15c26b02158678f490007dce5074e06c07a1a1",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.371Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:08.373Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/peche-durable",
       "visualRefs": ["schema:fishSelectivity"],
-      "fingerprint": "9b5ddca78f0de8516ff1af386c39af254db84e915daa38cdd76e30a03b8cf551",
+      "fingerprint": "4b41cf665f9550b3a49ee7116ca16dece77a5edc7e18505ae319b801969d1234",
       "contentHash": "a797703faf03476a124fca7d682e3e0ef7950e2b04e0bf40a4f51a118b2f0544",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.364Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:09.874Z"
     },
     {
       "path": "/alimentation-et-nutrition/alimentation-et-environnement/gaspillage-alimentaire/pourquoi-certains-aliments-ont-ils-une-date-limite-et-d-autres-une-date-conseillee",
       "visualRefs": ["schema:fooddates"],
-      "fingerprint": "0668c6c4f599005473765be82fef89bb92bd260bba17db47f6c73b723cd47ba3",
+      "fingerprint": "1a38d97fd8b1e8ed6e0b7ff6a3f18fb81e99498592a61070354b4397352421eb",
       "contentHash": "99c9ccd55b7bf6c7566884630336e6c27ce4ed09b84c943e7573781efb0799e5",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.793Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:11.048Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/besoins-en-eau-et-hydratation",
       "visualRefs": ["schema:detailWaterBalance"],
-      "fingerprint": "49c9240274824aef93c040817a4760f62b0b73ce02d42314c1644f3515ba4034",
+      "fingerprint": "eacf52cf33dfbe661b7d806d7f83f09bfb1d4a638a45f66f7edf3f38df9f70de",
       "contentHash": "e835a19b46b366fd0ea4080d7a28bbcdd0512ee58f77ccc973c4450356769c4b",
       "quality": "validee",
-      "evidence": "docs/qa/a2-premieres-50/README.md",
-      "reviewedAt": "2026-12-06T17:40:01.827Z"
+      "evidence": "docs/qa/atlas-50/README.md",
+      "reviewedAt": "2026-12-28T13:50:12.220Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutriments/eau-et-hydratation/pourquoi-a-t-on-soif",

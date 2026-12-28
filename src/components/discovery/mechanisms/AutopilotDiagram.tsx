@@ -1,3 +1,4 @@
+import { trace } from "../../lesson-visuals/refined/atlas/Parts";
 import { useId } from "react";
 import { Arrow, Stop, type DiagramProps } from "./primitives";
 import { block, fillPath, label, oval, stroke } from "../../lesson-visuals/detail100/plate";
@@ -81,12 +82,12 @@ export function AutopilotDiagram({ state }: DiagramProps) {
     block(31, 50, 112, 29, "#dbe6e7", "#587987", 3),
     ...fastener(30, 84, 1.45),
     ...fastener(144, 84, 1.45),
-    stroke("M40 66h89", cold, 1.45, "4 4"),
-    oval(63, 66, 2.4, 2.4, cold, "#eef1ef"),
+    stroke("M40 55h89", cold, 1.45, "4 4"),
+    oval(63, 55, 2.4, 2.4, cold, "#eef1ef"),
     label(84, 74, "Consigne", dark),
     stroke("M88 89v17h92v13", heat, 1.5, "4 4"),
     aircraftTop(id, 281, 71, 0.87, gust ? -12 : 0, state.active),
-    link(304, 40, "Gouvernes", "M307 45l-4 23", forest),
+    link(207, 48, "Gouvernes", "M212 53l91 15", forest),
     gust && <Arrow key="gust" x={196} y={65} dx={40} dy={-8} color={cold} />,
     state.active && <Arrow key="command" x={295} y={81} dx={14} dy={-8} color={forest} />,
     <Control key="sensor" id={id} x={12} kind="sensor" />,
@@ -94,12 +95,9 @@ export function AutopilotDiagram({ state }: DiagramProps) {
     <Control key="servo" id={id} x={248} kind="servo" />,
     <Arrow key="sensing" x={113} y={142} dx={14} dy={0} color={cold} />,
     <Arrow key="control" x={230} y={142} dx={14} dy={0} color={forest} dim={!state.active} />,
-    stroke(
-      "M298 125h43V95h-32",
-      state.active ? forest : "#96a6a7",
-      2.05,
-      state.active ? undefined : "4 4",
-    ),
+    state.active
+      ? trace("M298 125h43V95h-32", forest, 2.05)
+      : stroke("M298 125h43V95h-32", "#96a6a7", 2.05, "4 4"),
     !state.active && <Stop key="stop" x={341} y={110} />,
     stroke("M256 97H62v25", cold, 2.1),
     <Arrow key="feedback" x={62} y={116} dx={0} dy={6} color={cold} />,
