@@ -1,3 +1,4 @@
+import { thirst, fibre } from "../atlas/Body";
 import { waterBalance } from "../atlas/Food";
 import { mediterranean, tooth } from "../naturalist/Atlas";
 import {
@@ -22,7 +23,7 @@ import {
 } from "./art";
 import { produce } from "./foodOrigins";
 import { naturalistMeal, grainSection } from "../naturalist/foodArt";
-import { clip, gradient, position, textureCoordinate } from "../material";
+import { clip } from "../material";
 
 export function plateFood(id: string, x: number, y: number, s: number, kind: number) {
   return moved(
@@ -267,79 +268,7 @@ export const nutritionStudies = {
       "Des régions du cerveau détectent les variations",
       "La bouche envoie de premiers signaux",
     ],
-    draw: (step, id) => {
-      const brain =
-        "M91 125q-17-19-7-39 1-24 28-29 17-14 39-4 26-4 51 9 20 11 21 29 8 26-16 40-20 12-45 4l-5 15h-17l2-18q-32 12-51-7Z";
-      return step === 0
-        ? [
-            fillPath("M49 73q62 8 130 0t130 0v86q-63-8-130 1t-130 0Z", "#e0b0a1", "#96645a", 1.35),
-            fillPath("M50 89q64 8 131 0t127 0v53q-61-8-128 1t-130 0Z", "#b97268", "#aa645d", 1.16),
-            stroke("M53 82q72 10 129 1t122 0m-250 68q57 7 130-1t120 1", "#f1cab6", 1.45),
-            ...[72, 115, 157, 203, 260, 288].map((x, i) => [
-              oval(x, 110 + (i % 2) * 15, 7.8, 4.2, "#b65956", "#87464b", 1.13),
-              oval(x + 0.25, 110 + (i % 2) * 15, 3.8, 1.8, "#a34e51", "#ad605c", 0.69),
-            ]),
-            ...Array.from({ length: 32 }, (_, i) =>
-              oval(
-                textureCoordinate(63 + position(i, 4) * 234),
-                textureCoordinate(95 + position(i, 2) * 43),
-                1.6,
-                1.5,
-                "#edd3a3",
-                "#b48f63",
-                0.55,
-              ),
-            ),
-            link(123, 181, "Solutés", "M130 168l5-44", heat),
-          ]
-        : [
-            <defs key="brain-colors">
-              {gradient(
-                id + "-brain-a2",
-                [
-                  [0, "#f0c4aa"],
-                  [0.58, "#d3917e"],
-                  [1, "#a46560"],
-                ],
-                true,
-              )}
-            </defs>,
-            fillPath(
-              "M74 139Q56 90 91 61q39-27 89-11 55 15 65 45l-1 14 10 17-13 5 1 16q-7 17-31 5l-8 28h-53l-11-40Z",
-              "#edd3b6",
-              "#a98067",
-              1.35,
-            ),
-            fillPath(brain, `url(#${id}-brain-a2)`, "#9a6961", 1.42),
-            clip(
-              id + "-brain-ripples",
-              brain,
-              <g>
-                <path
-                  d="M92 124q8-10 21-7 13-9 4-20-8-5-16-1m15-30q14-5 23 2-1 15-12 18m19-23q22-7 32 6-1 10-11 13m17-18q15 6 19 17-3 13-15 14m29-7q-10 13-2 20-9 13-20 5m-61-18q12-8 22-4 6 15-5 23m14-13q23-10 27-1 3 12-15 16m-57-41q11 6 9 13"
-                  fill="none"
-                  stroke="#a87068"
-                  strokeWidth="1.45"
-                  strokeLinecap="round"
-                />
-                <path
-                  d="M108 76q13 9 27-1m29 0q11 7 15 0m13 34q11-8 21-3m-79 17q16 4 29-8"
-                  fill="none"
-                  stroke="#f1bcac"
-                  strokeWidth="1.12"
-                />
-              </g>,
-            ),
-            oval(161, 118, 6.6, 5.6, "#b56e47", "#864b41", 1.05),
-            step === 1
-              ? link(276, 72, "Signal central", "M252 79l-89 36", cold)
-              : [
-                  tank(id, 273, 104, 50, 59, "glass", 0.55),
-                  stream(277, 117, 253, 127, cold),
-                  label(292, 70, "Gorgée", cold),
-                ],
-          ];
-    },
+    draw: thirst,
   },
   dietfibre: {
     naturalist: true,
@@ -348,23 +277,7 @@ export const nutritionStudies = {
       "Des microbes fermentent certaines fibres",
       "Des produits peuvent nourrir des cellules",
     ],
-    draw: (s, id) => [
-      bowel(id, 112, 108, 0.99, s > 0),
-      molecularChain(id, 253, s === 0 ? 95 : 75, 0.78, 0),
-      s === 0
-        ? label(250, 137, "Fibres", cold)
-        : s === 1
-          ? [
-              microbe(id, 246, 116, 1, "ember", -12),
-              microbe(id, 274, 141, 0.87, "copper", 16),
-              label(204, 157, "Fermentation", forest),
-            ]
-          : [
-              panel(id, 208, 107, 108, 51, "glass"),
-              ...[226, 245, 266, 284].map((a) => oval(a, 131, 5, 5, paint(id, "copper"), dark)),
-              label(265, 164, "Produits", cold),
-            ],
-    ],
+    draw: fibre,
   },
   editionFibreColon: {
     naturalist: true,

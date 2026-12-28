@@ -1,0 +1,50 @@
+/* R = 19, L = 68. The rod pivots about the piston pin.
+   The cylinder axis is vertical. The SVG stays at top dead centre when still. */
+@property --crank-phase {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (width: calc(sin(1deg) * 1px)) {
+    .crank,
+    .rod,
+    .piston {
+      animation: cycle 2s linear 2;
+      --side: calc((19 / 68) * sin(var(--crank-phase)));
+      --stroke: calc(
+        87px - 19px * cos(var(--crank-phase)) - 68px * sqrt(1 - var(--side) * var(--side))
+      );
+    }
+    .crank {
+      transform: rotate(var(--crank-phase));
+    }
+    .rod {
+      transform: translateY(calc(-87px + var(--stroke))) rotate(calc(-1 * asin(var(--side))));
+    }
+    .piston {
+      transform: translateY(var(--stroke));
+    }
+  }
+}
+.rod {
+  transform-origin: 0 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rod {
+    transform: translateY(-87px);
+  }
+}
+@supports not (width: calc(sin(1deg) * 1px)) {
+  .rod {
+    transform: translateY(-87px);
+  }
+}
+@keyframes cycle {
+  from {
+    --crank-phase: 0deg;
+  }
+  to {
+    --crank-phase: 360deg;
+  }
+}

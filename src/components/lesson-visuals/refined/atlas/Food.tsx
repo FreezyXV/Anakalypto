@@ -5,7 +5,6 @@ import {
   leaf,
   line,
   motion,
-  pair,
   point,
   rain,
   shift,
@@ -16,30 +15,29 @@ import {
 } from "./Parts";
 
 export function parcel(s: number) {
-  if (s === 0)
+  if (!s)
     return (
       <>
-        {specimen("parcelles", 65, 6, 230)}
-        {point(53, 45, "Céréale", 122, 87)}
-        {point(301, 160, "Légumes", 245, 113)}
+        {specimen("bandes", 57, 9, 242, 219)}
+        {point(46, 66, "Maïs", 94, 106)}
+        {point(304, 204, "Choux", 251, 111)}
       </>
     );
   if (s === 1)
     return (
       <>
-        {specimen("carottes", 20, 42, 128)}
-        {transfer(148, 106, 210, 106, leaf)}
-        {specimen("paille", 217, 40, 130)}
-        {line(83, 190, "Année 1")}
-        {line(282, 190, "Année 2")}
+        {specimen("rotation", 9, 25, 137, 156)}
+        {transfer(146, 109, 206, 109, leaf)}
+        {specimen("ble", 211, 29, 137, 149)}
+        {line(80, 205, "Année 1")}
+        {line(280, 205, "Année 2")}
       </>
     );
   return (
     <>
-      {specimen("parcelles", 10, 8, 198)}
-      {specimen("haie", 176, 33, 178)}
-      {point(293, 34, "Haie", 253, 74)}
-      {line(103, 220, "Parcelle")}
+      {specimen("parcelle-haie", 53, 9, 253, 213)}
+      {point(48, 58, "Haie", 102, 87)}
+      {point(305, 203, "Culture", 270, 127)}
     </>
   );
 }
@@ -48,15 +46,17 @@ export function chains(s: number) {
   if (s === 0)
     return (
       <>
-        {pair("ferme", "Ferme", "achat", "Acheteur")}
-        {transfer(150, 110, 196, 110, leaf)}
+        {specimen("vente-directe", 35, 26, 290, 145)}
+        {line(82, 193, "Ferme")}
+        {line(277, 193, "Acheteur")}
+        {transfer(142, 165, 219, 165, leaf)}
       </>
     );
   if (s === 1)
     return (
       <>
-        {specimen("ferme", 4, 47, 94)}
-        {specimen("boutique", 132, 49, 94)}
+        {specimen("prairie-ferme", 4, 41, 96, 109)}
+        {specimen("boutique", 121, 34, 115, 112)}
         {specimen("achat", 257, 47, 100)}
         {transfer(95, 99, 130, 99, leaf)}
         {transfer(227, 99, 257, 99, leaf)}
@@ -68,7 +68,7 @@ export function chains(s: number) {
   return (
     <>
       {specimen("ferme", 10, 45, 91)}
-      {specimen("usine", 105, 43, 78)}
+      {specimen("laiterie", 106, 34, 78, 94)}
       {specimen("boutique", 190, 43, 78)}
       {specimen("achat", 269, 45, 84)}
       {line(182, 153, "Deux intermédiaires")}
@@ -93,9 +93,9 @@ export function footprint(s: number) {
   if (s === 1)
     return (
       <>
-        {specimen("riviere", 10, 30, 235, 174)}
-        {flow("M63 131V69H187V94")}
-        {transfer(187, 69, 187, 94)}
+        {specimen("irrigation", 10, 32, 235, 164)}
+        {flow("M67 149V83H182V100")}
+        {transfer(182, 83, 182, 100)}
         {line(285, 91, "Eau")}
         {line(284, 114, "prélevée")}
         {line(283, 158, "Irrigation")}
@@ -103,7 +103,7 @@ export function footprint(s: number) {
     );
   return (
     <>
-      {specimen("becher", 14, 44, 124, 138)}
+      {specimen("labo", 14, 44, 124, 138)}
       {line(250, 61, "Pollution")}
       {line(250, 84, "à diluer")}
       {trace("M179 100H323", graphite)}
@@ -115,36 +115,37 @@ export function footprint(s: number) {
 }
 
 export function emissions(s: number) {
-  const units = ["ferme", "usine", "camion"];
+  const stages = [
+    ["prairie-ferme", "Élevage", "Aliments et élevage"],
+    ["centrale-lait", "Usine", "Énergie de transformation"],
+    ["camion", "Camion", "Mode de transport"],
+  ] as const;
   return (
     <>
-      {units.map((name, i) => (
+      {stages.map(([name, caption], i) => (
         <g key={name}>
-          {specimen(name, 11 + 115 * i, 41, 108, 119)}
-          {line(65 + 115 * i, 180, ["Ferme", "Usine", "Trajet"][i]!)}
-          {i === s && (
-            <rect
-              x={9 + i * 115}
-              y={38}
-              width={112}
-              height={156}
-              rx={10}
-              stroke={leaf}
-              strokeWidth={2.2}
-              fill="none"
-            />
+          {specimen(
+            name,
+            6 + 116 * i,
+            36 + (i === s ? 0 : 26),
+            i === s ? 120 : 103,
+            i === s ? 119 : 80,
           )}
+          {line(62 + i * 116, 171, caption)}
+          {i === s && trace(`M${18 + 116 * i} 180h89`, leaf, 3)}
         </g>
       ))}
+      {line(180, 206, stages[s]![2])}
     </>
   );
 }
+
 export function season(s: number) {
   if (s === 0)
     return (
       <>
-        {specimen("tomates", 54, 24, 202, 165)}
-        <circle cx={66} cy={63} r={19} fill="#f3bf52" stroke="#995411" />
+        {specimen("plant-tomate", 69, 18, 188, 171)}
+        {specimen("soleil-detail", 19, 35, 55)}
         {point(287, 148, "Plein air", 190, 136)}
       </>
     );
@@ -162,8 +163,8 @@ export function season(s: number) {
     );
   return (
     <>
-      {specimen("tomates", 7, 24, 152, 147)}
-      {shift(specimen("camion", 190, 53, 153, 119), -47, 0)}
+      {specimen("plant-tomate", 7, 26, 152, 147)}
+      {shift(specimen("camion", 190, 48, 148, 129), -47, 0)}
       {line(82, 192, "Autre région")}
       {line(270, 192, "Transport")}
     </>
@@ -173,7 +174,7 @@ export function season(s: number) {
 export function cover(s: number) {
   return (
     <>
-      {specimen("racines", 60, 7, 230, 224)}
+      {specimen(["couvert-rase", "sol-racinaire", "drainage"][s]!, 63, 8, 226, 216)}
       {s === 0 && (
         <>
           {rain(92, 30, 9)}
@@ -207,7 +208,7 @@ export function housing(s: number) {
   if (s === 0)
     return (
       <>
-        {specimen("abreuvoir", 49, 14, 252, 205)}
+        {specimen("abreuvoir", 28, 12, 294, 209)}
         <circle cx={83} cy={174} r={13} fill="none" stroke="#fff" strokeWidth={3} />
         <circle
           cx={83}
@@ -224,14 +225,14 @@ export function housing(s: number) {
   if (s === 1)
     return (
       <>
-        {specimen("litiere", 52, 12, 248, 205)}
+        {specimen("litiere", 48, 16, 252, 183)}
         {point(261, 214, "Paille", 202, 167)}
       </>
     );
   return (
     <>
-      {specimen("troupeau", 17, 6, 326, 204)}
-      {line(180, 205, "Espace et contacts")}
+      {specimen("paturage", 26, 6, 312, 178)}
+      {line(180, 210, "Espace et contacts")}
     </>
   );
 }
@@ -239,8 +240,8 @@ export function waste(s: number) {
   if (s === 0)
     return (
       <>
-        {specimen("ferme", 5, 48, 144, 122)}
-        {specimen("carottes", 200, 37, 141, 129)}
+        {specimen("prairie-ferme", 8, 42, 133, 129)}
+        {specimen("carottes", 200, 27, 149, 144)}
         {transfer(143, 102, 200, 102, leaf)}
         {line(82, 193, "Ressources")}
         {line(272, 193, "Récolte")}
@@ -249,8 +250,8 @@ export function waste(s: number) {
   if (s === 1)
     return (
       <>
-        {specimen("cagette", 58, 28, 215, 166)}
-        {point(278, 193, "Chocs", 187, 172)}
+        {specimen("cageot", 58, 28, 215, 166)}
+        {point(277, 191, "Chocs", 209, 99)}
       </>
     );
   return (
@@ -265,10 +266,10 @@ export function waste(s: number) {
 export function dryer(s: number) {
   return (
     <>
-      {specimen("solaire", 64, 34, 205, 170)}
+      {specimen("deshydrateur", 60, 27, 207, 165)}
       {s === 0 && (
         <>
-          <circle cx={59} cy={63} r={19} fill="#f2bc3c" stroke="#a76420" />
+          {specimen("soleil-detail", 17, 35, 59)}
           {[0, 1, 2].map((i) => (
             <g key={i}>{transfer(45 + i * 13, 91, 92 + i * 14, 139 - i * 11, amber)}</g>
           ))}
@@ -281,7 +282,7 @@ export function dryer(s: number) {
           {transfer(208, 93, 208, 69, amber)}
           {s === 1 ? (
             <>
-              {line(59, 201, "Entrée")}
+              {line(55, 199, "Entrée")}
               {point(302, 146, "Claies", 222, 135)}
             </>
           ) : (
@@ -302,107 +303,61 @@ export function chilling(s: number) {
   if (s === 0)
     return (
       <>
-        {specimen("frigo", 24, 26, 140, 177)}
-        {specimen("sonde", 165, 56, 180, 92)}
-        {transfer(168, 102, 106, 102)}
-        {line(245, 165, "Thermomètre")}
-        {line(181, 205, "Zone indiquée par la notice")}
+        {specimen("froid-sonde", 47, 35, 229, 146)}
+        {point(281, 64, "Sonde", 154, 114)}
+        {line(180, 204, "Emplacement selon la notice")}
       </>
     );
   if (s === 1)
     return (
       <>
-        {specimen("frigo", 9, 25, 142, 181)}
-        {specimen("legumes", 191, 21, 128, 81)}
-        {specimen("volaille", 189, 112, 131, 75)}
-        {trace("M174 108H336", graphite, 1.4)}
-        {line(259, 203, "Boîte fermée")}
-        {transfer(182, 65, 136, 65, leaf)}
-        {transfer(182, 146, 136, 146, water)}
+        {specimen("frigo", 5, 26, 132, 162)}
+        {specimen("frais", 164, 27, 90, 67)}
+        {specimen("boite-viande", 166, 109, 105, 73)}
+        {trace("M154 99H346", graphite, 1.4)}
+        {line(300, 65, "Prêt")}
+        {line(306, 135, "Cru")}
+        {line(231, 202, "Récipient fermé")}
+        {transfer(156, 62, 124, 62, leaf)}
+        {transfer(156, 147, 124, 147)}
       </>
     );
   return (
     <>
-      {specimen("frigo", 12, 40, 128, 142)}
-      {[0, 1, 2, 3].map((i) => (
-        <g key={i} transform={`translate(${160 + i * 49} 125)`}>
-          {Array.from({ length: 1 << i }, (_, k) => (
-            <g key={k}>
-              <rect
-                x={(k % 2) * 17 - 11}
-                y={-Math.floor(k / 2) * 15 - 11}
-                width="12"
-                height="7"
-                rx="3.5"
-                transform={`rotate(${(k % 2) * 30 - 15} ${(k % 2) * 17 - 5} ${-Math.floor(k / 2) * 15 - 8})`}
-                fill="#397e72"
-                stroke="#154843"
-              />
-            </g>
-          ))}
-        </g>
-      ))}
-      {transfer(151, 139, 337, 139)}
-      {line(239, 164, "Temps")}
-      {line(180, 201, "Croissance possible au froid")}
+      {specimen("frigo", 5, 33, 124, 135)}
+      {shift(specimen("germes", 151, 34, 170, 114), -16, 0)}
+      {transfer(137, 157, 327, 157)}
+      {line(241, 183, "Temps")}
+      {line(169, 207, "Croissance possible au froid")}
     </>
   );
 }
 
-export function selection(s: number, id: string) {
-  const fish = (name: string, x: number, y: number, size: number) => (
-    <g transform={`translate(${x} ${y})`}>{specimen(name, -size / 2, -size / 2, size)}</g>
-  );
+export function selection(s: number) {
+  if (!s)
+    return (
+      <>
+        {specimen("biotope", 45, 26, 267, 155)}
+        {point(51, 48, "Petits", 119, 127)}
+        {point(299, 174, "Grands", 224, 115)}
+        {line(180, 204, "Même milieu")}
+      </>
+    );
+  if (s === 1)
+    return (
+      <>
+        {shift(specimen("filet-plein", 47, 36, 272, 141), 22, 0)}
+        {point(264, 56, "Capture", 271, 101)}
+        {line(180, 204, "Plusieurs tailles retenues")}
+      </>
+    );
   return (
     <>
-      <defs>
-        <linearGradient y1="0" x1="0" x2="0" y2="1" id={id + "-sea"}>
-          <stop stopColor="#edf9fc" />
-          <stop offset="1" stopColor="#bbdfea" />
-        </linearGradient>
-        <pattern id={id + "-net"} patternUnits="userSpaceOnUse" width="17" height="20">
-          <path d="M0 10 8.5 0 17 10 8.5 20Z" fill="none" stroke="#765129" strokeWidth="1.15" />
-        </pattern>
-      </defs>
-      <rect x={12} y={42} width={336} height={153} rx={13} fill={`url(#${id}-sea)`} />
-      {fish("cabillaud", 234, 126, 133)}
-      {fish("maquereau", 91, 81, 98)}
-      {fish("juvenile", 78, 158, 76)}
-      {s === 0 && (
-        <>
-          {line(239, 70, "Plusieurs tailles")}
-          {line(180, 185, "Même milieu")}
-        </>
-      )}
-      {s > 0 && (
-        <>
-          <path
-            d="M48 55Q134 70 196 80L311 97Q335 130 310 158L152 169L47 182"
-            stroke="#735127"
-            strokeWidth="2"
-            fill={`url(#${id}-net)`}
-          />
-          {s === 1 ? (
-            <>
-              {line(244, 66, "Prises mêlées")}
-              {fish("juvenile", 150, 124, 64)}
-            </>
-          ) : (
-            <>
-              <path
-                d="M110 57L181 63L173 88L113 81Z"
-                stroke="#0a695c"
-                strokeWidth="2"
-                fill="#d7eff2"
-              />
-              <g className={motion.outlet}>{fish("juvenile", 54, 56, 60)}</g>
-              {transfer(137, 88, 102, 59, leaf)}
-              {line(254, 66, "Sortie")}
-              {line(239, 187, "Poisson retenu")}
-            </>
-          )}
-        </>
-      )}
+      {specimen("echappement", 49, 17, 267, 166)}
+      {point(90, 56, "Sortie", 166, 80)}
+      {point(248, 191, "Retenu", 263, 127)}
+      {flow("M161 112L176 70L233 23")}
+      {transfer(203, 48, 233, 23)}
     </>
   );
 }
@@ -410,7 +365,7 @@ export function selection(s: number, id: string) {
 export function dates(s: number) {
   return (
     <>
-      {specimen(["yaourt", "conserve", "ouvert"][s]!, 9, 42, 140, 136)}
+      {specimen(["yaourt", "conserve", "ouvert"][s]!, 4, 33, 161, 147)}
       {s === 0 ? (
         <>
           {line(246, 76, "À consommer")}
@@ -442,20 +397,24 @@ export function waterBalance(s: number) {
   if (!s)
     return (
       <>
-        {specimen("eau", 36, 14, 113, 173)}
-        {specimen("fruits", 164, 19, 186, 168)}
-        {line(94, 206, "Boissons")}
-        {line(257, 206, "Aliments")}
+        {specimen("verre", 25, 14, 124, 177)}
+        {specimen("fruits", 164, 25, 182, 154)}
+        {line(88, 208, "Boissons")}
+        {line(256, 208, "Aliments")}
       </>
     );
   return (
     <>
-      {specimen("course", 91, 8, 171, 210)}
-      {point(282, 53, "Souffle", 200, 45)}
-      {point(54, 85, "Sueur", 166, 63)}
-      {point(291, 187, "Urine", 176, 115)}
-      {flow("M205 45Q235 36 246 49")}
-      {rain(131, 101, 2)}
+      {specimen("course", 91, 8, 159, 208)}
+      {specimen("sueur", 3, 59, 80, 81)}
+      {specimen("poumons", 265, 25, 83, 82)}
+      {specimen("rein", 249, 129, 91, 78)}
+      {line(43, 163, "Sueur")}
+      {line(304, 125, "Souffle")}
+      {line(291, 225, "Urine")}
+      {transfer(123, 86, 83, 94)}
+      {flow("M189 47Q238 25 269 64")}
+      {transfer(171, 126, 259, 155)}
     </>
   );
 }

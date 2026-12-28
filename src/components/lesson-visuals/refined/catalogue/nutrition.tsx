@@ -1,3 +1,4 @@
+import { drinking } from "../atlas/Body";
 import { cellCulturedFood } from "./laboratoryPlates";
 import {
   block,
@@ -447,27 +448,7 @@ export const nutritionPlates = {
       "Chaleur contre les germes",
       "Pollution chimique : autre source",
     ],
-    draw: (s, id) =>
-      s === 0
-        ? [
-            beaker(id, 102, 108, "ember", 13, true),
-            beaker(id, 252, 108, "glass", 13, true),
-            stream(145, 115, 209, 115, cold),
-            link(255, 165, "Dépôt", "M249 150l1-9", dark),
-          ]
-        : s === 1
-          ? [
-              casserole(id, 171, 104),
-              link(251, 80, "Vapeur", "M208 86l19-3", cold),
-              label(178, 183, "Ébullition", heat),
-            ]
-          : [
-              bottle(id, 103, 111, "copper", true, true),
-              casserole(id, 252, 104),
-              stroke("M164 101l22 23m0-23-22 23", heat, 2.65),
-              label(97, 166, "Polluant", heat),
-              label(249, 166, "Eau", cold),
-            ],
+    draw: drinking,
   },
   antioxidantEvidence: {
     naturalist: true,

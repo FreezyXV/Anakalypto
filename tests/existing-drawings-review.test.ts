@@ -61,8 +61,10 @@ describe("review of existing drawings", () => {
   it("raises the leading edge relative to the incident flow as incidence increases", () => {
     const chordAngles = [0, 1, 2].map((step) => {
       const markup = html("lift", step);
-      const path = markup.match(/<path[^>]*data-airfoil="lift"[^>]*>/)![0];
-      const transform = path.match(/transform="rotate\(([-\d.]+) ([-\d.]+) ([-\d.]+)\)"/)!;
+      const section = markup.match(
+        /<g[^>]*data-airfoil="lift"[^>]*><image[^>]*href="\/atlas\/profil\.webp"[^>]*>/,
+      )![0];
+      const transform = section.match(/transform="rotate\(([-\d.]+) ([-\d.]+) ([-\d.]+)\)"/)!;
       const angle = (Number(transform[1]) * Math.PI) / 180,
         cx = Number(transform[2]),
         cy = Number(transform[3]);
@@ -70,8 +72,9 @@ describe("review of existing drawings", () => {
         x: cx + (x - cx) * Math.cos(angle) - (y - cy) * Math.sin(angle),
         y: cy + (x - cx) * Math.sin(angle) + (y - cy) * Math.cos(angle),
       });
-      const leading = rotate(98, 130),
-        trailing = rotate(276, 135);
+      // Endpoints of the chord in the unrotated, cutaway wing image.
+      const leading = rotate(64, 135),
+        trailing = rotate(294, 135);
       return Math.atan2(trailing.y - leading.y, trailing.x - leading.x);
     });
     expect(chordAngles[0]).toBeGreaterThan(0);

@@ -1,0 +1,128 @@
+[
+  {
+    "width": 320,
+    "time": 0,
+    "travel": 0,
+    "crankError": 0,
+    "pinError": 0
+  },
+  {
+    "width": 320,
+    "time": 250,
+    "travel": 6.90539,
+    "crankError": 0.000017029386376338702,
+    "pinError": 0.000010000000003174137
+  },
+  {
+    "width": 320,
+    "time": 500,
+    "travel": 21.7083,
+    "crankError": 0.0000737563556609457,
+    "pinError": 1.4210854715202004e-14
+  },
+  {
+    "width": 320,
+    "time": 750,
+    "travel": 33.7754,
+    "crankError": 0.000049010203012920155,
+    "pinError": 0
+  },
+  {
+    "width": 320,
+    "time": 1000,
+    "travel": 38,
+    "crankError": 0,
+    "pinError": 0
+  },
+  {
+    "width": 320,
+    "time": 1250,
+    "travel": 33.7754,
+    "crankError": 0.000049010203012920155,
+    "pinError": 0
+  },
+  {
+    "width": 320,
+    "time": 1500,
+    "travel": 21.7083,
+    "crankError": 0.0000737563556609457,
+    "pinError": 1.4210854715202004e-14
+  },
+  {
+    "width": 320,
+    "time": 1750,
+    "travel": 6.90539,
+    "crankError": 0.000017029386376338702,
+    "pinError": 0.000010000000003174137
+  },
+  {
+    "width": 320,
+    "time": 2000,
+    "travel": 0,
+    "crankError": 0,
+    "pinError": 0
+  },
+  {
+    "width": 1280,
+    "time": 0,
+    "travel": 0,
+    "crankError": 0,
+    "pinError": 0
+  },
+  {
+    "width": 1280,
+    "time": 250,
+    "travel": 6.90539,
+    "crankError": 0.000017029386376338702,
+    "pinError": 0.000010000000003174137
+  },
+  {
+    "width": 1280,
+    "time": 500,
+    "travel": 21.7083,
+    "crankError": 0.0000737563556609457,
+    "pinError": 1.4210854715202004e-14
+  },
+  {
+    "width": 1280,
+    "time": 750,
+    "travel": 33.7754,
+    "crankError": 0.000049010203012920155,
+    "pinError": 0
+  },
+  {
+    "width": 1280,
+    "time": 1000,
+    "travel": 38,
+    "crankError": 0,
+    "pinError": 0
+  },
+  {
+    "width": 1280,
+    "time": 1250,
+    "travel": 33.7754,
+    "crankError": 0.000049010203012920155,
+    "pinError": 0
+  },
+  {
+    "width": 1280,
+    "time": 1500,
+    "travel": 21.7083,
+    "crankError": 0.0000737563556609457,
+    "pinError": 1.4210854715202004e-14
+  },
+  {
+    "width": 1280,
+    "time": 1750,
+    "travel": 6.90539,
+    "crankError": 0.000017029386376338702,
+    "pinError": 0.000010000000003174137
+  },
+  {
+    "width": 1280,
+    "time": 2000,
+    "travel": 0,
+    "crankError": 0,
+    "pinError": 0
+  }
+]
