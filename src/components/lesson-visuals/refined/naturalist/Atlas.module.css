@@ -1,0 +1,46 @@
+@media (prefers-reduced-motion: no-preference) {
+  .flight {
+    animation: depart 1.65s ease-in-out both;
+  }
+  .deposit {
+    animation: settle 1.45s ease-out both;
+  }
+  .inward {
+    animation: gain 1.45s ease-out both;
+  }
+  .outward {
+    animation: loss 1.45s ease-out both;
+  }
+}
+@keyframes depart {
+  from {
+    transform: translate(-29px, 15px);
+  }
+  to {
+    transform: translate(0, 0);
+  }
+}
+@keyframes settle {
+  from {
+    transform: translate(63px, -32px);
+  }
+  to {
+    transform: translate(0, 0);
+  }
+}
+@keyframes gain {
+  from {
+    transform: translateY(-13px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes loss {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

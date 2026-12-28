@@ -1,7 +1,7 @@
+import { pollination } from "../naturalist/Atlas";
 import {
   type Study,
   cold,
-  dark,
   fillPath,
   forest,
   grounding,
@@ -91,62 +91,6 @@ function tree(
         ),
         stroke("M-3-18q-27 0-45 47m48-40q13-15 33 32", "#d6bd8b", 0.95),
       ],
-    ],
-    scale,
-  );
-}
-
-function petals(id: string, x: number, y: number, scale: number, state: number) {
-  return moved(
-    x,
-    y,
-    [
-      stroke("M0 5q-5 45 4 79m-6-44q-16-8-28-14m35 24 28-23", "#718157", 3.9),
-      surface(id, "M-11 42q-12-24-34-20 1 17 34 20Zm18 13q9-22 32-24-2 20-32 24Z", "glass", 1),
-      ...[0, 60, 120, 180, 240, 300].map((a) => (
-        <g key={a} transform={`rotate(${a})`}>
-          {fillPath(
-            "M-8-4q-13-17-1-35 3-4 9-2 14 7 10 20L5 0Z",
-            state === 2 ? "#b29356" : "#d2ae85",
-            "#956d50",
-            1.16,
-          )}
-          {stroke("M-3-33q-1 12 4 21", "#ead0a7", 1.1)}
-        </g>
-      )),
-      oval(0, 0, 15, 15, paint(id, "copper"), dark),
-      ...[0, 72, 144, 216, 288].map((a, i) =>
-        oval(
-          Math.cos((a * Math.PI) / 180) * 9,
-          Math.sin((a * Math.PI) / 180) * 9,
-          2.2 + i * 0.14,
-          2,
-          paint(id, "cream"),
-          heat,
-        ),
-      ),
-      oval(0, 0, 4.7, 5.1, paint(id, "glass"), forest),
-    ],
-    scale,
-  );
-}
-
-function bee(id: string, x: number, y: number, scale: number) {
-  return moved(
-    x,
-    y,
-    [
-      fillPath(
-        "M0-2q-19-32 3-33 16 5 4 30m-2 1q14-32 29-20 9 18-21 25Z",
-        "#c6d1bc",
-        "#7d9a8e",
-        0.92,
-      ),
-      oval(0, 0, 15, 9, paint(id, "copper"), dark),
-      oval(-12, 0, 8, 7.2, paint(id, "iron"), dark),
-      oval(-18, -1, 4, 4, paint(id, "soot"), dark),
-      stroke("M-9-5l3 13m4-15 3 14m6-11 2 7m-20 4-8 10m18-11 6 9", "#625644", 1.6),
-      stroke("M-19-3l-8-9m4 8-9-3", "#625644", 1.12),
     ],
     scale,
   );
@@ -288,45 +232,13 @@ export const habitats = {
     ],
   },
   flowerpollination: {
+    naturalist: true,
     foot: [
-      "L’insecte peut emporter du pollen",
-      "Le pollen se dépose sur le stigmate",
-      "Des ovules deviennent des graines",
+      "Le pollen adhère aux poils",
+      "Le stigmate reçoit le pollen",
+      "Des graines se forment après fécondation",
     ],
-    draw: (s, id) =>
-      s < 2
-        ? [
-            petals(id, 112, 112, 0.82, 0),
-            petals(id, 230, 112, 0.78, 0),
-            bee(id, s === 0 ? 102 : 218, 82, 0.94),
-            ...[0, 1, 2, 3, 4].map((i) =>
-              oval((s === 0 ? 112 : 221) + i * 4.4, 96 + (i % 2) * 6, 2.45, 2.1, "#d7ad64", heat),
-            ),
-            link(
-              s === 0 ? 219 : 290,
-              60,
-              s === 0 ? "Étamine" : "Stigmate",
-              s === 0 ? "M190 65l-69 27" : "M271 67l-30 37",
-              heat,
-            ),
-          ]
-        : [
-            surface(id, "M176 60q46 13 57 41 13 45-52 64-60-15-64-48-2-36 59-57Z", "copper", 1.25),
-            fillPath(
-              "M176 73q32 12 42 32 2 30-38 44-42-9-48-31-5-25 44-45Z",
-              "#e0c799",
-              "#a07e59",
-              1.11,
-            ),
-            ...[
-              [-18, -9],
-              [14, -12],
-              [-5, 12],
-              [18, 10],
-              [-21, 14],
-            ].map(([x, y]) => oval(177 + x!, 111 + y!, 5.2, 8.1, paint(id, "cream"), heat)),
-            link(275, 106, "Graines", "M256 113l-54 2", heat),
-          ],
+    draw: pollination,
   },
   agroforestrows: {
     foot: [

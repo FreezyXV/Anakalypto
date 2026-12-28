@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "abf8b104b3208cdf7bd03e8a35d4283fd3d6e4ea57a75953074f208e306660f1",
+  "sourceDigest": "cbab2062e79e092f11152cc623fcc7c684ae6929a8e40de9f476e782613829d6",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -590,11 +590,11 @@
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
       "visualRefs": ["schema:detailToothFood"],
-      "fingerprint": "62befa97ff2627d4ad05a3abfe4a8fa11849f5442eae0802cbdf9dcef5ae4252",
+      "fingerprint": "d51ebff49e096c2bdfe64b6624d95171217c91eff7ffe9c3d03fa5d6c80d95ff",
       "contentHash": "333e11a1d74659303c089d691b00de56dcfa21dd9c79b87bb3487f4f25f55fb1",
       "quality": "validee",
-      "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:28:25.204Z"
+      "evidence": "docs/qa/atlas/README.md",
+      "reviewedAt": "2026-12-28T07:58:04.638Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
@@ -743,11 +743,11 @@
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
       "visualRefs": ["schema:editionMediterraneanTable"],
-      "fingerprint": "5264413c64958d90e903f31366d64d434edcccc1b2c5637333ace3987735a038",
+      "fingerprint": "c49cabffd11125c7f05335c0fcb22d055426f1f9570971cf0846848eec12498e",
       "contentHash": "6bdf849eeec1d48fd53ec469f08042a7f951f5c7524254225532087c30001652",
       "quality": "validee",
-      "evidence": "docs/qa/a2-lecons-51-100/README.md",
-      "reviewedAt": "2026-12-06T22:28:28.086Z"
+      "evidence": "docs/qa/atlas/README.md",
+      "reviewedAt": "2026-12-28T07:58:05.796Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regimes-vegetariens-et-vegetaliens",
@@ -4316,11 +4316,11 @@
     {
       "path": "/environnement-et-climat/biodiversite/ecosystemes/pourquoi-les-abeilles-sauvages-et-autres-pollinisateurs-sont-ils-precieux-pour-nos-cultures",
       "visualRefs": ["schema:flowerpollination"],
-      "fingerprint": "6960caa34bd7aacf9394599ab819bbf1d903e9a5f9cee771abbe7cbec965b752",
+      "fingerprint": "dd0bd979da743376c142ca1a35b0ee7c50291c54c372a3a1218f0b771375b763",
       "contentHash": "175c5d9499a195ad30c37d547d5f71581b7806667bea97885127abf0106fe42f",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:37:14.710Z"
+      "evidence": "docs/qa/atlas/README.md",
+      "reviewedAt": "2026-12-28T07:58:07.040Z"
     },
     {
       "path": "/environnement-et-climat/biodiversite/ecosystemes/services-ecosystemiques-biodiversite",
@@ -8474,11 +8474,11 @@
     {
       "path": "/technologies-et-ingenierie/robotique/actionneurs/engrenages-courroies-transmissions",
       "visualRefs": ["atelier:deux-roues-deux-vitesses"],
-      "fingerprint": "bd0b11b0be0563bd9c9049f5dfb8f3bb0fff6ec9e944043e05321f7cb6531144",
+      "fingerprint": "b6cc2e7376c51b7908f5ec6ef90169293ce120971cb141b12729007152acf780",
       "contentHash": "bdab04a1d9975235548d5bf1172db5c62223fd14458f03596e679581a3c2d330",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:51:07.799Z"
+      "evidence": "docs/qa/atlas/README.md",
+      "reviewedAt": "2026-12-28T07:58:08.278Z"
     },
     {
       "path": "/technologies-et-ingenierie/robotique/perception/capteurs-perception-robotique",

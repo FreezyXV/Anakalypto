@@ -36,6 +36,9 @@ export async function visualSourceDigest() {
     "src/app/globals.css",
   ])
     hash.update(file).update(await readFile(file));
+  for (const file of (await readdir("public/atlas")).sort()) {
+    hash.update("atlas/" + file).update(await readFile(path.join("public/atlas", file)));
+  }
   const imported = JSON.parse(
     await readFile("src/lib/illustrations.manifest.json", "utf8"),
   ) as Record<string, { file: string }[]>;

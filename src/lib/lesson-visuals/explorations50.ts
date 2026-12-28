@@ -1030,7 +1030,7 @@ export const EXPLORATIONS50_DIAGRAMS = [
         caption:
           "Après fécondation, des ovules deviennent des graines et l’ovaire peut former un fruit.",
         detail:
-          "Après fécondation, des ovules deviennent des graines et l’ovaire peut former un fruit. La coupe relie les structures de la fleur au jeune fruit dans un exemple de plante à fleurs.",
+          "Après fécondation, des ovules deviennent des graines et l’ovaire peut former un fruit. Sur la coupe de pomme, les pépins sont les graines.",
       },
     ],
     limit:

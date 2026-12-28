@@ -239,7 +239,7 @@ export const EDITION_LESSON_DIAGRAMS = [
         label: "Base végétale",
         caption: "Légumes, fruits, légumineuses et céréales occupent une place importante.",
         detail:
-          "L’assiette rassemble des aliments de plusieurs familles végétales. Les surfaces colorées servent à les repérer et ne fixent aucune portion.",
+          "Les pois chiches sont des légumineuses. Le pain apporte des céréales et l’abricot illustre la place des fruits.",
       },
       {
         label: "Autres aliments",

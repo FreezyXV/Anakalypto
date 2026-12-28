@@ -1,5 +1,6 @@
 "use client";
 
+import { GearPlayback } from "./mechanisms/GearPlayback";
 import { frenchSpacing } from "@/lib/typography";
 import type { DiscoveryStep } from "@/lib/discovery/schema";
 import { PISTON_PHASES, pistonState } from "@/lib/discovery/visual-state";
@@ -149,6 +150,7 @@ export function DiscoveryInteraction({
         <span>{interaction.minLabel}</span>
         <span>{interaction.maxLabel}</span>
       </div>
+      {step.visual.kind === "gears" && <GearPlayback value={value ?? 0} onValue={onValue} />}
       {compact && shortcuts ? (
         <details className="discovery-shortcuts">
           <summary>Choisir une étape</summary>
