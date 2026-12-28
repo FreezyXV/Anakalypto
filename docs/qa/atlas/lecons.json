@@ -1,0 +1,26 @@
+[
+  {
+    "ref": "LEC-87FBDE021629",
+    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
+    "title": "Nutrition et dents",
+    "visualRef": "schema:detailToothFood"
+  },
+  {
+    "ref": "LEC-CC99DA5B45E7",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
+    "title": "Le régime méditerranéen",
+    "visualRef": "schema:editionMediterraneanTable"
+  },
+  {
+    "ref": "LEC-2CE7EB458037",
+    "path": "/environnement-et-climat/biodiversite/ecosystemes/pourquoi-les-abeilles-sauvages-et-autres-pollinisateurs-sont-ils-precieux-pour-nos-cultures",
+    "title": "Pourquoi les abeilles sauvages et autres pollinisateurs sont-ils précieux pour nos cultures ?",
+    "visualRef": "schema:flowerpollination"
+  },
+  {
+    "ref": "LEC-37B0011F267F",
+    "path": "/technologies-et-ingenierie/robotique/actionneurs/engrenages-courroies-transmissions",
+    "title": "Engrenages, courroies et transmissions",
+    "visualRef": "atelier:deux-roues-deux-vitesses"
+  }
+]

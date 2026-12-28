@@ -1,0 +1,48 @@
+{
+  "diagrams": {
+    "detailToothFood": [
+      "33115c5e36dbbd7a42aad19ec550427c02d429391dc61eff3513f3444e42d22f",
+      "c5f11d2b272c19fab62a9f97b296f55c4a871645ed882b061d3b761995006a65",
+      "bbffe5215e38f9a87b715f1b616802aa117743bb179e05c66ee627145afa3f4b"
+    ],
+    "editionMediterraneanTable": [
+      "b4787b276a07c6ff89961caf8e3eb43e20530570b06f53d0043379346b25d74e",
+      "3837b1d853ee69953a04c0956093e8d83e486767a3fdd1d0c391656427e5e1fc",
+      "b5f763f56360924e4e2724a304ea65c56cd2275c7ce786c153159b935e26f426"
+    ],
+    "flowerpollination": [
+      "f17e61e10869ea82a37b0717dd2a16817e50f9cdf9fc70d1b324909c1012b217",
+      "e1b193663a776581f8489cd5dfae752cd0142ad4f3d901dcf7670f6b8d13cecc",
+      "c9fa386f93b2287b6c2528c71af6b7c7ee5d849b9efb641da67fc3dca9b86614"
+    ]
+  },
+  "workshops": {
+    "deux-roues-deux-vitesses": [
+      {
+        "scene": "essayer",
+        "value": 0,
+        "hash": "ea04ccc3ed2ce62a7fabc7416140fb9797de6b4d45f505baeef6b12539a0f7a3"
+      },
+      {
+        "scene": "essayer",
+        "value": 25,
+        "hash": "973c9c4599fa928cc0d65e7843ff93b290fcc2bdfa37647fdd1c8e42340f1713"
+      },
+      {
+        "scene": "essayer",
+        "value": 50,
+        "hash": "03581810a000cedd27dda0011b1a3d4901321e66be6202e61bbba331e9bf6f81"
+      },
+      {
+        "scene": "essayer",
+        "value": 75,
+        "hash": "e2a21bd68e2748d1f6f2f6292e5f762ee9e4947ce214c634e7002513fd1102f8"
+      },
+      {
+        "scene": "essayer",
+        "value": 100,
+        "hash": "3693aacbe5dd55e1da8cc40d041b7c3f0edbb62affa4f640b69d1d4086be94ca"
+      }
+    ]
+  }
+}

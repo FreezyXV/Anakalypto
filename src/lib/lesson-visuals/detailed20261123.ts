@@ -531,13 +531,13 @@ export const DETAILED_LESSON_DIAGRAMS = [
         label: "Voir l’action des acides",
         caption: "Des acides peuvent favoriser la perte de minéraux à la surface.",
         detail:
-          "Dans la carie, des bactéries du biofilm transforment des sucres fermentescibles en acides. Une boisson acide peut agir autrement.",
+          "Dans la carie, des bactéries du biofilm transforment des sucres fermentescibles en acides. Les flèches montrent la sortie de minéraux, à une échelle agrandie.",
       },
       {
         label: "Suivre les échanges minéraux",
         caption: "La surface dentaire échange des minéraux avec son environnement.",
         detail:
-          "La salive et le fluor contribuent à des conditions favorables à la reminéralisation. Le dessin se limite au mécanisme de surface.",
+          "La salive et le fluor contribuent à des conditions favorables à la reminéralisation. Dans le médaillon, les points qui descendent représentent le retour de minéraux dans l’émail.",
       },
     ],
     limit:

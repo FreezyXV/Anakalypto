@@ -1,3 +1,4 @@
+import { mediterranean, tooth } from "../naturalist/Atlas";
 import {
   type Study,
   type TransportTone,
@@ -8,7 +9,6 @@ import {
   grounding,
   heat,
   label,
-  layers,
   link,
   moved,
   oval,
@@ -178,50 +178,6 @@ export function eyeSection(
     ],
     scale,
   );
-}
-function dental(id: string, s: number) {
-  return [
-    grounding(id, 177, 169, 84),
-    fillPath("M108 132q66-17 146 0v34H108Z", "#b17d64", "#896a53", 0.98),
-    surface(
-      id,
-      "M133 62q17-13 34-6l13 5 15-7q31-3 36 26 1 18-16 41l-8 39q-8 13-12-1l-10-31-9-5-15 6-8 26q-6 14-12-1l-10-35Q103 82 133 62Z",
-      "cream",
-      1.28,
-    ),
-    fillPath(
-      "M139 71q15-7 42 0 22-10 37 8 7 16-12 35l-8 31-10-26-8-8-15 6-12 27-7-31q-22-21-7-42Z",
-      "#c79b70",
-      "#947953",
-      1.02,
-    ),
-    fillPath("M166 97q13-13 26 0-11 16-14 35l-5-22-7-12Z", "#a26158", "#8b5750", 1.45),
-    stroke(
-      "M129 67q18-12 31-8l21 8 20-10q19 2 26 13m-100 2q-15 18-5 41m100-32q7 13-7 34m-67 19l7-21m43-8 7 30",
-      "#f9ead6",
-      1.5,
-    ),
-    stroke(
-      "M153 75q14 6 19 14m-32-3q15 9 22 17m62-11q-20 1-27 13m19 4q-12 0-17 13m-45 3q5-10 10-13m26 20q-6-10-9-13",
-      "#aa795c",
-      1.08,
-    ),
-    ...[125, 140, 159, 175, 195, 212, 226, 241].map((x, i) =>
-      oval(x, 152 + ((i * 7) % 12), 1.2, 0.83, "#d4a681", "#916756", 0.56),
-    ),
-    s === 0
-      ? link(259, 69, "Émail", "M235 75l-21 1", cold)
-      : s === 1
-        ? [
-            ...[137, 174, 208].map((a) => stream(a, 43, a, 59, heat)),
-            label(255, 78, "Acides", heat),
-          ]
-        : [
-            stream(108, 84, 126, 84, forest),
-            stream(239, 95, 265, 94, heat),
-            label(268, 69, "Minéraux", cold),
-          ],
-  ];
 }
 function bone(id: string, x: number, y: number, scale: number, dense: boolean) {
   return moved(
@@ -557,9 +513,7 @@ export const nutritionStudies = {
       "L’acidité peut retirer des minéraux",
       "La surface échange avec son milieu",
     ],
-    draw: (s, id) => (
-      <g transform="translate(180 107) scale(1.19) translate(-180 -107)">{layers(dental(id, s))}</g>
-    ),
+    draw: tooth,
   },
   detailBoneMatrix: {
     naturalist: true,
@@ -639,24 +593,7 @@ export const nutritionStudies = {
       "Huile d’olive et autres aliments possibles",
       "Les repas varient dans la durée",
     ],
-    draw: (s, id) => [
-      naturalistMeal(
-        id,
-        s === 2 ? 101 : 145,
-        116,
-        s === 2 ? 1.04 : 1.23,
-        s === 0 ? "plant" : "grain",
-      ),
-      s === 0
-        ? link(259, 76, "Végétaux", "M235 82l-47 22", forest)
-        : s === 1
-          ? [tank(id, 235, 77, 50, 74, "copper", 0.68), label(263, 164, "Huile d’olive", heat)]
-          : [
-              naturalistMeal(id, 251, 116, 1.05, "varied"),
-              stroke("M162 108h31", "#9a8b66", 1.4, "4 3"),
-              label(179, 63, "Deux repas", cold),
-            ],
-    ],
+    draw: mediterranean,
   },
   editionPlantTable: {
     naturalist: true,
