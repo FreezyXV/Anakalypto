@@ -1,3 +1,4 @@
+import atlas150 from "../../docs/qa/atlas-150/rendus.json";
 import atlas149 from "../../docs/qa/atlas-149/rendus.json";
 import atlasReference from "../../docs/qa/atlas-reference/rendus.json";
 import atlas50 from "../../docs/qa/atlas-50/rendus.json";
@@ -36,6 +37,7 @@ export const reviewedDiagramHashes: Readonly<Record<string, string[]>> = {
   ...atlas50.diagrams,
   ...atlasReference.diagrams,
   ...atlas149.diagrams,
+  ...atlas150.diagrams,
 };
 export const reviewedWorkshopHashes = {
   ...review.workshops,

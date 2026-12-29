@@ -1,3 +1,4 @@
+import { nutritionPlate } from "./refined/atlas/Nutrition";
 import { naturalistVariant } from "./refined/naturalist/variants";
 import { editorialStudies } from "./refined/editorial";
 import { renderStudy } from "./refined/editorial/art";
@@ -104,6 +105,17 @@ export function LessonDiagramCanvas({
     <figcaption>{(spec.steps[frame] ?? spec.steps[0]).caption}</figcaption>
   );
   const variant = naturalistVariant(lessonPath);
+  const nutrition = nutritionPlate(spec, frame);
+  if (nutrition)
+    return (
+      <figure {...figureProps}>
+        <svg {...svgProps}>
+          <DiagramSurface id={id} tint="#ffffff" />
+          {nutrition}
+        </svg>
+        {caption}
+      </figure>
+    );
   if (study || variant) {
     return (
       <figure {...figureProps}>
