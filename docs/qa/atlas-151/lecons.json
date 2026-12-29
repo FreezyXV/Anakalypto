@@ -1,0 +1,352 @@
+[
+  {
+    "rank": 1,
+    "ref": "LEC-87FBDE021629",
+    "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
+    "title": "Nutrition et dents",
+    "visualRef": "schema:detailToothFood"
+  },
+  {
+    "rank": 2,
+    "ref": "LEC-CC99DA5B45E7",
+    "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
+    "title": "Le régime méditerranéen",
+    "visualRef": "schema:editionMediterraneanTable"
+  },
+  {
+    "rank": 3,
+    "ref": "LEC-49A204C8488B",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/pourquoi-le-sel-et-le-sucre-conservent-les-aliments",
+    "title": "Pourquoi le sel et le sucre conservent les aliments",
+    "visualRef": "schema:osmotickeeping"
+  },
+  {
+    "rank": 4,
+    "ref": "LEC-539D768F597B",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/pourquoi-un-aliment-decongele-devient-il-parfois-tout-mou",
+    "title": "Pourquoi un aliment décongelé devient-il parfois tout mou ?",
+    "visualRef": "schema:freezefood"
+  },
+  {
+    "rank": 5,
+    "ref": "LEC-C6B95BC68A25",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/sechage-et-fumage",
+    "title": "Le séchage et le fumage",
+    "visualRef": "schema:dryingSmoking"
+  },
+  {
+    "rank": 6,
+    "ref": "LEC-9A58E678727C",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/techniques-conservation-aliments",
+    "title": "Comment on conserve les aliments",
+    "visualRef": "schema:editionPreservationModes"
+  },
+  {
+    "rank": 7,
+    "ref": "LEC-F180CC231358",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/aliments-fermentes",
+    "title": "Les aliments fermentés",
+    "visualRef": "schema:fermentedFoods"
+  },
+  {
+    "rank": 8,
+    "ref": "LEC-170E1805C847",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-des-bacteries-transforment-elles-le-lait-en-yaourt",
+    "title": "Comment des bactéries transforment-elles le lait en yaourt ?",
+    "visualRef": "schema:yogurtculture"
+  },
+  {
+    "rank": 9,
+    "ref": "LEC-720A3F362CD7",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-levain-fait-il-gonfler-la-pate-a-pain",
+    "title": "Comment le levain fait-il gonfler la pâte à pain ?",
+    "visualRef": "atelier:le-pain-qui-gonfle"
+  },
+  {
+    "rank": 10,
+    "ref": "LEC-69BF11C5B60A",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-vin-se-transforme-t-il-en-vinaigre",
+    "title": "Comment le vin se transforme-t-il en vinaigre ?",
+    "visualRef": "schema:vinegarair"
+  },
+  {
+    "rank": 11,
+    "ref": "LEC-E52B1588D574",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/la-conservation-des-legumes-par-lactofermentation",
+    "title": "La conservation des légumes par lactofermentation",
+    "visualRef": "schema:lactojar"
+  },
+  {
+    "rank": 12,
+    "ref": "LEC-01149F7FAB6C",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/pourquoi-faut-il-preparer-le-manioc-avant-de-le-manger",
+    "title": "Pourquoi faut-il préparer le manioc avant de le manger ?",
+    "visualRef": "schema:cassavaSafety"
+  },
+  {
+    "rank": 13,
+    "ref": "LEC-DD4501B32143",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/additifs-alimentaires",
+    "title": "Les additifs alimentaires",
+    "visualRef": "schema:emulsionAdditive"
+  },
+  {
+    "rank": 14,
+    "ref": "LEC-B0A9D0720D6E",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/algues-ressource-avenir",
+    "title": "Les algues, une ressource d'avenir",
+    "visualRef": "schema:seaweedLayers"
+  },
+  {
+    "rank": 15,
+    "ref": "LEC-D0D65455D26B",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/aliments-ultra-transformes-classification-nova",
+    "title": "Les aliments ultra-transformés",
+    "visualRef": "schema:detailIngredientStages"
+  },
+  {
+    "rank": 16,
+    "ref": "LEC-F10455CFE1BE",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/comment-un-grain-de-ble-devient-il-de-la-farine",
+    "title": "Comment un grain de blé devient-il de la farine ?",
+    "visualRef": "schema:wheatflour"
+  },
+  {
+    "rank": 17,
+    "ref": "LEC-E177E4381391",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/complements-alimentaires",
+    "title": "Les compléments alimentaires",
+    "visualRef": "schema:editionSupplementLabel"
+  },
+  {
+    "rank": 18,
+    "ref": "LEC-6E033301B9E8",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/cuisson-et-nutriments",
+    "title": "La cuisson et les nutriments",
+    "visualRef": "schema:cookingRetention"
+  },
+  {
+    "rank": 19,
+    "ref": "LEC-EC05FAAFE42A",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/edulcorants",
+    "title": "Les édulcorants",
+    "visualRef": "schema:sweetnessDose"
+  },
+  {
+    "rank": 20,
+    "ref": "LEC-11680B10F672",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/graisses-trans",
+    "title": "Les graisses trans",
+    "visualRef": "schema:editionFatGeometry"
+  },
+  {
+    "rank": 21,
+    "ref": "LEC-0C5D74F9D3B0",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/huile-de-palme",
+    "title": "L'huile de palme",
+    "visualRef": "schema:palmFruit"
+  },
+  {
+    "rank": 22,
+    "ref": "LEC-7A9B5DE742B8",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/insectes-comestibles",
+    "title": "Les insectes comestibles",
+    "visualRef": "schema:edibleInsects"
+  },
+  {
+    "rank": 23,
+    "ref": "LEC-4210C94FA058",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/legumineuses-aliment-avenir",
+    "title": "Les légumineuses, l'aliment d'avenir",
+    "visualRef": "schema:pulseRoots"
+  },
+  {
+    "rank": 24,
+    "ref": "LEC-285EFACE5D47",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sel-cache",
+    "title": "Le sel caché",
+    "visualRef": "schema:saltIngredients"
+  },
+  {
+    "rank": 25,
+    "ref": "LEC-659FD4DB0AA9",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sucre-cache-comment-le-reperer",
+    "title": "Le sucre caché",
+    "visualRef": "schema:sugarPortion"
+  },
+  {
+    "rank": 26,
+    "ref": "LEC-38453049A0A5",
+    "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
+    "title": "La viande cultivée",
+    "visualRef": "schema:cellCulturedFood"
+  },
+  {
+    "rank": 27,
+    "ref": "LEC-E979C9B35641",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/comment-ecrit-on-de-la-musique-sur-une-partition",
+    "title": "Comment écrit-on de la musique sur une partition ?",
+    "visualRef": "schema:musicscore"
+  },
+  {
+    "rank": 28,
+    "ref": "LEC-2912B100D0AF",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/comment-une-flute-transforme-t-elle-un-souffle-en-musique",
+    "title": "Comment une flûte transforme-t-elle un souffle en musique ?",
+    "visualRef": "schema:fluteair"
+  },
+  {
+    "rank": 29,
+    "ref": "LEC-EE0399309268",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/diapason-a440-norme-internationale",
+    "title": "Pourquoi le la fait 440 hertz",
+    "visualRef": "schema:pitchfork"
+  },
+  {
+    "rank": 30,
+    "ref": "LEC-7D8FD96EABA8",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/gammes-et-temperament-egal",
+    "title": "Pourquoi un piano est toujours un peu faux",
+    "visualRef": "schema:twelvepart"
+  },
+  {
+    "rank": 31,
+    "ref": "LEC-EAC084B6C98F",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/histoire-de-lenregistrement-sonore",
+    "title": "L'enregistrement du son",
+    "visualRef": "schema:audiogroove"
+  },
+  {
+    "rank": 32,
+    "ref": "LEC-57318F3CEBE0",
+    "path": "/arts-et-culture/arts-du-spectacle/musique/pourquoi-deux-instruments-ne-sonnent-ils-pas-pareil-sur-la-meme-note",
+    "title": "Pourquoi deux instruments ne sonnent-ils pas pareil sur la même note ?",
+    "visualRef": "schema:timbre"
+  },
+  {
+    "rank": 33,
+    "ref": "LEC-67B0D253E10F",
+    "path": "/arts-et-culture/arts-du-spectacle/opera-et-arts-lyriques/naissance-de-lopera-en-italie",
+    "title": "L'invention de l'opéra",
+    "visualRef": "schema:operaStage"
+  },
+  {
+    "rank": 34,
+    "ref": "LEC-C138E40A8951",
+    "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/d-ou-viennent-les-marionnettes-et-le-theatre-d-ombres",
+    "title": "D'où viennent les marionnettes et le théâtre d'ombres ?",
+    "visualRef": "schema:shadowstage"
+  },
+  {
+    "rank": 35,
+    "ref": "LEC-F6478DCE1E67",
+    "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/naissance-du-ballet-classique",
+    "title": "La naissance du ballet",
+    "visualRef": "schema:balletPose"
+  },
+  {
+    "rank": 36,
+    "ref": "LEC-BD4259C7CA75",
+    "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/origines-theatre-grec-antique",
+    "title": "Aux origines du théâtre",
+    "visualRef": "schema:stageChorus"
+  },
+  {
+    "rank": 37,
+    "ref": "LEC-0A9070E203DF",
+    "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-la-typographie-est-elle-passee-du-plomb-a-l-ecran",
+    "title": "Comment la typographie est-elle passée du plomb à l'écran ?",
+    "visualRef": "schema:leadtype"
+  },
+  {
+    "rank": 38,
+    "ref": "LEC-9C364A5A9A54",
+    "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-un-pictogramme-se-comprend-il-sans-un-seul-mot",
+    "title": "Comment un pictogramme se comprend-il sans un seul mot ?",
+    "visualRef": "schema:wayfindingSign"
+  },
+  {
+    "rank": 39,
+    "ref": "LEC-E8B58BA328EB",
+    "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-une-gravure-permet-elle-d-imprimer-la-meme-image-des-dizaines-de-fois",
+    "title": "Comment une gravure permet-elle d'imprimer la même image des dizaines de fois ?",
+    "visualRef": "schema:engraving"
+  },
+  {
+    "rank": 40,
+    "ref": "LEC-2CBDAA42FE74",
+    "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/histoire-de-la-typographie",
+    "title": "L'histoire des lettres que vous lisez",
+    "visualRef": "schema:letterForms"
+  },
+  {
+    "rank": 41,
+    "ref": "LEC-113051597F4D",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-l-argile-devient-elle-dure-comme-de-la-pierre-dans-un-four",
+    "title": "Comment l'argile devient-elle dure comme de la pierre dans un four ?",
+    "visualRef": "schema:claykiln"
+  },
+  {
+    "rank": 42,
+    "ref": "LEC-D41606E5FFA1",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-une-fresque-reste-t-elle-accrochee-au-mur-pendant-des-siecles",
+    "title": "Comment une fresque reste-t-elle accrochée au mur pendant des siècles ?",
+    "visualRef": "atelier:la-couleur-dans-le-mur"
+  },
+  {
+    "rank": 43,
+    "ref": "LEC-C348C68C59B3",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/perspective-lineaire-renaissance",
+    "title": "La perspective, une invention du XVe siècle",
+    "visualRef": "schema:perspective"
+  },
+  {
+    "rank": 44,
+    "ref": "LEC-35F7ABD77EBF",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pigments-fabrication-couleurs",
+    "title": "Les pigments et la fabrication des couleurs",
+    "visualRef": "schema:pigmentbinder"
+  },
+  {
+    "rank": 45,
+    "ref": "LEC-000BCD8AE603",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pourquoi-certains-pigments-des-maitres-anciens-etaient-ils-dangereux",
+    "title": "Pourquoi certains pigments des maîtres anciens étaient-ils dangereux ?",
+    "visualRef": "schema:pigmentLayers"
+  },
+  {
+    "rank": 46,
+    "ref": "LEC-DD6C127313B7",
+    "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/salvator-mundi-record-denchere",
+    "title": "Le tableau à 450 millions de dollars",
+    "visualRef": "schema:paintingAuction"
+  },
+  {
+    "rank": 47,
+    "ref": "LEC-85C0925E7820",
+    "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-le-cinema-a-t-il-appris-a-parler",
+    "title": "Comment le cinéma a-t-il appris à parler ?",
+    "visualRef": "schema:syncsound"
+  },
+  {
+    "rank": 48,
+    "ref": "LEC-6719D1FABBB6",
+    "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-une-boite-percee-d-un-petit-trou-fabrique-t-elle-une-image",
+    "title": "Comment une boîte percée d'un petit trou fabrique-t-elle une image ?",
+    "visualRef": "schema:pinholebox"
+  },
+  {
+    "rank": 49,
+    "ref": "LEC-3671F14D3D03",
+    "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/invention-de-la-photographie",
+    "title": "L'invention de la photographie",
+    "visualRef": "schema:camera"
+  },
+  {
+    "rank": 50,
+    "ref": "LEC-97D96F55D39D",
+    "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/premiere-projection-cinematographe-lumiere",
+    "title": "La première séance de cinéma",
+    "visualRef": "schema:earlyCinema"
+  }
+]

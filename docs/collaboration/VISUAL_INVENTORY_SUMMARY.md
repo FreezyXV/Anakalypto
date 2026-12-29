@@ -9,18 +9,18 @@ Photographie de la file backend exportée le 2026-12-29. L’export lit les éta
 | Nombre de schémas éditoriaux               |    965 |
 | Leçons avec dessin ou atelier              |    948 |
 | Sans aucun visuel                          |      0 |
-| Illustration incluse et vérifiée           |    948 |
+| Illustration incluse et vérifiée           |    848 |
 | En attente de dessin spécifique            |      0 |
-| À vérifier                                 |      0 |
+| À vérifier                                 |    100 |
 | À améliorer, défaut enregistré             |      0 |
-| Réservées, sous-ensemble non additionnable |      0 |
+| Réservées, sous-ensemble non additionnable |    100 |
 
 | Domaine                            | Publiées | Prêtes | À améliorer | À vérifier | Sans dessin |
 | ---------------------------------- | -------: | -----: | ----------: | ---------: | ----------: |
 | aeronautique                       |       37 |     37 |           0 |          0 |           0 |
 | alimentation-et-nutrition          |       92 |     92 |           0 |          0 |           0 |
-| arts-et-culture                    |       43 |     43 |           0 |          0 |           0 |
-| automobile                         |       90 |     90 |           0 |          0 |           0 |
+| arts-et-culture                    |       43 |     24 |           0 |         19 |           0 |
+| automobile                         |       90 |      9 |           0 |         81 |           0 |
 | communication-et-medias            |       45 |     45 |           0 |          0 |           0 |
 | corps-humain-et-sante              |       65 |     65 |           0 |          0 |           0 |
 | droit-et-justice                   |       44 |     44 |           0 |          0 |           0 |

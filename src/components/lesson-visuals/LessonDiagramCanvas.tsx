@@ -1,3 +1,4 @@
+import { culturePlate } from "./refined/atlas/Culture";
 import { nutritionPlate } from "./refined/atlas/Nutrition";
 import { naturalistVariant } from "./refined/naturalist/variants";
 import { editorialStudies } from "./refined/editorial";
@@ -105,7 +106,7 @@ export function LessonDiagramCanvas({
     <figcaption>{(spec.steps[frame] ?? spec.steps[0]).caption}</figcaption>
   );
   const variant = naturalistVariant(lessonPath);
-  const nutrition = nutritionPlate(spec, frame);
+  const nutrition = culturePlate(spec, frame) ?? nutritionPlate(spec, frame);
   if (nutrition)
     return (
       <figure {...figureProps}>

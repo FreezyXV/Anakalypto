@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "d8b66403ed304acdadebb5e518c419c5e954cd1a2d20e9c4be7ecee9fc4e4ecf",
+  "sourceDigest": "504b01700ab1998f060362702c1083236f468161db1492ebe81482cfadb3272a",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -590,11 +590,11 @@
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-dents",
       "visualRefs": ["schema:detailToothFood"],
-      "fingerprint": "d51ebff49e096c2bdfe64b6624d95171217c91eff7ffe9c3d03fa5d6c80d95ff",
+      "fingerprint": "ccce39bafb450f15d48b5aed70118d21a2c270768390eafedcf8f287b6919ee0",
       "contentHash": "333e11a1d74659303c089d691b00de56dcfa21dd9c79b87bb3487f4f25f55fb1",
       "quality": "validee",
-      "evidence": "docs/qa/atlas/README.md",
-      "reviewedAt": "2026-12-28T07:58:04.638Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:23.878Z"
     },
     {
       "path": "/alimentation-et-nutrition/nutrition-et-sante/nutrition-et-immunite",
@@ -743,11 +743,11 @@
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regime-mediterraneen",
       "visualRefs": ["schema:editionMediterraneanTable"],
-      "fingerprint": "c49cabffd11125c7f05335c0fcb22d055426f1f9570971cf0846848eec12498e",
+      "fingerprint": "64e9a43ffd65dc81c1f59a67878ebf585533afa3a123d815d38c9efc6ff6bcb5",
       "contentHash": "6bdf849eeec1d48fd53ec469f08042a7f951f5c7524254225532087c30001652",
       "quality": "validee",
-      "evidence": "docs/qa/atlas/README.md",
-      "reviewedAt": "2026-12-28T07:58:05.796Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:26.162Z"
     },
     {
       "path": "/alimentation-et-nutrition/regimes-et-recommandations/regimes-particuliers/regimes-vegetariens-et-vegetaliens",
@@ -950,441 +950,441 @@
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/pourquoi-le-sel-et-le-sucre-conservent-les-aliments",
       "visualRefs": ["schema:osmotickeeping"],
-      "fingerprint": "e4370c5a3f2b02d6b77d736cdc0096c8a6d4f88ea54f8f665dec23573d270f22",
+      "fingerprint": "960e7d1700dd1cc318d63744d3297ab1074ea09a3cea225d8d20dcb7dfc331af",
       "contentHash": "ed214dc03678bd19471367a311496632c847bd2c145cff8b349d7c3411e0550f",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:53.359Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:27.985Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/pourquoi-un-aliment-decongele-devient-il-parfois-tout-mou",
       "visualRefs": ["schema:freezefood"],
-      "fingerprint": "61727891a64107402b4a203ba6858e564b608852c56c8f6493f170d27cb95ff3",
+      "fingerprint": "7a3c17f8aa52c3ea454b76d16ef3312abc3da0711378c6a8999e118ac30a8a11",
       "contentHash": "69c2ed80c0cd8e49ec8ad7cd836df84dd2b0335a10f35cf8cdc25595124d3e73",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.044Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:29.298Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/sechage-et-fumage",
       "visualRefs": ["schema:dryingSmoking"],
-      "fingerprint": "8e2f97f3eff786c88e15627be634478970e5be9f320da22e231a6f7533dfef09",
+      "fingerprint": "b0bc89f00ff0839b6b5ed4c3b6dba38190c8649797746326fe52f204bd6e937e",
       "contentHash": "1d53a3c4bea2b8d42bb58c8b4ba359fdf2a6d4566ea3f1785af5cd52e560b2bc",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.073Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:30.774Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/conservation/techniques-conservation-aliments",
       "visualRefs": ["schema:editionPreservationModes"],
-      "fingerprint": "a061004d101f6c6a48fc8840b29cf0c4cf8117726a20feea08834f065b50ad05",
+      "fingerprint": "ed1bdf64e584c6848116740481d3992928c14680093ebc29628016d711797c08",
       "contentHash": "e24fde92e474bd63ea0e8b45b44e74b9f0642559f0bc97f61fbad50ee74cc316",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.170Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:32.231Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/aliments-fermentes",
       "visualRefs": ["schema:fermentedFoods"],
-      "fingerprint": "43496b66e3939637fe9d174896e737c78a3007ec7a58431f8a627b7aa2a2883d",
+      "fingerprint": "23838c1b583c644f6efee38fa37b32199a6d8a8c929f22bb71c9434322c39c82",
       "contentHash": "4dffdb0bf1fbbc1f7d19030e311817c6bfd8e139a041a023130ed09dd5d4645d",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.773Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:33.548Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-des-bacteries-transforment-elles-le-lait-en-yaourt",
       "visualRefs": ["schema:yogurtculture"],
-      "fingerprint": "2d905453eeb1522a146a9c66a17cd46ae91eaeb0feb43b52bccb82680b08ee41",
+      "fingerprint": "6c20fcff83626bf541fdcf99a8211f11743334d98ca23cb7ff68c4307f9c1151",
       "contentHash": "a38a1dc7b8504d7ed51bc4ae861132e882147c9213568c5c8e3c56460027d3ad",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.469Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:34.774Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-levain-fait-il-gonfler-la-pate-a-pain",
       "visualRefs": ["atelier:le-pain-qui-gonfle"],
-      "fingerprint": "4c2e90567e95dc296ef8373b537c8e77f95d7d6243bf02df3c4e037342d7f08a",
+      "fingerprint": "cd11874ac77a68ba0c63a35eb4bade886f0c407490700433c5c05b0470322e75",
       "contentHash": "bd3c0f6e435a0d87b3db8d10eb6fd6eab9f964c5fed147d19091ea5ad8c48f07",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.916Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:37.161Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/comment-le-vin-se-transforme-t-il-en-vinaigre",
       "visualRefs": ["schema:vinegarair"],
-      "fingerprint": "58c6c5e27049695abe24c431fea96a35913a50c7b772b8874096d1eb48bc4ab9",
+      "fingerprint": "8174d67042d9a38060fdabe7a2c3f9946dcb162268eee99e10ccb5322e68ea4f",
       "contentHash": "eef5cdfb6827d3ab90b474e1b21ecaaaa12aa0e63041d609138f5090b04f23b3",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.922Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:38.481Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/la-conservation-des-legumes-par-lactofermentation",
       "visualRefs": ["schema:lactojar"],
-      "fingerprint": "abc5e7ea018ac6f350772b6e1f2e154802ba92909a526016a3f2bc9c2c918f29",
+      "fingerprint": "177a49ef38170657ea98d04b142a0fffd9b06315f3a489b6e922881b66001ba2",
       "contentHash": "da08bd681c7a11d6bbfd340415a63d7ce59528b17b37987033efa254045ac155",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.019Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:39.825Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/fermentation/pourquoi-faut-il-preparer-le-manioc-avant-de-le-manger",
       "visualRefs": ["schema:cassavaSafety"],
-      "fingerprint": "efa409be8303e946a974e3b640176f24bca38ed56126c3f4f4df781a597f2261",
+      "fingerprint": "78e5a68cd62774a3beb116f0bcfeb5834bbb222c4a4e442f240f5bdafcc42e5e",
       "contentHash": "f7fb4968c13aec327f414eeaa2493ed86b3bfa80975229e96de2553868156106",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.879Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:41.174Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/additifs-alimentaires",
       "visualRefs": ["schema:emulsionAdditive"],
-      "fingerprint": "1ba0062ed280edf11a817ec45e5cb7e0122506f9c92361a3710c105208f88b97",
+      "fingerprint": "25a69ad7997488b341011b57f0bf8cf59393f438b11b65dba46fa927bed796c0",
       "contentHash": "68c8ee7b3306caa3a0237e00a9c8958921a4ed0c1fc3d0fd9a835ad762f5308a",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.636Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:42.951Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/algues-ressource-avenir",
       "visualRefs": ["schema:seaweedLayers"],
-      "fingerprint": "c21cab8d4bdb1123d2e22ddc7df50e5037fcf0c8d56d91dd67f49e74749462b7",
+      "fingerprint": "7fa5a918532f34881c6d1b41c5e375964e87a7346613ca21c546900afee9991a",
       "contentHash": "6630def5754a532882987b28bf9206d363d69a2b67078a42a6771545eb9b4930",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.019Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:44.233Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/aliments-ultra-transformes-classification-nova",
       "visualRefs": ["schema:detailIngredientStages"],
-      "fingerprint": "3f7dcc7ea518bef8d0ee7673ec32ee036445e0ab60a0882d1b3f80b62453cbcb",
+      "fingerprint": "1d95a4fb11a21914813a7fbf26f059da3312b9c33c5a797dd32a0558b9ab1bcf",
       "contentHash": "b8240d93b44581c80cedc535f0247cbc33059f4bebf2d0142cb747aa2f57df7f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.019Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:45.673Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/comment-un-grain-de-ble-devient-il-de-la-farine",
       "visualRefs": ["schema:wheatflour"],
-      "fingerprint": "1ca35f59e83ea090820094645ea4fe64d4cabbb75af0c5151fd7305f3947c8d6",
+      "fingerprint": "9b43a0aa29a3a6702a50e02ecb7230d350c42159ae04e4f0e9e173264f211b0f",
       "contentHash": "fab3d3f00f9953d1e8839b7234c5b8eb242d990a3ca4f555e9d4f1efa919a494",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.145Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:46.968Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/complements-alimentaires",
       "visualRefs": ["schema:editionSupplementLabel"],
-      "fingerprint": "a85aab278fd4d25e9ccaa9282f78898a03b907697aee0a7309083322f1ea4bf1",
+      "fingerprint": "e45822f2bd3638470141dfcccdf92b330dbadf17439bc974ee21b0f0ff84cc5c",
       "contentHash": "ca4fa35903af6316e0531891d34a15c4e2e5baee2432b57be2a6854d28ec40a0",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.967Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:48.293Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/cuisson-et-nutriments",
       "visualRefs": ["schema:cookingRetention"],
-      "fingerprint": "5aeed2f9cc93a818d29779c081f8d4cdb6b62d67bb060de990121177e309f89c",
+      "fingerprint": "c78d23dc33c1a1a3c29eafa4a6730baee35951c5c75a31628550c2951b80dd53",
       "contentHash": "db2dcdee84192cb897682d7bcad44666ea08da49423c763d122a863bcd656474",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.977Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:49.582Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/edulcorants",
       "visualRefs": ["schema:sweetnessDose"],
-      "fingerprint": "ec798ca443bd64b1d46a5a77f796d42cff9160df36d0ebf037182111af023eb3",
+      "fingerprint": "b26e5640a6659a505d476c591118eba60ad617216ec911c3896ef14a4a2df999",
       "contentHash": "fcc0b1f65f8a822474ff02c158564b1c435dc6667b94b9a22b735ff8f6ab981f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.953Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:51.304Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/graisses-trans",
       "visualRefs": ["schema:editionFatGeometry"],
-      "fingerprint": "733d35cbeda56dc063214ed21ca702f54629221b957e11adebf769b24a8427da",
+      "fingerprint": "47eff807a8239a15f3cf73dcc8b05e8a91be125d1f222e3223d2378878fc1ee5",
       "contentHash": "b5616505dbcc0265bfd5a2f5d409712677f2bbbe3bd713d5439e540c6cecca03",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.067Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:52.558Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/huile-de-palme",
       "visualRefs": ["schema:palmFruit"],
-      "fingerprint": "ebf08f88693b9a762ab884e1c2391ff1844b2b707113cf386e577f152f359647",
+      "fingerprint": "c368e4f69d2ea7cb22b47636a2072669111332252f6c875e53576594c2e9f8fd",
       "contentHash": "4484d0d40fc547d29a6e25a35451c09f1747551557f6f063428fbb510b5bbe8f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.944Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:53.649Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/insectes-comestibles",
       "visualRefs": ["schema:edibleInsects"],
-      "fingerprint": "2894176f9c994be252cc21c4265def5176d0975d3f036d824be8ec4b26e9c21d",
+      "fingerprint": "16d342c8aa55f792ab079de62c572b64da727726683ad11c3a25bcbe07229159",
       "contentHash": "407144d34b13f797c71fe6ea05e4b3a5e580ea7b417fed0414f48b3dad4eedd6",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.813Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:55.037Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/legumineuses-aliment-avenir",
       "visualRefs": ["schema:pulseRoots"],
-      "fingerprint": "76d12d44053062aff4f051809dc2a308a9a959d45f286f20cf39b6c0faf53c5e",
+      "fingerprint": "93406cd4d70a1a615aba1e6d33ecddd85674ceade9d81c62b30466e5ae913cf8",
       "contentHash": "78a497372201022381306209a00ac980e0fba8a29067e2cc07439bdece56a9df",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.988Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:56.814Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sel-cache",
       "visualRefs": ["schema:saltIngredients"],
-      "fingerprint": "44d8f99c80830bb10e5feaf1127e6811f3ff1d1fcdf3e5ff6919f698e1bac582",
+      "fingerprint": "c696b644265f220a219910dc0685802f5290b2afbe863b0bc1b174d1df1d67fa",
       "contentHash": "313be103810bae05a6e97eb0ef9cf3a9cfaa984de47525889e81e565f531b245",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.003Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:58.095Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/sucre-cache-comment-le-reperer",
       "visualRefs": ["schema:sugarPortion"],
-      "fingerprint": "003936f77e6c3d803dba9f78274e05f6ad06cf718813b2c68f0a090b9cd5afd6",
+      "fingerprint": "099e9b47dfdd62343d1f21a6a368a16f386aa799603d74cf61b617b4dbde7faa",
       "contentHash": "7362088e6297d6d61e8ca61c6ec1104b4a2598255ec2f3e1892b298fff9a5bc6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.872Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:59.569Z"
     },
     {
       "path": "/alimentation-et-nutrition/technologies-alimentaires/transformation-industrielle/viande-cultivee",
       "visualRefs": ["schema:cellCulturedFood"],
-      "fingerprint": "f855631b70bdc5e18aca04cfe4fbaac6239df8ebaf9775676448e42844d510f0",
+      "fingerprint": "2a6437e914a42b1bdf6e306d161d62e1b3505e9d2206692afccd3c3a05ba0da2",
       "contentHash": "d5b6e41bb98b5266bd283b41f32789da08f24ba74fedf87e1c51989274b3f23f",
       "quality": "validee",
-      "evidence": "docs/qa/planches-fond-blanc/README.md",
-      "reviewedAt": "2026-11-29T07:32:03.218Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:01.076Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/comment-ecrit-on-de-la-musique-sur-une-partition",
       "visualRefs": ["schema:musicscore"],
-      "fingerprint": "5c028e98cd38956a8e3f7b901d85ce16c1d8c76730fdd4a996fc382d95f67155",
+      "fingerprint": "23a0ed2c6db8f140655869077c51a4afa420cd5aa87a871460ac84538da39a3e",
       "contentHash": "66cd47107ebb6838d9d9656f49bbf70650c5a4f4a8c81dd3f3317d60e4e6915f",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:51.840Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:02.712Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/comment-une-flute-transforme-t-elle-un-souffle-en-musique",
       "visualRefs": ["schema:fluteair"],
-      "fingerprint": "24bd80bd1e5b23fba4752454637c7f1e1fd2bcbfc7327a13e5a46c91d4bf3741",
+      "fingerprint": "eac05f5b8a10b7944c3dd812057d878d8b13db8826797720642f86553630c34e",
       "contentHash": "4ff9803540a5cf48a8861bca925d7d21c982b081d33e1b6b51b1910bc7fae035",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.629Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:04.489Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/diapason-a440-norme-internationale",
       "visualRefs": ["schema:pitchfork"],
-      "fingerprint": "2aa5fa773dcdfba6aea3e648873bbc0150c3d1789abf6f1a4154d864be68fb26",
+      "fingerprint": "481f3caa05fef24368546110bb2acb091bcaece56db5a29026cf1ae2dd847506",
       "contentHash": "b085ffa09589cb48cc7a9244b1e44d148aae14566fb9e0b22dd3c0ddf252cdf6",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.551Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:05.808Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/gammes-et-temperament-egal",
       "visualRefs": ["schema:twelvepart"],
-      "fingerprint": "82b0f49b29a7a351e2c426e23b8aed7ba7c40a5085ebc17b3beff400bac4b117",
+      "fingerprint": "0c2655652d30c12494943e9b2ffc9285d6b2996a6d003d289f22e184aeb3fca0",
       "contentHash": "d99c4a70438f2731b94f5e02bdaa53bae01c52bbec40fdffc3e64ab5b2eb784a",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-2026-11-19/README.md",
-      "reviewedAt": "2026-11-19T09:10:30.793Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:07.231Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/histoire-de-lenregistrement-sonore",
       "visualRefs": ["schema:audiogroove"],
-      "fingerprint": "40a9691b7dd8011d0e7f9ae083c40b44bbd192d512d5570c33b07b0c7ca62228",
+      "fingerprint": "8eed1225046e29eb76cd0e77e18e2b96628074366cbbafb25347939009cada0b",
       "contentHash": "1cfc29135369b6603929213d8bcec37d047a3d431f041f1921ed81de778ec39e",
       "quality": "validee",
-      "evidence": "docs/qa/finition-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T09:19:38.800Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:08.760Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/musique/pourquoi-deux-instruments-ne-sonnent-ils-pas-pareil-sur-la-meme-note",
       "visualRefs": ["schema:timbre"],
-      "fingerprint": "51a843dbf4afc58314c1e336a1e1dc4b0b8624d419425767bffc2ead204daebd",
+      "fingerprint": "73114f5051676c6626f2e6b418b6b6b8e2d940ddc984f72129a818d2171ce01b",
       "contentHash": "282e4905ed509573b863a1e154aba87842398d07df8ce9adf8c56179bb5245a3",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:52.923Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:10.275Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/opera-et-arts-lyriques/naissance-de-lopera-en-italie",
       "visualRefs": ["schema:operaStage"],
-      "fingerprint": "3fb106891ef2e5be006f0f8fbb66fa27a4158f5b19ee6d44553897598156078d",
+      "fingerprint": "1134c2ac521193a543b0c04d96a0f43104ea33d47a4c56ca9ff3a9124a6e08a6",
       "contentHash": "2bfa89549ed76ac96bf541fff3d833b60aa5ab5102edbe9cd6a4bcd276762ac0",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.532Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:11.591Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/d-ou-viennent-les-marionnettes-et-le-theatre-d-ombres",
       "visualRefs": ["schema:shadowstage"],
-      "fingerprint": "7edcc0a9bfd49341ac545bdafd6b3e27e7b6bf7b35bdeab73d2fc3f4f525e893",
+      "fingerprint": "5a3126ebd52b3ab02621f4826ea823f5f4cf1c668371121eab1a10dd5c05b991",
       "contentHash": "633a93986035edf38e720fad98baed2fd39cfc02b13fb3b3552cb656e4c41126",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.531Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:12.954Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/naissance-du-ballet-classique",
       "visualRefs": ["schema:balletPose"],
-      "fingerprint": "68e63c8dc9849f1a99d50a889e01b12dbd5ecdbd863d2ad5b2cad5aa60bd7360",
+      "fingerprint": "77b1cac034569a14ae2baeeced2775c0891f152a13257c36164d11444d2051ea",
       "contentHash": "b1a065fbbd49fad11eff47bc8cb1cf51c1dc7715ed68312d8d2546918a95831d",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.535Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:14.149Z"
     },
     {
       "path": "/arts-et-culture/arts-du-spectacle/theatre-et-danse/origines-theatre-grec-antique",
       "visualRefs": ["schema:stageChorus"],
-      "fingerprint": "e600b72ce16759fb4c1e9f1a524cde99e567675a198abd2dc18537f309d19702",
+      "fingerprint": "306cfff6009c4d83489dcfeb27a62621355274a0f4df2fd639777caa61d57d2a",
       "contentHash": "c08cbf93f41d32b661742d4bc76420534b3913f855f57f6eb4946f483766744c",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.686Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:15.771Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-la-typographie-est-elle-passee-du-plomb-a-l-ecran",
       "visualRefs": ["schema:leadtype"],
-      "fingerprint": "bf8d2728b8847f77834ddf2e6f4f3cee1caba3085c84d5fb5e2a1c59937328bc",
+      "fingerprint": "854577d4b0db0ee2bfd89252f48e7574df8a2b17786c7a24b9b1ca798fe834df",
       "contentHash": "302b9cc4aa77c38294f2b4c1b8853c21772af0d568506500b25f4140fd8badc0",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.629Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:17.726Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-un-pictogramme-se-comprend-il-sans-un-seul-mot",
       "visualRefs": ["schema:wayfindingSign"],
-      "fingerprint": "824c31622a58103a3332b9bb3208b382297209e81e44853d607a5dcdc357799c",
+      "fingerprint": "cf2ebf5b153da6a654edcd7ad78150da7dbc2e64c16638207a9f76d62a9a500c",
       "contentHash": "7dbeb077f15fcc77375e92c478420ebface56feec65e72787efb214bce689ca1",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:17:59.988Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:19.612Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/comment-une-gravure-permet-elle-d-imprimer-la-meme-image-des-dizaines-de-fois",
       "visualRefs": ["schema:engraving"],
-      "fingerprint": "859fbf4fe4a362cdfe4179effc033d7f4d70518c568b8e626a53c81ab657c3d9",
+      "fingerprint": "c8abb26669e9c73058147e163e193f03fee0491e530029c5bbbf374961723f06",
       "contentHash": "32a1889de967facd8af46e7b22b9acd7492e7cb8cc6790f81e6d8cc91c852cf9",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.534Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:21.350Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/arts-graphiques-et-design/histoire-de-la-typographie",
       "visualRefs": ["schema:letterForms"],
-      "fingerprint": "1f6feda5632cd2d08141c44d8b187df7c54a998b30dc32e6f2067859584fd458",
+      "fingerprint": "c5d55d4a27ecb7c445c978411db17b9d755f03c8ed1cf8e83f7ea659c418da93",
       "contentHash": "5892f5893bd5392bd8c072c4b10ba39b7a483b001d28cf68f0fe149c955ea7ce",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.532Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:23.068Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-l-argile-devient-elle-dure-comme-de-la-pierre-dans-un-four",
       "visualRefs": ["schema:claykiln"],
-      "fingerprint": "f228bfe0559c35a072e14491ec6d3877c4fc01ab86cb353473d15862256a01b7",
+      "fingerprint": "d1636e732bbd5319a91e7b28ac4256916c085eda9df8f6c86ba226729da9047c",
       "contentHash": "65e908ca52f271c73b992848199c83e52866bd2206400131ab0b0f7436ad3b18",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.687Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:25.567Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/comment-une-fresque-reste-t-elle-accrochee-au-mur-pendant-des-siecles",
       "visualRefs": ["atelier:la-couleur-dans-le-mur"],
-      "fingerprint": "f07c121c2a4a9bfa37a3057e73c167d467cafe88edd89fa4ed6a234c18cf632e",
+      "fingerprint": "2fc23c7867d3cd33863e00bccd0b181a6bfed7527682c0652e05d8c4012b9db0",
       "contentHash": "887f33fe0aec3010e2fdb1d61cde5074122c4c70b50fa0b0f1061e62af9fa3c7",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.872Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:27.201Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/perspective-lineaire-renaissance",
       "visualRefs": ["schema:perspective"],
-      "fingerprint": "6517a1b8da0b0eff4913e70f582384e60945474ec2816400ac815c0ac420d028",
+      "fingerprint": "f765dca8b248f100e97600cc082b4c6acf48be056cc556c17727c83f60faea82",
       "contentHash": "e2737b93b9f0c19fe054ac81fecc05aa77fe6a13bff58075e84d77e4a1c2984c",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:53.281Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:30.225Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pigments-fabrication-couleurs",
       "visualRefs": ["schema:pigmentbinder"],
-      "fingerprint": "f2dfb686b9b2abddb51570d010b4b8cd1423168f36425d73175292507beab24f",
+      "fingerprint": "cab7bcdb2687ef1c92fd6c173038758f9e476c0f4e0084f72ceb4bbed49ffce1",
       "contentHash": "06b6f9e2521f8abd8b9994442c74e6745381744c0b91616ff7118c066054269e",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:50.955Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:32.262Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/pourquoi-certains-pigments-des-maitres-anciens-etaient-ils-dangereux",
       "visualRefs": ["schema:pigmentLayers"],
-      "fingerprint": "8ac4f48492d6c02287b325730b6354cd7cc440d9c1ed73950a017693b8e87956",
+      "fingerprint": "ce6fe8cea3c7965942b7924867804c9e9a79f5ebfd5b186f887287be6f6c4240",
       "contentHash": "408d16a472ea77dd0b65a77e37d23983559638aa6db1c72d621ac9c800ff703f",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:50.849Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:34.128Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/peinture-et-sculpture/salvator-mundi-record-denchere",
       "visualRefs": ["schema:paintingAuction"],
-      "fingerprint": "6d3cae418d09e222accf81b1392b3f1a0f9349db0b440d34e083058e6da7b02a",
+      "fingerprint": "ed5d0831f1a6f21ab5e89ff15e3e3efd5a9f850b24f8eb974e48ec1c9d0479d6",
       "contentHash": "66ef68b16ca854da882c801b7afb11860c54e00f3c18d30e83c1e1d584c3f605",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:51.008Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:36.214Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-le-cinema-a-t-il-appris-a-parler",
       "visualRefs": ["schema:syncsound"],
-      "fingerprint": "f9af38f1d78fa609b708f29712681a9df9c7c0c7c9cc5c4fca65ad3037f28fd7",
+      "fingerprint": "43db80d7085d99d598b07b638923a96f47d6a6cb45aa7118ec87085ec0b5729f",
       "contentHash": "a14f4aaeb5d096169dfb363dfcbfd6656986bd56714a578bdd4899f48578a48b",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:50.919Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:38.051Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/comment-une-boite-percee-d-un-petit-trou-fabrique-t-elle-une-image",
       "visualRefs": ["schema:pinholebox"],
-      "fingerprint": "f97de4c73a19ef10f1f1e5870f786d78eaa50da09e10b29ea11cd7af6326fc6e",
+      "fingerprint": "9fb65d669756ed02357325ed1465a1ac27b39086adbabc10b50abcfd909156cf",
       "contentHash": "ac46cc80c82f9637d51ee8bc63aa49a20e538b9c48523feaf792836889fc2164",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:52.091Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:39.532Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/invention-de-la-photographie",
       "visualRefs": ["schema:camera"],
-      "fingerprint": "d3cb09b956d3489599e18fd87541e3adf33cb39d94479a9f9966bee0cb6bfb4a",
+      "fingerprint": "62ad3b10215260dcbb3805a9059088def85a1580a6dd97148049c883155d59e1",
       "contentHash": "6db8202bab8046560f35da51b07306e49ba744a072119623ac47ee9504300ae0",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:53.366Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:41.168Z"
     },
     {
       "path": "/arts-et-culture/arts-visuels/photographie-et-cinema/premiere-projection-cinematographe-lumiere",
       "visualRefs": ["schema:earlyCinema"],
-      "fingerprint": "998d2164d3c4ba7c766b5691573b75cfb01e60d14087be42ca89c56ae0f36073",
+      "fingerprint": "6a705e5806c39e5e8049635d4b6874ae5ececcf1d2e68746567480819aa0bb1a",
       "contentHash": "448b638b2b240dc0552d3089c9634278ecf41fcb5d1d4fe45ac9bce820a0b020",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:51.285Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:42.696Z"
     },
     {
       "path": "/arts-et-culture/litterature-et-ecriture/genres-litteraires/naissance-du-roman-moderne",
       "visualRefs": ["schema:novelReaders"],
       "fingerprint": "ea656942c4d0cd57bd9c960c6007b0a2469a098e865cbd2dfea54288cf00fffd",
       "contentHash": "6216dccd7529f329992816b09d360d1035b720c4a47ea9e12228f20bc5e99e14",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:50.868Z"
     },
@@ -1393,7 +1393,7 @@
       "visualRefs": ["schema:manuscript"],
       "fingerprint": "7adab8f43040d853c4fed20d22d96e5dc167c8f234d2fcbe45c939b27695aa0a",
       "contentHash": "52126821f2b5287ab7bab1c24689b346ea2e3122f47823f45cca1d5f66a0edae",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/finition-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T09:19:38.799Z"
     },
@@ -1402,7 +1402,7 @@
       "visualRefs": ["schema:papyrussheet"],
       "fingerprint": "e80017387a0b02653795b1eb20718c306ea14f1b5ba10441b71bc708de38c6e9",
       "contentHash": "81294e587b47ebda55ab7709675f62b96b326aa66de81c45c8f5da084bea1ad7",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.226Z"
     },
@@ -1411,7 +1411,7 @@
       "visualRefs": ["schema:inkTools"],
       "fingerprint": "7a9a34d119122e0a1ebd4f64d3eb9b7985f76472eab7f12a2a8a4d71c02c24c0",
       "contentHash": "1af63e1c93be7d9f5e47fcd467121d817b3aaf4fad5cfaa2a8ff1dc02619405f",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.324Z"
     },
@@ -1420,7 +1420,7 @@
       "visualRefs": ["schema:paperfibres"],
       "fingerprint": "d828394a77b59489c9395d004ee8d7479197a7b52e11a7018881618653337ad2",
       "contentHash": "3d994ceffd21fecc1fff1f4c0528d7ea98ba5cc3b7f5d4ae3aa968759a573586",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.322Z"
     },
@@ -1429,7 +1429,7 @@
       "visualRefs": ["schema:printing"],
       "fingerprint": "fc203fe4c9e09884d64ac38d3fe9b84e0102c30c1e05bb9c22febc503c840c9a",
       "contentHash": "5d28cfb0400173fc7845d13b81e40b28961ca09f1c7f021dea75cf29e7eea359",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.230Z"
     },
@@ -1438,7 +1438,7 @@
       "visualRefs": ["schema:vernacularHouse"],
       "fingerprint": "db583e2a0e40888750733a0207ef3b917cb18cd233e228ee36cdb3d70544d458",
       "contentHash": "285609c65b958b609b472e35b6e77a0f6110082a867b67a267c6b82e5f740e95",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.202Z"
     },
@@ -1447,7 +1447,7 @@
       "visualRefs": ["schema:gothicvault"],
       "fingerprint": "c51dd736f9276ce0d3c9a260473211947f750f7ca9e520214fe433ba84cbd054",
       "contentHash": "0555074abbaa3996391b7c1929085116530009b6d8492a4d92f3a900a96f666a",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.258Z"
     },
@@ -1456,7 +1456,7 @@
       "visualRefs": ["schema:towerWind"],
       "fingerprint": "8417d450aafea8f8488454642dcb3ad14dbed1a90f88de382cde8147f23572ef",
       "contentHash": "2c3449640d5551337e733a73a5b8a1c569ade056505c88f95f88d94d29e368d4",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.259Z"
     },
@@ -1465,7 +1465,7 @@
       "visualRefs": ["schema:capitals"],
       "fingerprint": "42b139fcb08ecdc06d14783e803020b4f4b5b3a91488f956227979a1b280e75d",
       "contentHash": "b0ba55f09724003674e44bc50a10614fedad6093aab1ad0f2be70b18f6b1011e",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:56.988Z"
     },
@@ -1474,7 +1474,7 @@
       "visualRefs": ["schema:archivesClimate"],
       "fingerprint": "e916c789dd6e5f90088bb2edc9620aa1abcf1739b8e5f7e81ce987ed2b142eb1",
       "contentHash": "597fab08395abb1e3a0b6e7d81f71c8b2ec8f8eaab3217e1f409f711175aca3d",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.225Z"
     },
@@ -1483,7 +1483,7 @@
       "visualRefs": ["schema:artRestoration"],
       "fingerprint": "b977216095b2fc6580dace664f8a3e79d0302089d1d8a129f50af4d427062c49",
       "contentHash": "837acfc43bc71ec9ec788a585971f65c9e692df3d5578026cb0b201ee7907e7f",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.260Z"
     },
@@ -1492,7 +1492,7 @@
       "visualRefs": ["schema:preservation"],
       "fingerprint": "1be8231373b0b283eb44a07d975d8a345be5ead3cd4e5625da431ee96cfe6911",
       "contentHash": "88c013cb553e6ed00dfb4ecd3592b178fe52d4116e3ed36dcfb52d7d036e6a4a",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-50-2026-11-19/README.md",
       "reviewedAt": "2026-11-19T09:10:31.491Z"
     },
@@ -1501,7 +1501,7 @@
       "visualRefs": ["schema:heritageListing"],
       "fingerprint": "b3096f73ba7b7b0e51fddfc9c809982b39a88d2734746e17a8b5eeeac67dd8d7",
       "contentHash": "4e0cee287d97f04579cd84612f87d9f2ee5f5e7ce6f393fdd9faef7685c3c665",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.212Z"
     },
@@ -1510,7 +1510,7 @@
       "visualRefs": ["schema:diglayers"],
       "fingerprint": "dca3c11a0ab6db44b9a3b7c0086207dd21ad4e066e125e2ed4e09a0f634a0f8e",
       "contentHash": "66124370fc9713edf6b651f36a9bc7fd5755e0c9e1fd164bf2aa111a67a81e8e",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.277Z"
     },
@@ -1519,7 +1519,7 @@
       "visualRefs": ["schema:curiosityCabinet"],
       "fingerprint": "771614824c62d0dfb2c6bfc34216d1d036929fc4fc2a2d3ba24a742dce35ff1c",
       "contentHash": "c8183ccfa4848b1a9adac88d9f42605ccd7f270a358596278a4c99345f23a26c",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.259Z"
     },
@@ -1528,7 +1528,7 @@
       "visualRefs": ["schema:livingHeritage"],
       "fingerprint": "144a462380142cfe0677289c2ff402aa2aa164dd40287685ad4cb244110be594",
       "contentHash": "cd6ce5c49621ac9986bf2a76db30fb20673099406af7f6e6b889f2d132b71ed2",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.227Z"
     },
@@ -1537,7 +1537,7 @@
       "visualRefs": ["schema:tapestryLoom"],
       "fingerprint": "14843b07818d3aa453973af8960e969ac7609dd3cc95a51c355af024f9378834",
       "contentHash": "ace70dc9df35216a101bc0fa237c2b42cbe5e031ef499c37432cb31553e84f60",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent/README.md",
       "reviewedAt": "2026-11-27T20:14:29.489Z"
     },
@@ -1546,7 +1546,7 @@
       "visualRefs": ["schema:craftTransmission"],
       "fingerprint": "1eece458c7e05c07dc6dfe33f9820c41188d445bc14c91870dff2d18c8ed578b",
       "contentHash": "37e1439bf19cbede11905558954a4e8852db5198d0910e946d8f5e5f52fcaa08",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:39.035Z"
     },
@@ -1555,7 +1555,7 @@
       "visualRefs": ["schema:autoInnovations"],
       "fingerprint": "6c7edf56f92e6a0da470fe7e6eb8ed95458b06ddcc9215a1665e4d69253fa5b4",
       "contentHash": "ed73b0e77112d6c02b7319207978ab00c84bde0aaa8362bbb6a06dea037a6b8b",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:01.845Z"
     },
@@ -1564,7 +1564,7 @@
       "visualRefs": ["schema:detailOwnershipCosts"],
       "fingerprint": "4ee11007e81c9730792f5a1010434d8d99259588c204ebf88b41f320eaf0c0ff",
       "contentHash": "128b7630e371cf6bc2f3cd7f4161d8ff0e0ad58880ab54d91929284519ac2b34",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.061Z"
     },
@@ -1573,7 +1573,7 @@
       "visualRefs": ["schema:detailSuvSpace"],
       "fingerprint": "663ca8bfe5ef863e9a322be6ca2a2ef4a3d16119b64f0e283fe60803bbc491ac",
       "contentHash": "41f01cfed3d28ffc2367f4fec4b011a5b330f0ad7d048e609b4cdc814032c216",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
       "reviewedAt": "2026-11-23T13:11:20.116Z"
     },
@@ -1582,7 +1582,7 @@
       "visualRefs": ["schema:detailLeaseReturn"],
       "fingerprint": "343ebd93916573ce6e3225cd7e23992165e4b2e0a0e62f5c2fe213733e4cee95",
       "contentHash": "b7008c547c7fee9be66345f05d8ea7fe106366c9b9b77a50028481e78fdbe3e7",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.368Z"
     },
@@ -1591,7 +1591,7 @@
       "visualRefs": ["schema:detailCarMarket"],
       "fingerprint": "51035167c50334405b7a29f309c61fd96b9c666d92262d6a609679d3cc0787bc",
       "contentHash": "d379bb4687224f961d1d926ed1f71db0270cce7b5d9424ba4e6bf6961223ec96",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.269Z"
     },
@@ -1600,7 +1600,7 @@
       "visualRefs": ["schema:detailValueCurve"],
       "fingerprint": "3beedba51c92003fe3ff814d91a4c2a9f72bccce2e30996a7fdb335c9d69caf4",
       "contentHash": "0fa91911c493cfbd9adc45fc2c55061658d1cb1ac2ef98b5e76af8cd56062426",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
       "reviewedAt": "2026-11-23T13:11:20.144Z"
     },
@@ -1609,7 +1609,7 @@
       "visualRefs": ["schema:dragwake"],
       "fingerprint": "38dea547659f1a5fd94ff11365a405dd398ba86800ab4e8010d730e6ed1094b4",
       "contentHash": "80dd54a29d0558689e67d04ec9e598784244f20304db796eb65a2ddc37a7f35e",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.749Z"
     },
@@ -1618,7 +1618,7 @@
       "visualRefs": ["schema:movingAssembly"],
       "fingerprint": "18221a0c701c8abf62044218ed1fb67c900b3b0aa27c2096e3bae3341176df63",
       "contentHash": "1d6872b28e47ecf2c0eec1a7d87d352f78f7ec55490dd4301917df00dad272f5",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.388Z"
     },
@@ -1627,7 +1627,7 @@
       "visualRefs": ["schema:carMaterials"],
       "fingerprint": "ab9b434807e92f0efc38a8010279e64c07b579bd331d693eae4e5c7c83f52752",
       "contentHash": "2b6eb5ca4af297411df6e839d4edde0532cfbdd60aef4a78035a53660779aec6",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.355Z"
     },
@@ -1636,7 +1636,7 @@
       "visualRefs": ["schema:carMaterialChain"],
       "fingerprint": "b6ecc143278d801e867ec37a17d1ebc8e562cfbd6b815c543b7f6cbed4a3a112",
       "contentHash": "2fb0b5469f1f6c369c1493e60ecb233126e7a23f62eccc8bca2150b18d8a531a",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.387Z"
     },
@@ -1645,7 +1645,7 @@
       "visualRefs": ["schema:sharedPlatform"],
       "fingerprint": "e8f17f14dd958345609f46ea54e90061f3abf060b7a78b952b5bfcd60eb3aa8c",
       "contentHash": "4d07810b67ef2bda27326daf0e30ad5c7f17adbdb57ef7cfa2709c0ee89782a2",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.382Z"
     },
@@ -1654,7 +1654,7 @@
       "visualRefs": ["schema:carFactoryNetwork"],
       "fingerprint": "edf2b8a24a59541d783bbc3ced5290cac88ad367647a0b6e487c49f8f55d3b9d",
       "contentHash": "cc90b50a4751651851c3b9423e20d34696231abc8988864af138dbc49c142835",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.386Z"
     },
@@ -1663,7 +1663,7 @@
       "visualRefs": ["schema:carSoftware"],
       "fingerprint": "bce0e736fe12722c57d326c37271c0d9b882d4eee73e835c1c28ec501ede787e",
       "contentHash": "0b87a924347105c4b0c247744a32ae095a82e304df688b3f3e07adfa762a25a9",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T21:02:05.207Z"
     },
@@ -1672,7 +1672,7 @@
       "visualRefs": ["schema:autoChipSupply"],
       "fingerprint": "623bd63cfbad915a2f6a9b3f1c37030d5c69b0430b2faee58f270bdbc30f7d37",
       "contentHash": "d230e1bf78e1593d2544bec19822f880420ecbd20ba5ffa7b251a96c847e4bb0",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.283Z"
     },
@@ -1681,7 +1681,7 @@
       "visualRefs": ["schema:detailInspectionBench"],
       "fingerprint": "00ca9ee2ed61cba5606228983b44b8df7426405a03cf32c594387a4cc0e63165",
       "contentHash": "9f5f709e8f9a2bdb1a6e809dec783de36fb1b7bd8e760a4facee7e73b38f394b",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:06.689Z"
     },
@@ -1690,7 +1690,7 @@
       "visualRefs": ["schema:editionEmissionsTest"],
       "fingerprint": "f0077abdd91531fddbcc569782de5665b21d98500df17ee5a9c91bf2f506a47b",
       "contentHash": "6fc1b9980405edd103013415af600ee5a9ad54349493bcf272c1a88abfb202f8",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:07.988Z"
     },
@@ -1699,7 +1699,7 @@
       "visualRefs": ["schema:detailAbrasionSources"],
       "fingerprint": "7c50cb27e0c5ca574bf15d7b4b4e8c7450abed1c1233233a1b0b618839d7b07e",
       "contentHash": "7c9436124142919c2225abbd8a31836c01d8072c9bceb42cbb5e62324463fcab",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.760Z"
     },
@@ -1708,7 +1708,7 @@
       "visualRefs": ["schema:recallTrace"],
       "fingerprint": "30c9352e8b684767b201c95e9c9ddbf8cde50d4cb08b41e0a08d7171b1753e66",
       "contentHash": "189486c86bb3c307720889178486d259ef49ec190fac09ec3f08c152cfca1fed",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.780Z"
     },
@@ -1717,7 +1717,7 @@
       "visualRefs": ["schema:editionRoadZone"],
       "fingerprint": "2c5c1cf68c05e40dc61e537b9287f5fa43716133e8b9a3998cc67494694acddc",
       "contentHash": "b3134a92f3505773ccb466d592700702711eb1dc0067a492c8f194759d758367",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
       "reviewedAt": "2026-11-24T05:14:53.995Z"
     },
@@ -1726,7 +1726,7 @@
       "visualRefs": ["schema:editionFuelOrigins"],
       "fingerprint": "fefb7a7496bb6a5ff293a9a611e11cd195a8131237fbc6a9158e20b20f211eb3",
       "contentHash": "6a6fd2d42842dafd0d7288f49542f016851fb86721ac8b4930a2aabe0272a918",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.769Z"
     },
@@ -1735,7 +1735,7 @@
       "visualRefs": ["schema:editionOilToFuel"],
       "fingerprint": "8cd5fafa2db51498284ff2e283d8c0d80651d23248d70fff01dd1797fe5cfdeb",
       "contentHash": "b532cf3a6cd1224d79562b64d32612206aa5df103356f4e32cd5db133ddb709f",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.306Z"
     },
@@ -1744,7 +1744,7 @@
       "visualRefs": ["schema:fuelcellcar"],
       "fingerprint": "d1aa75db188a3189efa6c3bc92ec9d754678384437d923dd9afea467145933fb",
       "contentHash": "7f93cba27a0e51017a188756de8b4d1fd15e0e78c395ddae3fe489349aff6a01",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/horizons50/README.md",
       "reviewedAt": "2026-11-15T11:22:13.490Z"
     },
@@ -1753,7 +1753,7 @@
       "visualRefs": ["schema:energyRange"],
       "fingerprint": "1269e3c7c60e6ead46302fb5381605aa310d3aa4fc9b0969ec676c5db9d20fb7",
       "contentHash": "02a6a14c5aec5f4ae3ae707aa91d886a1de0481faf0f1065faba9225dfe92997",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.776Z"
     },
@@ -1762,7 +1762,7 @@
       "visualRefs": ["schema:battery"],
       "fingerprint": "4b6c9c0ce8f598929d75aff2e7f2c46144055620ceaf054b0fc2767821a5f1dd",
       "contentHash": "1ba9b95ec3a12f1897936076af057539d6b69bd55709976a9ca9a70a58d11fdb",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/existing-drawings/README.md",
       "reviewedAt": "2026-11-12T13:50:53.573Z"
     },
@@ -1771,7 +1771,7 @@
       "visualRefs": ["schema:detailHotCellPack"],
       "fingerprint": "80a520fe276eeaf3c45c4508167b1614f4b454efd667859f149f3d035c342f0e",
       "contentHash": "2c9f6e518c84baff5a9dc04173b8c1b2b37d3d231bfdda276ab10412edf90678",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.538Z"
     },
@@ -1780,7 +1780,7 @@
       "visualRefs": ["schema:solidElectrolyte"],
       "fingerprint": "1687ef336f7d857afb87f7e2632f60c01aa74420245509319703582bdc82a2a3",
       "contentHash": "dbfe2a94efc37dfbe5c020758bae47b8a608f59b7c7c907ada87da20a5ba12ca",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T21:02:03.925Z"
     },
@@ -1789,7 +1789,7 @@
       "visualRefs": ["schema:motorMagnets"],
       "fingerprint": "dfa122cf38f887fb3a2ce5d8dea38a2b13634e37b27f8f016b43cd59a05945e0",
       "contentHash": "6bb4acf8c3a33ede8bba7f4ddb2364cff91013c3173c901f895605ec62bdef5c",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.707Z"
     },
@@ -1798,7 +1798,7 @@
       "visualRefs": ["schema:dcfastcharge"],
       "fingerprint": "e28bcaa51028f3ae362521babb33fb1f44e904f8f4825b82448e70104d0c372f",
       "contentHash": "e18bc59e55d3f765202e1382879279974aa5b560fd9c82d5b514af6f85a02a7b",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.542Z"
     },
@@ -1807,7 +1807,7 @@
       "visualRefs": ["schema:vehicleGrid"],
       "fingerprint": "a566b49ca991645d3c8363b8253206d5a8ebb6e80158949b0522145e8e82a0ae",
       "contentHash": "feed456b00bd023bd14556120fbc58c49137dededaa67caf4b10a89cc5f3ca1b",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:11.522Z"
     },
@@ -1816,7 +1816,7 @@
       "visualRefs": ["schema:vehicleCharging"],
       "fingerprint": "2c69153126335dd1bdbd80815818f9dd83e798dfe4b3b9c76c46264133707dc0",
       "contentHash": "94344576908bbfb8aa30d551f2466bf770fe838365a3b677ec54dc9331285b16",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T21:02:05.214Z"
     },
@@ -1825,7 +1825,7 @@
       "visualRefs": ["schema:evPower"],
       "fingerprint": "95b1a3632c1235417efda2d601276b5d2f52fe557933d96f77a67d25280a04cf",
       "contentHash": "1bf95d5f7a969c24437f35390b8fb139134852c02494586b9af989db92376e28",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.893Z"
     },
@@ -1834,7 +1834,7 @@
       "visualRefs": ["schema:regenbrake"],
       "fingerprint": "cc6d76d861dac7b7f4db1a89c8a8a382a8382c79d175b87b4287c62e5e16173a",
       "contentHash": "a889b85b984c8e9ebad756768fcbb24541479e9d424fd2ba23203f967ec9eb0d",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.893Z"
     },
@@ -1843,7 +1843,7 @@
       "visualRefs": ["schema:mildhybrid"],
       "fingerprint": "9dfbd523646fd84c93827d85f17d02726b2a4da80a04ab389c90e6a55afd95e1",
       "contentHash": "beedc41b63bedafd04f4682489733bf97917827f25165e7e4984339daec1ef05",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.970Z"
     },
@@ -1852,7 +1852,7 @@
       "visualRefs": ["schema:hybridPower"],
       "fingerprint": "ecba1c76abe8cd641c91f50ab4bea95cccb45494cd8f4f1b774679b46adf2315",
       "contentHash": "25e0ffb4fb0b867dd0009935d68d03c78fcfc32686d6a96eb2c87afb081a41c0",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.961Z"
     },
@@ -1861,7 +1861,7 @@
       "visualRefs": ["schema:injectorjet"],
       "fingerprint": "878e99846e0d13b734cc03bf8d5e1aa1bfe5aa5aaf375bbd5f124f6f2906d662",
       "contentHash": "698fa091543a84d38cb4f5a1a42fd12c73b2fe43fcb100dc0a92d43d493a40ee",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.343Z"
     },
@@ -1870,7 +1870,7 @@
       "visualRefs": ["schema:transferCase"],
       "fingerprint": "b024876e71e612950157f20a4b1c48cb41c1aec1c2abfaa8c434e99c561522ed",
       "contentHash": "24c311a88245e1a9c495a935740c3a91627ad8a53e8424f67e6ad04788914e61",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.751Z"
     },
@@ -1879,7 +1879,7 @@
       "visualRefs": ["schema:engineFeedback"],
       "fingerprint": "bafd7f117373bee71e4ff0dcc5d9787ef5f015a438e80f2326ba18fac55ed6c9",
       "contentHash": "00d5f39527602896e20add64493e34cc97fca8b273003b04fc200e85c3ee879b",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.376Z"
     },
@@ -1888,7 +1888,7 @@
       "visualRefs": ["atelier:les-quatre-temps"],
       "fingerprint": "67a112dbee4bc3f56ded4d9785190007f4efb3c345586eb8cafaaccf146529fb",
       "contentHash": "0bb976144e0c17c9fe8f4a965bad073f33a4ceaf02e2da49d8e53bdf3b755126",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-ateliers-moteurs/README.md",
       "reviewedAt": "2026-11-24T05:58:03.712Z"
     },
@@ -1897,7 +1897,7 @@
       "visualRefs": ["schema:dieselignition"],
       "fingerprint": "ee7f03d97123db79c1f8342dba267d3c2df1c62ebc56b28321c6c40fefa3ba80",
       "contentHash": "d2943fb629a3e7bebd45e95391bd167f35eeb5692f2de3d7cb08d4c5045e45ba",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.422Z"
     },
@@ -1906,7 +1906,7 @@
       "visualRefs": ["atelier:le-turbo"],
       "fingerprint": "22f79797817a58627cc0fd3f46582b714cbff5e44782db54c6bfc993bd3ce445",
       "contentHash": "4088cdf829ee539fa79253eb4064b424275086e6412b7fd518b735f1d331e1d5",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-ateliers-moteurs/README.md",
       "reviewedAt": "2026-11-24T05:58:03.692Z"
     },
@@ -1915,7 +1915,7 @@
       "visualRefs": ["schema:valveTiming"],
       "fingerprint": "c6236cb5f1b270663df6e9cd857f5e4cac0501442c3d21ffb6c25ad9753722de",
       "contentHash": "0185d3a2b734798ccf592d5edf501175327058edb1ee738761a3280ec4e3e8c2",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.427Z"
     },
@@ -1924,7 +1924,7 @@
       "visualRefs": ["schema:clutchplates"],
       "fingerprint": "c5594070c7618f58c67fa7d699555d266eb60e5378432c104bb3d93cc8f6f31f",
       "contentHash": "b34daa756a582b2ee12a0e102e75bb8dfd98b6585f3b71403305176f72374eb3",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.749Z"
     },
@@ -1933,7 +1933,7 @@
       "visualRefs": ["schema:exhaustclean"],
       "fingerprint": "a5f4a683024b79fb315a46c5f511717355705e86d7410703922d67528b5d998d",
       "contentHash": "e855234c046e90976c674155ab537279e45d6435751e1823ec212d72bd35bd8d",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.235Z"
     },
@@ -1942,7 +1942,7 @@
       "visualRefs": ["schema:gearboxpair"],
       "fingerprint": "6e537e631c9fd6a03627a9420798d0978df1af24ccd0409610f157da51e6c7d9",
       "contentHash": "5c07d0a4cc5fd22a7504616f7e0ad3c917f03f9fbd80cfee8bba11fc444454ad",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.751Z"
     },
@@ -1951,7 +1951,7 @@
       "visualRefs": ["schema:intercoolerair"],
       "fingerprint": "bb9f3aa8e172cb9cb505137b1ba6c118750ffff25f75ce8b0cf95f979470c728",
       "contentHash": "5176cbadcc05542c0efbaa47cf850c89540d2a3f27a8abdcc2e235260bb1fe8a",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.225Z"
     },
@@ -1960,7 +1960,7 @@
       "visualRefs": ["schema:automaticGearbox"],
       "fingerprint": "f7f318ae4ef1f454122a04f797517d89ffb584e5ee90baaaaa4aefae8ca3084f",
       "contentHash": "8d55cbef906c2de01263b600f24d3ca620e0f53056f21d3821c07c6d04683422",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.510Z"
     },
@@ -1969,7 +1969,7 @@
       "visualRefs": ["schema:sparkCoil"],
       "fingerprint": "3fd943e1766f0806c4d708316deeead895c86bd021adc831c63918f5dbc886d0",
       "contentHash": "5bd056418649e7711f896d753beb5527d0e8fd4b2e534077da5ffec0a21b6b53",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.303Z"
     },
@@ -1978,7 +1978,7 @@
       "visualRefs": ["schema:detailDieselFilters"],
       "fingerprint": "fd7825f4dc50f1fbcf81a0f19b89c3fb1529e95802c633deec2048377b0a2e7c",
       "contentHash": "d476132736d6c6ddf41209bc7ee52401658d6db82dbcae2252ae35786d8339ff",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.298Z"
     },
@@ -1987,7 +1987,7 @@
       "visualRefs": ["schema:detailCompressionIgnition"],
       "fingerprint": "665028581c19cd5a62786aa0226fa680e04ae8ce4eb61f16e11eeab53f664f6e",
       "contentHash": "0b74f3ecdf497fcce17e4909ded97412559947d638b338250f59fd9858388701",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:24.642Z"
     },
@@ -1996,7 +1996,7 @@
       "visualRefs": ["schema:enginePumps"],
       "fingerprint": "9ca839cb200931d42058900c26bfcb67dd74a4925262da745cd5e039d71d7a2f",
       "contentHash": "26701adad22e6b67ec6e1f11274d2c70f047afcdfab2cfa4eab8717b2465d7a0",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.362Z"
     },
@@ -2005,7 +2005,7 @@
       "visualRefs": ["schema:enginecoolant"],
       "fingerprint": "2c2d0ab8f6e254049420413d1dcc22a9be7346c2ab94f5bc7daeee98db41d395",
       "contentHash": "0dfb6a06647d9c708b3085cbe191f19c396158572e7947ed943c80565a0c2c4c",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.366Z"
     },
@@ -2014,7 +2014,7 @@
       "visualRefs": ["schema:differentialturn"],
       "fingerprint": "5d307a51a7efbd671b010d3e4838b11c47d9a1e4379bafe8a2e6f4c92c53dfef",
       "contentHash": "fcd2b6020d8dbd61de1a0a209d7e3f43e33ed0a81d130c23be56a6c65ffcbf1e",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.565Z"
     },
@@ -2023,7 +2023,7 @@
       "visualRefs": ["schema:egrloop"],
       "fingerprint": "b61ea8917aafaf302a0011c84a9582661e818e0cad3bbe55fc1f883238670347",
       "contentHash": "1a77e3e3c150a773dbebe4a1cbe7a257eef63d01ff56bdc33232dfeae7ffe5d4",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.249Z"
     },
@@ -2032,7 +2032,7 @@
       "visualRefs": ["schema:detailThermalChain"],
       "fingerprint": "970d45ab5e339d33efbaefc3cc7cd088008ad56e0a1808059ac0b4b84afeae40",
       "contentHash": "990ddac70a58ef65421aaadd42ad64e5fcb099604f0fbabc7555ac553bf606b2",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.569Z"
     },
@@ -2041,7 +2041,7 @@
       "visualRefs": ["schema:driverSensors"],
       "fingerprint": "8c11efd2819faaa0e5754c4f77c6e12b42fd20ed09f5575d61638b6f78d7de00",
       "contentHash": "4645c8304d92d5512a1b93e9e169fe81a5c4790b75b341f9123b3f38454a73ac",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.991Z"
     },
@@ -2050,7 +2050,7 @@
       "visualRefs": ["schema:abscontrol"],
       "fingerprint": "4fc1363347291a3edb9589b0309e807a33375fc24efe5aaee3a38485c618a459",
       "contentHash": "198cad4805366be3d89b1e968feed3680d519e3991ffc47313b1df7463ddef22",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.050Z"
     },
@@ -2059,7 +2059,7 @@
       "visualRefs": ["schema:yawControl"],
       "fingerprint": "b4ff99a881e0ee2f18da50a35a20ab39edd289e3357b7918ea1db60d279975d7",
       "contentHash": "ca2a132cfd47ec9d3694a5fb01109fd11a58e4c56b0ce2af71471766dcf71d2c",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.068Z"
     },
@@ -2068,7 +2068,7 @@
       "visualRefs": ["schema:emergencyBrake"],
       "fingerprint": "7b2329643348f166ed2ea943a49bf0017fa60b3ef095c33548cd6c1954fa3b2b",
       "contentHash": "6ba06a46b0af5b4f8d6c259cdaf2d79d0e572e32525974285c5ec3364706c1f6",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.108Z"
     },
@@ -2077,7 +2077,7 @@
       "visualRefs": ["schema:detailDrivingAssistScope"],
       "fingerprint": "a8131b2b47bc227f8037de3cb1e0fd3fb2ee22a062f6026204fa9c0febe9364e",
       "contentHash": "d156673a39174dacc4b8068bedc3d61a241248bc7d6dcef27202a16b7b3106b5",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.381Z"
     },
@@ -2086,7 +2086,7 @@
       "visualRefs": ["schema:trafficMessages"],
       "fingerprint": "05a5a25cea8a7e8566a8c1c45d95fb00952d3db674dbe79420425affad74b6ed",
       "contentHash": "a5bdf88fe636685efb94d728d0569047a16b247a4a79786698a2b55ff31baaf8",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.564Z"
     },
@@ -2095,7 +2095,7 @@
       "visualRefs": ["schema:detailDrivingRoles"],
       "fingerprint": "1b80d693c7d3d8acd2d8d9e8f7a88c8fabe2986aa97628c979848bd2aa89f9e6",
       "contentHash": "d118df3e0ce3d226a461523745597e0a6a328240167b9fd5c4a7a72425a0834a",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.381Z"
     },
@@ -2104,7 +2104,7 @@
       "visualRefs": ["schema:editionRobotaxiZone"],
       "fingerprint": "6b19c8f8632bdd4dd26ab5fc615a5289d160e97407eb70c7a4b427739819c766",
       "contentHash": "eb423fa2fc78b6a27058badf678091b1587c49caad6f0b1545e0a40526e6c2fe",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.519Z"
     },
@@ -2113,7 +2113,7 @@
       "visualRefs": ["schema:steeringAssist"],
       "fingerprint": "4519674ab9b4edfacf0a6cfb5432d5a14d6ec233cc6b214dab7c11f92de38752",
       "contentHash": "39e1abd2b40342e75752e9ea02da3d3a15fa5ce6ada9e33f32bc7fccbef27100",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.571Z"
     },
@@ -2122,7 +2122,7 @@
       "visualRefs": ["schema:editionCarDataRoute"],
       "fingerprint": "3c0311e54692df3c68a8ab62cfa7e56df95168f50168a5c5ee28c25e91647aaf",
       "contentHash": "7da67c5f01abcce0462038fa17ab0a992cfc189d0ce218050ab419a79f09ee63",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.726Z"
     },
@@ -2131,7 +2131,7 @@
       "visualRefs": ["schema:drivingFatigue"],
       "fingerprint": "78289da6c3d780084ce6791b41ea8820f38c5f61edede28c46a53f8d3ed71dcd",
       "contentHash": "8cdbd5aa184e918064dfbe7fe6068e62adc9fd5962731fe5eb1e83e545577f09",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.755Z"
     },
@@ -2140,7 +2140,7 @@
       "visualRefs": ["schema:tyregrip"],
       "fingerprint": "ea41dc3b5c4bd693c454e6de560b399dc79d0356336a65225406c16efd18a10f",
       "contentHash": "6afe047d99139248d16b67b36ee02f509712bd676b2c797224f0f32dafa9fef9",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.274Z"
     },
@@ -2149,7 +2149,7 @@
       "visualRefs": ["schema:detailDeformingBodywork"],
       "fingerprint": "cda86f4ead8885eb880ed431942ddbf02a2bef3b45547a5c713d382de766a3f1",
       "contentHash": "69263aaa5eb46b4a7e61e42ddac1406558c3b5723c132b13703c8f9567bdb55a",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
       "reviewedAt": "2026-11-23T13:11:21.421Z"
     },
@@ -2158,7 +2158,7 @@
       "visualRefs": ["schema:airbagsequence"],
       "fingerprint": "e659a3ae8bc6d712582287fcc4585d24348a36932e5b7457c926df3071ed4626",
       "contentHash": "f89a7086130ea0c557ec78224b2cd31d42bb51c3e9c261eeb9f285ff33ce95b3",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/finition-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T09:19:39.503Z"
     },
@@ -2167,7 +2167,7 @@
       "visualRefs": ["schema:beltreel"],
       "fingerprint": "9b1c098a0edd1ea80936e6598a4cee81d28374bb8c49dc7ab755cb2247f6939b",
       "contentHash": "93fd85c177ac6dab0123e8410a01d9f4d64998d489fe3d1860905476b3aad678",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.284Z"
     },
@@ -2176,7 +2176,7 @@
       "visualRefs": ["schema:detailCrashLab"],
       "fingerprint": "649361154bdb2d487d6d0abafb67f5ff71711a5ff80779a6f0eb42c2e66c8a9f",
       "contentHash": "b37c77127275e1120dd13102f70241f0023fa9b6deceb387264a1b313aba9d55",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.796Z"
     },
@@ -2185,7 +2185,7 @@
       "visualRefs": ["schema:crumplefront"],
       "fingerprint": "d09f4aaf68532d8dc021817b10952f5eb91a8faa0a518150ee788e847aaf01aa",
       "contentHash": "996237ae6fd382ba18a8420feba21df73cb80785e5aaf65d2452b4889164a917",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.560Z"
     },
@@ -2194,7 +2194,7 @@
       "visualRefs": ["schema:detailRoadUsers"],
       "fingerprint": "a92ff324d8f6b5d3822df7657d85e8162cb857f30fb564afdea1c0e7689e83a2",
       "contentHash": "a34ee9bced1c2312eaa654f9a7564d85cfee8844b15bb69138738d43bb0658f6",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.783Z"
     },
@@ -2203,7 +2203,7 @@
       "visualRefs": ["schema:shocks"],
       "fingerprint": "cbf0f6066c335afd674d1425c2c0294f0cda35df0a423951a333063e93f29c03",
       "contentHash": "c2aa7a3c88f2aebd3c7825aa6c9f2b399e6ec29f59445c017bda2cca9368cd86",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.282Z"
     },
@@ -2212,7 +2212,7 @@
       "visualRefs": ["schema:vehicleSecurityZones"],
       "fingerprint": "be5a27246d7c19cd223b24e6959d250b68439c00c6f2122d200fcc66345d32e8",
       "contentHash": "89cd79af4f1451f5356e4d9a920659b5fab5fe8eb1a04e7441152d5a0df2c1e3",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/planches-fond-blanc/README.md",
       "reviewedAt": "2026-11-29T07:32:03.824Z"
     },
@@ -2221,7 +2221,7 @@
       "visualRefs": ["schema:trafficNoise"],
       "fingerprint": "2666538666365bbe7e74464d27d37548b35ab4813c23e8edd4698daeb0095299",
       "contentHash": "e4ac8c513ae9498b40108f0cc674a497a66bad76c580772d8637ab5a7dfd8728",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.743Z"
     },
@@ -2230,7 +2230,7 @@
       "visualRefs": ["schema:carCooling"],
       "fingerprint": "e364f977440ae28262908deb71cc06f1eae2f6e93b3b73064e1999b0c33d24d8",
       "contentHash": "aa52aa6983b20b39beeb416317782d41dca36fd7b325657fa8fee4ca7c68476e",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.100Z"
     },
@@ -2239,7 +2239,7 @@
       "visualRefs": ["schema:anticipationEnergy"],
       "fingerprint": "7760964e0caf54d261d8236f49e6c0627bc3bd20de717eb3bad7859c73af34a6",
       "contentHash": "17a09e5238b52d4e42272a53552ee6879440183b230587c73979fd9799ded4ff",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
       "reviewedAt": "2026-11-22T12:25:22.037Z"
     },
@@ -2248,7 +2248,7 @@
       "visualRefs": ["schema:vehicleLifeCycle"],
       "fingerprint": "991e2581769fede5c2a65cd06784f228a554f838b41ddc888b4c03e94c545eec",
       "contentHash": "672e87cc88fb54cd9bc75a2ec883facfcecefa4f637629a0be8b3f4365f3dbbc",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
       "reviewedAt": "2026-11-22T12:25:22.035Z"
     },
@@ -2257,7 +2257,7 @@
       "visualRefs": ["schema:vehicleMass"],
       "fingerprint": "b7540dff351f23287009d97e97797661efb7fd91237bf012439f82518b23b275",
       "contentHash": "0e21fe47f76930496b39dab517382facefee5c8d8d38dc927993e721d419eb98",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.798Z"
     },
@@ -2266,7 +2266,7 @@
       "visualRefs": ["schema:startingCircuit"],
       "fingerprint": "61cfbad3cf512547631e70f5008dfffb1c45f2d5bc2c55e2a35e24d13d31f5dc",
       "contentHash": "bf919fe2cf66bcae89ee1a5e7aa2c842853499c89bb3966503c6f86a5fc78308",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.732Z"
     },
@@ -2275,7 +2275,7 @@
       "visualRefs": ["schema:discbrake"],
       "fingerprint": "1ae8f9047968ef241c26e4059b398d487253a8055908d50ed3cbd1d41584570a",
       "contentHash": "37af6d026c1f3c79669245ce7b67eba3db164ef29ea824d95755b924b28c7148",
-      "quality": "validee",
+      "quality": "a_verifier",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.892Z"
     },

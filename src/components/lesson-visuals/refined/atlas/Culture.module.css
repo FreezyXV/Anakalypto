@@ -1,0 +1,16 @@
+@media (prefers-reduced-motion: no-preference) {
+  .vibrate {
+    transform-box: fill-box;
+    transform-origin: center bottom;
+    animation: struck 0.13s ease-in-out alternate 18;
+  }
+}
+@keyframes struck {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(1.1deg);
+  }
+}

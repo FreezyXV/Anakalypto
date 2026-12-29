@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:13:35.485Z",
+  "generatedAt": "2026-12-29T20:00:52.287Z",
   "scope": "PUBLISHED_ONLY",
   "counts": {
     "published": 948,
@@ -8,11 +8,11 @@
     "inlineSchemas": 965,
     "withDrawing": 948,
     "withoutVisual": 0,
-    "ready": 948,
+    "ready": 848,
     "waiting": 0,
-    "review": 0,
+    "review": 100,
     "improve": 0,
-    "claimed": 0
+    "claimed": 100
   },
   "lessons": [
     {
@@ -1068,8 +1068,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/atlas/README.md",
-      "reviewedAt": "2026-12-28T07:58:04.638Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:23.878Z"
     },
     {
       "ref": "LEC-55789E1D058E",
@@ -1340,8 +1340,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/atlas/README.md",
-      "reviewedAt": "2026-12-28T07:58:05.796Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:26.162Z"
     },
     {
       "ref": "LEC-C1A6640E6E76",
@@ -1708,8 +1708,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:53.359Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:27.985Z"
     },
     {
       "ref": "LEC-539D768F597B",
@@ -1724,8 +1724,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.044Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:29.298Z"
     },
     {
       "ref": "LEC-C6B95BC68A25",
@@ -1740,8 +1740,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.073Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:30.774Z"
     },
     {
       "ref": "LEC-9A58E678727C",
@@ -1756,8 +1756,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.170Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:32.231Z"
     },
     {
       "ref": "LEC-F180CC231358",
@@ -1772,8 +1772,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.773Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:33.548Z"
     },
     {
       "ref": "LEC-170E1805C847",
@@ -1788,8 +1788,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.469Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:34.774Z"
     },
     {
       "ref": "LEC-720A3F362CD7",
@@ -1804,8 +1804,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.916Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:37.161Z"
     },
     {
       "ref": "LEC-69BF11C5B60A",
@@ -1820,8 +1820,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:04:59.922Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:38.481Z"
     },
     {
       "ref": "LEC-E52B1588D574",
@@ -1836,8 +1836,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.019Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:39.825Z"
     },
     {
       "ref": "LEC-01149F7FAB6C",
@@ -1852,8 +1852,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.879Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:41.174Z"
     },
     {
       "ref": "LEC-DD4501B32143",
@@ -1868,8 +1868,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:18.636Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:42.951Z"
     },
     {
       "ref": "LEC-B0A9D0720D6E",
@@ -1884,8 +1884,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.019Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:44.233Z"
     },
     {
       "ref": "LEC-D0D65455D26B",
@@ -1900,8 +1900,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.019Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:45.673Z"
     },
     {
       "ref": "LEC-F10455CFE1BE",
@@ -1916,8 +1916,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.145Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:46.968Z"
     },
     {
       "ref": "LEC-E177E4381391",
@@ -1932,8 +1932,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.967Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:48.293Z"
     },
     {
       "ref": "LEC-6E033301B9E8",
@@ -1948,8 +1948,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.977Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:49.582Z"
     },
     {
       "ref": "LEC-EC05FAAFE42A",
@@ -1964,8 +1964,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.953Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:51.304Z"
     },
     {
       "ref": "LEC-11680B10F672",
@@ -1980,8 +1980,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:45.067Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:52.558Z"
     },
     {
       "ref": "LEC-0C5D74F9D3B0",
@@ -1996,8 +1996,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.944Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:53.649Z"
     },
     {
       "ref": "LEC-7A9B5DE742B8",
@@ -2012,8 +2012,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.813Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:55.037Z"
     },
     {
       "ref": "LEC-4210C94FA058",
@@ -2028,8 +2028,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:00.988Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:56.814Z"
     },
     {
       "ref": "LEC-285EFACE5D47",
@@ -2044,8 +2044,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.003Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:58.095Z"
     },
     {
       "ref": "LEC-659FD4DB0AA9",
@@ -2060,8 +2060,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.872Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:57:59.569Z"
     },
     {
       "ref": "LEC-38453049A0A5",
@@ -2076,8 +2076,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-fond-blanc/README.md",
-      "reviewedAt": "2026-11-29T07:32:03.218Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:01.076Z"
     },
     {
       "ref": "LEC-E979C9B35641",
@@ -2092,8 +2092,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:51.840Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:02.712Z"
     },
     {
       "ref": "LEC-2912B100D0AF",
@@ -2108,8 +2108,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.629Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:04.489Z"
     },
     {
       "ref": "LEC-EE0399309268",
@@ -2124,8 +2124,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.551Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:05.808Z"
     },
     {
       "ref": "LEC-7D8FD96EABA8",
@@ -2140,8 +2140,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-50-2026-11-19/README.md",
-      "reviewedAt": "2026-11-19T09:10:30.793Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:07.231Z"
     },
     {
       "ref": "LEC-EAC084B6C98F",
@@ -2156,8 +2156,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/finition-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T09:19:38.800Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:08.760Z"
     },
     {
       "ref": "LEC-57318F3CEBE0",
@@ -2172,8 +2172,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:52.923Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:10.275Z"
     },
     {
       "ref": "LEC-67B0D253E10F",
@@ -2188,8 +2188,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.532Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:11.591Z"
     },
     {
       "ref": "LEC-C138E40A8951",
@@ -2204,8 +2204,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.531Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:12.954Z"
     },
     {
       "ref": "LEC-F6478DCE1E67",
@@ -2220,8 +2220,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.535Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:14.149Z"
     },
     {
       "ref": "LEC-BD4259C7CA75",
@@ -2236,8 +2236,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.686Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:15.771Z"
     },
     {
       "ref": "LEC-0A9070E203DF",
@@ -2252,8 +2252,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.629Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:17.726Z"
     },
     {
       "ref": "LEC-9C364A5A9A54",
@@ -2268,8 +2268,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:17:59.988Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:19.612Z"
     },
     {
       "ref": "LEC-E8B58BA328EB",
@@ -2284,8 +2284,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.534Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:21.350Z"
     },
     {
       "ref": "LEC-2CBDAA42FE74",
@@ -2300,8 +2300,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.532Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:23.068Z"
     },
     {
       "ref": "LEC-113051597F4D",
@@ -2316,8 +2316,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:46.687Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:25.567Z"
     },
     {
       "ref": "LEC-D41606E5FFA1",
@@ -2332,8 +2332,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/existing-drawings/README.md",
       "owner": "",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.872Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:27.201Z"
     },
     {
       "ref": "LEC-C348C68C59B3",
@@ -2348,8 +2348,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:53.281Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:30.225Z"
     },
     {
       "ref": "LEC-35F7ABD77EBF",
@@ -2364,8 +2364,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:50.955Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:32.262Z"
     },
     {
       "ref": "LEC-000BCD8AE603",
@@ -2380,8 +2380,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:50.849Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:34.128Z"
     },
     {
       "ref": "LEC-DD6C127313B7",
@@ -2396,8 +2396,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:51.008Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:36.214Z"
     },
     {
       "ref": "LEC-85C0925E7820",
@@ -2412,8 +2412,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:50.919Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:38.051Z"
     },
     {
       "ref": "LEC-6719D1FABBB6",
@@ -2428,8 +2428,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:52.091Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:39.532Z"
     },
     {
       "ref": "LEC-3671F14D3D03",
@@ -2444,8 +2444,8 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:53.366Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:41.168Z"
     },
     {
       "ref": "LEC-97D96F55D39D",
@@ -2460,14 +2460,14 @@
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
       "owner": "",
-      "evidence": "docs/qa/planches-modernes-200/README.md",
-      "reviewedAt": "2026-12-06T16:36:51.285Z"
+      "evidence": "docs/qa/atlas-151/README.md",
+      "reviewedAt": "2026-12-29T19:58:42.696Z"
     },
     {
       "ref": "LEC-89AB300B1BFA",
       "path": "/arts-et-culture/litterature-et-ecriture/genres-litteraires/naissance-du-roman-moderne",
       "title": "Comment le roman est devenu un genre",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:novelReaders"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2475,7 +2475,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:50.868Z"
     },
@@ -2483,7 +2483,7 @@
       "ref": "LEC-C6197D9681CE",
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-fabriquait-on-un-livre-enlumine-au-moyen-age",
       "title": "Comment fabriquait-on un livre enluminé au Moyen Âge ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:manuscript"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2491,7 +2491,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/finition-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T09:19:38.799Z"
     },
@@ -2499,7 +2499,7 @@
       "ref": "LEC-BF0D9C1CC3DD",
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-les-egyptiens-fabriquaient-ils-des-feuilles-avec-une-plante",
       "title": "Comment les Égyptiens fabriquaient-ils des feuilles avec une plante ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:papyrussheet"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2507,7 +2507,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.226Z"
     },
@@ -2515,7 +2515,7 @@
       "ref": "LEC-C6384D81D6B1",
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/encre-outils-ecriture",
       "title": "L'encre et les outils d'écriture",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:inkTools"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2523,7 +2523,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.324Z"
     },
@@ -2531,7 +2531,7 @@
       "ref": "LEC-C94A4ED4EA09",
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/fabriquer-papier",
       "title": "Fabriquer du papier",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:paperfibres"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2539,7 +2539,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.322Z"
     },
@@ -2547,7 +2547,7 @@
       "ref": "LEC-41D6FCE26309",
       "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/invention-de-limprimerie-a-caracteres-mobiles",
       "title": "L'imprimerie de Gutenberg",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:printing"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2555,7 +2555,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:51.230Z"
     },
@@ -2563,7 +2563,7 @@
       "ref": "LEC-87A24594C2C7",
       "path": "/arts-et-culture/patrimoine/architecture/architecture-vernaculaire",
       "title": "L'architecture vernaculaire",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:vernacularHouse"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2571,7 +2571,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.202Z"
     },
@@ -2579,7 +2579,7 @@
       "ref": "LEC-58AF670F6257",
       "path": "/arts-et-culture/patrimoine/architecture/art-gothique-et-croisee-dogives",
       "title": "Comment le gothique a fait entrer la lumière",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:gothicvault"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2587,7 +2587,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.258Z"
     },
@@ -2595,7 +2595,7 @@
       "ref": "LEC-3DBC941D2DC2",
       "path": "/arts-et-culture/patrimoine/architecture/burj-khalifa-exemple-architectural",
       "title": "Le Burj Khalifa et la résistance au vent",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:towerWind"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2603,7 +2603,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.259Z"
     },
@@ -2611,7 +2611,7 @@
       "ref": "LEC-49870EA70E08",
       "path": "/arts-et-culture/patrimoine/architecture/ordres-architecturaux-grecs",
       "title": "Les trois ordres de l'architecture grecque",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:capitals"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2619,7 +2619,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:56.988Z"
     },
@@ -2627,7 +2627,7 @@
       "ref": "LEC-674EF3E46931",
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/archives-bibliotheques-preservation",
       "title": "Les archives et bibliothèques de préservation",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:archivesClimate"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2635,7 +2635,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.225Z"
     },
@@ -2643,7 +2643,7 @@
       "ref": "LEC-671435110C25",
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/comment-decide-t-on-de-restaurer-une-uvre-sans-la-trahir",
       "title": "Comment décide-t-on de restaurer une œuvre sans la trahir ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:artRestoration"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2651,7 +2651,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.260Z"
     },
@@ -2659,7 +2659,7 @@
       "ref": "LEC-0B84959918C5",
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/conservation-preventive-et-restauration",
       "title": "Conserver plutôt que restaurer",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:preservation"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2667,7 +2667,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-50-2026-11-19/README.md",
       "reviewedAt": "2026-11-19T09:10:31.491Z"
     },
@@ -2675,7 +2675,7 @@
       "ref": "LEC-4DBFDA420D41",
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/liste-du-patrimoine-mondial-unesco",
       "title": "La Liste du patrimoine mondial",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:heritageListing"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2683,7 +2683,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.212Z"
     },
@@ -2691,7 +2691,7 @@
       "ref": "LEC-CFAE218AC7F1",
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-fouille-t-on-avant-de-construire-une-route",
       "title": "Pourquoi fouille-t-on avant de construire une route ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:diglayers"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2699,7 +2699,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.277Z"
     },
@@ -2707,7 +2707,7 @@
       "ref": "LEC-A760EDF1B221",
       "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-les-princes-collectionnaient-ils-des-objets-etranges",
       "title": "Pourquoi les princes collectionnaient-ils des objets étranges ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:curiosityCabinet"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2715,7 +2715,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.259Z"
     },
@@ -2723,7 +2723,7 @@
       "ref": "LEC-F2C6B12D6B0A",
       "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/patrimoine-culturel-immateriel",
       "title": "Le patrimoine qui ne se touche pas",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:livingHeritage"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2731,7 +2731,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:36:57.227Z"
     },
@@ -2739,7 +2739,7 @@
       "ref": "LEC-C6E49D88767D",
       "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/pourquoi-un-ministre-du-roi-a-t-il-transforme-une-teinturerie-en-manufacture-de-tapisseries",
       "title": "Pourquoi un ministre du roi a-t-il transformé une teinturerie en manufacture de tapisseries ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:tapestryLoom"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2747,7 +2747,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent/README.md",
       "reviewedAt": "2026-11-27T20:14:29.489Z"
     },
@@ -2755,7 +2755,7 @@
       "ref": "LEC-8064E0690FE8",
       "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/savoir-faire-artisanaux",
       "title": "Les savoir-faire artisanaux",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:craftTransmission"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2763,7 +2763,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:39.035Z"
     },
@@ -2771,7 +2771,7 @@
       "ref": "LEC-DFC1986DCB95",
       "path": "/automobile/industrie-automobile/histoire-innovations-automobiles",
       "title": "L'histoire des grandes innovations automobiles",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:autoInnovations"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2779,7 +2779,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:01.845Z"
     },
@@ -2787,7 +2787,7 @@
       "ref": "LEC-9CDAD179B541",
       "path": "/automobile/industrie-automobile/marche/cout-total-possession-voiture",
       "title": "Comment calculer le coût total d'une voiture",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailOwnershipCosts"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2795,7 +2795,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.061Z"
     },
@@ -2803,7 +2803,7 @@
       "ref": "LEC-45768DDD5644",
       "path": "/automobile/industrie-automobile/marche/essor-suv-marche-automobile",
       "title": "Pourquoi les SUV ont changé le marché automobile",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailSuvSpace"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2811,7 +2811,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
       "reviewedAt": "2026-11-23T13:11:20.116Z"
     },
@@ -2819,7 +2819,7 @@
       "ref": "LEC-13F3A436ECB4",
       "path": "/automobile/industrie-automobile/marche/location-longue-duree-propriete-automobile",
       "title": "La location longue durée et la propriété automobile",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailLeaseReturn"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2827,7 +2827,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.368Z"
     },
@@ -2835,7 +2835,7 @@
       "ref": "LEC-F9318CB235BD",
       "path": "/automobile/industrie-automobile/marche/marche-automobile-mondial-regions",
       "title": "Le marché automobile mondial",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailCarMarket"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2843,7 +2843,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.269Z"
     },
@@ -2851,7 +2851,7 @@
       "ref": "LEC-4916E5D60584",
       "path": "/automobile/industrie-automobile/marche/marche-de-loccasion-et-valeur-residuelle",
       "title": "Le marché de l'occasion et la décote",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailValueCurve"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2859,7 +2859,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
       "reviewedAt": "2026-11-23T13:11:20.144Z"
     },
@@ -2867,7 +2867,7 @@
       "ref": "LEC-9E4C7AF9CB20",
       "path": "/automobile/industrie-automobile/production/aerodynamique-automobile-trainee",
       "title": "L'aérodynamique d'une voiture",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:dragwake"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2875,7 +2875,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.749Z"
     },
@@ -2883,7 +2883,7 @@
       "ref": "LEC-BBC4E8A00244",
       "path": "/automobile/industrie-automobile/production/comment-la-chaine-de-montage-de-ford-a-t-elle-change-la-fabrication-des-voitures",
       "title": "Comment la chaîne de montage de Ford a-t-elle changé la fabrication des voitures ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:movingAssembly"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2891,7 +2891,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.388Z"
     },
@@ -2899,7 +2899,7 @@
       "ref": "LEC-692AED93C6B7",
       "path": "/automobile/industrie-automobile/production/materiaux-automobile-acier-aluminium-composites",
       "title": "Les matériaux d'une voiture moderne",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:carMaterials"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2907,7 +2907,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.355Z"
     },
@@ -2915,7 +2915,7 @@
       "ref": "LEC-568E40F7249A",
       "path": "/automobile/industrie-automobile/production/matieres-premieres-automobile-lithium-cobalt-nickel",
       "title": "La chaîne de valeur des matières premières automobiles",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:carMaterialChain"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2923,7 +2923,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.387Z"
     },
@@ -2931,7 +2931,7 @@
       "ref": "LEC-CCCD632F4288",
       "path": "/automobile/industrie-automobile/production/plateformes-modulaires-et-standardisation",
       "title": "Une plateforme, dix modèles",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:sharedPlatform"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2939,7 +2939,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.382Z"
     },
@@ -2947,7 +2947,7 @@
       "ref": "LEC-4578EE5D9BE3",
       "path": "/automobile/industrie-automobile/production/production-automobile-mondiale",
       "title": "Où l'on fabrique les voitures",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:carFactoryNetwork"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2955,7 +2955,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.386Z"
     },
@@ -2963,7 +2963,7 @@
       "ref": "LEC-9497089F3856",
       "path": "/automobile/industrie-automobile/production/qu-est-ce-qu-une-voiture-definie-par-logiciel-et-en-quoi-change-t-elle-tout",
       "title": "Qu'est-ce qu'une voiture définie par logiciel, et en quoi change-t-elle tout ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:carSoftware"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2971,7 +2971,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T21:02:05.207Z"
     },
@@ -2979,7 +2979,7 @@
       "ref": "LEC-848F45B0FF56",
       "path": "/automobile/industrie-automobile/production/semi-conducteurs-automobile",
       "title": "Pourquoi les puces sont devenues stratégiques pour l'automobile",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:autoChipSupply"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -2987,7 +2987,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:03.283Z"
     },
@@ -2995,7 +2995,7 @@
       "ref": "LEC-59644BB0E4E8",
       "path": "/automobile/industrie-automobile/reglementation-automobile/controle-technique-securite-pollution",
       "title": "Le contrôle technique et ce qu'il révèle",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailInspectionBench"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3003,7 +3003,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:06.689Z"
     },
@@ -3011,7 +3011,7 @@
       "ref": "LEC-3C95F002E8F4",
       "path": "/automobile/industrie-automobile/reglementation-automobile/normes-demissions-euro",
       "title": "Les normes d'émissions européennes",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:editionEmissionsTest"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3019,7 +3019,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:07.988Z"
     },
@@ -3027,7 +3027,7 @@
       "ref": "LEC-3D99A40316C9",
       "path": "/automobile/industrie-automobile/reglementation-automobile/pourquoi-la-norme-euro-7-s-interesse-t-elle-aussi-aux-freins-et-aux-pneus",
       "title": "Pourquoi la norme Euro 7 s'intéresse-t-elle aussi aux freins et aux pneus ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailAbrasionSources"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3035,7 +3035,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.760Z"
     },
@@ -3043,7 +3043,7 @@
       "ref": "LEC-1855A6CA729A",
       "path": "/automobile/industrie-automobile/reglementation-automobile/rappels-automobiles-securite",
       "title": "Les rappels automobiles et la traçabilité",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:recallTrace"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3051,7 +3051,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.780Z"
     },
@@ -3059,7 +3059,7 @@
       "ref": "LEC-5F1D351F18CD",
       "path": "/automobile/industrie-automobile/reglementation-automobile/zones-faibles-emissions-automobile",
       "title": "Les zones à faibles émissions et les restrictions de circulation",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:editionRoadZone"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3067,7 +3067,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
       "reviewedAt": "2026-11-24T05:14:53.995Z"
     },
@@ -3075,7 +3075,7 @@
       "ref": "LEC-4F206208EFF3",
       "path": "/automobile/motorisations/carburants-alternatifs/biocarburants-et-carburants-de-synthese",
       "title": "Biocarburants et carburants de synthèse",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:editionFuelOrigins"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3083,7 +3083,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.769Z"
     },
@@ -3091,7 +3091,7 @@
       "ref": "LEC-9ACB599879BB",
       "path": "/automobile/motorisations/carburants-alternatifs/comment-transforme-t-on-de-l-huile-de-friture-usagee-en-carburant",
       "title": "Comment transforme-t-on de l'huile de friture usagée en carburant ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:editionOilToFuel"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3099,7 +3099,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.306Z"
     },
@@ -3107,7 +3107,7 @@
       "ref": "LEC-E8E73F4BDFF2",
       "path": "/automobile/motorisations/carburants-alternatifs/voiture-hydrogene-pile-combustible",
       "title": "La voiture à hydrogène et la pile à combustible",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:fuelcellcar"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3115,7 +3115,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/horizons50/README.md",
       "reviewedAt": "2026-11-15T11:22:13.490Z"
     },
@@ -3123,7 +3123,7 @@
       "ref": "LEC-DBC53D5DC3BC",
       "path": "/automobile/motorisations/electrique/autonomie-reelle-et-cycle-dhomologation",
       "title": "Pourquoi l'autonomie annoncée n'est jamais celle qu'on obtient",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:energyRange"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3131,7 +3131,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.776Z"
     },
@@ -3139,7 +3139,7 @@
       "ref": "LEC-644FFD9A2CAC",
       "path": "/automobile/motorisations/electrique/chimies-batteries-lithium-ion-automobile",
       "title": "Les batteries lithium-ion et leurs chimies",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:battery"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3147,7 +3147,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/existing-drawings/README.md",
       "reviewedAt": "2026-11-12T13:50:53.573Z"
     },
@@ -3155,7 +3155,7 @@
       "ref": "LEC-9839A47BA625",
       "path": "/automobile/motorisations/electrique/emballement-thermique-batterie-electrique",
       "title": "Le risque d'emballement thermique des batteries",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailHotCellPack"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3163,7 +3163,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.538Z"
     },
@@ -3171,7 +3171,7 @@
       "ref": "LEC-AB9FCB36C015",
       "path": "/automobile/motorisations/electrique/pourquoi-les-batteries-a-electrolyte-solide-font-elles-tant-rever-les-constructeurs",
       "title": "Pourquoi les batteries à électrolyte solide font-elles tant rêver les constructeurs ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:solidElectrolyte"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3179,7 +3179,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T21:02:03.925Z"
     },
@@ -3187,7 +3187,7 @@
       "ref": "LEC-439B2DAC5A15",
       "path": "/automobile/motorisations/electrique/pourquoi-les-moteurs-de-voitures-electriques-ont-ils-besoin-de-terres-rares",
       "title": "Pourquoi les moteurs de voitures électriques ont-ils besoin de terres rares ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:motorMagnets"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3195,7 +3195,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.707Z"
     },
@@ -3203,7 +3203,7 @@
       "ref": "LEC-1E87DF67DADE",
       "path": "/automobile/motorisations/electrique/pourquoi-une-borne-de-recharge-rapide-charge-t-elle-une-voiture-electrique-bien-plus-vite",
       "title": "Pourquoi une borne de recharge rapide charge-t-elle une voiture électrique bien plus vite ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:dcfastcharge"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3211,7 +3211,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:08.542Z"
     },
@@ -3219,7 +3219,7 @@
       "ref": "LEC-9DE2FC0E4A4F",
       "path": "/automobile/motorisations/electrique/recharge-bidirectionnelle-vehicule-reseau",
       "title": "La recharge bidirectionnelle et le véhicule-réseau",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:vehicleGrid"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3227,7 +3227,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:11.522Z"
     },
@@ -3235,7 +3235,7 @@
       "ref": "LEC-9DF91E89FB9E",
       "path": "/automobile/motorisations/electrique/recharge-et-infrastructure-des-bornes",
       "title": "Recharger une voiture électrique",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:vehicleCharging"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3243,7 +3243,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T21:02:05.214Z"
     },
@@ -3251,7 +3251,7 @@
       "ref": "LEC-686FF4DBA7CB",
       "path": "/automobile/motorisations/electrique/voiture-electrique",
       "title": "La voiture électrique",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:evPower"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3259,7 +3259,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.893Z"
     },
@@ -3267,7 +3267,7 @@
       "ref": "LEC-A69CBB0BF74B",
       "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-electrique-recupere-t-elle-de-l-energie-en-freinant",
       "title": "Comment une voiture électrique récupère-t-elle de l'énergie en freinant ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:regenbrake"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3275,7 +3275,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.893Z"
     },
@@ -3283,7 +3283,7 @@
       "ref": "LEC-D839C3151DD0",
       "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-hybride-legere-aide-t-elle-son-moteur-a-essence",
       "title": "Comment une voiture hybride légère aide-t-elle son moteur à essence ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:mildhybrid"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3291,7 +3291,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.970Z"
     },
@@ -3299,7 +3299,7 @@
       "ref": "LEC-339F23BFAA8C",
       "path": "/automobile/motorisations/motorisations-hybrides/motorisations-hybrides-architectures",
       "title": "Les motorisations hybrides",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:hybridPower"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3307,7 +3307,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-modernes-200/README.md",
       "reviewedAt": "2026-12-06T16:37:12.961Z"
     },
@@ -3315,7 +3315,7 @@
       "ref": "LEC-6B7DF8E92753",
       "path": "/automobile/motorisations/thermique/alimentation-carburant-injection",
       "title": "L'alimentation en carburant et l'injection",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:injectorjet"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3323,7 +3323,7 @@
       "inlineSchemaCount": 2,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.343Z"
     },
@@ -3331,7 +3331,7 @@
       "ref": "LEC-0BB6DD291565",
       "path": "/automobile/motorisations/thermique/boite-de-transfert-4x4",
       "title": "La boîte de transfert et les 4x4",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:transferCase"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3339,7 +3339,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.751Z"
     },
@@ -3347,7 +3347,7 @@
       "ref": "LEC-5EB297309288",
       "path": "/automobile/motorisations/thermique/calculateur-moteur-capteurs",
       "title": "Le calculateur moteur et ses capteurs",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:engineFeedback"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3355,7 +3355,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.376Z"
     },
@@ -3363,7 +3363,7 @@
       "ref": "LEC-963FCCC6C8BF",
       "path": "/automobile/motorisations/thermique/comment-un-moteur-a-quatre-temps-transforme-t-il-l-essence-en-mouvement",
       "title": "Comment un moteur à quatre temps transforme-t-il l'essence en mouvement ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["atelier:les-quatre-temps"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3371,7 +3371,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-ateliers-moteurs/README.md",
       "reviewedAt": "2026-11-24T05:58:03.712Z"
     },
@@ -3379,7 +3379,7 @@
       "ref": "LEC-810FB82798CB",
       "path": "/automobile/motorisations/thermique/comment-un-moteur-diesel-s-allume-t-il-sans-bougie-d-allumage",
       "title": "Comment un moteur diesel s'allume-t-il sans bougie d'allumage ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:dieselignition"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3387,7 +3387,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.422Z"
     },
@@ -3395,7 +3395,7 @@
       "ref": "LEC-AAD4FCA9FF69",
       "path": "/automobile/motorisations/thermique/comment-un-turbocompresseur-rend-il-un-moteur-plus-puissant",
       "title": "Comment un turbocompresseur rend-il un moteur plus puissant ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["atelier:le-turbo"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3403,7 +3403,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-ateliers-moteurs/README.md",
       "reviewedAt": "2026-11-24T05:58:03.692Z"
     },
@@ -3411,7 +3411,7 @@
       "ref": "LEC-C0E0EDE2F3A8",
       "path": "/automobile/motorisations/thermique/distribution-variable-turbocompresseur",
       "title": "La distribution variable et le turbo",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:valveTiming"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3419,7 +3419,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:40.427Z"
     },
@@ -3427,7 +3427,7 @@
       "ref": "LEC-3F2DF6211257",
       "path": "/automobile/motorisations/thermique/embrayage-volant-moteur-bimasse",
       "title": "L'embrayage et le volant moteur bimasse",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:clutchplates"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3435,7 +3435,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.749Z"
     },
@@ -3443,7 +3443,7 @@
       "ref": "LEC-98720D1658C1",
       "path": "/automobile/motorisations/thermique/filtre-particules-catalyseur",
       "title": "Le filtre à particules et le catalyseur",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:exhaustclean"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3451,7 +3451,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.235Z"
     },
@@ -3459,7 +3459,7 @@
       "ref": "LEC-ADD88C9A2C70",
       "path": "/automobile/motorisations/thermique/fonctionnement-boite-de-vitesses",
       "title": "Comment fonctionne une boîte de vitesses",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:gearboxpair"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3467,7 +3467,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:46.751Z"
     },
@@ -3475,7 +3475,7 @@
       "ref": "LEC-B230E21BA5DE",
       "path": "/automobile/motorisations/thermique/intercooler-circuit-admission",
       "title": "L'admission d'air, du filtre à l'intercooler",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:intercoolerair"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3483,7 +3483,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.225Z"
     },
@@ -3491,7 +3491,7 @@
       "ref": "LEC-FE3D1354EB57",
       "path": "/automobile/motorisations/thermique/la-transmission-manuelle-contre-automatique",
       "title": "La boîte automatique, du convertisseur au double embrayage",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:automaticGearbox"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3499,7 +3499,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.510Z"
     },
@@ -3507,7 +3507,7 @@
       "ref": "LEC-6A078C098BDC",
       "path": "/automobile/motorisations/thermique/le-systeme-d-allumage-electronique-moderne",
       "title": "L'allumage, bougies et bobines",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:sparkCoil"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3515,7 +3515,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.303Z"
     },
@@ -3523,7 +3523,7 @@
       "ref": "LEC-93B7A24F49C2",
       "path": "/automobile/motorisations/thermique/le-systeme-de-depollution-des-moteurs-diesel-adblue",
       "title": "La dépollution diesel, du FAP à l'AdBlue",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailDieselFilters"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3531,7 +3531,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.298Z"
     },
@@ -3539,7 +3539,7 @@
       "ref": "LEC-56F16E822386",
       "path": "/automobile/motorisations/thermique/moteur-diesel-principe-et-declin",
       "title": "Le Diesel, du triomphe au recul",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailCompressionIgnition"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3547,7 +3547,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:24.642Z"
     },
@@ -3555,7 +3555,7 @@
       "ref": "LEC-2148A76AB9E3",
       "path": "/automobile/motorisations/thermique/pompes-voiture-thermique",
       "title": "Les pompes d'une voiture thermique",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:enginePumps"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3563,7 +3563,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.362Z"
     },
@@ -3571,7 +3571,7 @@
       "ref": "LEC-DDF162C9DD4B",
       "path": "/automobile/motorisations/thermique/refroidissement-moteur-thermique",
       "title": "Le système de refroidissement du moteur",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:enginecoolant"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3579,7 +3579,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.366Z"
     },
@@ -3587,7 +3587,7 @@
       "ref": "LEC-92DC814A2D2E",
       "path": "/automobile/motorisations/thermique/transmission-integrale-differentiel",
       "title": "La transmission intégrale et le différentiel",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:differentialturn"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3595,7 +3595,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.565Z"
     },
@@ -3603,7 +3603,7 @@
       "ref": "LEC-F2DF61ABA9B1",
       "path": "/automobile/motorisations/thermique/vanne-egr-recirculation-gaz-echappement",
       "title": "La vanne EGR, recycler les gaz d'échappement",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:egrloop"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3611,7 +3611,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.249Z"
     },
@@ -3619,7 +3619,7 @@
       "ref": "LEC-91F6DA939A3F",
       "path": "/automobile/motorisations/thermique/voiture-thermique-chaine-complete",
       "title": "La voiture thermique de A à Z, essence ou diesel",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailThermalChain"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3627,7 +3627,7 @@
       "inlineSchemaCount": 2,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.569Z"
     },
@@ -3635,7 +3635,7 @@
       "ref": "LEC-2ACA73633CB1",
       "path": "/automobile/securite-et-conduite/aides-a-la-conduite/capteurs-adas-radar-camera-lidar",
       "title": "Comment fonctionnent les capteurs ADAS",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:driverSensors"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3643,7 +3643,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:41.991Z"
     },
@@ -3651,7 +3651,7 @@
       "ref": "LEC-64E4D10D5E78",
       "path": "/automobile/securite-et-conduite/aides-a-la-conduite/comment-l-abs-permet-il-de-tourner-le-volant-en-freinant-a-fond",
       "title": "Comment l'ABS permet-il de tourner le volant en freinant à fond ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:abscontrol"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3659,7 +3659,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.050Z"
     },
@@ -3667,7 +3667,7 @@
       "ref": "LEC-E04957295FB8",
       "path": "/automobile/securite-et-conduite/aides-a-la-conduite/comment-l-esp-empeche-t-il-une-voiture-de-partir-en-tete-a-queue",
       "title": "Comment l'ESP empêche-t-il une voiture de partir en tête-à-queue ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:yawControl"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3675,7 +3675,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.068Z"
     },
@@ -3683,7 +3683,7 @@
       "ref": "LEC-BABB633505B4",
       "path": "/automobile/securite-et-conduite/aides-a-la-conduite/freinage-durgence-automatique",
       "title": "Le freinage d'urgence automatique",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:emergencyBrake"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3691,7 +3691,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.108Z"
     },
@@ -3699,7 +3699,7 @@
       "ref": "LEC-34FF0B5F0B6F",
       "path": "/automobile/securite-et-conduite/aides-a-la-conduite/technologies-aide-conduite-efficacite",
       "title": "Ce que les aides à la conduite évitent vraiment",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailDrivingAssistScope"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3707,7 +3707,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.381Z"
     },
@@ -3715,7 +3715,7 @@
       "ref": "LEC-D34C86EE5A14",
       "path": "/automobile/securite-et-conduite/conduite-autonome/communication-v2x-vehicule-infrastructure",
       "title": "La communication entre véhicules et infrastructures",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:trafficMessages"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3723,7 +3723,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.564Z"
     },
@@ -3731,7 +3731,7 @@
       "ref": "LEC-809FD8DB52D5",
       "path": "/automobile/securite-et-conduite/conduite-autonome/niveaux-dautomatisation-de-la-conduite",
       "title": "Les six niveaux de conduite automatisée",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailDrivingRoles"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3739,7 +3739,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.381Z"
     },
@@ -3747,7 +3747,7 @@
       "ref": "LEC-85062C253F32",
       "path": "/automobile/securite-et-conduite/conduite-autonome/securite-des-vehicules-autonomes-waymo",
       "title": "Les robotaxis en service",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:editionRobotaxiZone"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3755,7 +3755,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.519Z"
     },
@@ -3763,7 +3763,7 @@
       "ref": "LEC-339D11C43F55",
       "path": "/automobile/securite-et-conduite/direction-assistee-maniabilite",
       "title": "La direction assistée et la maniabilité",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:steeringAssist"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3771,7 +3771,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.571Z"
     },
@@ -3779,7 +3779,7 @@
       "ref": "LEC-B60D29565938",
       "path": "/automobile/securite-et-conduite/donnees-voiture-vie-privee",
       "title": "Le partage de données et la vie privée dans la voiture",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:editionCarDataRoute"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3787,7 +3787,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:25.726Z"
     },
@@ -3795,7 +3795,7 @@
       "ref": "LEC-43DE6379C197",
       "path": "/automobile/securite-et-conduite/ergonomie-fatigue-conduite",
       "title": "L'ergonomie et la fatigue au volant",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:drivingFatigue"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3803,7 +3803,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.755Z"
     },
@@ -3811,7 +3811,7 @@
       "ref": "LEC-9D38C59C3446",
       "path": "/automobile/securite-et-conduite/pneus-contact-route-adherence",
       "title": "Pourquoi les pneus sont l'unique contact avec la route",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:tyregrip"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3819,7 +3819,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.274Z"
     },
@@ -3827,7 +3827,7 @@
       "ref": "LEC-2C43B26470A2",
       "path": "/automobile/securite-et-conduite/securite-passive/ceinture-airbag-et-structures-deformables",
       "title": "Pourquoi les voitures sont faites pour se casser",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailDeformingBodywork"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3835,7 +3835,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
       "reviewedAt": "2026-11-23T13:11:21.421Z"
     },
@@ -3843,7 +3843,7 @@
       "ref": "LEC-7608D0E5E568",
       "path": "/automobile/securite-et-conduite/securite-passive/comment-un-airbag-se-gonfle-t-il-plus-vite-qu-un-clin-d-oeil",
       "title": "Comment un airbag se gonfle-t-il plus vite qu'un clin d'œil ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:airbagsequence"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3851,7 +3851,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/finition-2026-11-20/README.md",
       "reviewedAt": "2026-11-20T09:19:39.503Z"
     },
@@ -3859,7 +3859,7 @@
       "ref": "LEC-E74EAB54E225",
       "path": "/automobile/securite-et-conduite/securite-passive/comment-une-ceinture-de-securite-se-bloque-t-elle-d-un-coup",
       "title": "Comment une ceinture de sécurité se bloque-t-elle d'un coup ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:beltreel"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3867,7 +3867,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.284Z"
     },
@@ -3875,7 +3875,7 @@
       "ref": "LEC-EE623FAAA76F",
       "path": "/automobile/securite-et-conduite/securite-passive/crash-tests-etoiles-securite",
       "title": "Les essais de collision et les étoiles de sécurité",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailCrashLab"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3883,7 +3883,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.796Z"
     },
@@ -3891,7 +3891,7 @@
       "ref": "LEC-B19C2184AB9F",
       "path": "/automobile/securite-et-conduite/securite-passive/pourquoi-l-avant-d-une-voiture-est-il-fait-pour-s-ecraser",
       "title": "Pourquoi l'avant d'une voiture est-il fait pour s'écraser ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:crumplefront"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3899,7 +3899,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-mecanique-auto/README.md",
       "reviewedAt": "2026-11-26T23:23:47.560Z"
     },
@@ -3907,7 +3907,7 @@
       "ref": "LEC-A85C9114B239",
       "path": "/automobile/securite-et-conduite/securite-passive/securite-pietons-cyclistes-automobile",
       "title": "Les collisions avec les piétons et les cyclistes",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:detailRoadUsers"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3915,7 +3915,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.783Z"
     },
@@ -3923,7 +3923,7 @@
       "ref": "LEC-4A31B63D6528",
       "path": "/automobile/securite-et-conduite/suspension-confort-tenue-de-route",
       "title": "La suspension et le compromis confort-tenue de route",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:shocks"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3931,7 +3931,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.282Z"
     },
@@ -3939,7 +3939,7 @@
       "ref": "LEC-237A849C2111",
       "path": "/automobile/securite-et-conduite/voitures-connectees-cybersecurite",
       "title": "Les voitures connectées et la cybersécurité",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:vehicleSecurityZones"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3947,7 +3947,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/planches-fond-blanc/README.md",
       "reviewedAt": "2026-11-29T07:32:03.824Z"
     },
@@ -3955,7 +3955,7 @@
       "ref": "LEC-C99833BB9D89",
       "path": "/automobile/usages-et-mobilite/bruit-routier-sante-et-pneus",
       "title": "Les émissions sonores de la circulation",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:trafficNoise"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3963,7 +3963,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.743Z"
     },
@@ -3971,7 +3971,7 @@
       "ref": "LEC-61D35DA7262C",
       "path": "/automobile/usages-et-mobilite/chauffage-climatisation-consommation-automobile",
       "title": "La climatisation et le chauffage automobile",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:carCooling"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3979,7 +3979,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.100Z"
     },
@@ -3987,7 +3987,7 @@
       "ref": "LEC-8717FC06916E",
       "path": "/automobile/usages-et-mobilite/eco-conduite-consommation-securite",
       "title": "La conduite économe et l'éco-conduite",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:anticipationEnergy"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -3995,7 +3995,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
       "reviewedAt": "2026-11-22T12:25:22.037Z"
     },
@@ -4003,7 +4003,7 @@
       "ref": "LEC-962E94C19812",
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/analyse-du-cycle-de-vie-dune-automobile",
       "title": "L'empreinte d'une voiture sur toute sa vie",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:vehicleLifeCycle"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -4011,7 +4011,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
       "reviewedAt": "2026-11-22T12:25:22.035Z"
     },
@@ -4019,7 +4019,7 @@
       "ref": "LEC-FDAB2EBB63A4",
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/augmentation-poids-voitures",
       "title": "Pourquoi le poids d'une voiture augmente",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:vehicleMass"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -4027,7 +4027,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-cent-suivantes/README.md",
       "reviewedAt": "2026-11-28T12:48:26.798Z"
     },
@@ -4035,7 +4035,7 @@
       "ref": "LEC-B6EA5C2040A9",
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/circuit-electrique-12v-batterie-alternateur-demarreur",
       "title": "Batterie, démarreur et alternateur, le circuit électrique d'une voiture",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:startingCircuit"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -4043,7 +4043,7 @@
       "inlineSchemaCount": 2,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-121/README.md",
       "reviewedAt": "2026-11-27T08:22:42.732Z"
     },
@@ -4051,7 +4051,7 @@
       "ref": "LEC-ADBD2EACA53D",
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/comment-les-freins-a-disque-arretent-ils-une-voiture",
       "title": "Comment les freins à disque arrêtent-ils une voiture ?",
-      "status": "READY",
+      "status": "REVIEW_REQUIRED",
       "visualRefs": ["schema:discbrake"],
       "hasVisual": true,
       "hasDrawing": true,
@@ -4059,7 +4059,7 @@
       "inlineSchemaCount": 1,
       "inlineStatus": "READY",
       "inlineEvidence": "docs/qa/inline-schemas/README.md",
-      "owner": "",
+      "owner": "Codex-Atlas-152",
       "evidence": "docs/qa/refonte-catalogue-suite/README.md",
       "reviewedAt": "2026-11-24T06:36:33.892Z"
     },
