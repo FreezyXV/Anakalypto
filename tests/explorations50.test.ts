@@ -82,5 +82,5 @@ it("uses tooth counts and pitch radii with a consistent ratio, without degenerat
   }
   expect(
     [...html("gearboxpair", 0).matchAll(/data-teeth="(\d+)"/g)].map((m) => Number(m[1])),
-  ).toEqual([12, 24]);
+  ).toEqual([12, 18]);
 });

@@ -1,0 +1,702 @@
+[
+  {
+    "rank": 1,
+    "ref": "LEC-89AB300B1BFA",
+    "path": "/arts-et-culture/litterature-et-ecriture/genres-litteraires/naissance-du-roman-moderne",
+    "title": "Comment le roman est devenu un genre",
+    "visualRef": "schema:novelReaders"
+  },
+  {
+    "rank": 2,
+    "ref": "LEC-C6197D9681CE",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-fabriquait-on-un-livre-enlumine-au-moyen-age",
+    "title": "Comment fabriquait-on un livre enluminé au Moyen Âge ?",
+    "visualRef": "schema:manuscript"
+  },
+  {
+    "rank": 3,
+    "ref": "LEC-BF0D9C1CC3DD",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/comment-les-egyptiens-fabriquaient-ils-des-feuilles-avec-une-plante",
+    "title": "Comment les Égyptiens fabriquaient-ils des feuilles avec une plante ?",
+    "visualRef": "schema:papyrussheet"
+  },
+  {
+    "rank": 4,
+    "ref": "LEC-C6384D81D6B1",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/encre-outils-ecriture",
+    "title": "L'encre et les outils d'écriture",
+    "visualRef": "schema:inkTools"
+  },
+  {
+    "rank": 5,
+    "ref": "LEC-C94A4ED4EA09",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/fabriquer-papier",
+    "title": "Fabriquer du papier",
+    "visualRef": "schema:paperfibres"
+  },
+  {
+    "rank": 6,
+    "ref": "LEC-41D6FCE26309",
+    "path": "/arts-et-culture/litterature-et-ecriture/histoire-du-livre/invention-de-limprimerie-a-caracteres-mobiles",
+    "title": "L'imprimerie de Gutenberg",
+    "visualRef": "schema:printing"
+  },
+  {
+    "rank": 7,
+    "ref": "LEC-87A24594C2C7",
+    "path": "/arts-et-culture/patrimoine/architecture/architecture-vernaculaire",
+    "title": "L'architecture vernaculaire",
+    "visualRef": "schema:vernacularHouse"
+  },
+  {
+    "rank": 8,
+    "ref": "LEC-58AF670F6257",
+    "path": "/arts-et-culture/patrimoine/architecture/art-gothique-et-croisee-dogives",
+    "title": "Comment le gothique a fait entrer la lumière",
+    "visualRef": "schema:gothicvault"
+  },
+  {
+    "rank": 9,
+    "ref": "LEC-3DBC941D2DC2",
+    "path": "/arts-et-culture/patrimoine/architecture/burj-khalifa-exemple-architectural",
+    "title": "Le Burj Khalifa et la résistance au vent",
+    "visualRef": "schema:towerWind"
+  },
+  {
+    "rank": 10,
+    "ref": "LEC-49870EA70E08",
+    "path": "/arts-et-culture/patrimoine/architecture/ordres-architecturaux-grecs",
+    "title": "Les trois ordres de l'architecture grecque",
+    "visualRef": "schema:capitals"
+  },
+  {
+    "rank": 11,
+    "ref": "LEC-674EF3E46931",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/archives-bibliotheques-preservation",
+    "title": "Les archives et bibliothèques de préservation",
+    "visualRef": "schema:archivesClimate"
+  },
+  {
+    "rank": 12,
+    "ref": "LEC-671435110C25",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/comment-decide-t-on-de-restaurer-une-uvre-sans-la-trahir",
+    "title": "Comment décide-t-on de restaurer une œuvre sans la trahir ?",
+    "visualRef": "schema:artRestoration"
+  },
+  {
+    "rank": 13,
+    "ref": "LEC-0B84959918C5",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/conservation-preventive-et-restauration",
+    "title": "Conserver plutôt que restaurer",
+    "visualRef": "schema:preservation"
+  },
+  {
+    "rank": 14,
+    "ref": "LEC-4DBFDA420D41",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/liste-du-patrimoine-mondial-unesco",
+    "title": "La Liste du patrimoine mondial",
+    "visualRef": "schema:heritageListing"
+  },
+  {
+    "rank": 15,
+    "ref": "LEC-CFAE218AC7F1",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-fouille-t-on-avant-de-construire-une-route",
+    "title": "Pourquoi fouille-t-on avant de construire une route ?",
+    "visualRef": "schema:diglayers"
+  },
+  {
+    "rank": 16,
+    "ref": "LEC-A760EDF1B221",
+    "path": "/arts-et-culture/patrimoine/musees-et-conservation/pourquoi-les-princes-collectionnaient-ils-des-objets-etranges",
+    "title": "Pourquoi les princes collectionnaient-ils des objets étranges ?",
+    "visualRef": "schema:curiosityCabinet"
+  },
+  {
+    "rank": 17,
+    "ref": "LEC-F2C6B12D6B0A",
+    "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/patrimoine-culturel-immateriel",
+    "title": "Le patrimoine qui ne se touche pas",
+    "visualRef": "schema:livingHeritage"
+  },
+  {
+    "rank": 18,
+    "ref": "LEC-C6E49D88767D",
+    "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/pourquoi-un-ministre-du-roi-a-t-il-transforme-une-teinturerie-en-manufacture-de-tapisseries",
+    "title": "Pourquoi un ministre du roi a-t-il transformé une teinturerie en manufacture de tapisseries ?",
+    "visualRef": "schema:tapestryLoom"
+  },
+  {
+    "rank": 19,
+    "ref": "LEC-8064E0690FE8",
+    "path": "/arts-et-culture/patrimoine/patrimoine-immateriel/savoir-faire-artisanaux",
+    "title": "Les savoir-faire artisanaux",
+    "visualRef": "schema:craftTransmission"
+  },
+  {
+    "rank": 20,
+    "ref": "LEC-DFC1986DCB95",
+    "path": "/automobile/industrie-automobile/histoire-innovations-automobiles",
+    "title": "L'histoire des grandes innovations automobiles",
+    "visualRef": "schema:autoInnovations"
+  },
+  {
+    "rank": 21,
+    "ref": "LEC-9CDAD179B541",
+    "path": "/automobile/industrie-automobile/marche/cout-total-possession-voiture",
+    "title": "Comment calculer le coût total d'une voiture",
+    "visualRef": "schema:detailOwnershipCosts"
+  },
+  {
+    "rank": 22,
+    "ref": "LEC-45768DDD5644",
+    "path": "/automobile/industrie-automobile/marche/essor-suv-marche-automobile",
+    "title": "Pourquoi les SUV ont changé le marché automobile",
+    "visualRef": "schema:detailSuvSpace"
+  },
+  {
+    "rank": 23,
+    "ref": "LEC-13F3A436ECB4",
+    "path": "/automobile/industrie-automobile/marche/location-longue-duree-propriete-automobile",
+    "title": "La location longue durée et la propriété automobile",
+    "visualRef": "schema:detailLeaseReturn"
+  },
+  {
+    "rank": 24,
+    "ref": "LEC-F9318CB235BD",
+    "path": "/automobile/industrie-automobile/marche/marche-automobile-mondial-regions",
+    "title": "Le marché automobile mondial",
+    "visualRef": "schema:detailCarMarket"
+  },
+  {
+    "rank": 25,
+    "ref": "LEC-4916E5D60584",
+    "path": "/automobile/industrie-automobile/marche/marche-de-loccasion-et-valeur-residuelle",
+    "title": "Le marché de l'occasion et la décote",
+    "visualRef": "schema:detailValueCurve"
+  },
+  {
+    "rank": 26,
+    "ref": "LEC-9E4C7AF9CB20",
+    "path": "/automobile/industrie-automobile/production/aerodynamique-automobile-trainee",
+    "title": "L'aérodynamique d'une voiture",
+    "visualRef": "schema:dragwake"
+  },
+  {
+    "rank": 27,
+    "ref": "LEC-BBC4E8A00244",
+    "path": "/automobile/industrie-automobile/production/comment-la-chaine-de-montage-de-ford-a-t-elle-change-la-fabrication-des-voitures",
+    "title": "Comment la chaîne de montage de Ford a-t-elle changé la fabrication des voitures ?",
+    "visualRef": "schema:movingAssembly"
+  },
+  {
+    "rank": 28,
+    "ref": "LEC-692AED93C6B7",
+    "path": "/automobile/industrie-automobile/production/materiaux-automobile-acier-aluminium-composites",
+    "title": "Les matériaux d'une voiture moderne",
+    "visualRef": "schema:carMaterials"
+  },
+  {
+    "rank": 29,
+    "ref": "LEC-568E40F7249A",
+    "path": "/automobile/industrie-automobile/production/matieres-premieres-automobile-lithium-cobalt-nickel",
+    "title": "La chaîne de valeur des matières premières automobiles",
+    "visualRef": "schema:carMaterialChain"
+  },
+  {
+    "rank": 30,
+    "ref": "LEC-CCCD632F4288",
+    "path": "/automobile/industrie-automobile/production/plateformes-modulaires-et-standardisation",
+    "title": "Une plateforme, dix modèles",
+    "visualRef": "schema:sharedPlatform"
+  },
+  {
+    "rank": 31,
+    "ref": "LEC-4578EE5D9BE3",
+    "path": "/automobile/industrie-automobile/production/production-automobile-mondiale",
+    "title": "Où l'on fabrique les voitures",
+    "visualRef": "schema:carFactoryNetwork"
+  },
+  {
+    "rank": 32,
+    "ref": "LEC-9497089F3856",
+    "path": "/automobile/industrie-automobile/production/qu-est-ce-qu-une-voiture-definie-par-logiciel-et-en-quoi-change-t-elle-tout",
+    "title": "Qu'est-ce qu'une voiture définie par logiciel, et en quoi change-t-elle tout ?",
+    "visualRef": "schema:carSoftware"
+  },
+  {
+    "rank": 33,
+    "ref": "LEC-848F45B0FF56",
+    "path": "/automobile/industrie-automobile/production/semi-conducteurs-automobile",
+    "title": "Pourquoi les puces sont devenues stratégiques pour l'automobile",
+    "visualRef": "schema:autoChipSupply"
+  },
+  {
+    "rank": 34,
+    "ref": "LEC-59644BB0E4E8",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/controle-technique-securite-pollution",
+    "title": "Le contrôle technique et ce qu'il révèle",
+    "visualRef": "schema:detailInspectionBench"
+  },
+  {
+    "rank": 35,
+    "ref": "LEC-3C95F002E8F4",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/normes-demissions-euro",
+    "title": "Les normes d'émissions européennes",
+    "visualRef": "schema:editionEmissionsTest"
+  },
+  {
+    "rank": 36,
+    "ref": "LEC-3D99A40316C9",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/pourquoi-la-norme-euro-7-s-interesse-t-elle-aussi-aux-freins-et-aux-pneus",
+    "title": "Pourquoi la norme Euro 7 s'intéresse-t-elle aussi aux freins et aux pneus ?",
+    "visualRef": "schema:detailAbrasionSources"
+  },
+  {
+    "rank": 37,
+    "ref": "LEC-1855A6CA729A",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/rappels-automobiles-securite",
+    "title": "Les rappels automobiles et la traçabilité",
+    "visualRef": "schema:recallTrace"
+  },
+  {
+    "rank": 38,
+    "ref": "LEC-5F1D351F18CD",
+    "path": "/automobile/industrie-automobile/reglementation-automobile/zones-faibles-emissions-automobile",
+    "title": "Les zones à faibles émissions et les restrictions de circulation",
+    "visualRef": "schema:editionRoadZone"
+  },
+  {
+    "rank": 39,
+    "ref": "LEC-4F206208EFF3",
+    "path": "/automobile/motorisations/carburants-alternatifs/biocarburants-et-carburants-de-synthese",
+    "title": "Biocarburants et carburants de synthèse",
+    "visualRef": "schema:editionFuelOrigins"
+  },
+  {
+    "rank": 40,
+    "ref": "LEC-9ACB599879BB",
+    "path": "/automobile/motorisations/carburants-alternatifs/comment-transforme-t-on-de-l-huile-de-friture-usagee-en-carburant",
+    "title": "Comment transforme-t-on de l'huile de friture usagée en carburant ?",
+    "visualRef": "schema:editionOilToFuel"
+  },
+  {
+    "rank": 41,
+    "ref": "LEC-E8E73F4BDFF2",
+    "path": "/automobile/motorisations/carburants-alternatifs/voiture-hydrogene-pile-combustible",
+    "title": "La voiture à hydrogène et la pile à combustible",
+    "visualRef": "schema:fuelcellcar"
+  },
+  {
+    "rank": 42,
+    "ref": "LEC-DBC53D5DC3BC",
+    "path": "/automobile/motorisations/electrique/autonomie-reelle-et-cycle-dhomologation",
+    "title": "Pourquoi l'autonomie annoncée n'est jamais celle qu'on obtient",
+    "visualRef": "schema:energyRange"
+  },
+  {
+    "rank": 43,
+    "ref": "LEC-644FFD9A2CAC",
+    "path": "/automobile/motorisations/electrique/chimies-batteries-lithium-ion-automobile",
+    "title": "Les batteries lithium-ion et leurs chimies",
+    "visualRef": "schema:battery"
+  },
+  {
+    "rank": 44,
+    "ref": "LEC-9839A47BA625",
+    "path": "/automobile/motorisations/electrique/emballement-thermique-batterie-electrique",
+    "title": "Le risque d'emballement thermique des batteries",
+    "visualRef": "schema:detailHotCellPack"
+  },
+  {
+    "rank": 45,
+    "ref": "LEC-AB9FCB36C015",
+    "path": "/automobile/motorisations/electrique/pourquoi-les-batteries-a-electrolyte-solide-font-elles-tant-rever-les-constructeurs",
+    "title": "Pourquoi les batteries à électrolyte solide font-elles tant rêver les constructeurs ?",
+    "visualRef": "schema:solidElectrolyte"
+  },
+  {
+    "rank": 46,
+    "ref": "LEC-439B2DAC5A15",
+    "path": "/automobile/motorisations/electrique/pourquoi-les-moteurs-de-voitures-electriques-ont-ils-besoin-de-terres-rares",
+    "title": "Pourquoi les moteurs de voitures électriques ont-ils besoin de terres rares ?",
+    "visualRef": "schema:motorMagnets"
+  },
+  {
+    "rank": 47,
+    "ref": "LEC-1E87DF67DADE",
+    "path": "/automobile/motorisations/electrique/pourquoi-une-borne-de-recharge-rapide-charge-t-elle-une-voiture-electrique-bien-plus-vite",
+    "title": "Pourquoi une borne de recharge rapide charge-t-elle une voiture électrique bien plus vite ?",
+    "visualRef": "schema:dcfastcharge"
+  },
+  {
+    "rank": 48,
+    "ref": "LEC-9DE2FC0E4A4F",
+    "path": "/automobile/motorisations/electrique/recharge-bidirectionnelle-vehicule-reseau",
+    "title": "La recharge bidirectionnelle et le véhicule-réseau",
+    "visualRef": "schema:vehicleGrid"
+  },
+  {
+    "rank": 49,
+    "ref": "LEC-9DF91E89FB9E",
+    "path": "/automobile/motorisations/electrique/recharge-et-infrastructure-des-bornes",
+    "title": "Recharger une voiture électrique",
+    "visualRef": "schema:vehicleCharging"
+  },
+  {
+    "rank": 50,
+    "ref": "LEC-686FF4DBA7CB",
+    "path": "/automobile/motorisations/electrique/voiture-electrique",
+    "title": "La voiture électrique",
+    "visualRef": "schema:evPower"
+  },
+  {
+    "rank": 51,
+    "ref": "LEC-A69CBB0BF74B",
+    "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-electrique-recupere-t-elle-de-l-energie-en-freinant",
+    "title": "Comment une voiture électrique récupère-t-elle de l'énergie en freinant ?",
+    "visualRef": "schema:regenbrake"
+  },
+  {
+    "rank": 52,
+    "ref": "LEC-D839C3151DD0",
+    "path": "/automobile/motorisations/motorisations-hybrides/comment-une-voiture-hybride-legere-aide-t-elle-son-moteur-a-essence",
+    "title": "Comment une voiture hybride légère aide-t-elle son moteur à essence ?",
+    "visualRef": "schema:mildhybrid"
+  },
+  {
+    "rank": 53,
+    "ref": "LEC-339F23BFAA8C",
+    "path": "/automobile/motorisations/motorisations-hybrides/motorisations-hybrides-architectures",
+    "title": "Les motorisations hybrides",
+    "visualRef": "schema:hybridPower"
+  },
+  {
+    "rank": 54,
+    "ref": "LEC-6B7DF8E92753",
+    "path": "/automobile/motorisations/thermique/alimentation-carburant-injection",
+    "title": "L'alimentation en carburant et l'injection",
+    "visualRef": "schema:injectorjet"
+  },
+  {
+    "rank": 55,
+    "ref": "LEC-0BB6DD291565",
+    "path": "/automobile/motorisations/thermique/boite-de-transfert-4x4",
+    "title": "La boîte de transfert et les 4x4",
+    "visualRef": "schema:transferCase"
+  },
+  {
+    "rank": 56,
+    "ref": "LEC-5EB297309288",
+    "path": "/automobile/motorisations/thermique/calculateur-moteur-capteurs",
+    "title": "Le calculateur moteur et ses capteurs",
+    "visualRef": "schema:engineFeedback"
+  },
+  {
+    "rank": 57,
+    "ref": "LEC-963FCCC6C8BF",
+    "path": "/automobile/motorisations/thermique/comment-un-moteur-a-quatre-temps-transforme-t-il-l-essence-en-mouvement",
+    "title": "Comment un moteur à quatre temps transforme-t-il l'essence en mouvement ?",
+    "visualRef": "atelier:les-quatre-temps"
+  },
+  {
+    "rank": 58,
+    "ref": "LEC-810FB82798CB",
+    "path": "/automobile/motorisations/thermique/comment-un-moteur-diesel-s-allume-t-il-sans-bougie-d-allumage",
+    "title": "Comment un moteur diesel s'allume-t-il sans bougie d'allumage ?",
+    "visualRef": "schema:dieselignition"
+  },
+  {
+    "rank": 59,
+    "ref": "LEC-AAD4FCA9FF69",
+    "path": "/automobile/motorisations/thermique/comment-un-turbocompresseur-rend-il-un-moteur-plus-puissant",
+    "title": "Comment un turbocompresseur rend-il un moteur plus puissant ?",
+    "visualRef": "atelier:le-turbo"
+  },
+  {
+    "rank": 60,
+    "ref": "LEC-C0E0EDE2F3A8",
+    "path": "/automobile/motorisations/thermique/distribution-variable-turbocompresseur",
+    "title": "La distribution variable et le turbo",
+    "visualRef": "schema:valveTiming"
+  },
+  {
+    "rank": 61,
+    "ref": "LEC-3F2DF6211257",
+    "path": "/automobile/motorisations/thermique/embrayage-volant-moteur-bimasse",
+    "title": "L'embrayage et le volant moteur bimasse",
+    "visualRef": "schema:clutchplates"
+  },
+  {
+    "rank": 62,
+    "ref": "LEC-98720D1658C1",
+    "path": "/automobile/motorisations/thermique/filtre-particules-catalyseur",
+    "title": "Le filtre à particules et le catalyseur",
+    "visualRef": "schema:exhaustclean"
+  },
+  {
+    "rank": 63,
+    "ref": "LEC-ADD88C9A2C70",
+    "path": "/automobile/motorisations/thermique/fonctionnement-boite-de-vitesses",
+    "title": "Comment fonctionne une boîte de vitesses",
+    "visualRef": "schema:gearboxpair"
+  },
+  {
+    "rank": 64,
+    "ref": "LEC-B230E21BA5DE",
+    "path": "/automobile/motorisations/thermique/intercooler-circuit-admission",
+    "title": "L'admission d'air, du filtre à l'intercooler",
+    "visualRef": "schema:intercoolerair"
+  },
+  {
+    "rank": 65,
+    "ref": "LEC-FE3D1354EB57",
+    "path": "/automobile/motorisations/thermique/la-transmission-manuelle-contre-automatique",
+    "title": "La boîte automatique, du convertisseur au double embrayage",
+    "visualRef": "schema:automaticGearbox"
+  },
+  {
+    "rank": 66,
+    "ref": "LEC-6A078C098BDC",
+    "path": "/automobile/motorisations/thermique/le-systeme-d-allumage-electronique-moderne",
+    "title": "L'allumage, bougies et bobines",
+    "visualRef": "schema:sparkCoil"
+  },
+  {
+    "rank": 67,
+    "ref": "LEC-93B7A24F49C2",
+    "path": "/automobile/motorisations/thermique/le-systeme-de-depollution-des-moteurs-diesel-adblue",
+    "title": "La dépollution diesel, du FAP à l'AdBlue",
+    "visualRef": "schema:detailDieselFilters"
+  },
+  {
+    "rank": 68,
+    "ref": "LEC-56F16E822386",
+    "path": "/automobile/motorisations/thermique/moteur-diesel-principe-et-declin",
+    "title": "Le Diesel, du triomphe au recul",
+    "visualRef": "schema:detailCompressionIgnition"
+  },
+  {
+    "rank": 69,
+    "ref": "LEC-2148A76AB9E3",
+    "path": "/automobile/motorisations/thermique/pompes-voiture-thermique",
+    "title": "Les pompes d'une voiture thermique",
+    "visualRef": "schema:enginePumps"
+  },
+  {
+    "rank": 70,
+    "ref": "LEC-DDF162C9DD4B",
+    "path": "/automobile/motorisations/thermique/refroidissement-moteur-thermique",
+    "title": "Le système de refroidissement du moteur",
+    "visualRef": "schema:enginecoolant"
+  },
+  {
+    "rank": 71,
+    "ref": "LEC-92DC814A2D2E",
+    "path": "/automobile/motorisations/thermique/transmission-integrale-differentiel",
+    "title": "La transmission intégrale et le différentiel",
+    "visualRef": "schema:differentialturn"
+  },
+  {
+    "rank": 72,
+    "ref": "LEC-F2DF61ABA9B1",
+    "path": "/automobile/motorisations/thermique/vanne-egr-recirculation-gaz-echappement",
+    "title": "La vanne EGR, recycler les gaz d'échappement",
+    "visualRef": "schema:egrloop"
+  },
+  {
+    "rank": 73,
+    "ref": "LEC-91F6DA939A3F",
+    "path": "/automobile/motorisations/thermique/voiture-thermique-chaine-complete",
+    "title": "La voiture thermique de A à Z, essence ou diesel",
+    "visualRef": "schema:detailThermalChain"
+  },
+  {
+    "rank": 74,
+    "ref": "LEC-2ACA73633CB1",
+    "path": "/automobile/securite-et-conduite/aides-a-la-conduite/capteurs-adas-radar-camera-lidar",
+    "title": "Comment fonctionnent les capteurs ADAS",
+    "visualRef": "schema:driverSensors"
+  },
+  {
+    "rank": 75,
+    "ref": "LEC-64E4D10D5E78",
+    "path": "/automobile/securite-et-conduite/aides-a-la-conduite/comment-l-abs-permet-il-de-tourner-le-volant-en-freinant-a-fond",
+    "title": "Comment l'ABS permet-il de tourner le volant en freinant à fond ?",
+    "visualRef": "schema:abscontrol"
+  },
+  {
+    "rank": 76,
+    "ref": "LEC-E04957295FB8",
+    "path": "/automobile/securite-et-conduite/aides-a-la-conduite/comment-l-esp-empeche-t-il-une-voiture-de-partir-en-tete-a-queue",
+    "title": "Comment l'ESP empêche-t-il une voiture de partir en tête-à-queue ?",
+    "visualRef": "schema:yawControl"
+  },
+  {
+    "rank": 77,
+    "ref": "LEC-BABB633505B4",
+    "path": "/automobile/securite-et-conduite/aides-a-la-conduite/freinage-durgence-automatique",
+    "title": "Le freinage d'urgence automatique",
+    "visualRef": "schema:emergencyBrake"
+  },
+  {
+    "rank": 78,
+    "ref": "LEC-34FF0B5F0B6F",
+    "path": "/automobile/securite-et-conduite/aides-a-la-conduite/technologies-aide-conduite-efficacite",
+    "title": "Ce que les aides à la conduite évitent vraiment",
+    "visualRef": "schema:detailDrivingAssistScope"
+  },
+  {
+    "rank": 79,
+    "ref": "LEC-D34C86EE5A14",
+    "path": "/automobile/securite-et-conduite/conduite-autonome/communication-v2x-vehicule-infrastructure",
+    "title": "La communication entre véhicules et infrastructures",
+    "visualRef": "schema:trafficMessages"
+  },
+  {
+    "rank": 80,
+    "ref": "LEC-809FD8DB52D5",
+    "path": "/automobile/securite-et-conduite/conduite-autonome/niveaux-dautomatisation-de-la-conduite",
+    "title": "Les six niveaux de conduite automatisée",
+    "visualRef": "schema:detailDrivingRoles"
+  },
+  {
+    "rank": 81,
+    "ref": "LEC-85062C253F32",
+    "path": "/automobile/securite-et-conduite/conduite-autonome/securite-des-vehicules-autonomes-waymo",
+    "title": "Les robotaxis en service",
+    "visualRef": "schema:editionRobotaxiZone"
+  },
+  {
+    "rank": 82,
+    "ref": "LEC-339D11C43F55",
+    "path": "/automobile/securite-et-conduite/direction-assistee-maniabilite",
+    "title": "La direction assistée et la maniabilité",
+    "visualRef": "schema:steeringAssist"
+  },
+  {
+    "rank": 83,
+    "ref": "LEC-B60D29565938",
+    "path": "/automobile/securite-et-conduite/donnees-voiture-vie-privee",
+    "title": "Le partage de données et la vie privée dans la voiture",
+    "visualRef": "schema:editionCarDataRoute"
+  },
+  {
+    "rank": 84,
+    "ref": "LEC-43DE6379C197",
+    "path": "/automobile/securite-et-conduite/ergonomie-fatigue-conduite",
+    "title": "L'ergonomie et la fatigue au volant",
+    "visualRef": "schema:drivingFatigue"
+  },
+  {
+    "rank": 85,
+    "ref": "LEC-9D38C59C3446",
+    "path": "/automobile/securite-et-conduite/pneus-contact-route-adherence",
+    "title": "Pourquoi les pneus sont l'unique contact avec la route",
+    "visualRef": "schema:tyregrip"
+  },
+  {
+    "rank": 86,
+    "ref": "LEC-2C43B26470A2",
+    "path": "/automobile/securite-et-conduite/securite-passive/ceinture-airbag-et-structures-deformables",
+    "title": "Pourquoi les voitures sont faites pour se casser",
+    "visualRef": "schema:detailDeformingBodywork"
+  },
+  {
+    "rank": 87,
+    "ref": "LEC-7608D0E5E568",
+    "path": "/automobile/securite-et-conduite/securite-passive/comment-un-airbag-se-gonfle-t-il-plus-vite-qu-un-clin-d-oeil",
+    "title": "Comment un airbag se gonfle-t-il plus vite qu'un clin d'œil ?",
+    "visualRef": "schema:airbagsequence"
+  },
+  {
+    "rank": 88,
+    "ref": "LEC-E74EAB54E225",
+    "path": "/automobile/securite-et-conduite/securite-passive/comment-une-ceinture-de-securite-se-bloque-t-elle-d-un-coup",
+    "title": "Comment une ceinture de sécurité se bloque-t-elle d'un coup ?",
+    "visualRef": "schema:beltreel"
+  },
+  {
+    "rank": 89,
+    "ref": "LEC-EE623FAAA76F",
+    "path": "/automobile/securite-et-conduite/securite-passive/crash-tests-etoiles-securite",
+    "title": "Les essais de collision et les étoiles de sécurité",
+    "visualRef": "schema:detailCrashLab"
+  },
+  {
+    "rank": 90,
+    "ref": "LEC-B19C2184AB9F",
+    "path": "/automobile/securite-et-conduite/securite-passive/pourquoi-l-avant-d-une-voiture-est-il-fait-pour-s-ecraser",
+    "title": "Pourquoi l'avant d'une voiture est-il fait pour s'écraser ?",
+    "visualRef": "schema:crumplefront"
+  },
+  {
+    "rank": 91,
+    "ref": "LEC-A85C9114B239",
+    "path": "/automobile/securite-et-conduite/securite-passive/securite-pietons-cyclistes-automobile",
+    "title": "Les collisions avec les piétons et les cyclistes",
+    "visualRef": "schema:detailRoadUsers"
+  },
+  {
+    "rank": 92,
+    "ref": "LEC-4A31B63D6528",
+    "path": "/automobile/securite-et-conduite/suspension-confort-tenue-de-route",
+    "title": "La suspension et le compromis confort-tenue de route",
+    "visualRef": "schema:shocks"
+  },
+  {
+    "rank": 93,
+    "ref": "LEC-237A849C2111",
+    "path": "/automobile/securite-et-conduite/voitures-connectees-cybersecurite",
+    "title": "Les voitures connectées et la cybersécurité",
+    "visualRef": "schema:vehicleSecurityZones"
+  },
+  {
+    "rank": 94,
+    "ref": "LEC-C99833BB9D89",
+    "path": "/automobile/usages-et-mobilite/bruit-routier-sante-et-pneus",
+    "title": "Les émissions sonores de la circulation",
+    "visualRef": "schema:trafficNoise"
+  },
+  {
+    "rank": 95,
+    "ref": "LEC-61D35DA7262C",
+    "path": "/automobile/usages-et-mobilite/chauffage-climatisation-consommation-automobile",
+    "title": "La climatisation et le chauffage automobile",
+    "visualRef": "schema:carCooling"
+  },
+  {
+    "rank": 96,
+    "ref": "LEC-8717FC06916E",
+    "path": "/automobile/usages-et-mobilite/eco-conduite-consommation-securite",
+    "title": "La conduite économe et l'éco-conduite",
+    "visualRef": "schema:anticipationEnergy"
+  },
+  {
+    "rank": 97,
+    "ref": "LEC-962E94C19812",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/analyse-du-cycle-de-vie-dune-automobile",
+    "title": "L'empreinte d'une voiture sur toute sa vie",
+    "visualRef": "schema:vehicleLifeCycle"
+  },
+  {
+    "rank": 98,
+    "ref": "LEC-FDAB2EBB63A4",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/augmentation-poids-voitures",
+    "title": "Pourquoi le poids d'une voiture augmente",
+    "visualRef": "schema:vehicleMass"
+  },
+  {
+    "rank": 99,
+    "ref": "LEC-B6EA5C2040A9",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/circuit-electrique-12v-batterie-alternateur-demarreur",
+    "title": "Batterie, démarreur et alternateur, le circuit électrique d'une voiture",
+    "visualRef": "schema:startingCircuit"
+  },
+  {
+    "rank": 100,
+    "ref": "LEC-ADBD2EACA53D",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/comment-les-freins-a-disque-arretent-ils-une-voiture",
+    "title": "Comment les freins à disque arrêtent-ils une voiture ?",
+    "visualRef": "schema:discbrake"
+  }
+]

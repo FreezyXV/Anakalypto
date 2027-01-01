@@ -1,4 +1,5 @@
 import atlas151 from "../../docs/qa/atlas-151/rendus.json";
+import atlas152 from "../../docs/qa/atlas-152/rendus.json";
 import atlas150 from "../../docs/qa/atlas-150/rendus.json";
 import atlas149 from "../../docs/qa/atlas-149/rendus.json";
 import atlasReference from "../../docs/qa/atlas-reference/rendus.json";
@@ -40,6 +41,7 @@ export const reviewedDiagramHashes: Readonly<Record<string, string[]>> = {
   ...atlas149.diagrams,
   ...atlas150.diagrams,
   ...atlas151.diagrams,
+  ...atlas152.diagrams,
 };
 export const reviewedWorkshopHashes = {
   ...review.workshops,
@@ -51,6 +53,7 @@ export const reviewedWorkshopHashes = {
   ...atlas50.workshops,
   ...atlas149.workshops,
   ...atlas151.workshops,
+  ...atlas152.workshops,
 };
 
 export function hasReviewedDiagram(id: string) {
@@ -70,6 +73,7 @@ export function hasRefinedDiagram(id: string) {
     Object.hasOwn(nextModernPlates, id) ||
     Object.hasOwn(a2Diagrams, id) ||
     Object.hasOwn(nextA2Diagrams, id) ||
-    Object.hasOwn(atlas151.diagrams, id)
+    Object.hasOwn(atlas151.diagrams, id) ||
+    Object.hasOwn(atlas152.diagrams, id)
   );
 }
