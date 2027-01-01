@@ -1,9 +1,106 @@
+import { energyPlate } from "./Energy";
+import { civilPlate } from "./CivilLaw";
 import { specimen, line, transfer, motion, flow, trace, point } from "./Parts";
 import type { LessonDiagramSpec } from "@/lib/lesson-visuals/registry";
 
 type Study = [string, string] | [string, string, string, string, boolean];
 // The article path takes priority when two articles use the same underlying mechanism.
 const studies: Record<string, Study[]> = {
+  antibodyfit: [
+    ["a154-0", "Anticorps", "a154-1", "Virus", false],
+    ["a154-0", "Fixation", "a154-1", "Motif", false],
+    ["a154-3", "Accès bloqué"],
+  ],
+  editionImmuneTimeline: [
+    ["a154-4", "Phagocyte"],
+    ["a154-5", "Lymphocyte", "a154-1", "Antigène", false],
+    ["a154-6", "Cellule mémoire", "a154-7", "Réactivation", false],
+  ],
+  lowGradeInflammation: [
+    ["a154-8", "Lésion", "a154-9", "Réponse", true],
+    ["a154-10", "Faible activité"],
+    ["a154-11", "Prélèvement", "a154-43", "Analyse", false],
+  ],
+  antibioticsGutCommunity: [
+    ["a154-13", "Diversité"],
+    ["a153-gelules", "Antibiotique", "a154-14", "Perturbation", false],
+    ["a154-15", "Évolution variable"],
+  ],
+  infantGutCommunity: [
+    ["a154-16", "Environnement"],
+    ["a154-17", "Apport lacté"],
+    ["a154-18", "Diversification", "a154-19", "Côlon", false],
+  ],
+  gutEcosystem: [
+    ["a154-19", "Côlon", "a154-13", "Communauté", false],
+    ["a154-20", "Fibres", "a154-15", "Fermentation", true],
+    ["a154-12", "Mucus et épithélium"],
+  ],
+  bodyclock: [
+    ["a154-36", "Lumière", "a154-21", "Rétine", true],
+    ["a154-39", "Obscurité", "a154-23", "Rythme interne", false],
+    ["a154-22", "Horloge", "a154-19", "Organes", false],
+  ],
+  sleepnight: [
+    ["a154-25", "Un cycle de sommeil"],
+    ["a154-25", "Sommeil profond"],
+    ["a154-25", "Sommeil paradoxal"],
+  ],
+  detailSleepStart: [
+    ["a154-26", "Endormissement"],
+    ["a154-27", "Sursaut"],
+    ["a154-28", "Sensation de chute"],
+  ],
+  editionSleepDefenses: [
+    ["a154-30", "Temps de repos"],
+    ["a154-25", "Sommeil", "a154-5", "Immunité", false],
+    ["a154-39", "Plusieurs nuits"],
+  ],
+  screeningJourney: [
+    ["a154-63", "Invitation"],
+    ["a154-41", "Test"],
+    ["a154-42", "Analyse", "a154-43", "Consultation", false],
+  ],
+  detailEarScreen: [
+    ["a154-30", "Sonde", "a154-28", "Conduit", false],
+    ["a154-29", "Cochlée", "a154-30", "Sonde", false],
+  ],
+  editionScreeningGroups: [
+    ["a154-40", "Population"],
+    ["a154-41", "Résultats", "a154-40", "Groupe testé", false],
+    ["a154-42", "Examen"],
+    ["a154-43", "Décision partagée"],
+  ],
+  emergencyKitContents: [
+    ["a154-48", "Eau et aliments"],
+    ["a154-49", "Lampe", "a154-50", "Radio", false],
+    ["a154-51", "Besoins du foyer"],
+  ],
+  emergencyPriorities: [
+    ["a154-54", "Protection", "a153-appel", "Alerte", false],
+    ["a154-54", "Froid", "a154-24", "Abri", false],
+    ["a154-47", "Évaluation", "a154-51", "Ressources", false],
+  ],
+  smallpoxFieldResponse: [
+    ["a154-47", "Recherche des cas"],
+    ["a154-46", "Contacts", "a154-57", "Vaccination", false],
+    ["a154-56", "Surveillance mondiale"],
+  ],
+  vaccineRecord: [
+    ["a154-16", "Âge", "a154-63", "Calendrier", false],
+    ["a153-carnet", "Carnet"],
+    ["a153-carnet", "Doses", "a154-55", "Vérification", false],
+  ],
+  vaccineRecognition: [
+    ["a154-61", "Vaccin", "a154-35", "Antigène", true],
+    ["a154-5", "Lymphocytes", "a154-0", "Anticorps", true],
+    ["a154-6", "Mémoire"],
+  ],
+  mrnavaccine: [
+    ["a154-32", "Particule", "a154-33", "Cytoplasme", false],
+    ["a154-34", "Ribosome"],
+    ["a154-35", "Antigène", "a154-5", "Défenses", false],
+  ],
   diagnosticChain: [
     ["lecteur-obd", "Code relevé", "sonde-lambda", "Sonde", false],
     ["sonde-lambda", "Capteur", "faisceau-cuivre", "Liaison", false],
@@ -992,9 +1089,127 @@ function propagation(id: string, frame: number) {
       return null;
   }
 }
+function immuneDetails(id: string, frame: number) {
+  switch (id) {
+    case "editionImmuneTimeline":
+      return frame === 1 ? transfer(203, 86, 158, 86) : null;
+    case "lowGradeInflammation":
+      return frame === 0
+        ? flow("M31 149H88L119 18L159 134H323", warm)
+        : frame === 1
+          ? flow("M21 147H52L75 130H333", warm)
+          : null;
+    case "antibioticsGutCommunity":
+      return frame === 1 ? transfer(156, 89, 201, 89, warm) : null;
+    case "infantGutCommunity":
+      return frame === 2 ? transfer(158, 82, 201, 82) : null;
+    case "bodyclock":
+      return frame === 1 ? (
+        <g transform="translate(279 84)">
+          <g className={motion.rotor}>{trace("M0 -47V0L29 14", warm, 3)}</g>
+        </g>
+      ) : null;
+    case "sleepnight":
+      return (
+        <g>
+          {[0, 1, 2, 3].map((n) => (
+            <g key={n}>
+              {flow(`M${18 + n * 80} 145h14v10h${38 - n * 7}v-22h${14 + n * 7}v12h14`, signal, 2)}
+            </g>
+          ))}
+          {frame > 0 && (
+            <rect
+              x={frame === 1 ? 32 : 287}
+              y={frame === 1 ? 151 : 129}
+              width={frame === 1 ? 38 : 35}
+              height={8}
+              rx={4}
+              fill={warm}
+              className={motion.pulse}
+            />
+          )}
+        </g>
+      );
+    case "detailSleepStart":
+      return frame === 1
+        ? flow("M34 134h74l12 -30 11 46 12 -16h146", warm)
+        : frame === 2
+          ? transfer(306, 31, 306, 134)
+          : null;
+    case "editionSleepDefenses":
+      return frame === 1 ? (
+        <>
+          {transfer(157, 62, 203, 62)}
+          {transfer(203, 103, 157, 103, warm)}
+        </>
+      ) : null;
+    case "detailEarScreen":
+      return frame === 0 ? transfer(157, 82, 202, 82) : transfer(155, 83, 202, 83, warm);
+    case "editionScreeningGroups":
+      return frame === 1 ? transfer(206, 84, 157, 84) : null;
+    case "smallpoxFieldResponse":
+      return frame === 1 ? (
+        <circle
+          cx={83}
+          cy={83}
+          r={62}
+          stroke={warm}
+          fill="none"
+          strokeWidth="2"
+          className={motion.pulse}
+        />
+      ) : null;
+    case "vaccineRecord":
+      return frame === 2 ? transfer(158, 87, 201, 87) : null;
+    case "mrnavaccine":
+      return frame === 0
+        ? transfer(157, 88, 201, 88)
+        : frame === 1
+          ? point(63, 47, "ARNm", 160, 88)
+          : transfer(159, 86, 201, 86);
+    case "vaccineRecognition":
+      return frame === 2 ? trace("M113 165H250") : null;
+    default:
+      return null;
+  }
+}
+
 export function networksPlate(spec: LessonDiagramSpec, frame: number, lessonPath?: string) {
   // Card URLs include the slash, article paths from the database omit it.
+  if (spec.id === "antibodyfit") {
+    const y = ((spec.canvasHeight ?? 210) - 210) / 2;
+    return (
+      <g transform={`translate(0 ${y})`} key={frame}>
+        {frame === 2 ? (
+          <>
+            {specimen("immunite154-3", 5, 15, 145, 145)}
+            {specimen("a154-33", 215, 15, 137, 145)}
+            {trace("M166 67L194 101M194 67L166 101", warm, 4)}
+            {line(82, 185, "Virus recouvert")}
+            {line(282, 185, "Cellule")}
+          </>
+        ) : (
+          <>
+            {specimen("immunite154-1", 180, 9, 154, 154)}
+            <g transform="translate(0 95)">
+              <g className={frame ? motion.binding : undefined}>
+                <g transform="translate(179 0) rotate(90)">
+                  {specimen("immunite154-0", -46, -26, 92, 92)}
+                </g>
+              </g>
+            </g>
+            {!frame && transfer(92, 93, 164, 93)}
+            {line(180, 188, frame ? "Un bras se fixe au motif" : "Site de liaison")}
+          </>
+        )}
+      </g>
+    );
+  }
+  const legal = civilPlate(spec, frame);
+  if (legal) return legal;
   const path = lessonPath && !lessonPath.startsWith("/") ? "/" + lessonPath : lessonPath;
+  const energy = energyPlate(spec, frame, path);
+  if (energy) return energy;
   const key =
     path &&
     (Object.hasOwn(studies, path) ||
@@ -1034,6 +1249,7 @@ export function networksPlate(spec: LessonDiagramSpec, frame: number, lessonPath
       {link && transfer(158, 87, 201, 87)}
       {propagation(key, frame)}
       {details(key, frame)}
+      {immuneDetails(spec.id, frame)}
       {key !== spec.id && spec.id === "alveoli" && frame === 1 && (
         <>
           {transfer(154, 65, 204, 65, warm)}

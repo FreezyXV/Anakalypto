@@ -1,0 +1,39 @@
+@property --atlas-angle {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 180deg;
+}
+.engine {
+  --offset: calc(2.6 * sin(var(--atlas-angle)));
+  --slide: calc(9.9 + 2.6 * cos(var(--atlas-angle)) - sqrt(98.01 - var(--offset) * var(--offset)));
+}
+.slider {
+  transform: translateX(calc(var(--slide) * 1px));
+}
+.rod {
+  transform: translateX(calc((var(--slide) + 5.52) * 1px)) rotate(asin(calc(var(--offset) / 9.9)));
+}
+.fly {
+  transform: rotate(var(--atlas-angle));
+}
+@keyframes cycle {
+  from {
+    --atlas-angle: 180deg;
+  }
+  to {
+    --atlas-angle: 540deg;
+  }
+}
+@keyframes travel {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .engine {
+    animation: cycle 4s linear 2;
+  }
+  .stream {
+    animation: travel 1s linear 4;
+  }
+}

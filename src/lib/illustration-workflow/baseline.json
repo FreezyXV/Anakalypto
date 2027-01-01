@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "212071cdd57efd4d5a76754b146acdc399fdcb6fa1e895ccb9a196e4b69c4dd5",
+  "sourceDigest": "04c1eb96f6e3c3048941f0d35f26b921248cb54d409bad02fe838cfed55c544a",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -3890,1100 +3890,1100 @@
       "visualRefs": [
         "schema:antibodyfit"
       ],
-      "fingerprint": "83b774415311f356824cd4a1ca3c337f496c17b967d354f97a594cffb352b6f1",
+      "fingerprint": "e45210c31354d4a70046203a5d138b73a316ef892d955ee65fb47e82df84d131",
       "contentHash": "4e3bd509d3fc81abd7bc7cd465bd4169c43b501461af923617c6a161986c34b6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:05.505Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:25.669Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/immunite/immunite-innee-et-adaptative",
       "visualRefs": [
         "schema:editionImmuneTimeline"
       ],
-      "fingerprint": "4d009bb6d8d5770aa2150b3463507277acc147ab8e1e207f556c75e68d61428d",
+      "fingerprint": "cbbbb7739821e3347567f2619a1a40fe0f9c1af64ee341b6b5a4e1cdd7463bc6",
       "contentHash": "4ffe4ea3b0429b3e7bfeb5c945d660070e6258ae1b96e51d17c7fc01cc14fcb6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:05.542Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:28.441Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/immunite/pourquoi-parle-t-on-d-inflammation-de-bas-grade",
       "visualRefs": [
         "schema:lowGradeInflammation"
       ],
-      "fingerprint": "8637a4ecfce652e6fbc6038557570aa64ab610fab9a3b8ba3a115fac09b3250c",
+      "fingerprint": "0738a790166dfc1c0a90540c4e88fa0c91ffc32608fa72928fa593d397376ea6",
       "contentHash": "5ee19d3e1eb1b736ea5cdc627bf950083a0d52c1f940807c6e0ea4136ffcda6c",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:46.894Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:30.252Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/microbiote/antibiotiques-et-microbiote",
       "visualRefs": [
         "schema:antibioticsGutCommunity"
       ],
-      "fingerprint": "1e4a0db1f2765a96485f9b63b512dd5b4c6e844abda2ca044a7bd4121983ba19",
+      "fingerprint": "1349cf26d49d4c098aa51218c6ffb18df27019d924066612546c33aab36f7e0d",
       "contentHash": "fe711e19d25196983498324d923672c29cb004a93b0a67dfb4423911b068e178",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:46.892Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:31.959Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/microbiote/comment-le-microbiote-d-un-bebe-se-met-il-en-place-apres-la-naissance",
       "visualRefs": [
         "schema:infantGutCommunity"
       ],
-      "fingerprint": "2c65d9141e04ebe14c330c6744c671cd56a19c5d50c13d1cfcc4979c22b7ce87",
+      "fingerprint": "395f804c6f8cc86cc7c8606598d1cadf097cc0f396f4c7e966df2bf941355738",
       "contentHash": "916cafcce33080262f0d8af405bb45864f07c79ca766ed024f39ef445089c538",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:46.897Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:33.578Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/microbiote/microbiote-intestinal-physiologie",
       "visualRefs": [
         "schema:gutEcosystem"
       ],
-      "fingerprint": "4f9a836165b8a121ada9821da8d08d1f971ee469b071639dd6cf548ef322d0bc",
+      "fingerprint": "a462402350da2a84a5e1585a8442875315e848d6a670ea0958ee4e8e5c4873b4",
       "contentHash": "9f05ba8a4810036c00f5d8f74503dd7d0ebf8a6867462f4e11164734e1809c01",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:46.900Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:35.582Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/comment-le-corps-sait-il-l-heure-sans-regarder-une-montre",
       "visualRefs": [
         "schema:bodyclock"
       ],
-      "fingerprint": "9c7342c3cb2518437be4de8951378ca956d355e5e7ff87735eb157aca624c2a8",
+      "fingerprint": "dd7eedd5271a1576273a87d13166e8a5a27953fcfa577dd83ad54e6d9451ebe5",
       "contentHash": "c2929170571112c5b1fd46aa000992afb7c836e761f1ab0adc939ff08861dfc4",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:05.549Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:37.230Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/cycles-du-sommeil-et-fonction-reparatrice",
       "visualRefs": [
         "schema:sleepnight"
       ],
-      "fingerprint": "04731c9cf106cd063ec7945f8d84ff3cfa04d8afc77e5911b083bf6b6550f03b",
+      "fingerprint": "3941019b4d9fc7eb57388fa0688dd9e33920ad827c42c1886730d1348102fca0",
       "contentHash": "65a5b6d9e26f7c6c7e0c9e08251aac9fdcbc6ac5b70313d0517c94b0b37bb464",
       "quality": "validee",
-      "evidence": "docs/qa/organs12/README.md",
-      "reviewedAt": "2026-11-12T18:20:31.424Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:38.582Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-a-t-on-parfois-l-impression-de-tomber-juste-avant-de-s-endormir",
       "visualRefs": [
         "schema:detailSleepStart"
       ],
-      "fingerprint": "0f728a411f3cde79e961e5f756a2175b34dfe1b866e3d65fa9c35a22b103f298",
+      "fingerprint": "a21d418b5f52a5fc3fec76b454981a4b0e9bafa918b46abc6a458d3d2ea692ed",
       "contentHash": "e70159b3604fa5e4a71e711cb565df20c701f90795cb01f8a9a55c31e23386e5",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:05.605Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:40.247Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-manquer-de-sommeil-affaiblit-il-les-defenses-du-corps",
       "visualRefs": [
         "schema:editionSleepDefenses"
       ],
-      "fingerprint": "4a27e3fb04fe45e55dadea5d132ad166fe994757e86e0fa813cc3108466b0a6b",
+      "fingerprint": "5b3ca90be080375e3931942d14fd292fd5e22165b4c71e8c6b93399ecb9da6a8",
       "contentHash": "86c308995adf44b77d099a37419d1da939fbc6c8cf53f5a1640ab4975213a3c7",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:06.264Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:41.644Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-fonctionne-le-depistage-organise-des-cancers-en-france",
       "visualRefs": [
         "schema:screeningJourney"
       ],
-      "fingerprint": "ac44967e243ebb214cdf15487b24bf706b7f08baa46c6e3cf5b7af66bf148447",
+      "fingerprint": "a53fd2ef0bc3d72ea7b6610969c433bf348d89ac693d960686e9685416fb4f97",
       "contentHash": "f33f9acf59e272b878a747daea0a4ad5d356cbaf40567069d8b73fef3cc65327",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:47.766Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:43.007Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-verifie-t-on-qu-un-bebe-entend-bien-des-sa-naissance",
       "visualRefs": [
         "schema:detailEarScreen"
       ],
-      "fingerprint": "d64c041f4ab2c172e263881e890079a81f883bd8d8ef4d13961af6ff86f72740",
+      "fingerprint": "9db25450b82516e4a5dc9bb5da43a4dd52c8069a8e9333c92c5710e6ce5a2a15",
       "contentHash": "7f1ce2c6061cec1011bd2ac57ef464eddb366b640755397e00d5d8c6eab61cce",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:06.271Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:44.505Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/depistage-organise-des-cancers",
       "visualRefs": [
         "schema:editionScreeningGroups"
       ],
-      "fingerprint": "4578f17fb36c34bcee8383bb49b9715cc6726216644a157f59b849a4b7e4a491",
+      "fingerprint": "fa990d60c3b42fcc9796f8df0a6dcb98377f6a5b67f060cf0c62d923fce084d0",
       "contentHash": "9cb53fe5863b58dcab9a7618bc177828288fcef14d9e8cfd97f2734e8e961e44",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:06.300Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:46.670Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/kit-urgence-72-heures",
       "visualRefs": [
         "schema:emergencyKitContents"
       ],
-      "fingerprint": "036fda7f6b37e98f276e506e430bb2c4564bea241e4872e44f6f8df8f4d25ec6",
+      "fingerprint": "ba8b275cde88429c09cbeeeed4c251a39526c19f718459ef74cd2504201501ee",
       "contentHash": "a889700b8be38d734c6740243bb0e904ee2916a1f7ab7cde78c4dd3752685128",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:47.833Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:48.214Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/regle-des-trois-priorites-survie",
       "visualRefs": [
         "schema:emergencyPriorities"
       ],
-      "fingerprint": "6a9e6f877511347ae6b48b5427ab73fa104df64f655d694ab67936c570aa7c3f",
+      "fingerprint": "2bdf71d02b5e6efb23f702420daa88cb58c1a52e883c1623490cf2e387be6a32",
       "contentHash": "0cca8c7a52cc624dd8f6d8efdcd8c268189a405faabad0464e3f7cd9758ac8e8",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:47.834Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:49.565Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/comment-la-variole-a-t-elle-disparu-de-la-planete",
       "visualRefs": [
         "schema:smallpoxFieldResponse"
       ],
-      "fingerprint": "7789a329f6677e9e829f4ca1d5fba7ae8b350231693c287abd95c75c1fe07ba7",
+      "fingerprint": "1c6bc2fce767607ba6558904430ed50c784e6d592d1d8ca950014101c52a0b49",
       "contentHash": "6608f180f2615646779ca7de581817d74e0a5360f513cc979dd06b686b088ea8",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:47.840Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:51.374Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/le-calendrier-vaccinal-recommande-selon-les-ages-de-la-vie",
       "visualRefs": [
         "schema:vaccineRecord"
       ],
-      "fingerprint": "8493c0bf91470e2854f0c1d596b4c1d984a77c2b0058eb05cd75fc7ba799b0c9",
+      "fingerprint": "d6db8e049dc8946dce39b8093bfc7911e2867ba7b2f1e32ad035af912a539f34",
       "contentHash": "6adb21daafda0e83284b57000ffb4c6b35219ce61e7f97bbdc8622d2c8fd860a",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:47.834Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:53.506Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/principe-de-la-vaccination-et-immunite-collective",
       "visualRefs": [
         "schema:vaccineRecognition"
       ],
-      "fingerprint": "0348f62c1c943c1efab32514cafe5eebe6950ab9b846b466e0ac4016282c807a",
+      "fingerprint": "dd9bb9a604437d8b87aa1e9b1fb8998406d9785e012facaa44ad2d82857fcbe2",
       "contentHash": "d07b897921266b2ded5f36ab05f623a18a6be7f3d7d6602ba82205db273de21f",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:47.880Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:56.026Z"
     },
     {
       "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/vaccins-a-arn-messager",
       "visualRefs": [
         "schema:mrnavaccine"
       ],
-      "fingerprint": "60c491dcb2547e4057c26f6144dbb865afc1844f99e243ece037f399da497765",
+      "fingerprint": "d54090645ed1206a5e040537dc4ef7d3a5db870fb0a8e6d1ab7692e0faebbb18",
       "contentHash": "87760646d536529bc0a23628c7bf5bc1a41d5e6e033ef00521703efd04ac7c4d",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:06.405Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:26:58.159Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/bail-habitation",
       "visualRefs": [
         "schema:editionRentedRooms"
       ],
-      "fingerprint": "7e55e0ae22a3417d39e421f858474e43fa6ee4de575e5952bb10cf7b5421b8a3",
+      "fingerprint": "49b49a7adb8f92cac38ae3d24f6a3fe38eff0064c1740951a5c86fec939e67e3",
       "contentHash": "64dc059f5c84560f0382f05594aaf74ba4b3f598a486b5fa768b2c5ddfd07408",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:06.405Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:00.433Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/code-civil-des-francais-1804",
       "visualRefs": [
         "schema:detailCivilCode"
       ],
-      "fingerprint": "9b04ef4a0ea207efcca576bd46860408b6cc7ba84c01bf21e2c8f6b63e1853f8",
+      "fingerprint": "2105b67d34e09332c8087f0e54473ae1f7525ea107ad2a8adab749977419a4b9",
       "contentHash": "ac011dcbcf02efa6eb8249cb0460989ab01c6eee24f7a3792997e93f306ed33f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:06.429Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:02.356Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/contrat-conditions-de-validite",
       "visualRefs": [
         "schema:editionContractTerms"
       ],
-      "fingerprint": "622a62637cb5ab83fe1e95cf86c414423f8d0fb8f8b3c1c0e3907304772d329d",
+      "fingerprint": "9de3f92350f8744f33e19358db4fb6b6548f08f4152b0dc2f7888f074604bde8",
       "contentHash": "d47efdc1ee3cd5c7cb2765b0b862f3ef592b852c212230d9343f522d5ecfbcd2",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:49.462Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:04.620Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/la-possession-et-la-propriete-deux-notions-distinctes",
       "visualRefs": [
         "schema:editionHoldingTitle"
       ],
-      "fingerprint": "b83ca491bdc034131798b2561076631187e99033045110669d0d6699beb8a630",
+      "fingerprint": "f7ec88d6784b64aaabed0f635dfc16623ad2de354f2b0370171800592f4d43ef",
       "contentHash": "57853c417f7674a579dab6cf2d14db4d12635cf6fe5a022358096bdbd64d2d7d",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:07.188Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:06.334Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/le-contrat-d-assurance-principes-de-base",
       "visualRefs": [
         "schema:editionSharedRisk"
       ],
-      "fingerprint": "e5abac0be48e17bd93094b44ced9eb145c954fc379eba14aa0ccf56f38d7d894",
+      "fingerprint": "05abe3b502410fe9a4b3436accf52f138c0a300334e96865a748269f7b3e6925",
       "contentHash": "b568e7a55539dbe52e0b26e0267dd420333a1f3aa6db8e36a4415614b318bebf",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:07.188Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:07.889Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/pourquoi-un-enfant-ne-peut-il-pas-signer-seul-tous-les-contrats",
       "visualRefs": [
         "schema:minorContractPapers"
       ],
-      "fingerprint": "15db84268bfa72c50d5cc75c33afd36cfe9c46abf3eae3e9c1c3c21420f0f103",
+      "fingerprint": "6b197f2c87640415b7ba5705b33e35b5f301c6c002ef561fa74e3408c59d8917",
       "contentHash": "1ebc1770484a139a65cde627b07a20314218850c6b100e35adb467f3667d46fd",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:48.540Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:09.539Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/propriete-cadastre",
       "visualRefs": [
         "schema:detailParcelTitle"
       ],
-      "fingerprint": "4324e8b03eb9486e785bb49b474fb584d15c7c4c79d6206e8e2e2716ed790c98",
+      "fingerprint": "205f139aba45a94bc69ee3a7c4a4d413359e8a9f18564cd65bfc9a00aa88eda3",
       "contentHash": "021baa4667dee035c7ffb2205261b597134df48b1aca1c8838fa9eefb5c7abbc",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:07.170Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:10.919Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/qu-est-ce-qui-distingue-le-droit-d-auteur-le-brevet-et-la-marque",
       "visualRefs": [
         "schema:detailInventionRights"
       ],
-      "fingerprint": "9fbf82900ea28e1ee9e8e74eb5df9923b17767f6eedab36894570e133f191dd3",
+      "fingerprint": "a84df6187cc1e02455e3fc30a0ecdea57cc0a4cb02c3858d8563c75f1aa3004e",
       "contentHash": "fb759392abfc3adb0af24c79ea9d316b4209018f0ae6325cb7a09712da5a996b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:07.170Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:12.866Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/responsabilite-civile-et-reparation",
       "visualRefs": [
         "schema:editionLiabilityChain"
       ],
-      "fingerprint": "892088fc05512d9a2fa125ab4046e520273a5499d6cfd18325f6c030977f7fc5",
+      "fingerprint": "464e0daacb7fbd8bc149bdc1e27b83bcf785791d50cbfd9dfbfe6fdc50ed3491",
       "contentHash": "d3031e41fa61681f7852ed9c5933acc4a60b4d2ac4f7e804a16aeeac657acd0b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:07.170Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:14.285Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-civil/une-plateforme-est-elle-responsable-des-contenus-que-ses-utilisateurs-publient",
       "visualRefs": [
         "schema:platformResponsibility"
       ],
-      "fingerprint": "77eddf33aa97ef97522025e32c19b1a65b0963a88be387e732eca69f07723a44",
+      "fingerprint": "957444dc3d3391a512c878ed22f3f2092b3fad77d2cb076d7e96db03a72bda2e",
       "contentHash": "235e609b10e7070320053eea18cce1ef4013dace64a456e87f3d515b5c01bb06",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:48.556Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:16.855Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-penal/abolition-peine-de-mort-france-1981",
       "visualRefs": [
         "schema:deathPenaltyAbolition"
       ],
-      "fingerprint": "b993927f87dc6c9210b8b641f83f91e29863168fdcded105a60e6d954a083abb",
+      "fingerprint": "dfdab06ecfb4763a9eb893ca899cd4cafbaca44b9220ef12d175a21861d9d457",
       "contentHash": "d3e3fb5781797b73ae2bec191d757efe8750b1ae5017b629a86e108fd8dba19d",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.065Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:18.118Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-penal/comment-la-loi-decide-t-elle-qu-on-avait-le-droit-de-se-defendre",
       "visualRefs": [
         "schema:lawfulDefenseEvidence"
       ],
-      "fingerprint": "d9c535f0f20f7de7366be721d26ce6bd6268a61fb4f879e14248695f3c51ce57",
+      "fingerprint": "f65f5a340b77716b890d7bc9cdb26a15294c86123d0a3b94666d41ceb41c08d2",
       "contentHash": "f8f60319c9a49ff1a35d16bcb4df55778fa9fc7da089cdd0c48b340f1406b447",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.065Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:19.401Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-penal/prescription-en-matiere-penale",
       "visualRefs": [
         "schema:limitationTimeline"
       ],
-      "fingerprint": "e42b89c57f1bd0be57d117176a7d1e672da8aa0fee4941ce876d22ebf502c401",
+      "fingerprint": "87a680118b432ecb102afb41c7fd6146731c15b38a4a607f870c95a78b3afa9b",
       "contentHash": "14424acf213a9b228b93d75a963e96e1a85765c9f3641275fbb9512e50067ec5",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.046Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:21.288Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/droit-penal/principes-du-droit-penal",
       "visualRefs": [
         "schema:offenceClassification"
       ],
-      "fingerprint": "2ee6a32dfebbf599efeb9a3918a6f0c0e0873915324f3d1ee0d5121124241ef5",
+      "fingerprint": "2606d4299658a58b8f2f818f3f5435edae0a3b9613eb96c89d94313bb761b1b1",
       "contentHash": "04f1ccfc00483772af268b6919e995c3f0614705bdd8be8e0eb560f3eb1b3f0a",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.175Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:23.148Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/procedure-et-preuve/comment-peut-on-aller-en-justice-quand-on-n-a-pas-d-argent",
       "visualRefs": [
         "schema:editionLegalAccess"
       ],
-      "fingerprint": "d3e4bdaa687a26f1e6fbd7bcc3f23f16fd522ee134b46e52b16effd0bc0eea4b",
+      "fingerprint": "03c0b93cdaaeff8966f9d6a6e3a53747482934d9ea3cab492d99db0fba0a7ed9",
       "contentHash": "560d75cebb2f085f2166fd86cc2eec625007e30e2f34f7569f1a0200456041ca",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:07.243Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:24.401Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/procedure-et-preuve/garde-a-vue-et-droits-de-la-defense",
       "visualRefs": [
         "schema:custodySafeguards"
       ],
-      "fingerprint": "d19094a8125c9200e29f77a658c6ca3792ab92b13558ff59fb79ec65879e3478",
+      "fingerprint": "9f79275d4756dbfbfe768fbc4c3d638e75e496bf3622e81ed879c2ba305c3c8c",
       "contentHash": "dc28c919581119b75d6a89218d6000ea94cc2cf892def28affb00019b9f938a1",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.558Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:25.900Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/procedure-et-preuve/mediation-arbitrage",
       "visualRefs": [
         "schema:editionMediationRoom"
       ],
-      "fingerprint": "475d3c7c6cbd394a2a63158c5a94c1d4cadaec18437264fdc71705c241b0dcd1",
+      "fingerprint": "8ed0d2ebcf8c8d5bedf79e66bafe0270892abcb64b04c81895770b95ea42d163",
       "contentHash": "2a5bfe7c8ebdaf80fe37a817fcc8ff4423a590c202bdb0f1512fd88805f72dd9",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:08.305Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:27.286Z"
     },
     {
       "path": "/droit-et-justice/droit-prive/procedure-et-preuve/presomption-dinnocence-et-charge-de-la-preuve",
       "visualRefs": [
         "schema:editionProofBurden"
       ],
-      "fingerprint": "3740976c1d648fedcfb526e8daa7d9ac9a116922c4acbd57f02c5526ef242ccc",
+      "fingerprint": "3cea99f9e382fd6499a0b0bcb9b43994531be2c8b9cd528c39419b7d5d53427b",
       "contentHash": "5c01811bd048147a1069fecbb421221dd0993f112028d92c3ac66c8f0a5bf6e2",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:08.099Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:29.419Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-constitutionnel/constitution-du-4-octobre-1958",
       "visualRefs": [
         "schema:editionConstitutionMap"
       ],
-      "fingerprint": "541deaee94bc2c68861982ebe0878108ea42b275b029f657fd37e5cb6694b147",
+      "fingerprint": "b5524fdc6c3d8ab6bdfea8c580726c4cc6747b5cf49caaf17cfa8b5e41a844ee",
       "contentHash": "3d282c8461337080c82d78b1bdde373d54986179e807637b9768c6ee4865817b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:08.306Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:31.550Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-constitutionnel/ecrire-constitution",
       "visualRefs": [
         "schema:constitutionWorkshop"
       ],
-      "fingerprint": "326cf7c4aaa5dadb51646eae8443466418b5c515da491afe198185f4136547d1",
+      "fingerprint": "447e585fb03fd269d6b0ece94c871d458eec7c686851134bfc52432cad798f36",
       "contentHash": "8bddb03a4d78ac99edf386320b51a93fa5f8601005581658f3622caf44192bfc",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.956Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:33.269Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-constitutionnel/pourquoi-une-loi-ne-peut-elle-pas-contredire-la-constitution",
       "visualRefs": [
         "schema:detailNormReview"
       ],
-      "fingerprint": "fdd0fa3329b62a756d4115b5c2c5501c1b06bf01bc030d81b7157f978a82f7a3",
+      "fingerprint": "048e1f04f8adf34a7ba1b031b234b961127e3d1471e2426ef70562ac2263c3fb",
       "contentHash": "405f3e250323d8687db6958ca88f5162307c7f28ca58607a0b07b6823b1539f3",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-23/README.md",
-      "reviewedAt": "2026-11-23T13:11:29.401Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:34.501Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-constitutionnel/separation-des-pouvoirs",
       "visualRefs": [
         "schema:detailSeparateInstitutions"
       ],
-      "fingerprint": "d474fe8fd15fea5816b796fe2be1fad0545f00af130210746d48e2dfe498346a",
+      "fingerprint": "63bcfe13fdf6bc88a87a3763b2453f56ebc7c11c5da016d3d077b7d3a07bcc99",
       "contentHash": "f92c14e2747573c85e50b4f447bc98996531d2b86b1e982295bef6bab0ebe345",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:08.090Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:36.223Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/comment-la-loi-protege-t-elle-la-nature-dans-un-parc-national",
       "visualRefs": [
         "schema:editionParkZoning"
       ],
-      "fingerprint": "6a19ec75629654afb366d07e5bbd02c45e792dc7fb4933fa4181a081b8e0c5df",
+      "fingerprint": "f57b45a1eaff5f1d0eab5b398865f30c066dac0fb22e153841b43c87936698e4",
       "contentHash": "18c0bd4ae74fccc64e7388acfc71800ed8a53e14678a01b75a84b46aba300cd1",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:08.113Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:37.596Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/principe-de-precaution",
       "visualRefs": [
         "schema:editionUncertaintyPrecaution"
       ],
-      "fingerprint": "89d72d3663b219738706e83582d40865878e3401f9714977d3927f743f0277c3",
+      "fingerprint": "ef8479e45133257610066d68a67be2d3594049c84e451b6ee20fb21103355871",
       "contentHash": "9f604e87bcf4822a7451cb5f3acf7e7e4c9d8264d38a670c8e34e2b5d7ffb046",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:08.094Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:39.353Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-international/cour-penale-internationale-statut-de-rome",
       "visualRefs": [
         "schema:editionInternationalCourt"
       ],
-      "fingerprint": "d3ef3eff71a1a1e996e4759a2557c68383d32692ee2d3c4d75eba2c4ee180e84",
+      "fingerprint": "1c50b897076a9c6a2558fb53db28ecb3a4e2def404f88d9d06ccb2249cd6d01e",
       "contentHash": "a75997d9b6066ec696b3cb04c8ef719295ce2e81a90375999f491f323a0c49cd",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:09.131Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:41.611Z"
     },
     {
       "path": "/droit-et-justice/droit-public/droit-international/un-contenu-fabrique-par-une-ia-doit-il-etre-signale-comme-tel",
       "visualRefs": [
         "schema:aiDisclosureLayers"
       ],
-      "fingerprint": "7955b3257bb5e7f101e1ad56007142cb14c848ce90a1abc4d07fb69978dac034",
+      "fingerprint": "f87171d82ce4c33dc287e817ba8a1f28ebd1c1edb2831750fdbe8b3d84a8012a",
       "contentHash": "be715d4332924264c512b6072070ddac16fa8032d3cd1ba74fa9c5aa619663a7",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.987Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:43.219Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/comment-la-loi-protege-t-elle-nos-donnees-personnelles-sur-internet",
       "visualRefs": [
         "schema:editionPersonalData"
       ],
-      "fingerprint": "49d57e967cbbcfd7a5066ecd336130d70425193a21bd4bbfff87253da0ed0dde",
+      "fingerprint": "df101eb024b8bc9c6dca5c3b5e26bc7c70542b9a95d6a85c276ce53c7636d3af",
       "contentHash": "595e2f15a02fcb124b8023ee2e062f7d98831da32163c137121579aa5c6ddae6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:09.187Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:44.666Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/declaration-universelle-droits-homme-1948",
       "visualRefs": [
         "schema:editionDeclarationRights"
       ],
-      "fingerprint": "cd4e04de6e3bb285a91a050b426a1483e6e8ca907841eb2d8fac3eeec81b769e",
+      "fingerprint": "3332a81a147e0c8c83cb8fc992992f2f0a45036b09454e3793ce4dc25ef3eb2d",
       "contentHash": "b2c240571f7b65fe73c478e5fae032c7e2e103d52f886208094a0b9f580d9568",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:09.224Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:46.430Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/liberte-dexpression-et-ses-limites",
       "visualRefs": [
         "schema:editionExpressionBounds"
       ],
-      "fingerprint": "56ed44fd7781625a5e8d20c4a3e4958a125edcf5151a46de5ca5ffcd518e456f",
+      "fingerprint": "8fc555aacd264bdca8728bc51a11c1ccc8517ccd1110a76d7e7719d72d4e3350",
       "contentHash": "7dd498b87ffe23a385a60e9c844f87ac7bac36ed4f4741d276d634557a2117bf",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:09.181Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:47.692Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/pourquoi-chacun-a-t-il-droit-a-un-tribunal-independant-et-impartial",
       "visualRefs": [
         "schema:editionIndependentCourt"
       ],
-      "fingerprint": "8b9029540f12f68dfd29ae652bbee6bb301ea202cc3ad7b8e892d2bcd0ebc647",
+      "fingerprint": "b9f4e8f92689969d013b484556090dc23cab58de0fb3bb456a422defac6d6285",
       "contentHash": "353b876786fa100a3f9876b6d0eadf945943fc0c0d625da92092d5bf8a9dc41f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:09.205Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:50.185Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/metiers-du-droit/metiers-de-la-justice",
       "visualRefs": [
         "schema:detailCourtroomRoles"
       ],
-      "fingerprint": "56ddbbd0ddf589755fa7d0bba515cda51aaac7602c13a22ee617b4d9d5f6631b",
+      "fingerprint": "2a70e0ca1f616e6c71e369183f95f23d0fb10de90b2297c1dbd6f6e825863e03",
       "contentHash": "5a57e8528ed75049a11d96a335bfbf6a2c713b5374c1865eeb12be3649b18de6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:09.279Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:51.695Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-des-citoyens-tires-au-sort-jugent-ils-les-crimes",
       "visualRefs": [
         "schema:jurySeats"
       ],
-      "fingerprint": "57d75d74eff8656102e6bab8cba850bb9ba2db178b7dc05637db1267668aa2ae",
+      "fingerprint": "24e7273711f19cd94b0739e610d8f0b1375604010df807b7fdb4595b89097ab7",
       "contentHash": "f7031980ed8462bd2ba654bf0928454ef253a1c11ffff52893cf0ebab255d4c9",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.972Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:53.592Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-juge-t-on-un-mineur-qui-a-commis-une-infraction",
       "visualRefs": [
         "schema:youthJusticeTwoTimes"
       ],
-      "fingerprint": "bf141464ea4f0647785ef368a604bfc241f676800a4588f633192efa61dab91b",
+      "fingerprint": "5b0aaf8fd800cf55288bb98a2d74935c8eb1d87ded2570163b87e5435853375a",
       "contentHash": "f25c7a342618b8810437ba7f48e764f1032045cc8e8ffd41dae2e38dd8e3031f",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:49.974Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:54.846Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/organisation-tribunaux-en-france",
       "visualRefs": [
         "schema:editionCourtLevels"
       ],
-      "fingerprint": "6ebb84c298cef900cf59f4040730f77388fd58ca1cbdfadd0453e1aee13e4c29",
+      "fingerprint": "22ca1be3385e0b205b4ff51c37a06e61d2c86dd173f3ac36ca99f7e2ee8e93e9",
       "contentHash": "74a4f7393270874dea466c58109cb31b1225843936591826de4fc0454846a1d6",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:51.936Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:56.317Z"
     },
     {
       "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/pourquoi-la-france-a-t-elle-deux-ordres-de-juridictions-judiciaire-et-administratif",
       "visualRefs": [
         "schema:editionTwoJurisdictions"
       ],
-      "fingerprint": "89544fde6205444e3e3b4eaf00ca588d7ef20c9859a4ba9d3bb64373cab1ca99",
+      "fingerprint": "0a71e0fea5d9e9794e46e860defefff63370a25aea3da0d42ee87aa51296ddc2",
       "contentHash": "622164102e3af430b9cf8d291512bcff7cb78596e77ab1d24f42254ff33f5b3e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:52.358Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:57.526Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/credit-consommation",
       "visualRefs": [
         "schema:editionLoanSchedule"
       ],
-      "fingerprint": "e2a88d1f7be17fa653bed2be62f99dac808786d95c26fbb96e51998eef406488",
+      "fingerprint": "6147467eccdf04823ea0d8d7f4e56ce1ea31848178b109507f03d0309dc5a411",
       "contentHash": "14512dbcc21041f412d6326b32e8cdcad054639d85b63ccd9268b56fe7bb9380",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:10.287Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:27:59.171Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/la-garantie-legale-de-conformite",
       "visualRefs": [
         "schema:editionGoodsConformity"
       ],
-      "fingerprint": "a65cb3a67871ef53a58fabd0607f354d87f89cd3f0b7a9db703b0ce8e33a42dc",
+      "fingerprint": "31c24cc84da29e7c3d022a1598c16e0052d7c7af61e1c2615d6c1c7f92fdef62",
       "contentHash": "bb48101de5a98e6fc1898d71d7138c1f9e295861f366aded38edf17e9be62a41",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:10.029Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:00.578Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/peut-on-changer-d-avis-apres-un-achat-en-ligne",
       "visualRefs": [
         "schema:editionOrderReturn"
       ],
-      "fingerprint": "69d8828c4931ccbace555e8cb77e516c3741444a07d8594c737aecf0be908727",
+      "fingerprint": "967d20c67ea1729eb1a236dd50543fb9769f6dfc6f5c4e7c3e3a6b687fa58d29",
       "contentHash": "53e9b21de3749cdcacca87d71598d843fa8f4e4482e7ee1ae4865d90253fe72e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:10.054Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:01.916Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/pourquoi-une-publicite-n-a-t-elle-pas-le-droit-de-tromper",
       "visualRefs": [
         "schema:editionAdvertisingClaims"
       ],
-      "fingerprint": "6327a5a0489a5885a49e40e40275c6c158a369de2b672dcaab81549406bde79d",
+      "fingerprint": "e2351034efe6d07401de6c4e534f850dec387f834eb00ffd595ecd762cb91f56",
       "contentHash": "6cb0ea0b411ea69d337b08e6677967bea7a86e64f4324deffc80522c5cfdf2c9",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:10.178Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:03.244Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/comment-les-salaries-ont-ils-obtenu-cinq-semaines-de-conges-payes",
       "visualRefs": [
         "schema:editionVacationTimeline"
       ],
-      "fingerprint": "4b9d1494708a9f43d92dacf6ed3a48f02836348129d33c9ed08e8ca5a7b3f6e5",
+      "fingerprint": "12a74b401d48e75609907afd63758716c6b2b0343caff4ae6c54ba18f3bbf96b",
       "contentHash": "f7a13c3be06b7f9ae6ff6515c1a066494797aa9029852e58c471934845849297",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:53.149Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:05.210Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/contrat-de-travail-et-licenciement",
       "visualRefs": [
         "schema:editionEmploymentExchange"
       ],
-      "fingerprint": "e72cf9d77988365d9ed00a4998a84c4df1545698ed9106516cc2c767d348b880",
+      "fingerprint": "5f0190968627116eb78b928b115f61cabff32fd1dbdea9a8a722ff3f7899865d",
       "contentHash": "c5aa4bbe85ca3c59a85e5009fb642ab030ba80fdc19fa7d5554629faeda614d3",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:10.181Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:06.847Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/droit-de-greve",
       "visualRefs": [
         "schema:editionStrikeDialogue"
       ],
-      "fingerprint": "20269096a38d8b7e8ad11bae1571fab3a16556449b86d3925236616435456929",
+      "fingerprint": "16eda2e767926e0ee813262d59caf9254563bb3b63400ab778bf39cd4572f56a",
       "contentHash": "4ac1045add706933db3357f6fda4fb0849de6fbc8d147811a29e56d3ec14ccd2",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:10.078Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:08.353Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/le-bulletin-de-salaire-comment-le-lire",
       "visualRefs": [
         "schema:detailPayslipFlow"
       ],
-      "fingerprint": "32cbeae01af2f61d6ae0854a8518cd6dc835c2066ba7bc285d3993681b6ea707",
+      "fingerprint": "bc3e849b43cee5c363cc076856634f3135ff08772c633bc671595b463ce32625",
       "contentHash": "888c2d9a65ab4e367cfb2f0e632eeb9b4ca4cff229e3c4c4e24df5c9c5480b37",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:11.410Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:10.445Z"
     },
     {
       "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/quelles-sont-les-regles-du-teletravail-pour-un-salarie-en-france",
       "visualRefs": [
         "schema:editionRemoteWork"
       ],
-      "fingerprint": "71e66242899af39e47f1c5a33d2bb7474916742e692396e98d4037256bc0796a",
+      "fingerprint": "a41cfbb13e9041f5309c5c3f01355e2c5fab06e147a6490e134e3c99f6e61761",
       "contentHash": "7fa14419c8da630181dd9932989a2b23c535c7023dcdb7d264ca9511ed130e08",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:11.440Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:11.795Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/cogeneration",
       "visualRefs": [
         "schema:cogeneration"
       ],
-      "fingerprint": "2978e0698befd001e4b8393808e9933c735f06282d2d26796b5b7e66ea2d448a",
+      "fingerprint": "6a507a473c770a60d14c92ea33993a77a999585aa3064405af4d226c41a11731",
       "contentHash": "6024e70f882e494fb59056035737b0cebf61ffa817ff886b0e2a352cd81fb710",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:42.806Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:13.278Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/comment-un-double-vitrage-garde-t-il-la-chaleur-dans-la-maison",
       "visualRefs": [
         "schema:glazing"
       ],
-      "fingerprint": "65001b8ef8b78af756212a26278dace5fc8f080b00716ce356e9dac136931d5f",
+      "fingerprint": "0311861f45c35c0ba49fbd6be6e1c454bd43348c719abfd7f19485a482983cfd",
       "contentHash": "961186465e4b9cf68eab7e591ec9275f999608c64e2fe41ab7ef568ab766efce",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:55.135Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:14.857Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/comment-une-led-fabrique-t-elle-de-la-lumiere-sans-chauffer-de-filament",
       "visualRefs": [
         "schema:led"
       ],
-      "fingerprint": "e239d0329309f458ceaeb8940c8526ba01c735cc2dbed02595e8811c4129dfe7",
+      "fingerprint": "d58fc2a1a592d078ed35ac6b456c505b4ac1aa35cbc61c56392f14730a20e0ae",
       "contentHash": "7fcea08c28de644ff32e828d1f13b93a1c5e926ca227aa85c1c0928c79cacdcf",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:55.254Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:16.902Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/comment-une-pompe-a-chaleur-chauffe-t-elle-avec-l-air-froid-du-dehors",
       "visualRefs": [
         "schema:heatpump"
       ],
-      "fingerprint": "bbbe8334897512fe5488429d706b9aabf3e53dd0bc213f8ae87f03ca94f3b601",
+      "fingerprint": "399aae31da1bb94930f313f19239eecf9e7ff32b8a9ed93997666a2fb0441a39",
       "contentHash": "d8b88862098a1782fe622f2cf54eb10db86888b1f11b3bddbda4b8c1d1ca5c7f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:42.867Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:18.554Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/efficacite-energetique-et-effet-rebond",
       "visualRefs": [
         "schema:rebound"
       ],
-      "fingerprint": "f23764d15cf232c0b8203943541ddf6dd25d0c918b36b5589cf907db28d0f875",
+      "fingerprint": "ee95faaa055a3e8b916dc553c5c29a2b6ee726361d68e72fd342493ee52ea4f5",
       "contentHash": "1cd0c9c2d5a43c954f2343840245f1288aab22afd1c90c5dc3f7fcca70f4a2ce",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:55.523Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:20.187Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/isoler-batiment",
       "visualRefs": [
         "schema:insulation"
       ],
-      "fingerprint": "e7dca3f1226251e039832d806fc17f59224b31d014c71dd3bfa0c5ef7cb8f696",
+      "fingerprint": "fac7db5fa761c23c1a41265766befafe799c52b70d4ee0df27ef3586f1950490",
       "contentHash": "bcef83054af407c43e76fa1ba8e02e3df8535d8c42b6bfceb41952c4044a8f8f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:42.869Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:21.666Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/efficacite-energetique/pourquoi-une-maison-aux-murs-epais-de-pierre-ou-de-terre-reste-t-elle-fraiche-en-ete",
       "visualRefs": [
         "schema:thermalmass"
       ],
-      "fingerprint": "77b9e331f1920f577353a5541323438781acdcbb9369886f73fb4c7b68d03c72",
+      "fingerprint": "a3ba27d5c7c9a8f09a0addf7986f6213ca4547ba4f4fd97764cdf7e89c5867a2",
       "contentHash": "3da8ecf080eef53f95ac1e9d6ccc8e130696d2d04c6ba428052bcb3569771b49",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:42.939Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:23.911Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/bois-chauffage",
       "visualRefs": [
         "schema:firewood"
       ],
-      "fingerprint": "cc6146e09ad103de476310362a16be235758333538e7bbb2128ce42a4741fd76",
+      "fingerprint": "cbb5fcc2ffa409e81a479bd109f134b3d34f2c57bbbc0e9181c1afd7131b52d3",
       "contentHash": "9e6b3dc91866d024798055b2d9398d85af7a9fce7e736f6e79f62257aaa57d57",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:43.659Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:25.247Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/d-ou-vient-l-electricite-que-l-on-consomme-en-france",
       "visualRefs": [
         "schema:detailFrenchGridFlows"
       ],
-      "fingerprint": "5e049a358120a14ee1eed633335a6c6d0227355015467511b3ef3b9035fb01a6",
+      "fingerprint": "4e9362888766f7a650a85d37fff625238392b6a1b62c49c154138c06da43e8cb",
       "contentHash": "74ca3914f7c848125fa5c4cba22d52aede65cbbdf3a89f902294f837e095e566",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:11.442Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:26.819Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/energie-primaire-et-energie-finale",
       "visualRefs": [
         "schema:energychain"
       ],
-      "fingerprint": "46bf69be72e64c2aee5d7c154d2fc8e34817e201cf58aa42a4dd48b165d8182e",
+      "fingerprint": "176cdd5b353fcc577e5edb293b327faa980aba14b274713e75733ae89222dafd",
       "contentHash": "aaeb9990ac3bf45ef430910fb96daa0ce769be1b1be6f9ee698979c9cc681c67",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:55.866Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:28.806Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/maison-autonome-independante",
       "visualRefs": [
         "schema:isolatedHome"
       ],
-      "fingerprint": "925b85e2fea7a994a8c3d51a0be9a9db40155affef997a0c95d7ddcca5f2d898",
+      "fingerprint": "5cea49cc31e345ff531bd35024c6c6f2c69c5d08debf85d441bef34596653653",
       "contentHash": "4c8108113a9cd62addd911c812aa0979b656f58edeaea863cca60facd4d3e7c8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:43.694Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:30.058Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/ou-part-lenergie-dun-menage",
       "visualRefs": [
         "schema:householdEnergy"
       ],
-      "fingerprint": "6d6ad345b7787a72b3f24f7090acb62c5e380dfe21e5939f2f558356629b06dd",
+      "fingerprint": "b88cd43ac5ce7c6732732906804778b6ad870eb6c2b712b27812edfe52771c73",
       "contentHash": "9b7c7b8d39767da037ccb267d3307efd70220340c3e2270dae2f3641a4af19b6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:43.682Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:31.510Z"
     },
     {
       "path": "/energie/efficacite-et-sobriete/usages-et-consommation/pourquoi-un-appareil-en-veille-consomme-t-il-encore-de-l-electricite",
       "visualRefs": [
         "schema:standby"
       ],
-      "fingerprint": "a14d1677591b071187dc1ed83c8df27b5e50e0a0b6ba19572f05937f7b950b82",
+      "fingerprint": "9bd885c7615b53f0641b3de78fc100565943bc3fee471f823f1288c7cad2a4d6",
       "contentHash": "6539691c18a869ce3aba3236b19ab6a23906c60918022c1ade027593c0320567",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:43.748Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:33.019Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/charbon/charbon-bois",
       "visualRefs": [
         "schema:pyrolysis"
       ],
-      "fingerprint": "44ec54956a31ddde5643ff7e459f7edde624a6b0f40b41c6a84fc4df68691fdf",
+      "fingerprint": "20644826f8c8a435a687415ed7c103ec570c17ac47ac74263a8e3272d65de7ce",
       "contentHash": "93cd9d76e41cc22208497a4272bff330d68604b352d3b422bed6dc4410a7acc6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:43.714Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:34.575Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/charbon/charbon-premiere-source-delectricite",
       "visualRefs": [
         "schema:detailCoalSteam"
       ],
-      "fingerprint": "fa83995c857309c539bb17a1387930579553ac09bb6147f25ff6c92e6eca89ae",
+      "fingerprint": "25060ba647d9fbbc770fd7d90eb19a8acdd6467c2c349ff743a00df71f65a249",
       "contentHash": "b6e49a3780303f2b6a1a2d84dd95ba6a3e31dab93c5644b188a900d5d9964669",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:11.465Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:36.169Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/charbon/machine-vapeur",
       "visualRefs": [
         "schema:steamengine"
       ],
-      "fingerprint": "d5654fd56fd3d8851adccb67fd94602c2cac36eab55774c20abcbe8cd7bdee72",
+      "fingerprint": "82b42221c7983384e4cf06960ca598fc09f262eb0e7fe53a1b753bde8a7cfac3",
       "contentHash": "2d36ee7542bcad0284e354590acb5867026eda93a6ee1ad666e643725debf627",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:43.740Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:38.762Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/biogaz-gaz-sans-gisement",
       "visualRefs": [
         "schema:biogasdigester"
       ],
-      "fingerprint": "b1893bc97c8e35650b4c36f7216d325533f96b7df5936eb984532c1746852ddb",
+      "fingerprint": "dbf5bafb0bde0544b1f8c4252f0a679e167733a85b3923d0a41723750da24c13",
       "contentHash": "ade0ee4bd99e175a49a483ec35786e8414d4b2ee3a0f6d8c439724a77261b9ec",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:44.474Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:40.561Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/consommation-mondiale-petrole-gaz",
       "visualRefs": [
         "schema:detailFossilInputs"
       ],
-      "fingerprint": "befe6ab82dc939e6342ded3df4469349f8936624d29020592a89ea68fd863132",
+      "fingerprint": "9a53b8fc1f985c9f08a83af03036db4e9569a0f798953a840b217817b062ef40",
       "contentHash": "3e86dd2201b055d9d61217bd80fbcd8bc79aafefeab13f585aca221b675c3961",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:11.473Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:42.390Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/pourquoi-trouve-t-on-du-petrole-dans-nos-sacs-nos-vetements-et-nos-medicaments",
       "visualRefs": [
         "schema:petroleumMaterials"
       ],
-      "fingerprint": "1facb8747bf8ef5cc3bc9079b30d7305f809696c398b8714d7cb36ed5147c137",
+      "fingerprint": "2cbfc3405598c34457718bb42d989ac98582b021f5094efbcdb651b51cf4f161",
       "contentHash": "e85a6ba115d89f48e77a8b94e261e4ba0d528701899293bfecd60f94fb0fcb93",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:07.827Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:44.167Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/raffinage-du-petrole",
       "visualRefs": [
         "schema:refinery"
       ],
-      "fingerprint": "bda5ec3f8c6d8cd5a3b3847cfe88b0b513a9afc6a5f6895623733c7137230ad0",
+      "fingerprint": "a7ce64690cca8d8cd2c218a6e7e43f23734fa2d44ce7394b3af803a255c2d7dd",
       "contentHash": "185263b5e188e209161ab30c3ad49a41bf76c4b723a6f954adf89312c58bc2d9",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:44.500Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:46.370Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/comment-un-atome-qui-se-casse-peut-il-allumer-une-ampoule",
       "visualRefs": [
         "schema:fission"
       ],
-      "fingerprint": "056933485eed6408409ce57efc301d408ae79df9d6820f5c6e6d1aa6b1b2c403",
+      "fingerprint": "12c33b98f86c7704faed88e4f921f9162bf172e77d5ec292952d0b16613a7e5e",
       "contentHash": "9efc674903455325e6c734b8e98c45c7b660b4500fc0593519433e19f4a49d6e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:11.721Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:48.377Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/dechets-radioactifs-et-stockage",
       "visualRefs": [
         "schema:nuclearwaste"
       ],
-      "fingerprint": "cff1b9dde1e04b894a42622a6fdf08cd84730e54f62909094c41991c53591ee0",
+      "fingerprint": "e30135556d80636ef4c462486b3fe9e3c69c0f7b1da96ae2a9e1789600af3792",
       "contentHash": "4294813e494b01e9ed2901146e14cd665dbbb33dd2e89fb4ad8eca7bfde34c90",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:12.795Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:49.821Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/etat-du-parc-nucleaire-mondial",
       "visualRefs": [
         "schema:detailReactorFleet"
       ],
-      "fingerprint": "b9a0d6f34673ad77993ed2301ff569e5e76922560e6f68955c62ee75ef9b05b2",
+      "fingerprint": "0087a8ff98b74ee3980e6683a9439f1a9648620922be8e1115a2448add3290f9",
       "contentHash": "b12226649c83e00de56ff4f9bad8fc352328a991dc352635ce8033e9b7e36b06",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:12.733Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:51.518Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/fusion-nucleaire-etat-des-recherches",
       "visualRefs": [
         "schema:fusion"
       ],
-      "fingerprint": "5a3750638ad23e732a25c7728edd65d5964d78c8f00f0c02474b168bb499e034",
+      "fingerprint": "5cceaad1645fce2cb53150f2d4a8b46d61fb6d2d1f9e4a8bceb72885b89c0b1b",
       "contentHash": "88aa289c1d52386902cfd8e44bf582a605a42c724e850aa8d261241a4b184ad5",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:12.772Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:52.995Z"
     },
     {
       "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/pourquoi-y-a-t-il-de-la-radioactivite-naturelle-tout-autour-de-nous",
       "visualRefs": [
         "schema:backgroundrad"
       ],
-      "fingerprint": "49835ba34a2861041c72f7c7954747c19e691e4767da9486816c1ed0cc64764e",
+      "fingerprint": "30577d54b95428460920d2cf9795456ce3452508ce0358c24e9dfc0b3cd2689c",
       "contentHash": "7d987f879b0a4c057fa755b0a15d8efc2bae5527623c94340c6b505658e0166b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:12.761Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:54.326Z"
     },
     {
       "path": "/energie/energies-renouvelables/capter-transformer-stocker-energie-naturelle",
       "visualRefs": [
         "schema:energyServices"
       ],
-      "fingerprint": "d9fbddf5ee789e5bd38ce5a402ad7281f33eb662060434a3d0e40b74710c44af",
+      "fingerprint": "090576da3528657887aa15e86d4691e8710fccfbdc3850a183182536dc5bd3bc",
       "contentHash": "2c71cde82cedfb96454a1580f830f5f133fb3eebfdd4e43e44ab3148c98cf6ca",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:12.761Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:56.425Z"
     },
     {
       "path": "/energie/energies-renouvelables/eolien/comment-fonctionne-une-eolienne",
       "visualRefs": [
         "schema:wind"
       ],
-      "fingerprint": "0e0a47ab4b6dff2ff034006f3f70256ec12ff69a20312c60e1985621442c02aa",
+      "fingerprint": "e67c3b8593fb07cc30e26058316ca8081440cf607482a1b3461dcacbaefd4f6d",
       "contentHash": "4624b6be9384d15c423165d82435848591de61c447a533d4bc72dad2f0795cf5",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:44.527Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:57.616Z"
     },
     {
       "path": "/energie/energies-renouvelables/eolien/construire-petite-eolienne",
       "visualRefs": [
         "schema:detailRotorInduction"
       ],
-      "fingerprint": "7cf0410a2a64e28c2c0609f476db93ef5dff501043180a1708febef5c582574e",
+      "fingerprint": "4912e99060cfad09da78c06ca4761292658a9eb54fa9751f369317703c27de53",
       "contentHash": "ac0272cce3ca25ba785438a18dfe1062c667b7051c4a926e1bca49bc0cfa0c09",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:44.600Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:28:59.404Z"
     },
     {
       "path": "/energie/energies-renouvelables/eolien/moulins-vent",
       "visualRefs": [
         "schema:windmill"
       ],
-      "fingerprint": "156876d4a3bf54146b8a94b5d5a9ac7bd1c900d488602395f98fd45a866fdd8a",
+      "fingerprint": "0276201b20c3b086e54d9e89da4cf6352362d20194043f7274848e07cc22179a",
       "contentHash": "1be54653c44b02885ea390ffa57e671aa70c3847b19e576312b41433d9d3e104",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:44.636Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:01.842Z"
     },
     {
       "path": "/energie/energies-renouvelables/eolien/record-mondial-installations-eoliennes-2024",
       "visualRefs": [
         "schema:wind"
       ],
-      "fingerprint": "0e0a47ab4b6dff2ff034006f3f70256ec12ff69a20312c60e1985621442c02aa",
+      "fingerprint": "e67c3b8593fb07cc30e26058316ca8081440cf607482a1b3461dcacbaefd4f6d",
       "contentHash": "221bb9c461da63ac3bd5ad32a8ec01a1f2a909aaf94c50ec832d8c8650429976",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:44.604Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:03.622Z"
     },
     {
       "path": "/energie/energies-renouvelables/geothermie-chaleur-de-la-terre",
       "visualRefs": [
         "schema:geoloop"
       ],
-      "fingerprint": "51ee65423ee7123a04e55c60270593cadf5658e952f2826752ccff9070cb3b67",
+      "fingerprint": "5f01f9f3f43a37239f841695b75798346fc57a18f22fa00c3cb8db6682581797",
       "contentHash": "f8d3f1061337fdf43dcbed9f4ee396ea10e3772f959669b8f56e95e5bb09e6eb",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:45.269Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:05.867Z"
     },
     {
       "path": "/energie/energies-renouvelables/hydraulique/comment-un-barrage-transforme-t-il-l-eau-d-une-riviere-en-electricite",
       "visualRefs": [
         "schema:hydro"
       ],
-      "fingerprint": "bf5a4800c5c6f60b71423e69ff31daa6119777bf70e743fb5eab5ac2793878db",
+      "fingerprint": "865469ed57c663392f0a15c00312868338e8f05aa3bb56e578d4f9d52a7567c0",
       "contentHash": "a589d3349c15621a9eb9c94f103903eb58a976fe13799e848f7c50a0a74c9e62",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:45.259Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:07.481Z"
     },
     {
       "path": "/energie/energies-renouvelables/hydraulique/hydroelectricite-et-stockage-par-pompage",
       "visualRefs": [
         "schema:pumpedstorage"
       ],
-      "fingerprint": "cef32006d60a1aef32d0d0765bee4b0fb98c7290e994469c5039f0614c5d1c2a",
+      "fingerprint": "79515c8cfb6bd142f934dd92f32e58b3bf32940be1377f85582463183f6498fb",
       "contentHash": "1f1ea8469b5d566a99ccf52352b177123ecd55f7ea0c9e2b267641e6c925ec02",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:45.294Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:09.209Z"
     },
     {
       "path": "/energie/energies-renouvelables/hydraulique/les-hydroliennes-l-eolien-sous-marin",
       "visualRefs": [
         "schema:tidalturbine"
       ],
-      "fingerprint": "03cf6ae74011c654b3d1fc5d973916a6e0cb1b215e4fe63f742503ecbd4ef4fe",
+      "fingerprint": "7642612c83fca7a449ad18279b806d67c73a395fe107ad5b57de812b0ca3b7d7",
       "contentHash": "bfd6577b6ab449664818244d00c7d4ed209831bfdc6e826de1ea7877ad2f082d",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:45.366Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:10.819Z"
     },
     {
       "path": "/energie/energies-renouvelables/hydraulique/microcentrale-hydroelectrique",
       "visualRefs": [
         "schema:hydro"
       ],
-      "fingerprint": "bf5a4800c5c6f60b71423e69ff31daa6119777bf70e743fb5eab5ac2793878db",
+      "fingerprint": "865469ed57c663392f0a15c00312868338e8f05aa3bb56e578d4f9d52a7567c0",
       "contentHash": "afde4e3f0d63de944b04c76bf5380ed7d6a5efb1738da365c04da3264fb60c0e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:45.367Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:12.167Z"
     },
     {
       "path": "/energie/energies-renouvelables/hydraulique/moulin-eau",
       "visualRefs": [
         "schema:watermill"
       ],
-      "fingerprint": "0445684599d8a3af16e1f9b287ad8c3c4ae7cac9075799e9d2f3964ad4111ebf",
+      "fingerprint": "716a99d368519de539847bd5475018574dd5cda8328698ea1060136bca238b30",
       "contentHash": "11129bbef663c357d298b4c915ca483ea75eac998850e2962cd4cb413854839b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:45.371Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:13.811Z"
     },
     {
       "path": "/energie/energies-renouvelables/solaire/comment-fonctionne-une-cellule-photovoltaique",
       "visualRefs": [
         "schema:solar"
       ],
-      "fingerprint": "d9b0787ff5041e7c4e61080671e6716f4eeac7cbf0963c0bb38cc00a0c7a37e9",
+      "fingerprint": "879812c29ee68e0e749600665bc05c4dc05290c834a237681528c17b71adbe58",
       "contentHash": "4d620d61d367e3dafddcde7f0be485210d2625e7c1d0998a3456bca9612f8a45",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:57.295Z"
+      "evidence": "docs/qa/atlas-154/README.md",
+      "reviewedAt": "2027-01-01T15:29:15.185Z"
     },
     {
       "path": "/energie/energies-renouvelables/solaire/energies-renouvelables-panorama",

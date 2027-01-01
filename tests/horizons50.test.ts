@@ -72,7 +72,7 @@ it("keeps the total stored water constant while reversing transfers", () => {
   expect(levels[1]![0]).toBeGreaterThan(levels[0]![0]!);
   expect(levels[2]![0]).toBeLessThan(levels[1]![0]!);
 });
-it("draws a rigid 60-unit connecting rod and 31-unit crank over a full cycle", () => {
+it("checks the reference linkage and both ends of the Blender rod", () => {
   for (let a = 0; a < Math.PI * 2; a += 0.03) {
     const r = steamLink(a);
     expect(Math.hypot(r.cx - r.jointX, r.cy - 132)).toBeCloseTo(60, 10);
@@ -81,11 +81,12 @@ it("draws a rigid 60-unit connecting rod and 31-unit crank over a full cycle", (
     expect(r.pistonX + 8).toBeLessThan(177);
   }
   for (const s of [0, 1, 2]) {
-    const m = html("steamengine", s).match(
-      /data-steam-link="true" d="M([\d.]+) 132L([\d.]+) ([\d.]+)"/,
-    )!;
-    expect(m).not.toBeNull();
-    expect(Math.hypot(Number(m[2]) - Number(m[1]), Number(m[3]) - 132)).toBeCloseTo(60, 10);
+    const markup = html("steamengine", s);
+    const m = markup.match(/transform="translate\(([\d.]+) 0\) rotate\(([-.\d]+)\)"/);
+    const angle = (Number(markup.match(/--atlas-angle:([.\d]+)deg/)![1]) * Math.PI) / 180;
+    const tilt = (Number(m![2]) * Math.PI) / 180;
+    expect(Number(m![1]) + 9.9 * Math.cos(tilt)).toBeCloseTo(15.42 + 2.6 * Math.cos(angle), 10);
+    expect(9.9 * Math.sin(tilt)).toBeCloseTo(2.6 * Math.sin(angle), 10);
   }
 });
 it("projects three quarter great circles for the spherical octant", () => {

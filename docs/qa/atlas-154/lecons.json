@@ -1,0 +1,702 @@
+[
+  {
+    "rank": 1,
+    "ref": "LEC-AAFFCB7E6A31",
+    "path": "/corps-humain-et-sante/physiologie/immunite/comment-un-anticorps-reconnait-il-un-microbe",
+    "title": "Comment un anticorps reconnaît-il un microbe ?",
+    "visualRef": "schema:antibodyfit"
+  },
+  {
+    "rank": 2,
+    "ref": "LEC-BFC7C8A2218E",
+    "path": "/corps-humain-et-sante/physiologie/immunite/immunite-innee-et-adaptative",
+    "title": "Les deux systèmes de défense du corps",
+    "visualRef": "schema:editionImmuneTimeline"
+  },
+  {
+    "rank": 3,
+    "ref": "LEC-5F2F42CC2572",
+    "path": "/corps-humain-et-sante/physiologie/immunite/pourquoi-parle-t-on-d-inflammation-de-bas-grade",
+    "title": "Pourquoi parle-t-on d'inflammation de bas grade ?",
+    "visualRef": "schema:lowGradeInflammation"
+  },
+  {
+    "rank": 4,
+    "ref": "LEC-D86BE6ABCB42",
+    "path": "/corps-humain-et-sante/physiologie/microbiote/antibiotiques-et-microbiote",
+    "title": "Les antibiotiques abîment aussi les bonnes bactéries",
+    "visualRef": "schema:antibioticsGutCommunity"
+  },
+  {
+    "rank": 5,
+    "ref": "LEC-2D4C25E93F63",
+    "path": "/corps-humain-et-sante/physiologie/microbiote/comment-le-microbiote-d-un-bebe-se-met-il-en-place-apres-la-naissance",
+    "title": "Comment le microbiote d'un bébé se met-il en place après la naissance ?",
+    "visualRef": "schema:infantGutCommunity"
+  },
+  {
+    "rank": 6,
+    "ref": "LEC-6AA69B1C085E",
+    "path": "/corps-humain-et-sante/physiologie/microbiote/microbiote-intestinal-physiologie",
+    "title": "Le microbiote intestinal",
+    "visualRef": "schema:gutEcosystem"
+  },
+  {
+    "rank": 7,
+    "ref": "LEC-F43F0364C64E",
+    "path": "/corps-humain-et-sante/physiologie/sommeil/comment-le-corps-sait-il-l-heure-sans-regarder-une-montre",
+    "title": "Comment le corps sait-il l'heure sans regarder une montre ?",
+    "visualRef": "schema:bodyclock"
+  },
+  {
+    "rank": 8,
+    "ref": "LEC-BE91BD505D46",
+    "path": "/corps-humain-et-sante/physiologie/sommeil/cycles-du-sommeil-et-fonction-reparatrice",
+    "title": "Ce qui se passe pendant que vous dormez",
+    "visualRef": "schema:sleepnight"
+  },
+  {
+    "rank": 9,
+    "ref": "LEC-251D94B022C7",
+    "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-a-t-on-parfois-l-impression-de-tomber-juste-avant-de-s-endormir",
+    "title": "Pourquoi a-t-on parfois l'impression de tomber juste avant de s'endormir ?",
+    "visualRef": "schema:detailSleepStart"
+  },
+  {
+    "rank": 10,
+    "ref": "LEC-0FAB3FF6BA94",
+    "path": "/corps-humain-et-sante/physiologie/sommeil/pourquoi-manquer-de-sommeil-affaiblit-il-les-defenses-du-corps",
+    "title": "Pourquoi manquer de sommeil affaiblit-il les défenses du corps ?",
+    "visualRef": "schema:editionSleepDefenses"
+  },
+  {
+    "rank": 11,
+    "ref": "LEC-BCE5BDBBFD9D",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-fonctionne-le-depistage-organise-des-cancers-en-france",
+    "title": "Comment fonctionne le dépistage organisé des cancers en France ?",
+    "visualRef": "schema:screeningJourney"
+  },
+  {
+    "rank": 12,
+    "ref": "LEC-33F70FB94765",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/comment-verifie-t-on-qu-un-bebe-entend-bien-des-sa-naissance",
+    "title": "Comment vérifie-t-on qu'un bébé entend bien dès sa naissance ?",
+    "visualRef": "schema:detailEarScreen"
+  },
+  {
+    "rank": 13,
+    "ref": "LEC-6018D1F965A3",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/depistage/depistage-organise-des-cancers",
+    "title": "Le dépistage, utile mais pas sans risque",
+    "visualRef": "schema:editionScreeningGroups"
+  },
+  {
+    "rank": 14,
+    "ref": "LEC-DA55F469A882",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/kit-urgence-72-heures",
+    "title": "Le kit d'urgence pour tenir 72 heures",
+    "visualRef": "schema:emergencyKitContents"
+  },
+  {
+    "rank": 15,
+    "ref": "LEC-BD342AB1DE14",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/regle-des-trois-priorites-survie",
+    "title": "Les priorités de survie, la règle des trois",
+    "visualRef": "schema:emergencyPriorities"
+  },
+  {
+    "rank": 16,
+    "ref": "LEC-FA30846DCFE5",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/comment-la-variole-a-t-elle-disparu-de-la-planete",
+    "title": "Comment la variole a-t-elle disparu de la planète ?",
+    "visualRef": "schema:smallpoxFieldResponse"
+  },
+  {
+    "rank": 17,
+    "ref": "LEC-CD8410044A71",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/le-calendrier-vaccinal-recommande-selon-les-ages-de-la-vie",
+    "title": "Le calendrier vaccinal recommandé selon les âges de la vie",
+    "visualRef": "schema:vaccineRecord"
+  },
+  {
+    "rank": 18,
+    "ref": "LEC-4EE2C9138F40",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/principe-de-la-vaccination-et-immunite-collective",
+    "title": "Comment marche un vaccin",
+    "visualRef": "schema:vaccineRecognition"
+  },
+  {
+    "rank": 19,
+    "ref": "LEC-58DAB912F054",
+    "path": "/corps-humain-et-sante/prevention-et-sante-publique/vaccination/vaccins-a-arn-messager",
+    "title": "Les vaccins à ARN messager",
+    "visualRef": "schema:mrnavaccine"
+  },
+  {
+    "rank": 20,
+    "ref": "LEC-0B835B9FDE7F",
+    "path": "/droit-et-justice/droit-prive/droit-civil/bail-habitation",
+    "title": "Le bail d'habitation",
+    "visualRef": "schema:editionRentedRooms"
+  },
+  {
+    "rank": 21,
+    "ref": "LEC-5D5A3298EF3E",
+    "path": "/droit-et-justice/droit-prive/droit-civil/code-civil-des-francais-1804",
+    "title": "Le Code civil de 1804",
+    "visualRef": "schema:detailCivilCode"
+  },
+  {
+    "rank": 22,
+    "ref": "LEC-C943C02A6D3A",
+    "path": "/droit-et-justice/droit-prive/droit-civil/contrat-conditions-de-validite",
+    "title": "Ce qui rend un contrat valable",
+    "visualRef": "schema:editionContractTerms"
+  },
+  {
+    "rank": 23,
+    "ref": "LEC-69409007F5E2",
+    "path": "/droit-et-justice/droit-prive/droit-civil/la-possession-et-la-propriete-deux-notions-distinctes",
+    "title": "La possession et la propriété, deux notions distinctes",
+    "visualRef": "schema:editionHoldingTitle"
+  },
+  {
+    "rank": 24,
+    "ref": "LEC-70722209BDDF",
+    "path": "/droit-et-justice/droit-prive/droit-civil/le-contrat-d-assurance-principes-de-base",
+    "title": "Le contrat d'assurance, principes de base",
+    "visualRef": "schema:editionSharedRisk"
+  },
+  {
+    "rank": 25,
+    "ref": "LEC-9B2D5B1D3F71",
+    "path": "/droit-et-justice/droit-prive/droit-civil/pourquoi-un-enfant-ne-peut-il-pas-signer-seul-tous-les-contrats",
+    "title": "Pourquoi un enfant ne peut-il pas signer seul tous les contrats ?",
+    "visualRef": "schema:minorContractPapers"
+  },
+  {
+    "rank": 26,
+    "ref": "LEC-4A3D503137D0",
+    "path": "/droit-et-justice/droit-prive/droit-civil/propriete-cadastre",
+    "title": "La propriété et le cadastre",
+    "visualRef": "schema:detailParcelTitle"
+  },
+  {
+    "rank": 27,
+    "ref": "LEC-3C0693E20053",
+    "path": "/droit-et-justice/droit-prive/droit-civil/qu-est-ce-qui-distingue-le-droit-d-auteur-le-brevet-et-la-marque",
+    "title": "Qu'est-ce qui distingue le droit d'auteur, le brevet et la marque ?",
+    "visualRef": "schema:detailInventionRights"
+  },
+  {
+    "rank": 28,
+    "ref": "LEC-A33AAA628409",
+    "path": "/droit-et-justice/droit-prive/droit-civil/responsabilite-civile-et-reparation",
+    "title": "Réparer le dommage que l'on cause",
+    "visualRef": "schema:editionLiabilityChain"
+  },
+  {
+    "rank": 29,
+    "ref": "LEC-1C7618E0FBD2",
+    "path": "/droit-et-justice/droit-prive/droit-civil/une-plateforme-est-elle-responsable-des-contenus-que-ses-utilisateurs-publient",
+    "title": "Une plateforme est-elle responsable des contenus que ses utilisateurs publient ?",
+    "visualRef": "schema:platformResponsibility"
+  },
+  {
+    "rank": 30,
+    "ref": "LEC-89F9D3BC2AA1",
+    "path": "/droit-et-justice/droit-prive/droit-penal/abolition-peine-de-mort-france-1981",
+    "title": "L'abolition de la peine de mort en France",
+    "visualRef": "schema:deathPenaltyAbolition"
+  },
+  {
+    "rank": 31,
+    "ref": "LEC-28D9BA2F06E3",
+    "path": "/droit-et-justice/droit-prive/droit-penal/comment-la-loi-decide-t-elle-qu-on-avait-le-droit-de-se-defendre",
+    "title": "Comment la loi décide-t-elle qu'on avait le droit de se défendre ?",
+    "visualRef": "schema:lawfulDefenseEvidence"
+  },
+  {
+    "rank": 32,
+    "ref": "LEC-FA763CE1D1BE",
+    "path": "/droit-et-justice/droit-prive/droit-penal/prescription-en-matiere-penale",
+    "title": "Pourquoi les infractions se prescrivent",
+    "visualRef": "schema:limitationTimeline"
+  },
+  {
+    "rank": 33,
+    "ref": "LEC-25E0C199082C",
+    "path": "/droit-et-justice/droit-prive/droit-penal/principes-du-droit-penal",
+    "title": "Ce que la loi interdit et pourquoi",
+    "visualRef": "schema:offenceClassification"
+  },
+  {
+    "rank": 34,
+    "ref": "LEC-D06F48C921B3",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/comment-peut-on-aller-en-justice-quand-on-n-a-pas-d-argent",
+    "title": "Comment peut-on aller en justice quand on n'a pas d'argent ?",
+    "visualRef": "schema:editionLegalAccess"
+  },
+  {
+    "rank": 35,
+    "ref": "LEC-EF950C323765",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/garde-a-vue-et-droits-de-la-defense",
+    "title": "La garde à vue",
+    "visualRef": "schema:custodySafeguards"
+  },
+  {
+    "rank": 36,
+    "ref": "LEC-1DBA3FCF104D",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/mediation-arbitrage",
+    "title": "La médiation et l'arbitrage",
+    "visualRef": "schema:editionMediationRoom"
+  },
+  {
+    "rank": 37,
+    "ref": "LEC-71010854325E",
+    "path": "/droit-et-justice/droit-prive/procedure-et-preuve/presomption-dinnocence-et-charge-de-la-preuve",
+    "title": "La présomption d'innocence",
+    "visualRef": "schema:editionProofBurden"
+  },
+  {
+    "rank": 38,
+    "ref": "LEC-4CC37769F27A",
+    "path": "/droit-et-justice/droit-public/droit-constitutionnel/constitution-du-4-octobre-1958",
+    "title": "La Constitution de 1958",
+    "visualRef": "schema:editionConstitutionMap"
+  },
+  {
+    "rank": 39,
+    "ref": "LEC-73D7AD7AEE0C",
+    "path": "/droit-et-justice/droit-public/droit-constitutionnel/ecrire-constitution",
+    "title": "Écrire une constitution",
+    "visualRef": "schema:constitutionWorkshop"
+  },
+  {
+    "rank": 40,
+    "ref": "LEC-05BCE489DFD9",
+    "path": "/droit-et-justice/droit-public/droit-constitutionnel/pourquoi-une-loi-ne-peut-elle-pas-contredire-la-constitution",
+    "title": "Pourquoi une loi ne peut-elle pas contredire la Constitution ?",
+    "visualRef": "schema:detailNormReview"
+  },
+  {
+    "rank": 41,
+    "ref": "LEC-99816453E8BA",
+    "path": "/droit-et-justice/droit-public/droit-constitutionnel/separation-des-pouvoirs",
+    "title": "La séparation des pouvoirs",
+    "visualRef": "schema:detailSeparateInstitutions"
+  },
+  {
+    "rank": 42,
+    "ref": "LEC-F01248F4935F",
+    "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/comment-la-loi-protege-t-elle-la-nature-dans-un-parc-national",
+    "title": "Comment la loi protège-t-elle la nature dans un parc national ?",
+    "visualRef": "schema:editionParkZoning"
+  },
+  {
+    "rank": 43,
+    "ref": "LEC-9202061CE6AB",
+    "path": "/droit-et-justice/droit-public/droit-de-lenvironnement/principe-de-precaution",
+    "title": "Le principe de précaution",
+    "visualRef": "schema:editionUncertaintyPrecaution"
+  },
+  {
+    "rank": 44,
+    "ref": "LEC-52040058E047",
+    "path": "/droit-et-justice/droit-public/droit-international/cour-penale-internationale-statut-de-rome",
+    "title": "La Cour pénale internationale",
+    "visualRef": "schema:editionInternationalCourt"
+  },
+  {
+    "rank": 45,
+    "ref": "LEC-BEB537947805",
+    "path": "/droit-et-justice/droit-public/droit-international/un-contenu-fabrique-par-une-ia-doit-il-etre-signale-comme-tel",
+    "title": "Un contenu fabriqué par une IA doit-il être signalé comme tel ?",
+    "visualRef": "schema:aiDisclosureLayers"
+  },
+  {
+    "rank": 46,
+    "ref": "LEC-2E04F44E132A",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/comment-la-loi-protege-t-elle-nos-donnees-personnelles-sur-internet",
+    "title": "Comment la loi protège-t-elle nos données personnelles sur Internet ?",
+    "visualRef": "schema:editionPersonalData"
+  },
+  {
+    "rank": 47,
+    "ref": "LEC-AFA99A765FFA",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/declaration-universelle-droits-homme-1948",
+    "title": "La Déclaration universelle des droits de l'homme",
+    "visualRef": "schema:editionDeclarationRights"
+  },
+  {
+    "rank": 48,
+    "ref": "LEC-FB532AC07EBE",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/liberte-dexpression-et-ses-limites",
+    "title": "La liberté d'expression et ses limites",
+    "visualRef": "schema:editionExpressionBounds"
+  },
+  {
+    "rank": 49,
+    "ref": "LEC-D22313FF0B29",
+    "path": "/droit-et-justice/justice-et-institutions/droits-fondamentaux/pourquoi-chacun-a-t-il-droit-a-un-tribunal-independant-et-impartial",
+    "title": "Pourquoi chacun a-t-il droit à un tribunal indépendant et impartial ?",
+    "visualRef": "schema:editionIndependentCourt"
+  },
+  {
+    "rank": 50,
+    "ref": "LEC-38C6CAC4D45C",
+    "path": "/droit-et-justice/justice-et-institutions/metiers-du-droit/metiers-de-la-justice",
+    "title": "Qui fait quoi dans un tribunal",
+    "visualRef": "schema:detailCourtroomRoles"
+  },
+  {
+    "rank": 51,
+    "ref": "LEC-72EC3BEB06B1",
+    "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-des-citoyens-tires-au-sort-jugent-ils-les-crimes",
+    "title": "Comment des citoyens tirés au sort jugent-ils les crimes ?",
+    "visualRef": "schema:jurySeats"
+  },
+  {
+    "rank": 52,
+    "ref": "LEC-4A8424C1CA3C",
+    "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/comment-juge-t-on-un-mineur-qui-a-commis-une-infraction",
+    "title": "Comment juge-t-on un mineur qui a commis une infraction ?",
+    "visualRef": "schema:youthJusticeTwoTimes"
+  },
+  {
+    "rank": 53,
+    "ref": "LEC-5D2C013A119D",
+    "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/organisation-tribunaux-en-france",
+    "title": "Comment sont organisés les tribunaux",
+    "visualRef": "schema:editionCourtLevels"
+  },
+  {
+    "rank": 54,
+    "ref": "LEC-7746759BADE3",
+    "path": "/droit-et-justice/justice-et-institutions/organisation-judiciaire/pourquoi-la-france-a-t-elle-deux-ordres-de-juridictions-judiciaire-et-administratif",
+    "title": "Pourquoi la France a-t-elle deux ordres de juridictions, judiciaire et administratif ?",
+    "visualRef": "schema:editionTwoJurisdictions"
+  },
+  {
+    "rank": 55,
+    "ref": "LEC-1E3DD58CFBDF",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/credit-consommation",
+    "title": "Le crédit à la consommation",
+    "visualRef": "schema:editionLoanSchedule"
+  },
+  {
+    "rank": 56,
+    "ref": "LEC-2921507FC8C6",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/la-garantie-legale-de-conformite",
+    "title": "La garantie légale de conformité",
+    "visualRef": "schema:editionGoodsConformity"
+  },
+  {
+    "rank": 57,
+    "ref": "LEC-9B72B23D63CE",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/peut-on-changer-d-avis-apres-un-achat-en-ligne",
+    "title": "Peut-on changer d'avis après un achat en ligne ?",
+    "visualRef": "schema:editionOrderReturn"
+  },
+  {
+    "rank": 58,
+    "ref": "LEC-74F0B4687D0B",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-de-la-consommation/pourquoi-une-publicite-n-a-t-elle-pas-le-droit-de-tromper",
+    "title": "Pourquoi une publicité n'a-t-elle pas le droit de tromper ?",
+    "visualRef": "schema:editionAdvertisingClaims"
+  },
+  {
+    "rank": 59,
+    "ref": "LEC-CDA31CD77696",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/comment-les-salaries-ont-ils-obtenu-cinq-semaines-de-conges-payes",
+    "title": "Comment les salariés ont-ils obtenu cinq semaines de congés payés ?",
+    "visualRef": "schema:editionVacationTimeline"
+  },
+  {
+    "rank": 60,
+    "ref": "LEC-B69BEC466527",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/contrat-de-travail-et-licenciement",
+    "title": "Le contrat de travail",
+    "visualRef": "schema:editionEmploymentExchange"
+  },
+  {
+    "rank": 61,
+    "ref": "LEC-AEF8066F89CF",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/droit-de-greve",
+    "title": "Le droit de grève",
+    "visualRef": "schema:editionStrikeDialogue"
+  },
+  {
+    "rank": 62,
+    "ref": "LEC-B89D02341D37",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/le-bulletin-de-salaire-comment-le-lire",
+    "title": "Le bulletin de salaire, comment le lire",
+    "visualRef": "schema:detailPayslipFlow"
+  },
+  {
+    "rank": 63,
+    "ref": "LEC-84B2BD0DA69D",
+    "path": "/droit-et-justice/vie-quotidienne-et-droit/droit-du-travail/quelles-sont-les-regles-du-teletravail-pour-un-salarie-en-france",
+    "title": "Quelles sont les règles du télétravail pour un salarié en France ?",
+    "visualRef": "schema:editionRemoteWork"
+  },
+  {
+    "rank": 64,
+    "ref": "LEC-A122B9AAE1DA",
+    "path": "/energie/efficacite-et-sobriete/efficacite-energetique/cogeneration",
+    "title": "La cogénération",
+    "visualRef": "schema:cogeneration"
+  },
+  {
+    "rank": 65,
+    "ref": "LEC-BA1CDF1AB463",
+    "path": "/energie/efficacite-et-sobriete/efficacite-energetique/comment-un-double-vitrage-garde-t-il-la-chaleur-dans-la-maison",
+    "title": "Comment un double vitrage garde-t-il la chaleur dans la maison ?",
+    "visualRef": "schema:glazing"
+  },
+  {
+    "rank": 66,
+    "ref": "LEC-9CB76F443212",
+    "path": "/energie/efficacite-et-sobriete/efficacite-energetique/comment-une-led-fabrique-t-elle-de-la-lumiere-sans-chauffer-de-filament",
+    "title": "Comment une LED fabrique-t-elle de la lumière sans chauffer de filament ?",
+    "visualRef": "schema:led"
+  },
+  {
+    "rank": 67,
+    "ref": "LEC-18226ED00A76",
+    "path": "/energie/efficacite-et-sobriete/efficacite-energetique/comment-une-pompe-a-chaleur-chauffe-t-elle-avec-l-air-froid-du-dehors",
+    "title": "Comment une pompe à chaleur chauffe-t-elle avec l'air froid du dehors ?",
+    "visualRef": "schema:heatpump"
+  },
+  {
+    "rank": 68,
+    "ref": "LEC-F788D203EF2D",
+    "path": "/energie/efficacite-et-sobriete/efficacite-energetique/efficacite-energetique-et-effet-rebond",
+    "title": "L'efficacité énergétique et l'effet rebond",
+    "visualRef": "schema:rebound"
+  },
+  {
+    "rank": 69,
+    "ref": "LEC-CC56946C1DF5",
+    "path": "/energie/efficacite-et-sobriete/efficacite-energetique/isoler-batiment",
+    "title": "Isoler un bâtiment",
+    "visualRef": "schema:insulation"
+  },
+  {
+    "rank": 70,
+    "ref": "LEC-FA6DCA20A885",
+    "path": "/energie/efficacite-et-sobriete/efficacite-energetique/pourquoi-une-maison-aux-murs-epais-de-pierre-ou-de-terre-reste-t-elle-fraiche-en-ete",
+    "title": "Pourquoi une maison aux murs épais de pierre ou de terre reste-t-elle fraîche en été ?",
+    "visualRef": "schema:thermalmass"
+  },
+  {
+    "rank": 71,
+    "ref": "LEC-056F72B602DA",
+    "path": "/energie/efficacite-et-sobriete/usages-et-consommation/bois-chauffage",
+    "title": "Le bois de chauffage",
+    "visualRef": "schema:firewood"
+  },
+  {
+    "rank": 72,
+    "ref": "LEC-6861ACBA3127",
+    "path": "/energie/efficacite-et-sobriete/usages-et-consommation/d-ou-vient-l-electricite-que-l-on-consomme-en-france",
+    "title": "D'où vient l'électricité que l'on consomme en France ?",
+    "visualRef": "schema:detailFrenchGridFlows"
+  },
+  {
+    "rank": 73,
+    "ref": "LEC-92C12B180D54",
+    "path": "/energie/efficacite-et-sobriete/usages-et-consommation/energie-primaire-et-energie-finale",
+    "title": "Énergie primaire et énergie finale",
+    "visualRef": "schema:energychain"
+  },
+  {
+    "rank": 74,
+    "ref": "LEC-09F15B5EC1AB",
+    "path": "/energie/efficacite-et-sobriete/usages-et-consommation/maison-autonome-independante",
+    "title": "La maison autonome, vivre sans dépendre des réseaux",
+    "visualRef": "schema:isolatedHome"
+  },
+  {
+    "rank": 75,
+    "ref": "LEC-461D8B0B8E03",
+    "path": "/energie/efficacite-et-sobriete/usages-et-consommation/ou-part-lenergie-dun-menage",
+    "title": "Où part vraiment l'énergie d'un foyer",
+    "visualRef": "schema:householdEnergy"
+  },
+  {
+    "rank": 76,
+    "ref": "LEC-042806B5CF04",
+    "path": "/energie/efficacite-et-sobriete/usages-et-consommation/pourquoi-un-appareil-en-veille-consomme-t-il-encore-de-l-electricite",
+    "title": "Pourquoi un appareil en veille consomme-t-il encore de l'électricité ?",
+    "visualRef": "schema:standby"
+  },
+  {
+    "rank": 77,
+    "ref": "LEC-1524E0333950",
+    "path": "/energie/energies-fossiles-et-nucleaire/charbon/charbon-bois",
+    "title": "Le charbon de bois",
+    "visualRef": "schema:pyrolysis"
+  },
+  {
+    "rank": 78,
+    "ref": "LEC-D52DED1AA899",
+    "path": "/energie/energies-fossiles-et-nucleaire/charbon/charbon-premiere-source-delectricite",
+    "title": "Le charbon, toujours première source d'électricité",
+    "visualRef": "schema:detailCoalSteam"
+  },
+  {
+    "rank": 79,
+    "ref": "LEC-B99970A4E06A",
+    "path": "/energie/energies-fossiles-et-nucleaire/charbon/machine-vapeur",
+    "title": "La machine à vapeur",
+    "visualRef": "schema:steamengine"
+  },
+  {
+    "rank": 80,
+    "ref": "LEC-83AAE6EB7486",
+    "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/biogaz-gaz-sans-gisement",
+    "title": "Le biogaz, du gaz sans gisement",
+    "visualRef": "schema:biogasdigester"
+  },
+  {
+    "rank": 81,
+    "ref": "LEC-023E954E9E09",
+    "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/consommation-mondiale-petrole-gaz",
+    "title": "Pétrole et gaz, pourquoi ils sont si difficiles à remplacer",
+    "visualRef": "schema:detailFossilInputs"
+  },
+  {
+    "rank": 82,
+    "ref": "LEC-366BA0AF158E",
+    "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/pourquoi-trouve-t-on-du-petrole-dans-nos-sacs-nos-vetements-et-nos-medicaments",
+    "title": "Pourquoi trouve-t-on du pétrole dans nos sacs, nos vêtements et nos médicaments ?",
+    "visualRef": "schema:petroleumMaterials"
+  },
+  {
+    "rank": 83,
+    "ref": "LEC-78AC0B04F9E0",
+    "path": "/energie/energies-fossiles-et-nucleaire/hydrocarbures/raffinage-du-petrole",
+    "title": "Le raffinage du pétrole",
+    "visualRef": "schema:refinery"
+  },
+  {
+    "rank": 84,
+    "ref": "LEC-98CFDA35E5AE",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/comment-un-atome-qui-se-casse-peut-il-allumer-une-ampoule",
+    "title": "Comment un atome qui se casse peut-il allumer une ampoule ?",
+    "visualRef": "schema:fission"
+  },
+  {
+    "rank": 85,
+    "ref": "LEC-8D0218E442E0",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/dechets-radioactifs-et-stockage",
+    "title": "Les déchets radioactifs",
+    "visualRef": "schema:nuclearwaste"
+  },
+  {
+    "rank": 86,
+    "ref": "LEC-50B0BD6E583E",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/etat-du-parc-nucleaire-mondial",
+    "title": "Le parc nucléaire mondial",
+    "visualRef": "schema:detailReactorFleet"
+  },
+  {
+    "rank": 87,
+    "ref": "LEC-EC8F673B8447",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/fusion-nucleaire-etat-des-recherches",
+    "title": "La fusion nucléaire",
+    "visualRef": "schema:fusion"
+  },
+  {
+    "rank": 88,
+    "ref": "LEC-BA0160AA9CE2",
+    "path": "/energie/energies-fossiles-et-nucleaire/nucleaire/pourquoi-y-a-t-il-de-la-radioactivite-naturelle-tout-autour-de-nous",
+    "title": "Pourquoi y a-t-il de la radioactivité naturelle tout autour de nous ?",
+    "visualRef": "schema:backgroundrad"
+  },
+  {
+    "rank": 89,
+    "ref": "LEC-CEC8F9BEDBD7",
+    "path": "/energie/energies-renouvelables/capter-transformer-stocker-energie-naturelle",
+    "title": "Capter, transformer et stocker l'énergie de la nature",
+    "visualRef": "schema:energyServices"
+  },
+  {
+    "rank": 90,
+    "ref": "LEC-8BED11E4076B",
+    "path": "/energie/energies-renouvelables/eolien/comment-fonctionne-une-eolienne",
+    "title": "Comment fonctionne une éolienne",
+    "visualRef": "schema:wind"
+  },
+  {
+    "rank": 91,
+    "ref": "LEC-88FED6DA467B",
+    "path": "/energie/energies-renouvelables/eolien/construire-petite-eolienne",
+    "title": "Construire une petite éolienne",
+    "visualRef": "schema:detailRotorInduction"
+  },
+  {
+    "rank": 92,
+    "ref": "LEC-D42DFA4102F4",
+    "path": "/energie/energies-renouvelables/eolien/moulins-vent",
+    "title": "Les moulins à vent",
+    "visualRef": "schema:windmill"
+  },
+  {
+    "rank": 93,
+    "ref": "LEC-649033EF8DF5",
+    "path": "/energie/energies-renouvelables/eolien/record-mondial-installations-eoliennes-2024",
+    "title": "L'éolien, année record en 2024",
+    "visualRef": "schema:wind"
+  },
+  {
+    "rank": 94,
+    "ref": "LEC-9514752EEB2B",
+    "path": "/energie/energies-renouvelables/geothermie-chaleur-de-la-terre",
+    "title": "La géothermie, la chaleur de la Terre",
+    "visualRef": "schema:geoloop"
+  },
+  {
+    "rank": 95,
+    "ref": "LEC-461055011802",
+    "path": "/energie/energies-renouvelables/hydraulique/comment-un-barrage-transforme-t-il-l-eau-d-une-riviere-en-electricite",
+    "title": "Comment un barrage transforme-t-il l'eau d'une rivière en électricité ?",
+    "visualRef": "schema:hydro"
+  },
+  {
+    "rank": 96,
+    "ref": "LEC-94E54B9E69B7",
+    "path": "/energie/energies-renouvelables/hydraulique/hydroelectricite-et-stockage-par-pompage",
+    "title": "L'hydroélectricité",
+    "visualRef": "schema:pumpedstorage"
+  },
+  {
+    "rank": 97,
+    "ref": "LEC-C924B477373F",
+    "path": "/energie/energies-renouvelables/hydraulique/les-hydroliennes-l-eolien-sous-marin",
+    "title": "Les hydroliennes et l'énergie des marées",
+    "visualRef": "schema:tidalturbine"
+  },
+  {
+    "rank": 98,
+    "ref": "LEC-D75311B80120",
+    "path": "/energie/energies-renouvelables/hydraulique/microcentrale-hydroelectrique",
+    "title": "La microcentrale hydroélectrique",
+    "visualRef": "schema:hydro"
+  },
+  {
+    "rank": 99,
+    "ref": "LEC-46232B9F5B8F",
+    "path": "/energie/energies-renouvelables/hydraulique/moulin-eau",
+    "title": "Le moulin à eau",
+    "visualRef": "schema:watermill"
+  },
+  {
+    "rank": 100,
+    "ref": "LEC-6FAD32C350CA",
+    "path": "/energie/energies-renouvelables/solaire/comment-fonctionne-une-cellule-photovoltaique",
+    "title": "Comment un panneau solaire produit de l'électricité",
+    "visualRef": "schema:solar"
+  }
+]
