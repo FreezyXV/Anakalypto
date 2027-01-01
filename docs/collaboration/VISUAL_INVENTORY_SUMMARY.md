@@ -2,40 +2,40 @@
 
 Photographie de la file backend exportée le 2027-01-01. L’export lit les états des leçons publiées. L’objectif porte sur un catalogue d’environ 1 000 leçons.
 
-| État | Nombre |
-| --- | ---: |
-| Leçons publiées | 948 |
-| Leçons avec schéma éditorial | 948 |
-| Nombre de schémas éditoriaux | 965 |
-| Leçons avec dessin ou atelier | 948 |
-| Sans aucun visuel | 0 |
-| Illustration incluse et vérifiée | 948 |
-| En attente de dessin spécifique | 0 |
-| À vérifier | 0 |
-| À améliorer, défaut enregistré | 0 |
-| Réservées, sous-ensemble non additionnable | 0 |
+| État                                       | Nombre |
+| ------------------------------------------ | -----: |
+| Leçons publiées                            |    948 |
+| Leçons avec schéma éditorial               |    948 |
+| Nombre de schémas éditoriaux               |    965 |
+| Leçons avec dessin ou atelier              |    948 |
+| Sans aucun visuel                          |      0 |
+| Illustration incluse et vérifiée           |    948 |
+| En attente de dessin spécifique            |      0 |
+| À vérifier                                 |      0 |
+| À améliorer, défaut enregistré             |      0 |
+| Réservées, sous-ensemble non additionnable |      0 |
 
-| Domaine | Publiées | Prêtes | À améliorer | À vérifier | Sans dessin |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| aeronautique | 37 | 37 | 0 | 0 | 0 |
-| alimentation-et-nutrition | 92 | 92 | 0 | 0 | 0 |
-| arts-et-culture | 43 | 43 | 0 | 0 | 0 |
-| automobile | 90 | 90 | 0 | 0 | 0 |
-| communication-et-medias | 45 | 45 | 0 | 0 | 0 |
-| corps-humain-et-sante | 65 | 65 | 0 | 0 | 0 |
-| droit-et-justice | 44 | 44 | 0 | 0 | 0 |
-| energie | 60 | 60 | 0 | 0 | 0 |
-| environnement-et-climat | 40 | 40 | 0 | 0 | 0 |
-| espace-et-astronomie | 37 | 37 | 0 | 0 | 0 |
-| geographie-et-territoires | 37 | 37 | 0 | 0 | 0 |
-| industries | 41 | 41 | 0 | 0 | 0 |
-| intelligence-artificielle | 23 | 23 | 0 | 0 | 0 |
-| micro-informatique-et-informatique | 43 | 43 | 0 | 0 | 0 |
-| sciences-du-vivant-appliquees | 46 | 46 | 0 | 0 | 0 |
-| sciences-fondamentales | 67 | 67 | 0 | 0 | 0 |
-| sciences-humaines-et-sociales | 58 | 58 | 0 | 0 | 0 |
-| sport-et-sciences-du-mouvement | 36 | 36 | 0 | 0 | 0 |
-| technologies-et-ingenierie | 44 | 44 | 0 | 0 | 0 |
+| Domaine                            | Publiées | Prêtes | À améliorer | À vérifier | Sans dessin |
+| ---------------------------------- | -------: | -----: | ----------: | ---------: | ----------: |
+| aeronautique                       |       37 |     37 |           0 |          0 |           0 |
+| alimentation-et-nutrition          |       92 |     92 |           0 |          0 |           0 |
+| arts-et-culture                    |       43 |     43 |           0 |          0 |           0 |
+| automobile                         |       90 |     90 |           0 |          0 |           0 |
+| communication-et-medias            |       45 |     45 |           0 |          0 |           0 |
+| corps-humain-et-sante              |       65 |     65 |           0 |          0 |           0 |
+| droit-et-justice                   |       44 |     44 |           0 |          0 |           0 |
+| energie                            |       60 |     60 |           0 |          0 |           0 |
+| environnement-et-climat            |       40 |     40 |           0 |          0 |           0 |
+| espace-et-astronomie               |       37 |     37 |           0 |          0 |           0 |
+| geographie-et-territoires          |       37 |     37 |           0 |          0 |           0 |
+| industries                         |       41 |     41 |           0 |          0 |           0 |
+| intelligence-artificielle          |       23 |     23 |           0 |          0 |           0 |
+| micro-informatique-et-informatique |       43 |     43 |           0 |          0 |           0 |
+| sciences-du-vivant-appliquees      |       46 |     46 |           0 |          0 |           0 |
+| sciences-fondamentales             |       67 |     67 |           0 |          0 |           0 |
+| sciences-humaines-et-sociales      |       58 |     58 |           0 |          0 |           0 |
+| sport-et-sciences-du-mouvement     |       36 |     36 |           0 |          0 |           0 |
+| technologies-et-ingenierie         |       44 |     44 |           0 |          0 |           0 |
 
 [Références complètes](VISUAL_INVENTORY.csv) · [Travail restant](VISUAL_BACKLOG.csv) · [États backend JSON](ILLUSTRATION_STATUS.json) · [Guide des agents](ILLUSTRATION_BACKEND.md).
 
