@@ -1,3 +1,4 @@
+import { networksPlate } from "./refined/atlas/Networks";
 import { mobilityPlate } from "./refined/atlas/Mobility";
 import { culturePlate } from "./refined/atlas/Culture";
 import { nutritionPlate } from "./refined/atlas/Nutrition";
@@ -108,6 +109,7 @@ export function LessonDiagramCanvas({
   );
   const variant = naturalistVariant(lessonPath);
   const nutrition =
+    networksPlate(spec, frame, lessonPath) ??
     mobilityPlate(spec, frame, lessonPath) ??
     culturePlate(spec, frame) ??
     nutritionPlate(spec, frame);

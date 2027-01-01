@@ -1,3 +1,4 @@
+import atlas153 from "../docs/qa/atlas-153/rendus.json";
 import atlas152 from "../docs/qa/atlas-152/rendus.json";
 import atlas149 from "../docs/qa/atlas-149/rendus.json";
 import { hasReviewedDiagram, reviewedDiagramHashes } from "./fixtures/reviewedVisuals";
@@ -64,7 +65,7 @@ it("preserves the historical layouts of 345 drawings with documented revisions",
 });
 
 it("matches the audited revision of every state in each reviewed diagram", () => {
-  expect(Object.keys(reviewedDiagramHashes)).toHaveLength(692);
+  expect(Object.keys(reviewedDiagramHashes)).toHaveLength(715);
   for (const [id, hashes] of Object.entries(reviewedDiagramHashes)) {
     const spec = LESSON_DIAGRAMS.find((diagram) => diagram.id === id);
     expect(spec, id).toBeDefined();
@@ -79,6 +80,7 @@ it("uses the distinct Atlas framing for the three lessons sharing a mechanism", 
   for (const [lessonPath, hashes] of Object.entries({
     ...atlas149.variants,
     ...atlas152.variants,
+    ...atlas153.variants,
   })) {
     const spec = getLessonDiagram(lessonPath);
     expect(spec, lessonPath).toBeDefined();
@@ -95,5 +97,17 @@ it("uses the distinct Atlas framing for the three lessons sharing a mechanism", 
     );
     expect(signature, lessonPath).toEqual(hashes);
     expect(signature, lessonPath).not.toEqual(reviewedDiagramHashes[spec!.id]);
+  }
+});
+
+it("retains the shared Atlas variant on article paths that omit the initial slash", () => {
+  for (const [path, hashes] of Object.entries(atlas153.variants)) {
+    const spec = getLessonDiagram(path)!;
+    for (const [step, expected] of hashes.entries()) {
+      const lessonPath = path.replace(/^\//, "");
+      const view = createElement(LessonDiagramCanvas, { spec, step, lessonPath });
+      const svg = renderToStaticMarkup(view);
+      expect(createHash("sha256").update(canonicalSvg(svg)).digest("hex"), path).toBe(expected);
+    }
   }
 });

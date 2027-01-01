@@ -1,6 +1,6 @@
 {
   "generatedFrom": "backend",
-  "sourceDigest": "7f187d26b0669c881d8340e41d74d8f01f52cbe7445dad1c66be7e6be50cb7f1",
+  "sourceDigest": "212071cdd57efd4d5a76754b146acdc399fdcb6fa1e895ccb9a196e4b69c4dd5",
   "lessons": [
     {
       "path": "/aeronautique/aerodynamique/ecoulements/comment-une-soufflerie-permet-elle-de-tester-un-avion-sans-le-faire-voler",
@@ -2790,1100 +2790,1100 @@
       "visualRefs": [
         "schema:diagnosticChain"
       ],
-      "fingerprint": "34788b375143f5cb733ab8ec0c3c38cabf81f876377ff1ec6672c4aad41fa817",
+      "fingerprint": "3478f3aeabb258e08b6f1d1fbbf036a4f8d74109aee2dfa6b32f9713193b5806",
       "contentHash": "c62b16fd52722094b75940ca4c1eb2b073be6c8180bf1e771cb8057d3a9ffe19",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:21.390Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:40.289Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/duree-vie-voiture-kilometrage-entretien",
       "visualRefs": [
         "schema:detailWearPaths"
       ],
-      "fingerprint": "77d1c7a31ef37096b52efe0dccf1864e5017d0c77759a392e25a30341efc6ed8",
+      "fingerprint": "bd3b6a6f126b11fd20fa30ed8870c4b4e4616fdde8130906e484435ee9358bfa",
       "contentHash": "5cf8b2b71aa702b7f19a9883ae6a46f6daf8dc851a3cc40cd9d0f2c429617299",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:26.821Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:42.074Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/huile-moteur-lubrification",
       "visualRefs": [
         "schema:engineoil"
       ],
-      "fingerprint": "60feb6097a667375fc00c016df5903397e97e47a739c8a3b650d25e8f7405929",
+      "fingerprint": "047eeec01a95640fbdb52b528b7b22c4686f346c20c8a1323bae9112132bc8b7",
       "contentHash": "010912e86b437cba2e53c291048943971639a7b5dc3868ca73856e94b9ef59d6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-121/README.md",
-      "reviewedAt": "2026-11-27T08:22:42.798Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:43.802Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/recyclage-acier-aluminium-automobile",
       "visualRefs": [
         "schema:bodyRecycling"
       ],
-      "fingerprint": "77addcf4dada750dba824c474dc6cb86df72806a6ff567e0fbb31c2144244e0a",
+      "fingerprint": "043bb7f2c18e928ced9a62d96581a35497f09b1c4b05b4b0a20baca9a6604c2b",
       "contentHash": "419787fedbb3ff9a216b6ec0685f01f1f0b58bf54ab6d6c168d56a2f46d71aac",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:28.137Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:45.836Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/recyclage-batteries-vehicules-electriques",
       "visualRefs": [
         "schema:batteryMaterials"
       ],
-      "fingerprint": "e09054dbf25628e1d3ad612f02d3e90f17eb5618b14dad193a7dbac76d05f7f7",
+      "fingerprint": "097f6db67c2102d1442d2855cab20a27b54a636582f044452a77befeaf316209",
       "contentHash": "f517d4293572d7251e23307901d7f5d11644fee47049cd0536df890a959c43c8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:28.293Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:47.515Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/train-roulant-rotules-silentblocs",
       "visualRefs": [
         "schema:suspensionLinks"
       ],
-      "fingerprint": "e8e8aee93cbb7ad73ba300b1ebabc18fb762d924d1630e5f8d9ca94a2dce5264",
+      "fingerprint": "674aad60ef53bbd755ea35b28d83061aadbe5b61f7b080c23c3bf31213badccd",
       "contentHash": "7c28f6a58b54d3a35a6fe09eec24c8e97f4cb7e0f8ba2da590238853f8f83b75",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-mecanique-auto/README.md",
-      "reviewedAt": "2026-11-26T23:23:48.166Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:49.226Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/mobilite-partagee/autopartage-et-covoiturage",
       "visualRefs": [
         "schema:sharedMobility"
       ],
-      "fingerprint": "aeeddd7496bf9d7cba78c7dbb95050eeaab4a73016a71e59fa036a12b7e6ff57",
+      "fingerprint": "04e1b9e1dd02ee8c9b8c38ac473f86aaf34c41236dd41b32193e555d1bd66e05",
       "contentHash": "a470e85b7215f4ab933f6ac0129f30e3c651c48d3fbdecd421040bf3925feb48",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:27.743Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:50.925Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/vehicules-utilitaires-transport-marchandises",
       "visualRefs": [
         "schema:utilityPayload"
       ],
-      "fingerprint": "3ea86f832af1ea853faf7506969e28c2db4d62a6655a6a4a74cc5ad729d48b51",
+      "fingerprint": "2b901220ab62ec4816ea178b855a9f8a26bde899f581a1980c3111bf096fc898",
       "contentHash": "805b719b437e4b4638f7ac43d8a53ab874674a39875d63d33cda9a2deeaef4b8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:28.341Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:52.474Z"
     },
     {
       "path": "/automobile/usages-et-mobilite/voiture-espace-urbain-stationnement",
       "visualRefs": [
         "schema:streetCrossSection"
       ],
-      "fingerprint": "0a9475e4e2ad40d24208e43f06526c51dda5833a9b3bed0692b6bd5203815c7e",
+      "fingerprint": "c7fa8adb66204439ca6166b775a1961f91ad737612481e2520d537c5dcbb7a22",
       "contentHash": "8b6fa0d7c31968ac82adce68e96fc08bf67a7a83b9c63555a7119fe630cb03a6",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:22.683Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:54.230Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/presse-ecrite/agences-de-presse-et-circulation-de-linformation",
       "visualRefs": [
         "schema:newswire"
       ],
-      "fingerprint": "dcd0b0f8b263f4706a9057bfbca43a5d86e7d8997133cbe293934d6d7869ef3b",
+      "fingerprint": "087c66605aab326c663bd7a4c4eedc3d1f32621e6e11de9cb8c08c450d69ff98",
       "contentHash": "efdcbaf96bada64294eb4ff4b573cf754e30ac2b094e96d3c78e44da15638e05",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:28.474Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:55.906Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/presse-ecrite/comment-les-journaux-a-petit-prix-ont-ils-rendu-la-presse-populaire",
       "visualRefs": [
         "schema:cheapPrint"
       ],
-      "fingerprint": "917386f3df0c48bd422ad80a051bd7203cf11991d62b8d064a722a14bd26b3eb",
+      "fingerprint": "9f9cf7ced80df4cec1f08a31d66527e08c7edc6f7ed61f8474c80d65807e1257",
       "contentHash": "aa1a9f01cb58a5019590cfe7d848805b78c398ff54f66bf4d55a667691c0be66",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:28.639Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:40:57.789Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/presse-ecrite/naissance-de-la-presse-periodique",
       "visualRefs": [
         "schema:printPress"
       ],
-      "fingerprint": "0ad7f3930197011f18577869537e4241fdfb4403c27e911fcf25b07c06c4d8af",
+      "fingerprint": "c5f9353e36982bddd30f768449e86c0d890c73b23e3c774f7ba1c649ef6951fd",
       "contentHash": "b8b9fda846a2e279c45c270361a525f3e28df8ed23395fd3d23d7c1a99e8ecf2",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:28.492Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:00.309Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/radio-et-television/comment-la-television-est-elle-passee-du-noir-et-blanc-a-la-couleur",
       "visualRefs": [
         "schema:colourtv"
       ],
-      "fingerprint": "d370e70f4cd3cf74cf0d6f548907d29097d4be03e253e8d44516c148b47d40e6",
+      "fingerprint": "f021118bf7d6bea33c6579b3c8a82f6a48a7a9db5c483a5cd43105c94611518c",
       "contentHash": "8572fa986da23b9d19521259bdbe89b027c51326c8a6242ab27e7188267857a6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.073Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:02.171Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/radio-et-television/comment-la-tsf-a-t-elle-permis-d-envoyer-des-messages-sans-fil",
       "visualRefs": [
         "schema:wirelessmorse"
       ],
-      "fingerprint": "f7295e45735925e090e5fdb5a003de8f8d17ec0e84e597892a58f682dfb9443b",
+      "fingerprint": "17b841b0872e11fd240ed4d22cd06cfb44f6cd1996fbe9789f849b3ea8c543ad",
       "contentHash": "c18259e2437b1ccdebfcbb870aaf9a60f69871bf5f56f8d4dd8021c2c9786ee1",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.010Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:04.124Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/radio-et-television/comment-un-poste-a-galene-capte-t-il-la-radio-sans-pile-ni-prise",
       "visualRefs": [
         "schema:crystalradio"
       ],
-      "fingerprint": "98abd9f15dc7f3018460e38e5f8457f8d5adb9ec37cf6a9cf48de5c7f58444ce",
+      "fingerprint": "f73c29d4ef43184fe9166c02ed98fa911b4bc75b21da4297665d6d817422a01d",
       "contentHash": "ed21ff5feccded72e96d468aa78702cb35b1bde5d08d8661e0354f10ec9074ed",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.076Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:06.011Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/radio-et-television/la-radio-comme-outil-d-alerte-en-cas-de-catastrophe",
       "visualRefs": [
         "schema:radioAlert"
       ],
-      "fingerprint": "e8090e0b5258a9a6ad49ad555f9524db7f19a9b490734990312cea9460b63463",
+      "fingerprint": "e949549131dd88892cd17c7ee45b27b84b774786db21091b5e29f3600cf5eed6",
       "contentHash": "d3af41f2e9be2a9693cc9adcc36655964b33bd456e318e232d63b36a7b775ac3",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.160Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:07.695Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/radio-et-television/naissance-de-la-radiodiffusion",
       "visualRefs": [
         "schema:broadcast"
       ],
-      "fingerprint": "c6fd1642a611342768042fd5ccd8179de94e4990da283d8ec1288e1317562c1a",
+      "fingerprint": "92c845b98cadd0c760a28e9aa13c741c78dfa0494ca44586f05c6ceb99a839ff",
       "contentHash": "839a1f8cb9dca8b824dbf0daf4c13129dc9b07e1170ad07b70f352d8a96ed755",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.437Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:09.293Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/radio-et-television/pourquoi-les-ondes-courtes-peuvent-elles-porter-la-radio-a-l-autre-bout-du-monde",
       "visualRefs": [
         "schema:shortwave"
       ],
-      "fingerprint": "81c0c75a74844eb171c6b8ce1e3b87bda468427f7c7eb496b75da3740c0c6bc2",
+      "fingerprint": "43392c24ae646565487697f4f61a65a99e9c25195aa76e8e11e2e44e86bf4c4b",
       "contentHash": "b8f84d81d4a0bd95e57cffad6e8bfcf64e53eaefd56e510362ff0b31193a471a",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.272Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:10.644Z"
     },
     {
       "path": "/communication-et-medias/histoire-des-medias/radio-et-television/television-du-direct-au-flux-a-la-demande",
       "visualRefs": [
         "schema:tvSchedule"
       ],
-      "fingerprint": "52a61cf04c0ab90cbf8b96cc335bf3290c93fef350633dcf4415044d1d0c6ace",
+      "fingerprint": "45d1c009395d5149f07310c2c674cb551dd3d100756517ba8b998679078be5d8",
       "contentHash": "c53acbdfff517af9914d0ff0b0b8b9021c90d744ae2585576859b95b434ffb64",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:19.350Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:12.339Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/desinformation/ampleur-desinformation-en-ligne",
       "visualRefs": [
         "schema:detailInformationSample"
       ],
-      "fingerprint": "612d9e04e711662259b4481ed6247908767efd9dcffdb01f69f3a7228527be69",
+      "fingerprint": "75dc3f7a39e2029c8b1472aa0d14edd463a5b7602b9881f77368c2d84c4897ae",
       "contentHash": "42d7d0aa7e4e3448112df725d38c284edf4263a80e6594e4741f5516085b6e60",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.352Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:13.785Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/desinformation/contenus-synthetiques-et-hypertrucages",
       "visualRefs": [
         "schema:detailSyntheticProvenance"
       ],
-      "fingerprint": "0cc817a629f2c357f8312d2c50e4f04891cffddd2074915e6221fa8286906f04",
+      "fingerprint": "501ce84924b3314adadd91fdc3d99e59445866e48d53088670f5813b8a14385d",
       "contentHash": "3b5ac0bf5f4e37f6cea4b1ea1ba23f63d26c037a44a252763110a9b1dc035dad",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.732Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:15.692Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/education-aux-medias/comment-retrouver-d-ou-vient-une-image-trouvee-en-ligne",
       "visualRefs": [
         "schema:imageProvenance"
       ],
-      "fingerprint": "95ea213808dcd1201c3d4758eb260d470ef2d53fe2f50390b5da5dabbf31b000",
+      "fingerprint": "4c04f0bd3fda2cd8921d4cd3b5aca86f604f2d3433202f77eb329139a02ac252",
       "contentHash": "2bb32c068f8a83be34aea3d637eb7bffe112ab09efd559c2336cc8ed3dfeaa1a",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.773Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:17.130Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/education-aux-medias/comprendre-la-difference-entre-correlation-et-causalite",
       "visualRefs": [
         "schema:confounder"
       ],
-      "fingerprint": "c4b029b35b7bcd698211282eb18e91b032afb9442e2903ab99d1b744e4d17d44",
+      "fingerprint": "6f3af1c69140555f4de78e324b479703f3ce0e60da1da70985f4a1d5f7c8760b",
       "contentHash": "bc9b9f24b0ff6bf6d58c47fb21bf1fd4ee2e6d42d99c314aaa4439f86053a85e",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:13.875Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:19.627Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/education-aux-medias/education-aux-medias-et-a-linformation",
       "visualRefs": [
         "schema:verifyClaim"
       ],
-      "fingerprint": "bc2eb80512079f5978d2f83f46c494c1a5d3afb3511b9ab65a7c107872ae8cc9",
+      "fingerprint": "031de8eaf0aedc74de9f377ef51b95c13d64bb6b8872bd7d8981c9ffdef5ce48",
       "contentHash": "455dd00ed194a8b0478a114c13a310137901c376bd754c4b75562ef2059d9d4e",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:19.515Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:21.739Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/education-aux-medias/pourquoi-certaines-personnes-evitent-elles-les-actualites",
       "visualRefs": [
         "schema:detailNewsAvoidance"
       ],
-      "fingerprint": "d78a2c1b25853c133ca3d43d08f205fe3d869dd23f21fa19502e5cd3c3cce269",
+      "fingerprint": "fcfb2182d65c662e24226161acfbdcd0460756829a536e396611d0939c7b1c02",
       "contentHash": "9022cf862fe1ed144235773b96d90d8c8bea6ddfc7d03551abc055e5de6f209c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.775Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:23.202Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/journalisme/comment-les-journalistes-verifient-ils-une-information-avant-de-la-publier",
       "visualRefs": [
         "schema:newsroomCheck"
       ],
-      "fingerprint": "332b67c88c93f967d951c7ee90837bf03177a4f7e46d01302312dcf2c4a13c9c",
+      "fingerprint": "2116d2c4f645c9f5a3478270aaf34c43d76e771fdaa7adb58b58d2876d4159a2",
       "contentHash": "18c4429593a0aba672379f4a01f589dd1c528d7fba4d9e6b56339ce4f4a3eb8f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:29.918Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:25.078Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/journalisme/crise-economique-de-la-presse",
       "visualRefs": [
         "schema:pressRevenue"
       ],
-      "fingerprint": "1e48793cdd6ba302cf26dfbb7fad11a72991a580c5cb86a4aa01e1d0d7d61c17",
+      "fingerprint": "80af295806318f130bd300ea2e2de42cfd28f85f6799f7b16201d48d4d73e683",
       "contentHash": "86bcb19e33272baa9dc5b9567c6c128a61e902bd8f5676856c0bc3c9ddc30296",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:19.986Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:26.439Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/journalisme/dans-quels-pays-fait-on-le-plus-confiance-aux-medias",
       "visualRefs": [
         "schema:editionMediaTrustSurvey"
       ],
-      "fingerprint": "9ca7309467af3fe55c5721b5122aaf81b0e5b2b6ed15809bc575c98c3d654100",
+      "fingerprint": "4619fe9d280de90c1de81d2533012c1db979a6b7ee31ddae20b99f9e3e978cbc",
       "contentHash": "c957020ba0fd3744dab3386de37a6389310711e247e5e719c7997f6c70ee33b6",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:30.023Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:28.031Z"
     },
     {
       "path": "/communication-et-medias/information-et-verification/journalisme/secret-des-sources-et-protection-des-journalistes",
       "visualRefs": [
         "schema:protectedSource"
       ],
-      "fingerprint": "340b310cd439e175ec15043bcb0c883a6161e7ba8efec14fbc154394a5965ec5",
+      "fingerprint": "f60777ea30b7aa537eddda4feb1cf482214e81b3df7ebc142b700059ffc62575",
       "contentHash": "ed2e774153e5a652351d87ad4d877e27ae3ea2387d197c378ad7f009f104d3d9",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:30.066Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:29.620Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/comment-le-reglement-europeen-sur-les-services-numeriques-encadre-t-il-les-grandes-plateformes",
       "visualRefs": [
         "schema:editionOversightPlatform"
       ],
-      "fingerprint": "ea722ad1a86767b807b6c5d3016efd02cc0c6bfc114f6ba3758891d88d5baa0d",
+      "fingerprint": "ff137afa57757405708557a01f3023323e8dc1ea37a0a03cfef174bfece61498",
       "contentHash": "72f18e4bca46e6f683bd2555966faf5ea4242eaa461a3aa4545461318a64d0e8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:30.471Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:31.019Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/moderation-des-contenus-en-ligne",
       "visualRefs": [
         "schema:editionModerationQueue"
       ],
-      "fingerprint": "6a847ccdda6410ba20caec5817332a7e4f2aeb89332611db0b697cf7f24d404e",
+      "fingerprint": "a6a4c6687badc82f5cc108936b5d73d7712ecae71ceb1a20831beae4e6d157a6",
       "contentHash": "0d7dbf5fd200531a363207117c49d6c3f4a5567d975ef1c1c220a93aa0fc0fc0",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:30.490Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:32.710Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/pourquoi-votre-fil-d-actualite-ne-ressemble-t-il-pas-a-celui-d-un-ami",
       "visualRefs": [
         "schema:feedRanking"
       ],
-      "fingerprint": "ea559f1f5b315b57c04fcb7fb8ec7a360151a8ec72e2215e09fb6c3f13ffaed1",
+      "fingerprint": "58753bcb015428e1a06c61009526e9225c2f74fac7c9fbbe607fb4667c2d3d3b",
       "contentHash": "50e39e4c2e50584d5d6c2b7e05a5f396dad2477a2ad240a2c505882fb28af34e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:30.474Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:34.375Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/que-fait-l-arcom-face-aux-fausses-informations",
       "visualRefs": [
         "schema:editionRegulatorRoles"
       ],
-      "fingerprint": "1fce1cffe6d17cb166ece82a61f36451f0b19ca96d2cb5b298fbbcbfc3cc7479",
+      "fingerprint": "d0991fc216ba2fe5053c71f7e83cafda1af724d946c5daa17716aa715d48089f",
       "contentHash": "389176dec130dc458b0b0a1953613515b8e57275f3ebeb58cbca77d8220065fa",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:30.647Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:35.916Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/reseaux-sociaux/economie-de-lattention-et-fils-algorithmiques",
       "visualRefs": [
         "schema:detailFeedRanking"
       ],
-      "fingerprint": "fd42d32cb92e1a4c4bffed6a8f0d996907b5c19e8b944a441a2930f08a788c3d",
+      "fingerprint": "22280ad35d9b8ae2d804277b0802ada0afec4f27f82293b7740e539166a39659",
       "contentHash": "8bc4d2667e9274d57ce9b09038d7e96862464232462d4ec29fb1576f84a24563",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:30.838Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:37.839Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/reseaux-sociaux/pourquoi-les-jeunes-s-informent-ils-surtout-sur-les-reseaux-sociaux",
       "visualRefs": [
         "schema:newsFeedDiscovery"
       ],
-      "fingerprint": "d3bf60da12e2f234b81fa96c9598ed7036008b45c09a3f96669a782d12ac0cd9",
+      "fingerprint": "ce628e51af0c5e07776ab4d24e24434ead25b8f3ee6cae594ead2b4bec9445ad",
       "contentHash": "1fd22271abf8b13c69b77bd70c5d69e71d4074d7b07f83f0ed134ea2cde2b9db",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.930Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:39.412Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/reseaux-sociaux/utilisateurs-reseaux-sociaux-monde",
       "visualRefs": [
         "schema:detailAccountCounts"
       ],
-      "fingerprint": "510e0238e61056ab29bdbf1ba47df90773b1b51f956b4395aa284b91bf2adcbb",
+      "fingerprint": "85776bb54316f2ccf7bc51695a832d867b07541cb49a5d4ab361264bed857506",
       "contentHash": "1e2776e7f825b9e1df1604b275284f4d035f919f4ecb66cbe2140717317dcf45",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:31.775Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:41.195Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/web/comment-le-langage-html-construit-il-une-page-web",
       "visualRefs": [
         "schema:htmltree"
       ],
-      "fingerprint": "7e984af55dcb631ea4db20077597cc4117577df1c4063c78c6815c0da5a06b76",
+      "fingerprint": "eb68a976ddd08cde3d4aaa9146be8ea7da3673393aabc71ac36ef15f44f5f27b",
       "contentHash": "b604c60ec48856dfe44daee8de3a511939760e72aea1f2804be883786e9c2ad6",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:49.408Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:42.895Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/web/comment-un-moteur-de-recherche-trouve-t-il-une-page-parmi-toutes-celles-du-web",
       "visualRefs": [
         "schema:searchindex"
       ],
-      "fingerprint": "51d8dd0dc7be9107a6e19c41a3c34b5510fca842883fcd2db314674f28271e61",
+      "fingerprint": "719acd161929edc5e48669bc46dbcab0eea8ee683c8bfbd589bbcf8b6f3c9553",
       "contentHash": "775f134b978b2f5a23a45eb39085eb3d729cf53fdc80bb66068b240836c9c074",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:49.682Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:44.355Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/web/comment-un-site-web-se-souvient-il-de-vous-grace-aux-cookies",
       "visualRefs": [
         "schema:cookietoken"
       ],
-      "fingerprint": "f12754c9d334abe8ff2c984f8c7cbe1003c84e939b34466f7a0eeed13ffbbfed",
+      "fingerprint": "ec55a4c0e9eeae7953c4067fd775131d824920535af74f10584bf1eebde23298",
       "contentHash": "8f20d9ed0d663faceb970e3c6a3e8161b139c6633a53c696ede3de1039730438",
       "quality": "validee",
-      "evidence": "docs/qa/explorations50/README.md",
-      "reviewedAt": "2026-11-14T21:33:47.693Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:45.940Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/web/histoire-du-web-utilisateurs",
       "visualRefs": [
         "schema:webHyperlink"
       ],
-      "fingerprint": "b818f244c78d4da60e8ebe07cc155e74db8d81d38630acd6d61fb14b58d94db2",
+      "fingerprint": "abdc264c5fca76f079890f5654844ac41f588d988d538639cf88b7ec783510cd",
       "contentHash": "a7ce51284ece7b57c528fb5ceea40d6da68277e3c966c260367e40c9888d13e7",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:31.705Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:47.331Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/web/le-web-archivage-et-la-memoire-d-internet",
       "visualRefs": [
         "schema:webSnapshots"
       ],
-      "fingerprint": "0ab0ad7403a36f0109af9e286682b341b105063fbeb4ab060f1f056bea857913",
+      "fingerprint": "ed06bd05a0908c88e562dadb053d1a4e8acc2e8ea6425b6d682090448328e66a",
       "contentHash": "d1fe4aaba4877cba07a80edf58eb5dbfb4e353d0ff8ebd1f5aac271e9eee5b9e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:31.868Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:49.176Z"
     },
     {
       "path": "/communication-et-medias/medias-numeriques/web/web-ouvert-et-plateformes-fermees",
       "visualRefs": [
         "schema:openWeb"
       ],
-      "fingerprint": "6403f82b5a274d27bc9c3c26b7b5089e272b3b6667a2d757995bada1727b963b",
+      "fingerprint": "02f08dd6e0650a9c37489af6446d9bc86fbe577f4f88da96c40d86ab975ede3c",
       "contentHash": "e28ab7b2d5d0d8645e8bea41d98eca512ef3c1233010d9a5a41430c0e965bec8",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-100-2026-11-22/README.md",
-      "reviewedAt": "2026-11-22T12:25:20.013Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:51.189Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-la-lumiere-reste-t-elle-prisonniere-d-une-fibre-optique",
       "visualRefs": [
         "schema:fibre"
       ],
-      "fingerprint": "fd199a759fa2d97f742d5fe60551f47c86cb9675bbaebe7962b8192dfe48afa1",
+      "fingerprint": "0a36a60a430e2643d4d3a76e910cc056104668ba44b4433cb9d1857a71bb801c",
       "contentHash": "2e3b6670d219c4a87c66a278957e4c56615e96cf4695481247fb86d9f826f61d",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.366Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:52.729Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-le-telephone-fixe-transportait-il-la-voix-par-un-fil",
       "visualRefs": [
         "atelier:la-voix-dans-le-fil"
       ],
-      "fingerprint": "af659688ec7fe38bfa1d40d325d7cb8e452b7bd8d81596aa21e5d3e76c1a241e",
+      "fingerprint": "e58c463a2e3cf78ba29c93c77302d2e64a9c9d6b937df2b9edc51709dfedd9bd",
       "contentHash": "28ac46ca9dfd7d96c83255f541650e9783d7862326101175bce97e9e1db3ae59",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.874Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:54.565Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/fibre-optique-et-reseaux-dacces",
       "visualRefs": [
         "schema:fibre"
       ],
-      "fingerprint": "fd199a759fa2d97f742d5fe60551f47c86cb9675bbaebe7962b8192dfe48afa1",
+      "fingerprint": "0a36a60a430e2643d4d3a76e910cc056104668ba44b4433cb9d1857a71bb801c",
       "contentHash": "3f33cc0754eafb19bb2cb835e8f5f0e08fe368a3f7e183cfbbfeb2faa08995c1",
       "quality": "validee",
-      "evidence": "docs/qa/existing-drawings/README.md",
-      "reviewedAt": "2026-11-12T13:50:54.573Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:56.146Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/reseaux-mobiles/comment-les-antennes-relais-permettent-elles-de-telephoner-en-se-deplacant",
       "visualRefs": [
         "schema:cellhandoff"
       ],
-      "fingerprint": "e799b03d27181330d155815028c23181874ba1af0999ae87fded0218dc46d2eb",
+      "fingerprint": "02b464d752f5669f7035b1de88f78aa7f8a5c0aa48e5e2bcd3793307625d4682",
       "contentHash": "91ac142ebfda14f4333c823bff580d4efb37adf4d6a3aae675f88bdfdd615b87",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:31.814Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:57.905Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/reseaux-mobiles/deploiement-5g-et-perspectives-6g",
       "visualRefs": [
         "schema:detailRadioCapacity"
       ],
-      "fingerprint": "07c0d0c46dd00aa49d7f79046c6470dd8e070106c4c6d4b9984949e73a7227a1",
+      "fingerprint": "196092dd34bad21f8ad0f9c996937b3fcb646805106b8048e4ab78b31c93de2e",
       "contentHash": "e138ffefb98c54e8348c28999922c22f4d8e323eaa21c8470768e8f80ece8c6c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:31.784Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:41:59.553Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/reseaux-mobiles/pourquoi-un-sms-est-il-limite-a-160-caracteres",
       "visualRefs": [
         "schema:textEncoding"
       ],
-      "fingerprint": "a3ff4a6df6dd65363dc5507f8e370081b1d2f5ee504dbf2f102aba3cb535381c",
+      "fingerprint": "ea122123d5f8d09dc4c4ea952eeee314dc44d56f3e9a3dbc9585136804ddb6f5",
       "contentHash": "ec5f097cdc1c9c6640a809789f552b8e243aa349e6406f35acc2ba97233b27fe",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-50-suivantes-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T20:18:06.032Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:01.224Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/reseaux-mobiles/que-change-chaque-generation-de-reseau-mobile-de-la-2g-a-la-5g",
       "visualRefs": [
         "schema:detailMobileGenerations"
       ],
-      "fingerprint": "e6791eda4ebe0554f16a55d5d06553a3119a0a8ec398528e4af2904a8cf48587",
+      "fingerprint": "b9fee9fd77315ccc8e136d7995a3db00f6690a9fc3f21cdcb60d2a1107bfe9ac",
       "contentHash": "e774198f945312cd843e02081c6710c838ec40e6a8d7d4e4270f0af234d7d979",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:31.895Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:03.348Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/reseaux-mobiles/spectre-radioelectrique-et-attribution-des-frequences",
       "visualRefs": [
         "schema:radiospectrum"
       ],
-      "fingerprint": "9f8fb4e392aef97ddb99e54fa5fdd4d2ecf3f05ef42e60923e3aecbecca4a5e6",
+      "fingerprint": "64edcc3f13b0e6178c7a640f61bad30f76e5194e0bb7cc2a122f880e362158d8",
       "contentHash": "e7481042e6771c060f726a46dcb5e2a753f3ab7d6bb9e45342b187802b4a6c12",
       "quality": "validee",
-      "evidence": "docs/qa/horizons50/README.md",
-      "reviewedAt": "2026-11-15T11:22:10.182Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:05.003Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/satellites/comment-un-satellite-de-telecommunication-relaie-t-il-la-television-d-un-continent-a-l-autre",
       "visualRefs": [
         "schema:satrelay"
       ],
-      "fingerprint": "2a2f3e3e97b96d59dd917e5735f629f8128e692ce7452216ef6f35a8bdb58c9f",
+      "fingerprint": "14659dc2b7e7e7a8ad66ebd4e2e25b2a081b875ed71aaace0a86a585854056a7",
       "contentHash": "34b7da11339674f896eabad62d30dc032f0c1b748b4ba736704ec630dff85373",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.324Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:06.563Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/satellites/comment-un-telephone-satellite-fonctionne-t-il-loin-de-toute-antenne-relais",
       "visualRefs": [
         "schema:detailHandsetRelay"
       ],
-      "fingerprint": "39225ad1909ee78bcb9ea3174893fae9e0894070dd45ddac4b3cfe5186f6b355",
+      "fingerprint": "b155193ad83fa8138ba81e6a5410bea0ed5765fa824daf5ff1205367414f46a8",
       "contentHash": "ab217e5e2ab647ff3617e0f83c9e9f83e0128b03a5f31f0a11b35b12430dbabf",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.818Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:08.164Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/satellites/communications-par-satellite-geostationnaire",
       "visualRefs": [
         "schema:geostationary"
       ],
-      "fingerprint": "40e064c0b596a309bb451531586797aebd5a693e69b110cb234c4928f4f264eb",
+      "fingerprint": "71f025261b305175acad538278aadb65b74ccfe6d7805d4816809a58b01ceed3",
       "contentHash": "0da67887a1465a337b56da4f856f55569cf6fc21edaf94637e14209d90cc3930",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-65-2026-11-20/README.md",
-      "reviewedAt": "2026-11-20T21:02:09.987Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:09.721Z"
     },
     {
       "path": "/communication-et-medias/telecommunications/satellites/constellations-satellites-orbite-basse",
       "visualRefs": [
         "schema:leoconstellation"
       ],
-      "fingerprint": "ecfdef9711f93b5c04321127b76d89abff837b1f1da238b8a18662d3c7e974eb",
+      "fingerprint": "d29879fe1ecdeddaa9a22bc9e368a1cadbdbb161134b360b87d4b3750dda0600",
       "contentHash": "43b38d71c55cd6305c7c0596c260b0bbc87e5b5fbc423e1730aee81141e5336f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-cent-suivantes/README.md",
-      "reviewedAt": "2026-11-28T12:48:33.252Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:11.407Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/pourquoi-un-bebe-a-t-il-plus-d-os-qu-un-adulte",
       "visualRefs": [
         "schema:detailGrowingSkeleton"
       ],
-      "fingerprint": "786b35d1980db372a2b0324b2420a5156eb41445c5ff76c09c0b2dfd01cdda47",
+      "fingerprint": "5106f9480d3be96b291dff5b736d5b7bf3955e36ce894df8bcd13fd968e6b772",
       "contentHash": "ba4c558d986256d16d6030e47bf0d0318fc7ca8c51358066b3439a4e71b3be66",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.918Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:12.932Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/arreter-hemorragie",
       "visualRefs": [
         "schema:bleedingPressure"
       ],
-      "fingerprint": "eb8d27438d9eca692d80c4b18873fb5ff2b6ff92553064f7c1fcf558252d62fc",
+      "fingerprint": "3757eabfab92d94bb288df5628139191678dc75cccb597c147752173867d32eb",
       "contentHash": "0b999799b56604b29b0ebf0b62adc0590954222af28a831ff7a9b9833c2b1908",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:43.952Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:14.464Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/coeur-circulation-sanguine",
       "visualRefs": [
         "schema:heartloop"
       ],
-      "fingerprint": "25d22b58c3cacc7dffa4246ea01375451460ab0beba3452208ea46e26dcd53f4",
+      "fingerprint": "f1135b8672f211c5a2083b6be839298b61f5edcdff498ffc519d91ede373d275",
       "contentHash": "504506cbb046e58ecc87636632c2eba9efbed6850ecc26379f8477e4442ace01",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.874Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:16.753Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/comment-le-sang-s-arrete-t-il-de-couler-tout-seul-apres-une-coupure",
       "visualRefs": [
         "schema:clotmesh"
       ],
-      "fingerprint": "b6143d958614314846a9893e5f7bcd256a1498fd1411697fad0112695aa2c958",
+      "fingerprint": "6bd165edcc9aec1ec126cc41efe549e2e26f46e00f762b070dace0ce8afd891e",
       "contentHash": "ee0ae500e00a6d1e3bc4202465bd94ac45d7ab9c48a71d6632b935f8e7b8e232",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:01.888Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:18.877Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/comment-un-defibrillateur-remet-il-de-l-ordre-dans-un-coeur-qui-s-emballe",
       "visualRefs": [
         "schema:editionHeartSignal"
       ],
-      "fingerprint": "729796043367088d96efdf4adda6f0cfe7ac4efe8cf674efdf1bf1103da4fb7c",
+      "fingerprint": "a99b1fbcc978ce99796daed5a55f17d781cd4d1f0b9b87aa389113417ef4a23f",
       "contentHash": "430a268fe1c39775543f42840579880d3c887707f8e8377d5ce9b16cd170cc6c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:23.931Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:20.933Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/le-garrot-comment-et-quand-l-utiliser",
       "visualRefs": [
         "schema:tourniquetScope"
       ],
-      "fingerprint": "ad6d026599f9f2dd76207e01a2c51002bca8503de67966949a89bd5cd53b529d",
+      "fingerprint": "3fd92a05c28be3aa357dde3126c66e18c45198a83638a9a7cd552fcae4a9c628",
       "contentHash": "593ec3b5c008ec525a6d97742844a4dd99f2e884bdaf1634c9fba07b97a7e08b",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:44.678Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:22.786Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/les-facteurs-de-risque-cardiovasculaire-modifiables",
       "visualRefs": [
         "schema:editionVesselRisks"
       ],
-      "fingerprint": "db417685d9f7860f45e2cede3ef53cc2eca322db853d2ad62ade929923f60146",
+      "fingerprint": "a0881c03e2a3b8df6bdafbd6c58f88b8e3ae7e7ecf1c91fcb9a10ef1fe741207",
       "contentHash": "3708cd183ee3952c3e81788cc65189494241ac69ccdaa16d044efd6092c29690",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:23.905Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:24.451Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/massage-cardiaque",
       "visualRefs": [
         "schema:chestCompression"
       ],
-      "fingerprint": "ecba3cbdf3848b595d2fb34746df6acd1e378c4ada9812f7242c596c291a1fac",
+      "fingerprint": "b5d1397c89ce3446e95c84e440fd28ade8bb544cf3eaa29009f0b66c70f3483f",
       "contentHash": "2ff626cedee58e70ffd0ef97e0f93ff8e34d3bcbdadb3eb6cee2af22c7dd5aae",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:44.721Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:25.967Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/pourquoi-sent-on-son-coeur-battre-au-poignet",
       "visualRefs": [
         "schema:pulsewave"
       ],
-      "fingerprint": "71e11186ed55993b9c09645b129a0307c7075766057de4a0c4dfada44f6d986e",
+      "fingerprint": "f33d4f4b1ef4900fa7de23281ecc6b0e42b856420a95dbca7f20bc4ba3c9fb83",
       "contentHash": "b48a9f38fa82565512a2384f60e217c61114a0569c711648583f9fca1bac7a3c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:02.687Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:27.923Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/pression-arterielle-et-hypertension",
       "visualRefs": [
         "schema:editionPressureWaves"
       ],
-      "fingerprint": "07638121647bcbd12279a4c50da7c078a082c3639975cdffae75896dda55e738",
+      "fingerprint": "047453a20763ac950bd564de519056b42988230ca99aed36e5dc529e554e5263",
       "contentHash": "2ca1a83c4ad5ba60881332c70e2a7b4508486bd8424ad6524ea43fde232db427",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:47.351Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:29.719Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/besoins-nutritionnels-base",
       "visualRefs": [
         "schema:nutrientUses"
       ],
-      "fingerprint": "ada586dcb6c713f05010f06b67b99a3c80a03b0f41862fe776a47dd0fb38d2eb",
+      "fingerprint": "fd153f2134d1dceee40ab0886bb910d20e44eaed944322b29ed6d9d8247453df",
       "contentHash": "f8ee875de2ae5baeba52ba2e22fb2489a0b2fad3dd6cd6fb42373609c04ee44e",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:44.749Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:31.560Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/digestion-et-absorption-des-nutriments",
       "visualRefs": [
         "schema:gutabsorption"
       ],
-      "fingerprint": "835346b1a9614630c546e0c27108d31f3f83292942c69117cf550d0b8e42226e",
+      "fingerprint": "4ad0e1226f351ac8a314fe55582b5174ba3ca6019f967e4532516a180c4f4a75",
       "contentHash": "856652db34250b07e0133e60d870a00d48c5971e3c0aa72e8f38aabc8a711a19",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:02.682Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:33.202Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/la-rehydratation-orale-en-cas-de-diarrhee-severe",
       "visualRefs": [
         "schema:rehydrationUptake"
       ],
-      "fingerprint": "853bca9a8901c57d4a287a6df94ca6896c8911857026d8792e377c0caafd461a",
+      "fingerprint": "3bfdc81ae041186a4346aaa8fd180318c784b8f5f013c41ef6bc17c4095f828d",
       "contentHash": "dca690d2c74cfb253dc75b57238a67e57612870593ef23707c6f17f25f76d4bf",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:44.685Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:34.591Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/pourquoi-l-estomac-ne-se-digere-t-il-pas-lui-meme",
       "visualRefs": [
         "schema:gastricbarrier"
       ],
-      "fingerprint": "9fd58ae9f4e35b60b767553d125b7f2d81a0e824461b4a6e57e6b9dbb611e212",
+      "fingerprint": "f6c0ce02dc41cc935a22f63e2a97a2622cf84c8a854ae8e00e4443057275d494",
       "contentHash": "2bb5d59c562a734e1a198457c47cead8194dfe9086c4f5eec8143d0d631de4d2",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:02.730Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:36.405Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/que-fait-le-foie-l-usine-chimique-du-corps",
       "visualRefs": [
         "schema:liverlobule"
       ],
-      "fingerprint": "84cc965aac7bd2804f6f61e224fd9ba252c90088bcb0cd29a461518d89c56310",
+      "fingerprint": "401b1cf9ab3ff08c1391749771fe171edab9eb409697e829af57faeacfe16426",
       "contentHash": "9e61c92d30bcc176efc7234dc0bd80fa4ca6e0b826d1a59974b512cae42cbde9",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:02.684Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:37.978Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-digestif/vitamines-carences",
       "visualRefs": [
         "schema:editionDeficitCurve"
       ],
-      "fingerprint": "a3dbf6703c39aefb8fab3d2a3a009d905a598e51f5f42e5a8ba96c07e48a6652",
+      "fingerprint": "cb507f9d36f97c4d60688c0fa3b0110b93f146e5b1156094e601238862d7871b",
       "contentHash": "eb7e305a1aafa344f08b623fdc3b502e1b2fb3db54c969e1b2d188b094db25a0",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:47.338Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:39.628Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/a-quoi-sert-la-douleur",
       "visualRefs": [
         "schema:detailPainSignal"
       ],
-      "fingerprint": "1ba78258a1051c1d59295a0511183af0b87cb531166312b03d7056f648be8b1b",
+      "fingerprint": "b7ce5276b5078b29ca33b97de46a4659cd3ac333a37966e8dc656b5c253a7513",
       "contentHash": "87ef144d5b6b8db6926c399b655d90b49a4b707e97330f3768d353edc3011e61",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:02.687Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:41.212Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-le-corps-garde-t-il-une-temperature-proche-de-37-c",
       "visualRefs": [
         "schema:thermostatbody"
       ],
-      "fingerprint": "a19755b77dba6269cb4101c1a084864b7e409f2d277748da5f84ffcfafdb926d",
+      "fingerprint": "a456260842f5291b2aa719c3981cc5e220dfc6912a63d29d51b6f66469cc708e",
       "contentHash": "05751ceb13e21a0940a29b2aec8f0750dceacbbaf7fef7921cebc1e85ad01dde",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:02.730Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:42.899Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-un-neurone-envoie-t-il-un-message-a-un-autre-neurone",
       "visualRefs": [
         "schema:neuron"
       ],
-      "fingerprint": "40ebb83d2fed1f74bee9b695118ea1fec600f280dffd51d00b7c837107dd16a8",
+      "fingerprint": "b7bb5c425ef32d06c2308a81fa84a1a56fe12fdf7d47f1dbc99174f9e78cc835",
       "contentHash": "5974e616916a3e774331512af8d2b71d4ec3d90058174beca62fce28792db73b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:03.620Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:44.363Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/plasticite-cerebrale",
       "visualRefs": [
         "schema:detailSynapseRemodel"
       ],
-      "fingerprint": "9b4356b4af807d5272d0c12b7f2bbd5d10e747ad8535413622017f467f96f916",
+      "fingerprint": "9d095add192c8115b34b8493a624cc03035359b084821ce9564d0bb9fb8122f7",
       "contentHash": "640cbc0d281c7d7d54f05373f1916fe9fcb65fb2716750c56d438bcb261ddbe8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:03.579Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:45.741Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-la-main-se-retire-t-elle-toute-seule-d-une-surface-brulante",
       "visualRefs": [
         "schema:withdrawalreflex"
       ],
-      "fingerprint": "b5338ed6f57cc89cd074595978fc1a71d89afed15a5364aa525c2fc45e68b7f5",
+      "fingerprint": "6bccccd883a5648f8042b7b22c8b195f4a7183885a404c7ab538cabb6c37e89d",
       "contentHash": "ae3716a17cd6a1b03c46b9efbae53afd3b499b9f5e54382bcf2074ea5f6c862e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:03.640Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:47.370Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-le-baillement-est-il-contagieux-et-est-ce-un-signe-d-empathie",
       "visualRefs": [
         "schema:editionYawnObservation"
       ],
-      "fingerprint": "b6ef76fe022627b9060b4f168915eb7c334dad721a7642b9be00b8352b2f3594",
+      "fingerprint": "f5b3ac5f4936b428ee143a1161ba973cc0659e447dfde56445b3af91ae593df3",
       "contentHash": "e844beca83727e40b4f0d964d538c7f6e38773ad2a9746d4ff15f2554eceae8f",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:03.647Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:49.140Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/systeme-nerveux-structure-fonctionnement",
       "visualRefs": [
         "schema:neuron"
       ],
-      "fingerprint": "40ebb83d2fed1f74bee9b695118ea1fec600f280dffd51d00b7c837107dd16a8",
+      "fingerprint": "b7bb5c425ef32d06c2308a81fa84a1a56fe12fdf7d47f1dbc99174f9e78cc835",
       "contentHash": "798ef81906ef023965bc0bcb101001cc9b1dab26a681cf3184f433b42aafc80e",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:03.648Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:50.636Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-faire-la-difference-entre-un-rhume-et-une-grippe",
       "visualRefs": [
         "schema:coldFluPatterns"
       ],
-      "fingerprint": "03820148c6311646ffa57d862be4dbae79db7b0246f2fe5ae9fb1698010a76dc",
+      "fingerprint": "fa53cab518a806624a63fab8cc46eab91651f7fbdc1fffc2745127dea016e4f8",
       "contentHash": "f216226d32b4b92fb4a5ea9e8846bf4171e0182fa91e0a2044dde727943b36d4",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:44.721Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:52.198Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-les-poumons-font-ils-passer-l-oxygene-de-l-air-dans-le-sang",
       "visualRefs": [
         "schema:alveoli"
       ],
-      "fingerprint": "4f4b06632034046b4708e4ef145c95399be7c1ff63701dafd35b1b449325737e",
+      "fingerprint": "43aa3b759f34aeb80fef0bd6daa094a6a0b72933d9b8e263c2bd696ccc51446d",
       "contentHash": "68381577bd3b3b8094a31525bebde8f2e594fcd5520a97582994de722651e9dd",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:03.640Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:53.853Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/degager-voies-respiratoires",
       "visualRefs": [
         "schema:airwayObstruction"
       ],
-      "fingerprint": "195b94a901956f88b0246598c0969f2ede1538401c9bbb92c60321b0f2b278c4",
+      "fingerprint": "f61d4e5cb840e41718f824d0c30063f69f084e476a352b0f0f7d6ad39dd4c03e",
       "contentHash": "25452fd9874edb0e3591869a022eb970aa43d14eca5a37a0da91f675ac33a8a1",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:44.681Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:55.453Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/echanges-gazeux-et-respiration",
       "visualRefs": [
         "schema:alveoli"
       ],
-      "fingerprint": "4f4b06632034046b4708e4ef145c95399be7c1ff63701dafd35b1b449325737e",
+      "fingerprint": "43aa3b759f34aeb80fef0bd6daa094a6a0b72933d9b8e263c2bd696ccc51446d",
       "contentHash": "18a9e46f48e112c311809ed46730b33f3a34f64b733313e153db8b64628d9846",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:04.465Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:57.418Z"
     },
     {
       "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/pourquoi-manque-t-on-de-souffle-en-altitude-alors-que-l-air-reste-le-meme",
       "visualRefs": [
         "schema:detailAltitudeLung"
       ],
-      "fingerprint": "22ef45fcc3da2ad6366ddde01ed57d0c0e35641518c8dffd1a9e76f789212929",
+      "fingerprint": "f31e5e4ea7a64d6eddfd5fccc276e2152041bf750a8b428cc4153b9c111fd823",
       "contentHash": "4fd878ac42e280eae9c211414a7c2b3a745d401d75b049961ec01440074519cc",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:04.451Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:42:58.968Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-cellule-normale-devient-elle-une-cellule-cancereuse",
       "visualRefs": [
         "schema:editionCellCycleControl"
       ],
-      "fingerprint": "39b91bfdc925afa5749e7c7d5d6421c6684a92f6ff32bb817e4e5686342158b5",
+      "fingerprint": "3ce401caf7775de143440869295d0593ccf13f7e9413d6aaa35fc8d4ecff8314",
       "contentHash": "5db2b0028325c01d3a5a72b374f6ecb6aba456cac32b58b3657b68ddbca3d4a8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:04.535Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:00.455Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-machine-peut-elle-faire-le-travail-des-reins",
       "visualRefs": [
         "schema:dialyser"
       ],
-      "fingerprint": "939d4926817c33ab461c45e15dc21b7dd87323839303de7602dea2b640b249f1",
+      "fingerprint": "40807ab6fb0a6f666f20c4fa9e58346555f317283f6feff8d30c60692f08f83d",
       "contentHash": "720f6273d64f1983447fd0b56ba3b5368de5d613d8568523edc8b29023bbc7aa",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:04.775Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:02.395Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-chroniques/diabete-de-type-2-mecanismes-et-prevention",
       "visualRefs": [
         "schema:editionGlucoseGates"
       ],
-      "fingerprint": "3d6d4a8623d205c4a84f2247c69590b3e1a10e7b1e5bd16872078f4ab23c943c",
+      "fingerprint": "921748603cb8742588209896e0551a6a14b9214bb6adaf660fb65fe560592754",
       "contentHash": "052ebe51cdfa28488b98c10e38a519557892c8e146bc70a22698df52ffaf29b8",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:23.899Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:03.815Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-chroniques/obesite-dans-le-monde-oms",
       "visualRefs": [
         "schema:obesityIndicators"
       ],
-      "fingerprint": "d0fc4dba372b828c84e8ba12eafa6f0c02fe5d186f6a524a0b5a56077dd394c8",
+      "fingerprint": "9c9562ffe7e49200c97532731bd28ed6689c43051de54690bae0498095082a9d",
       "contentHash": "1225196a9b0ae9a4ae591f93a03b7a22c54e8f576caaec3a7d99bdd84683195e",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:45.926Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:05.550Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee",
       "visualRefs": [
         "schema:choleraWaterRoute"
       ],
-      "fingerprint": "86cb3d635a0c6a269574cdd9da7d6fcc00e366710195bed805751a853799aa3a",
+      "fingerprint": "40a75d98f8ee6fe11474c10b1123111a87720cb6a14988ef033ec4b28444ffe0",
       "contentHash": "943e9a5999820bd642216062876dbc417ed2ae8799c3ec0686df24963a7a7792",
       "quality": "validee",
-      "evidence": "docs/qa/planches-fond-blanc/README.md",
-      "reviewedAt": "2026-11-29T07:32:02.659Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:06.875Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/comment-une-simple-echarde-peut-elle-donner-le-tetanos",
       "visualRefs": [
         "schema:tetanusSignal"
       ],
-      "fingerprint": "12233d9d2bb3cd8813e33d1c7dd17916ec42ecc97e1bb078c2099e1812e29702",
+      "fingerprint": "e3232168938507c4352be5f9180b5a3ade346c640acba3fd5dc43864ff44d967",
       "contentHash": "403db9eb88a0e54febb4ac7db97b9ac66676a440fd40a18ce90c225ba272dd0f",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:45.784Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:08.532Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-desinfection-de-l-eau-en-situation-d-epidemie",
       "visualRefs": [
         "schema:drinkingWaterNetwork"
       ],
-      "fingerprint": "82b638e3b997ced2ddc4c309af59db3c4bbdbd5c2f67cff9929f83a0c83b6eca",
+      "fingerprint": "249dbabd8ae41d9747690e579b9eedb28a03f450cc152c917377d4c940d819fc",
       "contentHash": "3db5d333b0b292a4982c1713826d502fb6b048dd31320598460b5b5082260f2c",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:45.954Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:10.184Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-gestion-d-une-plaie-pour-eviter-une-infection",
       "visualRefs": [
         "schema:woundBarrier"
       ],
-      "fingerprint": "a09127754921fb20d140f9055b810a6a25c2509cae2acc2c4146b933431e6b9b",
+      "fingerprint": "ec3ba446d9477c35db57858449c561b89e08d4c6523512e1c5045361294bcbfd",
       "contentHash": "63ef84e9e424063e6e03443c3bc9b18e07485baf5033cf92a1c0c4cc468f7fc5",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:45.894Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:11.615Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/maladies-transmises-eau-aliments",
       "visualRefs": [
         "schema:foodWaterRoutes"
       ],
-      "fingerprint": "13938392e9c6ad99461cbe55682a66831e01d4c65af435b0ec0725af1a2398d4",
+      "fingerprint": "1745e71ec0eb7a026299226b61deff6e6cbfae0eda4dea04feeeaff49773c51a",
       "contentHash": "522881d51db1b855f53bdea802a867b4ee1238ff7327e6403103083ecb44f6f9",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:45.730Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:13.227Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/pourquoi-le-virus-de-la-varicelle-reste-t-il-cache-dans-le-corps-apres-la-guerison",
       "visualRefs": [
         "schema:latentVaricella"
       ],
-      "fingerprint": "e5b23c2929cef21bf6a264fcc21664e1135454ec8f11fcceca4fa82118febfab",
+      "fingerprint": "540c0ca4a16ba25b2d2e30a34f4bf317e8c9445ee39f7991f80c828f1e98c61e",
       "contentHash": "227f02027a2f43a249e939d0fb99604bd348bf73983438ba490c94b159d1787d",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:45.901Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:14.615Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/resistance-aux-antimicrobiens",
       "visualRefs": [
         "schema:antibioticSelection"
       ],
-      "fingerprint": "2094f9724851bc1c5c2c360071f19a839255ba3c0100d95131d0daa746c72419",
+      "fingerprint": "e041bf2f66ce7a06056db5519da5b210022b0c501c2368785d0755fb35483657",
       "contentHash": "e73d3f5ec6c0eaef02914293e60a6bb29afeaaef1e21027a00a40319fe410d68",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:47.052Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:16.112Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/transmission-des-maladies-infectieuses",
       "visualRefs": [
         "schema:transmissionRoutes"
       ],
-      "fingerprint": "54745b6fcd014a8f56b340382323ba030fae7aa53410bac6a94011b717314388",
+      "fingerprint": "9d9cb4e39c569278d04da3f3bbdcc6bffdcb5701e1dd5e68834fd59256c99a43",
       "contentHash": "e78abe2329db8755ba16fe31f66c010bf17a8676f88ead787af78721c6f7435b",
       "quality": "validee",
-      "evidence": "docs/qa/planches-modernes-100/README.md",
-      "reviewedAt": "2026-12-04T12:35:46.841Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:17.679Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/depression-donnees-et-prise-en-charge",
       "visualRefs": [
         "schema:editionDepressionFrames"
       ],
-      "fingerprint": "e18d7b86ceb87bffa39d062b85e0ce943af86b297687f5af6c4557a6d358890a",
+      "fingerprint": "49764f11300b78f517298e77c6aff9f7308617270da980515113e88ff85bc3f6",
       "contentHash": "8a054c6dca56b6408535727ab10e1904f355e305d7c1bcae8c1d4ac876e0b25a",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:04.481Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:19.292Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/le-role-de-l-exercice-physique-sur-la-sante-mentale",
       "visualRefs": [
         "schema:editionExerciseMood"
       ],
-      "fingerprint": "9fae7e820dfad3b5b28b61893be988b1a76dc29da7e7a05446070b9a13be73ff",
+      "fingerprint": "7fc91dc28a28ef6d8a159b291d96cc762dd8c976a0731ebf78a4402f36cda00f",
       "contentHash": "bd1110ec533fa5517508e2ced4bd0e1e5b14600f041ca87839759f2ed74609b5",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:04.488Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:20.596Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/les-techniques-de-gestion-du-stress-au-quotidien",
       "visualRefs": [
         "schema:editionStressPacing"
       ],
-      "fingerprint": "f9550762e8a2c84d1b2fc2555cadc19afbdc34eb4c5beab43e6c299c5b1bc49c",
+      "fingerprint": "b0a6b20466ad8713fff7389a71ae9a806e3627dd581ad9fbcc25eb06eb38fac8",
       "contentHash": "050a7d2430211f9dd5e191c232f3ffa893beac38dad12c1dd0b5111c0d9246cf",
       "quality": "validee",
-      "evidence": "docs/qa/illustrations-detaillees-2026-11-24/README.md",
-      "reviewedAt": "2026-11-24T05:14:48.743Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:22.279Z"
     },
     {
       "path": "/corps-humain-et-sante/maladies/sante-mentale/stress-post-traumatique",
       "visualRefs": [
         "schema:editionTraumaTriggers"
       ],
-      "fingerprint": "353bb8b5883d9859b650571de3470eee3ff6ca305cb2d8a56a5bba8a474f2f8e",
+      "fingerprint": "f83b8ac29f1ed726b16e7699a32a5fca7cc9eee393358d02671ede0ace73b4c3",
       "contentHash": "2e8bd5e98f3465fb3aaa31d2ec4bdc623bbd8b78f9a7736baa30a7e092fb133b",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:05.475Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:23.790Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/hypothermie-coup-de-chaleur",
       "visualRefs": [
         "schema:editionThermalBalance"
       ],
-      "fingerprint": "e8d9abcf3a086cd790b0ac1ed233c8db5fb59794efea72b3de38ff618877d3b6",
+      "fingerprint": "b68b72320f91e1ed115a7825dd1cd8c8dd470c41206c700f62d75a0dcc4a248d",
       "contentHash": "dce1b29805bd104831df5dfc1383b1a5e1d24b2802140327b6597f064903e5ae",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-finale/README.md",
-      "reviewedAt": "2026-11-28T22:05:05.481Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:25.427Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/immunite/allergies-et-hypersensibilite",
       "visualRefs": [
         "schema:editionAllergyResponse"
       ],
-      "fingerprint": "be35a63a6692aa0729ab80958d13871e66cd4a96d8cd46cefc1a8714c5648e98",
+      "fingerprint": "2a9382500712f389ec2ad12f6d81e75fa70f990b727cb61c59811b14a7b1531e",
       "contentHash": "74e67a84e4f28333d15083dd7d94e401bc4fd288869be5cc24f9d37a3872703c",
       "quality": "validee",
-      "evidence": "docs/qa/refonte-visuelle-apres/README.md",
-      "reviewedAt": "2026-11-24T05:49:24.845Z"
+      "evidence": "docs/qa/atlas-153/README.md",
+      "reviewedAt": "2027-01-01T12:43:26.831Z"
     },
     {
       "path": "/corps-humain-et-sante/physiologie/immunite/comment-un-anticorps-reconnait-il-un-microbe",

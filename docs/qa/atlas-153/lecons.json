@@ -1,0 +1,702 @@
+[
+  {
+    "rank": 1,
+    "ref": "LEC-1F196A3DB2B6",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/diagnostic-electronique-reparation-automobile",
+    "title": "La réparation et le diagnostic électronique",
+    "visualRef": "schema:diagnosticChain"
+  },
+  {
+    "rank": 2,
+    "ref": "LEC-E9DED94AF5EB",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/duree-vie-voiture-kilometrage-entretien",
+    "title": "La durée de vie d'une voiture dépend-elle du kilométrage",
+    "visualRef": "schema:detailWearPaths"
+  },
+  {
+    "rank": 3,
+    "ref": "LEC-CA23D520E399",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/huile-moteur-lubrification",
+    "title": "Pourquoi l'huile moteur est essentielle",
+    "visualRef": "schema:engineoil"
+  },
+  {
+    "rank": 4,
+    "ref": "LEC-827D4F799711",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/recyclage-acier-aluminium-automobile",
+    "title": "Le recyclage d'une carrosserie en acier et aluminium",
+    "visualRef": "schema:bodyRecycling"
+  },
+  {
+    "rank": 5,
+    "ref": "LEC-B476DBBADF3B",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/recyclage-batteries-vehicules-electriques",
+    "title": "Le recyclage des batteries de voitures électriques",
+    "visualRef": "schema:batteryMaterials"
+  },
+  {
+    "rank": 6,
+    "ref": "LEC-19272AA94A57",
+    "path": "/automobile/usages-et-mobilite/entretien-et-cycle-de-vie/train-roulant-rotules-silentblocs",
+    "title": "Le train roulant, triangles, rotules et silentblocs",
+    "visualRef": "schema:suspensionLinks"
+  },
+  {
+    "rank": 7,
+    "ref": "LEC-1D1E43E7F84A",
+    "path": "/automobile/usages-et-mobilite/mobilite-partagee/autopartage-et-covoiturage",
+    "title": "Autopartage et covoiturage",
+    "visualRef": "schema:sharedMobility"
+  },
+  {
+    "rank": 8,
+    "ref": "LEC-24D2AC04DE98",
+    "path": "/automobile/usages-et-mobilite/vehicules-utilitaires-transport-marchandises",
+    "title": "Les véhicules utilitaires et leurs contraintes",
+    "visualRef": "schema:utilityPayload"
+  },
+  {
+    "rank": 9,
+    "ref": "LEC-53E0A5AC70A1",
+    "path": "/automobile/usages-et-mobilite/voiture-espace-urbain-stationnement",
+    "title": "La place de la voiture dans la ville",
+    "visualRef": "schema:streetCrossSection"
+  },
+  {
+    "rank": 10,
+    "ref": "LEC-17D8F0C80414",
+    "path": "/communication-et-medias/histoire-des-medias/presse-ecrite/agences-de-presse-et-circulation-de-linformation",
+    "title": "Les agences de presse et la forme de la dépêche",
+    "visualRef": "schema:newswire"
+  },
+  {
+    "rank": 11,
+    "ref": "LEC-B88550A27526",
+    "path": "/communication-et-medias/histoire-des-medias/presse-ecrite/comment-les-journaux-a-petit-prix-ont-ils-rendu-la-presse-populaire",
+    "title": "Comment les journaux à petit prix ont-ils rendu la presse populaire ?",
+    "visualRef": "schema:cheapPrint"
+  },
+  {
+    "rank": 12,
+    "ref": "LEC-A286042D565A",
+    "path": "/communication-et-medias/histoire-des-medias/presse-ecrite/naissance-de-la-presse-periodique",
+    "title": "La naissance de la presse",
+    "visualRef": "schema:printPress"
+  },
+  {
+    "rank": 13,
+    "ref": "LEC-D7658239E10E",
+    "path": "/communication-et-medias/histoire-des-medias/radio-et-television/comment-la-television-est-elle-passee-du-noir-et-blanc-a-la-couleur",
+    "title": "Comment la télévision est-elle passée du noir et blanc à la couleur ?",
+    "visualRef": "schema:colourtv"
+  },
+  {
+    "rank": 14,
+    "ref": "LEC-8FCA8C673DC7",
+    "path": "/communication-et-medias/histoire-des-medias/radio-et-television/comment-la-tsf-a-t-elle-permis-d-envoyer-des-messages-sans-fil",
+    "title": "Comment la TSF a-t-elle permis d'envoyer des messages sans fil ?",
+    "visualRef": "schema:wirelessmorse"
+  },
+  {
+    "rank": 15,
+    "ref": "LEC-2B7173097A62",
+    "path": "/communication-et-medias/histoire-des-medias/radio-et-television/comment-un-poste-a-galene-capte-t-il-la-radio-sans-pile-ni-prise",
+    "title": "Comment un poste à galène capte-t-il la radio sans pile ni prise ?",
+    "visualRef": "schema:crystalradio"
+  },
+  {
+    "rank": 16,
+    "ref": "LEC-E6306232F082",
+    "path": "/communication-et-medias/histoire-des-medias/radio-et-television/la-radio-comme-outil-d-alerte-en-cas-de-catastrophe",
+    "title": "La radio comme outil d'alerte en cas de catastrophe",
+    "visualRef": "schema:radioAlert"
+  },
+  {
+    "rank": 17,
+    "ref": "LEC-8CA3B8565FA5",
+    "path": "/communication-et-medias/histoire-des-medias/radio-et-television/naissance-de-la-radiodiffusion",
+    "title": "Quand la radio a inventé le direct",
+    "visualRef": "schema:broadcast"
+  },
+  {
+    "rank": 18,
+    "ref": "LEC-9CD231046049",
+    "path": "/communication-et-medias/histoire-des-medias/radio-et-television/pourquoi-les-ondes-courtes-peuvent-elles-porter-la-radio-a-l-autre-bout-du-monde",
+    "title": "Pourquoi les ondes courtes peuvent-elles porter la radio à l'autre bout du monde ?",
+    "visualRef": "schema:shortwave"
+  },
+  {
+    "rank": 19,
+    "ref": "LEC-592D41BA0DEB",
+    "path": "/communication-et-medias/histoire-des-medias/radio-et-television/television-du-direct-au-flux-a-la-demande",
+    "title": "La fin de la télévision à heure fixe",
+    "visualRef": "schema:tvSchedule"
+  },
+  {
+    "rank": 20,
+    "ref": "LEC-98FD04214EC2",
+    "path": "/communication-et-medias/information-et-verification/desinformation/ampleur-desinformation-en-ligne",
+    "title": "L'ampleur de la désinformation en ligne",
+    "visualRef": "schema:detailInformationSample"
+  },
+  {
+    "rank": 21,
+    "ref": "LEC-7E85FB891637",
+    "path": "/communication-et-medias/information-et-verification/desinformation/contenus-synthetiques-et-hypertrucages",
+    "title": "Les hypertrucages et les images fabriquées",
+    "visualRef": "schema:detailSyntheticProvenance"
+  },
+  {
+    "rank": 22,
+    "ref": "LEC-6E6DD3473C39",
+    "path": "/communication-et-medias/information-et-verification/education-aux-medias/comment-retrouver-d-ou-vient-une-image-trouvee-en-ligne",
+    "title": "Comment retrouver d'où vient une image trouvée en ligne ?",
+    "visualRef": "schema:imageProvenance"
+  },
+  {
+    "rank": 23,
+    "ref": "LEC-8E3BB5A4C5B9",
+    "path": "/communication-et-medias/information-et-verification/education-aux-medias/comprendre-la-difference-entre-correlation-et-causalite",
+    "title": "Comprendre la différence entre corrélation et causalité",
+    "visualRef": "schema:confounder"
+  },
+  {
+    "rank": 24,
+    "ref": "LEC-3F48B75EB647",
+    "path": "/communication-et-medias/information-et-verification/education-aux-medias/education-aux-medias-et-a-linformation",
+    "title": "Trois réflexes pour vérifier une information",
+    "visualRef": "schema:verifyClaim"
+  },
+  {
+    "rank": 25,
+    "ref": "LEC-F433C24E1AE7",
+    "path": "/communication-et-medias/information-et-verification/education-aux-medias/pourquoi-certaines-personnes-evitent-elles-les-actualites",
+    "title": "Pourquoi certaines personnes évitent-elles les actualités ?",
+    "visualRef": "schema:detailNewsAvoidance"
+  },
+  {
+    "rank": 26,
+    "ref": "LEC-7080884B8DDF",
+    "path": "/communication-et-medias/information-et-verification/journalisme/comment-les-journalistes-verifient-ils-une-information-avant-de-la-publier",
+    "title": "Comment les journalistes vérifient-ils une information avant de la publier ?",
+    "visualRef": "schema:newsroomCheck"
+  },
+  {
+    "rank": 27,
+    "ref": "LEC-A0069AB28B87",
+    "path": "/communication-et-medias/information-et-verification/journalisme/crise-economique-de-la-presse",
+    "title": "L'argent de la presse s'est évaporé",
+    "visualRef": "schema:pressRevenue"
+  },
+  {
+    "rank": 28,
+    "ref": "LEC-D9C741475013",
+    "path": "/communication-et-medias/information-et-verification/journalisme/dans-quels-pays-fait-on-le-plus-confiance-aux-medias",
+    "title": "Dans quels pays fait-on le plus confiance aux médias ?",
+    "visualRef": "schema:editionMediaTrustSurvey"
+  },
+  {
+    "rank": 29,
+    "ref": "LEC-51D1CA26B465",
+    "path": "/communication-et-medias/information-et-verification/journalisme/secret-des-sources-et-protection-des-journalistes",
+    "title": "Pourquoi un journaliste ne révèle pas ses sources",
+    "visualRef": "schema:protectedSource"
+  },
+  {
+    "rank": 30,
+    "ref": "LEC-6087CA4E26C2",
+    "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/comment-le-reglement-europeen-sur-les-services-numeriques-encadre-t-il-les-grandes-plateformes",
+    "title": "Comment le règlement européen sur les services numériques encadre-t-il les grandes plateformes ?",
+    "visualRef": "schema:editionOversightPlatform"
+  },
+  {
+    "rank": 31,
+    "ref": "LEC-D6A3C9335736",
+    "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/moderation-des-contenus-en-ligne",
+    "title": "Comment on modère des milliards de messages",
+    "visualRef": "schema:editionModerationQueue"
+  },
+  {
+    "rank": 32,
+    "ref": "LEC-1F11639E3878",
+    "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/pourquoi-votre-fil-d-actualite-ne-ressemble-t-il-pas-a-celui-d-un-ami",
+    "title": "Pourquoi votre fil d'actualité ne ressemble-t-il pas à celui d'un ami ?",
+    "visualRef": "schema:feedRanking"
+  },
+  {
+    "rank": 33,
+    "ref": "LEC-67449DA681AD",
+    "path": "/communication-et-medias/medias-numeriques/plateformes-et-moderation/que-fait-l-arcom-face-aux-fausses-informations",
+    "title": "Que fait l'Arcom face aux fausses informations ?",
+    "visualRef": "schema:editionRegulatorRoles"
+  },
+  {
+    "rank": 34,
+    "ref": "LEC-B413479BAC1C",
+    "path": "/communication-et-medias/medias-numeriques/reseaux-sociaux/economie-de-lattention-et-fils-algorithmiques",
+    "title": "Qui décide de ce que vous voyez",
+    "visualRef": "schema:detailFeedRanking"
+  },
+  {
+    "rank": 35,
+    "ref": "LEC-DC9A5E0E4B2B",
+    "path": "/communication-et-medias/medias-numeriques/reseaux-sociaux/pourquoi-les-jeunes-s-informent-ils-surtout-sur-les-reseaux-sociaux",
+    "title": "Pourquoi les jeunes s'informent-ils surtout sur les réseaux sociaux ?",
+    "visualRef": "schema:newsFeedDiscovery"
+  },
+  {
+    "rank": 36,
+    "ref": "LEC-C85BF3F17CE7",
+    "path": "/communication-et-medias/medias-numeriques/reseaux-sociaux/utilisateurs-reseaux-sociaux-monde",
+    "title": "Cinq milliards de comptes sur les réseaux sociaux",
+    "visualRef": "schema:detailAccountCounts"
+  },
+  {
+    "rank": 37,
+    "ref": "LEC-841F027FEBD8",
+    "path": "/communication-et-medias/medias-numeriques/web/comment-le-langage-html-construit-il-une-page-web",
+    "title": "Comment le langage HTML construit-il une page web ?",
+    "visualRef": "schema:htmltree"
+  },
+  {
+    "rank": 38,
+    "ref": "LEC-7997925DCFEC",
+    "path": "/communication-et-medias/medias-numeriques/web/comment-un-moteur-de-recherche-trouve-t-il-une-page-parmi-toutes-celles-du-web",
+    "title": "Comment un moteur de recherche trouve-t-il une page parmi toutes celles du web ?",
+    "visualRef": "schema:searchindex"
+  },
+  {
+    "rank": 39,
+    "ref": "LEC-EBECEEB2A333",
+    "path": "/communication-et-medias/medias-numeriques/web/comment-un-site-web-se-souvient-il-de-vous-grace-aux-cookies",
+    "title": "Comment un site web se souvient-il de vous grâce aux cookies ?",
+    "visualRef": "schema:cookietoken"
+  },
+  {
+    "rank": 40,
+    "ref": "LEC-BE38104668D2",
+    "path": "/communication-et-medias/medias-numeriques/web/histoire-du-web-utilisateurs",
+    "title": "Le web, inventé dans un labo de physique",
+    "visualRef": "schema:webHyperlink"
+  },
+  {
+    "rank": 41,
+    "ref": "LEC-B10C4174891F",
+    "path": "/communication-et-medias/medias-numeriques/web/le-web-archivage-et-la-memoire-d-internet",
+    "title": "Le web archivage et la mémoire d'Internet",
+    "visualRef": "schema:webSnapshots"
+  },
+  {
+    "rank": 42,
+    "ref": "LEC-EB255C02691D",
+    "path": "/communication-et-medias/medias-numeriques/web/web-ouvert-et-plateformes-fermees",
+    "title": "Le web ouvert face aux plateformes fermées",
+    "visualRef": "schema:openWeb"
+  },
+  {
+    "rank": 43,
+    "ref": "LEC-7E2641DFA800",
+    "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-la-lumiere-reste-t-elle-prisonniere-d-une-fibre-optique",
+    "title": "Comment la lumière reste-t-elle prisonnière d'une fibre optique ?",
+    "visualRef": "schema:fibre"
+  },
+  {
+    "rank": 44,
+    "ref": "LEC-997C5952E7F9",
+    "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/comment-le-telephone-fixe-transportait-il-la-voix-par-un-fil",
+    "title": "Comment le téléphone fixe transportait-il la voix par un fil ?",
+    "visualRef": "atelier:la-voix-dans-le-fil"
+  },
+  {
+    "rank": 45,
+    "ref": "LEC-CC245047ED86",
+    "path": "/communication-et-medias/telecommunications/fibre-et-reseaux-fixes/fibre-optique-et-reseaux-dacces",
+    "title": "La fibre optique",
+    "visualRef": "schema:fibre"
+  },
+  {
+    "rank": 46,
+    "ref": "LEC-2A52341A491E",
+    "path": "/communication-et-medias/telecommunications/reseaux-mobiles/comment-les-antennes-relais-permettent-elles-de-telephoner-en-se-deplacant",
+    "title": "Comment les antennes relais permettent-elles de téléphoner en se déplaçant ?",
+    "visualRef": "schema:cellhandoff"
+  },
+  {
+    "rank": 47,
+    "ref": "LEC-9738E4211536",
+    "path": "/communication-et-medias/telecommunications/reseaux-mobiles/deploiement-5g-et-perspectives-6g",
+    "title": "La 5G et ce qui vient après",
+    "visualRef": "schema:detailRadioCapacity"
+  },
+  {
+    "rank": 48,
+    "ref": "LEC-C4A7224BC821",
+    "path": "/communication-et-medias/telecommunications/reseaux-mobiles/pourquoi-un-sms-est-il-limite-a-160-caracteres",
+    "title": "Pourquoi un SMS est-il limité à 160 caractères ?",
+    "visualRef": "schema:textEncoding"
+  },
+  {
+    "rank": 49,
+    "ref": "LEC-CEDFF73013F8",
+    "path": "/communication-et-medias/telecommunications/reseaux-mobiles/que-change-chaque-generation-de-reseau-mobile-de-la-2g-a-la-5g",
+    "title": "Que change chaque génération de réseau mobile, de la 2G à la 5G ?",
+    "visualRef": "schema:detailMobileGenerations"
+  },
+  {
+    "rank": 50,
+    "ref": "LEC-D2780012D6EB",
+    "path": "/communication-et-medias/telecommunications/reseaux-mobiles/spectre-radioelectrique-et-attribution-des-frequences",
+    "title": "Le partage des ondes radio",
+    "visualRef": "schema:radiospectrum"
+  },
+  {
+    "rank": 51,
+    "ref": "LEC-ADCC4CDCA8A3",
+    "path": "/communication-et-medias/telecommunications/satellites/comment-un-satellite-de-telecommunication-relaie-t-il-la-television-d-un-continent-a-l-autre",
+    "title": "Comment un satellite de télécommunication relaie-t-il la télévision d'un continent à l'autre ?",
+    "visualRef": "schema:satrelay"
+  },
+  {
+    "rank": 52,
+    "ref": "LEC-4FC7F564651A",
+    "path": "/communication-et-medias/telecommunications/satellites/comment-un-telephone-satellite-fonctionne-t-il-loin-de-toute-antenne-relais",
+    "title": "Comment un téléphone satellite fonctionne-t-il loin de toute antenne relais ?",
+    "visualRef": "schema:detailHandsetRelay"
+  },
+  {
+    "rank": 53,
+    "ref": "LEC-A175D7926322",
+    "path": "/communication-et-medias/telecommunications/satellites/communications-par-satellite-geostationnaire",
+    "title": "Les satellites qui paraissent immobiles",
+    "visualRef": "schema:geostationary"
+  },
+  {
+    "rank": 54,
+    "ref": "LEC-5FC0B8A6449C",
+    "path": "/communication-et-medias/telecommunications/satellites/constellations-satellites-orbite-basse",
+    "title": "Les constellations de satellites en orbite basse",
+    "visualRef": "schema:leoconstellation"
+  },
+  {
+    "rank": 55,
+    "ref": "LEC-0EDC9F247E2D",
+    "path": "/corps-humain-et-sante/anatomie/pourquoi-un-bebe-a-t-il-plus-d-os-qu-un-adulte",
+    "title": "Pourquoi un bébé a-t-il plus d'os qu'un adulte ?",
+    "visualRef": "schema:detailGrowingSkeleton"
+  },
+  {
+    "rank": 56,
+    "ref": "LEC-E3DABE60C04F",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/arreter-hemorragie",
+    "title": "Arrêter une hémorragie",
+    "visualRef": "schema:bleedingPressure"
+  },
+  {
+    "rank": 57,
+    "ref": "LEC-DFD0A1D193E2",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/coeur-circulation-sanguine",
+    "title": "Le cœur et la circulation du sang",
+    "visualRef": "schema:heartloop"
+  },
+  {
+    "rank": 58,
+    "ref": "LEC-EBC1A6DCF75C",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/comment-le-sang-s-arrete-t-il-de-couler-tout-seul-apres-une-coupure",
+    "title": "Comment le sang s'arrête-t-il de couler tout seul après une coupure ?",
+    "visualRef": "schema:clotmesh"
+  },
+  {
+    "rank": 59,
+    "ref": "LEC-AA81F40FCCFC",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/comment-un-defibrillateur-remet-il-de-l-ordre-dans-un-coeur-qui-s-emballe",
+    "title": "Comment un défibrillateur remet-il de l'ordre dans un cœur qui s'emballe ?",
+    "visualRef": "schema:editionHeartSignal"
+  },
+  {
+    "rank": 60,
+    "ref": "LEC-97075B97D89B",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/le-garrot-comment-et-quand-l-utiliser",
+    "title": "Le garrot, comment et quand l'utiliser",
+    "visualRef": "schema:tourniquetScope"
+  },
+  {
+    "rank": 61,
+    "ref": "LEC-BEAEB1FF85CD",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/les-facteurs-de-risque-cardiovasculaire-modifiables",
+    "title": "Les facteurs de risque cardiovasculaire modifiables",
+    "visualRef": "schema:editionVesselRisks"
+  },
+  {
+    "rank": 62,
+    "ref": "LEC-B6F0774887C3",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/massage-cardiaque",
+    "title": "Le massage cardiaque",
+    "visualRef": "schema:chestCompression"
+  },
+  {
+    "rank": 63,
+    "ref": "LEC-035506F93DA3",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/pourquoi-sent-on-son-coeur-battre-au-poignet",
+    "title": "Pourquoi sent-on son cœur battre au poignet ?",
+    "visualRef": "schema:pulsewave"
+  },
+  {
+    "rank": 64,
+    "ref": "LEC-3BA043697ECB",
+    "path": "/corps-humain-et-sante/anatomie/systeme-cardiovasculaire/pression-arterielle-et-hypertension",
+    "title": "La tension artérielle, le tueur silencieux",
+    "visualRef": "schema:editionPressureWaves"
+  },
+  {
+    "rank": 65,
+    "ref": "LEC-456D3854E90C",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/besoins-nutritionnels-base",
+    "title": "Les besoins nutritionnels de base",
+    "visualRef": "schema:nutrientUses"
+  },
+  {
+    "rank": 66,
+    "ref": "LEC-C2D1D9B21F1A",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/digestion-et-absorption-des-nutriments",
+    "title": "La digestion, du repas à la cellule",
+    "visualRef": "schema:gutabsorption"
+  },
+  {
+    "rank": 67,
+    "ref": "LEC-1F4F91AB987D",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/la-rehydratation-orale-en-cas-de-diarrhee-severe",
+    "title": "La réhydratation orale en cas de diarrhée sévère",
+    "visualRef": "schema:rehydrationUptake"
+  },
+  {
+    "rank": 68,
+    "ref": "LEC-E3060B5D8C45",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/pourquoi-l-estomac-ne-se-digere-t-il-pas-lui-meme",
+    "title": "Pourquoi l'estomac ne se digère-t-il pas lui-même ?",
+    "visualRef": "schema:gastricbarrier"
+  },
+  {
+    "rank": 69,
+    "ref": "LEC-4A8EC7DD9282",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/que-fait-le-foie-l-usine-chimique-du-corps",
+    "title": "Que fait le foie, l'usine chimique du corps ?",
+    "visualRef": "schema:liverlobule"
+  },
+  {
+    "rank": 70,
+    "ref": "LEC-9D758D30D888",
+    "path": "/corps-humain-et-sante/anatomie/systeme-digestif/vitamines-carences",
+    "title": "Les vitamines et les carences",
+    "visualRef": "schema:editionDeficitCurve"
+  },
+  {
+    "rank": 71,
+    "ref": "LEC-61EE24853746",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/a-quoi-sert-la-douleur",
+    "title": "À quoi sert la douleur ?",
+    "visualRef": "schema:detailPainSignal"
+  },
+  {
+    "rank": 72,
+    "ref": "LEC-29C515454520",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-le-corps-garde-t-il-une-temperature-proche-de-37-c",
+    "title": "Comment le corps garde-t-il une température proche de 37 °C ?",
+    "visualRef": "schema:thermostatbody"
+  },
+  {
+    "rank": 73,
+    "ref": "LEC-3907572A5D69",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/comment-un-neurone-envoie-t-il-un-message-a-un-autre-neurone",
+    "title": "Comment un neurone envoie-t-il un message à un autre neurone ?",
+    "visualRef": "schema:neuron"
+  },
+  {
+    "rank": 74,
+    "ref": "LEC-C11ACCF5E0E0",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/plasticite-cerebrale",
+    "title": "Le cerveau se remodèle toute la vie",
+    "visualRef": "schema:detailSynapseRemodel"
+  },
+  {
+    "rank": 75,
+    "ref": "LEC-F7BF291591D1",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-la-main-se-retire-t-elle-toute-seule-d-une-surface-brulante",
+    "title": "Pourquoi la main se retire-t-elle toute seule d'une surface brûlante ?",
+    "visualRef": "schema:withdrawalreflex"
+  },
+  {
+    "rank": 76,
+    "ref": "LEC-7D91E944C024",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/pourquoi-le-baillement-est-il-contagieux-et-est-ce-un-signe-d-empathie",
+    "title": "Pourquoi le bâillement est-il contagieux, et est-ce un signe d'empathie ?",
+    "visualRef": "schema:editionYawnObservation"
+  },
+  {
+    "rank": 77,
+    "ref": "LEC-442797CF07B9",
+    "path": "/corps-humain-et-sante/anatomie/systeme-nerveux/systeme-nerveux-structure-fonctionnement",
+    "title": "Le système nerveux",
+    "visualRef": "schema:neuron"
+  },
+  {
+    "rank": 78,
+    "ref": "LEC-F74E5D08C71E",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-faire-la-difference-entre-un-rhume-et-une-grippe",
+    "title": "Comment faire la différence entre un rhume et une grippe ?",
+    "visualRef": "schema:coldFluPatterns"
+  },
+  {
+    "rank": 79,
+    "ref": "LEC-4999C3A4767D",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/comment-les-poumons-font-ils-passer-l-oxygene-de-l-air-dans-le-sang",
+    "title": "Comment les poumons font-ils passer l'oxygène de l'air dans le sang ?",
+    "visualRef": "schema:alveoli"
+  },
+  {
+    "rank": 80,
+    "ref": "LEC-8BE840AB14A9",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/degager-voies-respiratoires",
+    "title": "Dégager les voies respiratoires",
+    "visualRef": "schema:airwayObstruction"
+  },
+  {
+    "rank": 81,
+    "ref": "LEC-ACB2E5B1DFEF",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/echanges-gazeux-et-respiration",
+    "title": "Comment on respire",
+    "visualRef": "schema:alveoli"
+  },
+  {
+    "rank": 82,
+    "ref": "LEC-BC5A8E448A08",
+    "path": "/corps-humain-et-sante/anatomie/systeme-respiratoire/pourquoi-manque-t-on-de-souffle-en-altitude-alors-que-l-air-reste-le-meme",
+    "title": "Pourquoi manque-t-on de souffle en altitude alors que l'air reste le même ?",
+    "visualRef": "schema:detailAltitudeLung"
+  },
+  {
+    "rank": 83,
+    "ref": "LEC-F147943594FB",
+    "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-cellule-normale-devient-elle-une-cellule-cancereuse",
+    "title": "Comment une cellule normale devient-elle une cellule cancéreuse ?",
+    "visualRef": "schema:editionCellCycleControl"
+  },
+  {
+    "rank": 84,
+    "ref": "LEC-74ADE757D315",
+    "path": "/corps-humain-et-sante/maladies/maladies-chroniques/comment-une-machine-peut-elle-faire-le-travail-des-reins",
+    "title": "Comment une machine peut-elle faire le travail des reins ?",
+    "visualRef": "schema:dialyser"
+  },
+  {
+    "rank": 85,
+    "ref": "LEC-F4B58C094B5A",
+    "path": "/corps-humain-et-sante/maladies/maladies-chroniques/diabete-de-type-2-mecanismes-et-prevention",
+    "title": "Le diabète de type 2",
+    "visualRef": "schema:editionGlucoseGates"
+  },
+  {
+    "rank": 86,
+    "ref": "LEC-6FBC7FE1D141",
+    "path": "/corps-humain-et-sante/maladies/maladies-chroniques/obesite-dans-le-monde-oms",
+    "title": "L'obésité dans le monde",
+    "visualRef": "schema:obesityIndicators"
+  },
+  {
+    "rank": 87,
+    "ref": "LEC-962A5504CE62",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/cholera-eau-contaminee",
+    "title": "Le choléra et l'eau contaminée",
+    "visualRef": "schema:choleraWaterRoute"
+  },
+  {
+    "rank": 88,
+    "ref": "LEC-A79352F79DAB",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/comment-une-simple-echarde-peut-elle-donner-le-tetanos",
+    "title": "Comment une simple écharde peut-elle donner le tétanos ?",
+    "visualRef": "schema:tetanusSignal"
+  },
+  {
+    "rank": 89,
+    "ref": "LEC-6C3398D7978F",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-desinfection-de-l-eau-en-situation-d-epidemie",
+    "title": "L'eau potable, première médecine",
+    "visualRef": "schema:drinkingWaterNetwork"
+  },
+  {
+    "rank": 90,
+    "ref": "LEC-C86F1DD38037",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/la-gestion-d-une-plaie-pour-eviter-une-infection",
+    "title": "La gestion d'une plaie pour éviter une infection",
+    "visualRef": "schema:woundBarrier"
+  },
+  {
+    "rank": 91,
+    "ref": "LEC-06EB33E10433",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/maladies-transmises-eau-aliments",
+    "title": "Les maladies transmises par l'eau et les aliments",
+    "visualRef": "schema:foodWaterRoutes"
+  },
+  {
+    "rank": 92,
+    "ref": "LEC-7AFC38F4E1CF",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/pourquoi-le-virus-de-la-varicelle-reste-t-il-cache-dans-le-corps-apres-la-guerison",
+    "title": "Pourquoi le virus de la varicelle reste-t-il caché dans le corps après la guérison ?",
+    "visualRef": "schema:latentVaricella"
+  },
+  {
+    "rank": 93,
+    "ref": "LEC-118C47280890",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/resistance-aux-antimicrobiens",
+    "title": "La résistance aux antibiotiques",
+    "visualRef": "schema:antibioticSelection"
+  },
+  {
+    "rank": 94,
+    "ref": "LEC-C50EA55C78A8",
+    "path": "/corps-humain-et-sante/maladies/maladies-infectieuses/transmission-des-maladies-infectieuses",
+    "title": "Comment se transmettent les maladies infectieuses",
+    "visualRef": "schema:transmissionRoutes"
+  },
+  {
+    "rank": 95,
+    "ref": "LEC-1B88BFF7F284",
+    "path": "/corps-humain-et-sante/maladies/sante-mentale/depression-donnees-et-prise-en-charge",
+    "title": "La dépression",
+    "visualRef": "schema:editionDepressionFrames"
+  },
+  {
+    "rank": 96,
+    "ref": "LEC-0076F68DF088",
+    "path": "/corps-humain-et-sante/maladies/sante-mentale/le-role-de-l-exercice-physique-sur-la-sante-mentale",
+    "title": "Le rôle de l'exercice physique sur la santé mentale",
+    "visualRef": "schema:editionExerciseMood"
+  },
+  {
+    "rank": 97,
+    "ref": "LEC-2A64B533C0D4",
+    "path": "/corps-humain-et-sante/maladies/sante-mentale/les-techniques-de-gestion-du-stress-au-quotidien",
+    "title": "Les techniques de gestion du stress au quotidien",
+    "visualRef": "schema:editionStressPacing"
+  },
+  {
+    "rank": 98,
+    "ref": "LEC-AE0CC40747F4",
+    "path": "/corps-humain-et-sante/maladies/sante-mentale/stress-post-traumatique",
+    "title": "Le stress post-traumatique",
+    "visualRef": "schema:editionTraumaTriggers"
+  },
+  {
+    "rank": 99,
+    "ref": "LEC-8004279E6465",
+    "path": "/corps-humain-et-sante/physiologie/hypothermie-coup-de-chaleur",
+    "title": "Hypothermie et coup de chaleur",
+    "visualRef": "schema:editionThermalBalance"
+  },
+  {
+    "rank": 100,
+    "ref": "LEC-A97F9B1CF240",
+    "path": "/corps-humain-et-sante/physiologie/immunite/allergies-et-hypersensibilite",
+    "title": "Les allergies",
+    "visualRef": "schema:editionAllergyResponse"
+  }
+]
